@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "compositions/s02.html"
+        ],
+        "createdAt": "2026-12-12T18:26:10.723Z",
+        "reason": "Claude: decorative page text of a 1627 book prop in a video scene, not body copy to be read"
+      }
+    ]
+  }
+}

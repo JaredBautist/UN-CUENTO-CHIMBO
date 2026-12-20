@@ -1,0 +1,127 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #3a2a1e; }
+    #s06-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s06-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s06-t1 { top: 380px; font-size: 120px; }
+    #s06-t1 b { color: #f0b46a; }
+    #s06-t2 { top: 370px; font-size: 84px; }
+    #s06-sub { top: 490px; left: 60px; width: 960px; font-size: 50px; }
+    #s06-hoja { position: absolute; left: 250px; top: 700px; width: 580px; height: 640px; background: #f1e4c0; box-shadow: 0 10px 30px rgba(0,0,0,.35), inset 0 0 40px rgba(150,110,50,.18); }
+    #s06-dib { position: absolute; left: 150px; top: 18px; width: 270px; height: 126px; filter: grayscale(1) sepia(.6) contrast(1.1); opacity: .85; }
+    #s06-nom { position: absolute; left: 0; top: 168px; width: 580px; text-align: center; font-family: 'IBM Plex Mono', monospace; font-weight: 700; font-size: 50px; color: #2a2018; letter-spacing: .02em; white-space: nowrap; }
+    #s06-nom span { opacity: 0; }
+    .s06-ln { position: absolute; left: 40px; height: 9px; border-radius: 2px; background: #6e604c; opacity: .55; transform-origin: 0 50%; }
+    .s06-mano { position: absolute; width: 150px; height: 300px; }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div id="s06-cam">
+      <div id="s06-pared" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs><radialGradient id="s06-lz" cx=".3" cy=".55" r=".6"><stop offset="0" stop-color="#b88a52"/><stop offset="1" stop-color="#3e2c1e"/></radialGradient>
+            <linearGradient id="s06-gm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a4426"/><stop offset="1" stop-color="#3e2614"/></linearGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s06-lz)"/>
+          <!-- ventana con persianas de madera, luz de la tarde -->
+          <g transform="translate(860 520)"><rect width="300" height="420" fill="#e8c890"/></g>
+          <g transform="translate(860 520)" fill="#7a5532"><rect y="0" width="300" height="16"/><rect y="52" width="300" height="16"/><rect y="104" width="300" height="16"/><rect y="156" width="300" height="16"/><rect y="208" width="300" height="16"/><rect y="260" width="300" height="16"/><rect y="312" width="300" height="16"/><rect y="364" width="300" height="16"/><rect y="404" width="300" height="16"/><rect x="0" y="0" width="14" height="420"/><rect x="286" y="0" width="14" height="420"/></g>
+          <rect x="0" y="1300" width="1280" height="620" fill="url(#s06-gm)"/>
+          <rect x="0" y="1300" width="1280" height="16" fill="#8a5a32"/>
+          <g stroke="#2e1c10" stroke-width="3" opacity=".35"><path d="M0 1420 H1280"/><path d="M0 1560 H1280"/><path d="M0 1720 H1280"/></g>
+        </svg>
+      </div>
+      <div id="s06-luz" class="capa" style="mix-blend-mode:screen">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><radialGradient id="s06-cono"><stop offset="0" stop-color="#ffd890" stop-opacity=".55"/><stop offset="1" stop-color="#ffd890" stop-opacity="0"/></radialGradient></defs>
+          <ellipse id="s06-halo" cx="560" cy="1300" rx="560" ry="460" fill="url(#s06-cono)"/></svg>
+      </div>
+      <div id="s06-mesa" class="capa" style="left:0;width:1080px">
+        <!-- lámpara de escritorio -->
+        <svg style="position:absolute;left:0;top:900px" width="260" height="440" viewBox="0 0 260 440">
+          <ellipse cx="90" cy="424" rx="70" ry="14" fill="#2a1c12"/><rect x="82" y="200" width="14" height="224" fill="#3a3a34"/>
+          <path d="M40 120 L190 150 L170 230 L60 200 Z" fill="#2f4a3a"/><path d="M60 200 L170 230" stroke="#ffe0a0" stroke-width="6"/><circle cx="96" cy="200" r="14" fill="#3a3a34"/>
+        </svg>
+        <!-- café con humo -->
+        <svg style="position:absolute;left:860px;top:1380px" width="160" height="200" viewBox="0 0 160 200">
+          <ellipse cx="70" cy="186" rx="70" ry="12" fill="#e6dcc6"/><path d="M20 100 L120 100 L110 180 L30 180 Z" fill="#f1ece0"/><path d="M120 116 C150 116 150 160 116 160" stroke="#f1ece0" stroke-width="10" fill="none"/><ellipse cx="70" cy="102" rx="50" ry="10" fill="#4a2c18"/>
+          <path class="s06-humo" d="M60 90 C40 70 80 50 60 30 C44 14 70 0 64 -10" stroke="#fff" stroke-width="7" fill="none" opacity=".45" stroke-linecap="round"/>
+        </svg>
+        <div id="s06-hoja">
+          <div id="s06-dib"></div>
+          <div id="s06-nom"><span>S</span><span>A</span><span>Ú</span><span>L</span><span> </span><span>M</span><span>O</span><span>N</span><span>T</span><span>E</span><span>N</span><span>E</span><span>G</span><span>R</span><span>O</span></div>
+        </div>
+        <!-- máquina de escribir de los años 40 -->
+        <svg id="s06-maq" style="position:absolute;left:140px;top:1230px" width="800" height="460" viewBox="0 0 800 460">
+          <rect x="60" y="20" width="680" height="56" rx="28" fill="#1c1c1e"/><rect x="40" y="34" width="40" height="28" rx="8" fill="#9a9a92"/><rect x="720" y="34" width="60" height="28" rx="8" fill="#9a9a92"/>
+          <path d="M70 80 L730 80 L790 300 L10 300 Z" fill="#232326"/><path d="M200 90 L600 90 L620 150 L180 150 Z" fill="#141416"/>
+          <path d="M260 150 L540 150 L560 190 L240 190 Z" fill="#2c2c30"/>
+          <g fill="#e9e2cc" stroke="#555" stroke-width="3">
+            <circle cx="120" cy="230" r="20"/><circle cx="175" cy="230" r="20"/><circle cx="230" cy="230" r="20"/><circle cx="285" cy="230" r="20"/><circle cx="340" cy="230" r="20"/><circle cx="395" cy="230" r="20"/><circle cx="450" cy="230" r="20"/><circle cx="505" cy="230" r="20"/><circle cx="560" cy="230" r="20"/><circle cx="615" cy="230" r="20"/><circle cx="670" cy="230" r="20"/>
+            <circle cx="100" cy="275" r="20"/><circle cx="155" cy="275" r="20"/><circle cx="210" cy="275" r="20"/><circle cx="265" cy="275" r="20"/><circle cx="320" cy="275" r="20"/><circle cx="375" cy="275" r="20"/><circle cx="430" cy="275" r="20"/><circle cx="485" cy="275" r="20"/><circle cx="540" cy="275" r="20"/><circle cx="595" cy="275" r="20"/><circle cx="650" cy="275" r="20"/><circle cx="705" cy="275" r="20"/>
+          </g>
+          <rect x="230" y="310" width="340" height="30" rx="12" fill="#e9e2cc" stroke="#555" stroke-width="3"/>
+          <path d="M0 300 L800 300 L800 360 L0 360 Z" fill="#141416"/>
+        </svg>
+        <!-- manos del cronista (sin cara: no hay fotos de él) -->
+        <div id="s06-mI" class="s06-mano" style="left:280px;top:1480px"></div>
+        <div id="s06-mD" class="s06-mano" style="left:600px;top:1480px"></div>
+      </div>
+    </div>
+    <div id="s06-t1" class="ucc-tit">Lo <b>real</b></div>
+    <div id="s06-t2" class="ucc-tit">Virgilio Di Filippo</div>
+    <div id="s06-sub" class="ucc-sub">prensa de Barranquilla · años 40</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s06-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 6.67);
+      const tl = gsap.timeline({ paused: true });
+      // voz: "Lo" 0.20 · "Virgilio" 2.04 · "publicó" 3.45 · "prensa" 4.09 · "Barranquilla" 4.52 · "puso" 5.54 · "nombre" 5.80
+      const hoja = document.getElementById('s06-hoja');
+      // líneas de texto ilegible que se van escribiendo (columnas de periódico)
+      const ys = [262, 290, 318, 346, 374, 402, 430, 470, 498, 526, 554, 582, 610];
+      const lns = ys.map((y, i) => { const l = UCC.h('div', 's06-ln', hoja, `top:${y}px;width:${i % 5 === 4 ? 330 : 500}px`); return l; });
+      lns.forEach((l, i) => tl.fromTo(l, { scaleX: 0 }, { scaleX: 1, duration: 0.32, ease: 'none' }, 0.1 + i * 0.36));
+      // titular gráfico: el dibujito del Hombre Caimán aparece con "publicó"
+      const dib = document.getElementById('s06-dib');
+      dib.innerHTML = UCC.hombreCaiman({ boca: 'apenado' });
+      dib.firstElementChild.setAttribute('width', '270'); dib.firstElementChild.setAttribute('height', '126');
+      tl.fromTo(dib, { opacity: 0, scale: 0.8 }, { opacity: 0.85, scale: 1, duration: 0.35, ease: 'back.out(2)' }, 3.45);
+      // el nombre letra por letra, con cada golpe de tecla
+      const letras = document.querySelectorAll('#s06-nom span');
+      const t0 = 5.45, dt = 0.055;
+      letras.forEach((l, i) => {
+        tl.set(l, { opacity: 1 }, t0 + i * dt);
+        tl.fromTo(hoja, { y: 0 }, { keyframes: { y: [0, 3, 0] }, duration: dt, ease: 'none', immediateRender: false }, t0 + i * dt);
+      });
+      // las manos teclean (puños de camisa blanca)
+      ['s06-mI', 's06-mD'].forEach((id, k) => {
+        const m = document.getElementById(id);
+        m.innerHTML = `<svg width="150" height="300" viewBox="0 0 150 300"><path d="M40 300 L40 150 C40 120 110 120 110 150 L110 300 Z" fill="#efe9da"/><rect x="34" y="120" width="82" height="30" rx="6" fill="#e2dccb"/>
+          <path d="M42 124 C36 90 38 50 48 34 C56 22 96 22 104 34 C114 50 116 90 108 124 Z" fill="#b8835a"/>
+          <g fill="#c48f66"><ellipse cx="54" cy="28" rx="10" ry="13"/><ellipse cx="71" cy="22" rx="10" ry="14"/><ellipse cx="88" cy="23" rx="10" ry="14"/><ellipse cx="103" cy="31" rx="9" ry="12"/></g>
+          <path d="M48 70 C60 78 92 78 104 70" stroke="#9a6a46" stroke-width="3" fill="none" opacity=".6"/></svg>`;
+        tl.set(m, { rotation: k ? -8 : 8, transformOrigin: '75px 300px' }, 0);
+        const n = Math.floor((D - 0.3) / 0.14);
+        for (let i = 0; i < n; i++) {
+          const t = 0.1 + i * 0.14 + k * 0.07;
+          if (t > D - 0.15) break;
+          tl.to(m, { y: (i + k) % 3 === 0 ? 14 : 8, duration: 0.06, ease: 'power2.in' }, t);
+          tl.to(m, { y: 0, duration: 0.07, ease: 'power2.out' }, t + 0.06);
+        }
+      });
+      // humo del café y luz de la lámpara
+      const humo = document.querySelector('.s06-humo');
+      for (let i = 0; i < Math.ceil(D / 0.8); i++) tl.to(humo, { attr: { d: i % 2 ? 'M60 90 C40 70 80 50 60 30 C44 14 70 0 64 -10' : 'M60 90 C80 70 44 52 66 30 C80 14 52 2 60 -12' }, opacity: i % 2 ? 0.45 : 0.25, duration: 0.8, ease: 'sine.inOut' }, i * 0.8);
+      // cámara: se acerca despacio a la hoja y al final zoom al nombre
+      tl.fromTo(cam, { scale: 1.0, y: 0, transformOrigin: '540px 900px' }, { scale: 1.1, y: 20, duration: 5.3, ease: 'sine.inOut' }, 0);
+      tl.to(cam, { scale: 1.55, y: 0, duration: 1.2, ease: 'power2.inOut' }, 5.35);
+      UCC.rotulo(tl, '#s06-t1', 0.2, 1.9);
+      UCC.rotulo(tl, '#s06-t2', 2.04, 5.3);
+      UCC.rotulo(tl, '#s06-sub', 3.3, 5.3);
+      UCC.acabado(tl, root, D, 0.45);
+      window.__timelines['s06'] = tl;
+    })();
+  </script>
+</template>

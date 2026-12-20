@@ -1,0 +1,66 @@
+{
+ "voz": "canal/voces/completa-ignacio-narrador.wav",
+ "total": 58.0,
+ "escenas": [
+  {
+   "escena": 1,
+   "inicio": 0,
+   "duracion": 3.64
+  },
+  {
+   "escena": 2,
+   "inicio": 3.64,
+   "duracion": 5.36
+  },
+  {
+   "escena": 3,
+   "inicio": 9.0,
+   "duracion": 2.6
+  },
+  {
+   "escena": 4,
+   "inicio": 11.6,
+   "duracion": 5.3
+  },
+  {
+   "escena": 5,
+   "inicio": 16.9,
+   "duracion": 4.18
+  },
+  {
+   "escena": 6,
+   "inicio": 21.08,
+   "duracion": 6.03
+  },
+  {
+   "escena": 7,
+   "inicio": 27.11,
+   "duracion": 3.61
+  },
+  {
+   "escena": 8,
+   "inicio": 30.72,
+   "duracion": 4.81
+  },
+  {
+   "escena": 9,
+   "inicio": 35.53,
+   "duracion": 2.64
+  },
+  {
+   "escena": 10,
+   "inicio": 38.17,
+   "duracion": 6.23
+  },
+  {
+   "escena": 11,
+   "inicio": 44.4,
+   "duracion": 5.98
+  },
+  {
+   "escena": 12,
+   "inicio": 50.38,
+   "duracion": 7.62
+  }
+ ]
+}

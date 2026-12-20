@@ -1,0 +1,812 @@
+[
+  {
+    "id": "w0",
+    "text": "García",
+    "start": 0.299,
+    "end": 0.6827
+  },
+  {
+    "id": "w1",
+    "text": "Márquez",
+    "start": 0.725,
+    "end": 1.024
+  },
+  {
+    "id": "w2",
+    "text": "contaba",
+    "start": 1.109,
+    "end": 1.493
+  },
+  {
+    "id": "w3",
+    "text": "que,",
+    "start": 1.536,
+    "end": 1.813
+  },
+  {
+    "id": "w4",
+    "text": "por",
+    "start": 1.963,
+    "end": 2.0907
+  },
+  {
+    "id": "w5",
+    "text": "falta",
+    "start": 2.133,
+    "end": 2.389
+  },
+  {
+    "id": "w6",
+    "text": "de",
+    "start": 2.432,
+    "end": 2.517
+  },
+  {
+    "id": "w7",
+    "text": "plata,",
+    "start": 2.56,
+    "end": 3.008
+  },
+  {
+    "id": "w8",
+    "text": "mandó",
+    "start": 3.2,
+    "end": 3.456
+  },
+  {
+    "id": "w9",
+    "text": "por",
+    "start": 3.499,
+    "end": 3.6267
+  },
+  {
+    "id": "w10",
+    "text": "correo",
+    "start": 3.669,
+    "end": 3.968
+  },
+  {
+    "id": "w11",
+    "text": "medio",
+    "start": 4.053,
+    "end": 4.2667
+  },
+  {
+    "id": "w12",
+    "text": "libro.",
+    "start": 4.309,
+    "end": 4.736
+  },
+  {
+    "id": "w13",
+    "text": "¡Y",
+    "start": 4.907,
+    "end": 5.205
+  },
+  {
+    "id": "w14",
+    "text": "era",
+    "start": 5.248,
+    "end": 5.2907
+  },
+  {
+    "id": "w15",
+    "text": "la",
+    "start": 5.419,
+    "end": 5.461
+  },
+  {
+    "id": "w16",
+    "text": "mitad",
+    "start": 5.504,
+    "end": 5.76
+  },
+  {
+    "id": "w17",
+    "text": "equivocada!",
+    "start": 5.803,
+    "end": 6.457
+  },
+  {
+    "id": "w18",
+    "text": "¿Cuál",
+    "start": 6.642,
+    "end": 7.0827
+  },
+  {
+    "id": "w19",
+    "text": "libro?",
+    "start": 7.125,
+    "end": 7.552
+  },
+  {
+    "id": "w20",
+    "text": "Cien",
+    "start": 7.765,
+    "end": 8.021
+  },
+  {
+    "id": "w21",
+    "text": "años",
+    "start": 8.064,
+    "end": 8.277
+  },
+  {
+    "id": "w22",
+    "text": "de",
+    "start": 8.32,
+    "end": 8.405
+  },
+  {
+    "id": "w23",
+    "text": "soledad.",
+    "start": 8.405,
+    "end": 8.946
+  },
+  {
+    "id": "w24",
+    "text": "En",
+    "start": 9.103,
+    "end": 9.231
+  },
+  {
+    "id": "w25",
+    "text": "la",
+    "start": 9.274,
+    "end": 9.3166
+  },
+  {
+    "id": "w26",
+    "text": "novela,",
+    "start": 9.359,
+    "end": 9.743
+  },
+  {
+    "id": "w27",
+    "text": "José",
+    "start": 9.914,
+    "end": 10.255
+  },
+  {
+    "id": "w28",
+    "text": "Arcadio",
+    "start": 10.298,
+    "end": 10.7246
+  },
+  {
+    "id": "w29",
+    "text": "Buendía",
+    "start": 10.767,
+    "end": 11.1939
+  },
+  {
+    "id": "w30",
+    "text": "y",
+    "start": 11.322,
+    "end": 11.535
+  },
+  {
+    "id": "w31",
+    "text": "Úrsula",
+    "start": 11.578,
+    "end": 12.0046
+  },
+  {
+    "id": "w32",
+    "text": "huyen",
+    "start": 12.09,
+    "end": 12.6446
+  },
+  {
+    "id": "w33",
+    "text": "de",
+    "start": 12.687,
+    "end": 12.773
+  },
+  {
+    "id": "w34",
+    "text": "un",
+    "start": 12.815,
+    "end": 12.8579
+  },
+  {
+    "id": "w35",
+    "text": "fantasma",
+    "start": 12.901,
+    "end": 13.455
+  },
+  {
+    "id": "w36",
+    "text": "y",
+    "start": 13.583,
+    "end": 13.711
+  },
+  {
+    "id": "w37",
+    "text": "fundan",
+    "start": 13.754,
+    "end": 14.0526
+  },
+  {
+    "id": "w38",
+    "text": "Macondo.",
+    "start": 14.095,
+    "end": 14.778
+  },
+  {
+    "id": "w39",
+    "text": "Llegan",
+    "start": 15.034,
+    "end": 15.2899
+  },
+  {
+    "id": "w40",
+    "text": "gitanos",
+    "start": 15.333,
+    "end": 15.8446
+  },
+  {
+    "id": "w41",
+    "text": "con",
+    "start": 15.887,
+    "end": 15.9726
+  },
+  {
+    "id": "w42",
+    "text": "inventos,",
+    "start": 16.015,
+    "end": 16.677
+  },
+  {
+    "id": "w43",
+    "text": "y",
+    "start": 16.826,
+    "end": 16.9966
+  },
+  {
+    "id": "w44",
+    "text": "una",
+    "start": 17.039,
+    "end": 17.167
+  },
+  {
+    "id": "w45",
+    "text": "peste",
+    "start": 17.21,
+    "end": 17.4659
+  },
+  {
+    "id": "w46",
+    "text": "de",
+    "start": 17.551,
+    "end": 17.679
+  },
+  {
+    "id": "w47",
+    "text": "insomnio",
+    "start": 17.722,
+    "end": 18.191
+  },
+  {
+    "id": "w48",
+    "text": "que",
+    "start": 18.234,
+    "end": 18.4046
+  },
+  {
+    "id": "w49",
+    "text": "borra",
+    "start": 18.447,
+    "end": 18.7459
+  },
+  {
+    "id": "w50",
+    "text": "la",
+    "start": 18.789,
+    "end": 18.831
+  },
+  {
+    "id": "w51",
+    "text": "memoria.",
+    "start": 18.874,
+    "end": 19.535
+  },
+  {
+    "id": "w52",
+    "text": "Hay",
+    "start": 19.813,
+    "end": 19.9406
+  },
+  {
+    "id": "w53",
+    "text": "más",
+    "start": 19.983,
+    "end": 20.1539
+  },
+  {
+    "id": "w54",
+    "text": "de",
+    "start": 20.197,
+    "end": 20.282
+  },
+  {
+    "id": "w55",
+    "text": "veinte",
+    "start": 20.325,
+    "end": 20.5379
+  },
+  {
+    "id": "w56",
+    "text": "Aurelianos.",
+    "start": 20.751,
+    "end": 21.486
+  },
+  {
+    "id": "w57",
+    "text": "Uno",
+    "start": 21.752,
+    "end": 21.9649
+  },
+  {
+    "id": "w58",
+    "text": "es",
+    "start": 22.093,
+    "end": 22.178
+  },
+  {
+    "id": "w59",
+    "text": "coronel,",
+    "start": 22.264,
+    "end": 22.818
+  },
+  {
+    "id": "w60",
+    "text": "y",
+    "start": 22.989,
+    "end": 23.0316
+  },
+  {
+    "id": "w61",
+    "text": "pierde",
+    "start": 23.074,
+    "end": 23.4156
+  },
+  {
+    "id": "w62",
+    "text": "todas",
+    "start": 23.501,
+    "end": 23.9276
+  },
+  {
+    "id": "w63",
+    "text": "sus",
+    "start": 23.97,
+    "end": 24.098
+  },
+  {
+    "id": "w64",
+    "text": "guerras.",
+    "start": 24.141,
+    "end": 24.802
+  },
+  {
+    "id": "w65",
+    "text": "Remedios,",
+    "start": 25.08,
+    "end": 25.784
+  },
+  {
+    "id": "w66",
+    "text": "la",
+    "start": 25.933,
+    "end": 26.0609
+  },
+  {
+    "id": "w67",
+    "text": "bella,",
+    "start": 26.104,
+    "end": 26.637
+  },
+  {
+    "id": "w68",
+    "text": "sube",
+    "start": 26.872,
+    "end": 27.17
+  },
+  {
+    "id": "w69",
+    "text": "al",
+    "start": 27.213,
+    "end": 27.298
+  },
+  {
+    "id": "w70",
+    "text": "cielo",
+    "start": 27.341,
+    "end": 27.6396
+  },
+  {
+    "id": "w71",
+    "text": "entre",
+    "start": 27.725,
+    "end": 27.8956
+  },
+  {
+    "id": "w72",
+    "text": "sábanas.",
+    "start": 27.938,
+    "end": 28.621
+  },
+  {
+    "id": "w73",
+    "text": "Después",
+    "start": 28.877,
+    "end": 29.3036
+  },
+  {
+    "id": "w74",
+    "text": "llueve",
+    "start": 29.56,
+    "end": 30.0289
+  },
+  {
+    "id": "w75",
+    "text": "casi",
+    "start": 30.114,
+    "end": 30.4556
+  },
+  {
+    "id": "w76",
+    "text": "cinco",
+    "start": 30.498,
+    "end": 30.9676
+  },
+  {
+    "id": "w77",
+    "text": "años.",
+    "start": 31.053,
+    "end": 31.579
+  },
+  {
+    "id": "w78",
+    "text": "¿Y",
+    "start": 31.807,
+    "end": 32.162
+  },
+  {
+    "id": "w79",
+    "text": "lo",
+    "start": 32.205,
+    "end": 32.2476
+  },
+  {
+    "id": "w80",
+    "text": "real?",
+    "start": 32.29,
+    "end": 32.845
+  },
+  {
+    "id": "w81",
+    "text": "Macondo",
+    "start": 33.229,
+    "end": 33.7836
+  },
+  {
+    "id": "w82",
+    "text": "es",
+    "start": 33.826,
+    "end": 33.9116
+  },
+  {
+    "id": "w83",
+    "text": "inventado,",
+    "start": 33.954,
+    "end": 34.637
+  },
+  {
+    "id": "w84",
+    "text": "pero",
+    "start": 34.765,
+    "end": 34.978
+  },
+  {
+    "id": "w85",
+    "text": "se",
+    "start": 35.021,
+    "end": 35.106
+  },
+  {
+    "id": "w86",
+    "text": "inspira",
+    "start": 35.149,
+    "end": 35.5756
+  },
+  {
+    "id": "w87",
+    "text": "en",
+    "start": 35.661,
+    "end": 35.7889
+  },
+  {
+    "id": "w88",
+    "text": "Aracataca.",
+    "start": 35.832,
+    "end": 36.883
+  },
+  {
+    "id": "w89",
+    "text": "El",
+    "start": 37.082,
+    "end": 37.2099
+  },
+  {
+    "id": "w90",
+    "text": "nombre,",
+    "start": 37.295,
+    "end": 37.743
+  },
+  {
+    "id": "w91",
+    "text": "contaba",
+    "start": 37.892,
+    "end": 38.276
+  },
+  {
+    "id": "w92",
+    "text": "García",
+    "start": 38.319,
+    "end": 38.703
+  },
+  {
+    "id": "w93",
+    "text": "Márquez,",
+    "start": 38.746,
+    "end": 39.322
+  },
+  {
+    "id": "w94",
+    "text": "salió",
+    "start": 39.514,
+    "end": 39.812
+  },
+  {
+    "id": "w95",
+    "text": "de",
+    "start": 39.855,
+    "end": 39.9405
+  },
+  {
+    "id": "w96",
+    "text": "una",
+    "start": 39.983,
+    "end": 40.0685
+  },
+  {
+    "id": "w97",
+    "text": "finca",
+    "start": 40.111,
+    "end": 40.367
+  },
+  {
+    "id": "w98",
+    "text": "bananera.",
+    "start": 40.41,
+    "end": 41.071
+  },
+  {
+    "id": "w99",
+    "text": "Escribió",
+    "start": 41.349,
+    "end": 41.8179
+  },
+  {
+    "id": "w100",
+    "text": "la",
+    "start": 41.861,
+    "end": 41.9459
+  },
+  {
+    "id": "w101",
+    "text": "novela",
+    "start": 41.989,
+    "end": 42.2445
+  },
+  {
+    "id": "w102",
+    "text": "en",
+    "start": 42.33,
+    "end": 42.3725
+  },
+  {
+    "id": "w103",
+    "text": "México,",
+    "start": 42.415,
+    "end": 43.013
+  },
+  {
+    "id": "w104",
+    "text": "endeudado,",
+    "start": 43.141,
+    "end": 43.994
+  },
+  {
+    "id": "w105",
+    "text": "mientras",
+    "start": 44.164,
+    "end": 44.548
+  },
+  {
+    "id": "w106",
+    "text": "Mercedes",
+    "start": 44.591,
+    "end": 45.06
+  },
+  {
+    "id": "w107",
+    "text": "sostenía",
+    "start": 45.103,
+    "end": 45.572
+  },
+  {
+    "id": "w108",
+    "text": "la",
+    "start": 45.615,
+    "end": 45.7
+  },
+  {
+    "id": "w109",
+    "text": "casa.",
+    "start": 45.743,
+    "end": 46.184
+  },
+  {
+    "id": "w110",
+    "text": "¿Y",
+    "start": 46.369,
+    "end": 46.682
+  },
+  {
+    "id": "w111",
+    "text": "el",
+    "start": 46.724,
+    "end": 46.767
+  },
+  {
+    "id": "w112",
+    "text": "paquete?",
+    "start": 46.81,
+    "end": 47.365
+  },
+  {
+    "id": "w113",
+    "text": "Su",
+    "start": 47.663,
+    "end": 47.791
+  },
+  {
+    "id": "w114",
+    "text": "editor",
+    "start": 47.834,
+    "end": 48.0045
+  },
+  {
+    "id": "w115",
+    "text": "decía",
+    "start": 48.175,
+    "end": 48.559
+  },
+  {
+    "id": "w116",
+    "text": "que",
+    "start": 48.602,
+    "end": 48.73
+  },
+  {
+    "id": "w117",
+    "text": "le",
+    "start": 48.773,
+    "end": 48.815
+  },
+  {
+    "id": "w118",
+    "text": "llegó",
+    "start": 48.858,
+    "end": 49.071
+  },
+  {
+    "id": "w119",
+    "text": "completo.",
+    "start": 49.114,
+    "end": 49.754
+  },
+  {
+    "id": "w120",
+    "text": "¿El",
+    "start": 50.01,
+    "end": 50.351
+  },
+  {
+    "id": "w121",
+    "text": "final?",
+    "start": 50.394,
+    "end": 50.827
+  },
+  {
+    "id": "w122",
+    "text": "No",
+    "start": 51.089,
+    "end": 51.2166
+  },
+  {
+    "id": "w123",
+    "text": "te",
+    "start": 51.259,
+    "end": 51.387
+  },
+  {
+    "id": "w124",
+    "text": "lo",
+    "start": 51.43,
+    "end": 51.4726
+  },
+  {
+    "id": "w125",
+    "text": "cuento.",
+    "start": 51.515,
+    "end": 51.928
+  },
+  {
+    "id": "w126",
+    "text": "¿Ya",
+    "start": 52.084,
+    "end": 52.411
+  },
+  {
+    "id": "w127",
+    "text": "lo",
+    "start": 52.454,
+    "end": 52.4966
+  },
+  {
+    "id": "w128",
+    "text": "sabes,",
+    "start": 52.539,
+    "end": 52.987
+  },
+  {
+    "id": "w129",
+    "text": "o",
+    "start": 53.137,
+    "end": 53.307
+  },
+  {
+    "id": "w130",
+    "text": "te",
+    "start": 53.35,
+    "end": 53.435
+  },
+  {
+    "id": "w131",
+    "text": "perdiste",
+    "start": 53.478,
+    "end": 53.8619
+  },
+  {
+    "id": "w132",
+    "text": "entre",
+    "start": 53.947,
+    "end": 54.1179
+  },
+  {
+    "id": "w133",
+    "text": "tantos",
+    "start": 54.161,
+    "end": 54.5019
+  },
+  {
+    "id": "w134",
+    "text": "Aurelianos?",
+    "start": 54.587,
+    "end": 55.477
+  }
+]

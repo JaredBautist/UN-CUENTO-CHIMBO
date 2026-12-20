@@ -1,0 +1,95 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2e2b3c; }
+    #s08-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s08-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s08-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s08-s1, #s08-s2 { top: 428px; white-space: nowrap; font-size: 58px; font-weight: 600; } #s08-s2 { opacity: 0; }
+    #s08-mundo { position: absolute; left: 0; top: 0; width: 2000px; height: 1920px; }
+    .s08-hj { position: absolute; width: 130px; height: 11px; background: #fbf6e6; box-shadow: 0 2px 0 #b9ad92; }
+    .s08-ct { position: absolute; width: 92px; height: 116px; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div id="s08-cam">
+      <div id="s08-mundo">
+        <svg width="2100" height="1920" viewBox="0 0 2100 1920" style="position:absolute;left:-60px;top:0"><defs><linearGradient id="s08-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34304a"/><stop offset=".55" stop-color="#6b5f68"/></linearGradient><radialGradient id="s08-l"><stop offset="0" stop-color="#fff0bd" stop-opacity=".95"/><stop offset=".3" stop-color="#f4d58a" stop-opacity=".5"/><stop offset="1" stop-color="#f0c070" stop-opacity="0"/></radialGradient></defs>
+          <rect width="2100" height="1920" fill="url(#s08-g)"/><rect y="1180" width="2100" height="740" fill="#4a3b3a"/><path d="M0 1172 H2100 V1192 H0 Z" fill="#2a2531"/><g stroke="#3b2e2e" stroke-width="5"><path d="M0 1300 H2100 M0 1460 H2100 M0 1660 H2100"/></g>
+          <rect x="620" y="130" width="300" height="190" fill="#171a30"/><g fill="#2a2f4e"><rect x="636" y="230" width="56" height="90"/><rect x="700" y="200" width="44" height="120"/><rect x="752" y="244" width="70" height="76"/><rect x="830" y="216" width="50" height="104"/></g><g fill="#f4d58a"><rect x="650" y="246" width="8" height="10"/><rect x="670" y="270" width="8" height="10"/><rect x="712" y="216" width="8" height="10"/><rect x="726" y="250" width="8" height="10"/><rect x="772" y="262" width="8" height="10"/><rect x="846" y="236" width="8" height="10"/><rect x="862" y="268" width="8" height="10"/></g><g stroke="#f6efdc" stroke-width="12" fill="none"><rect x="620" y="130" width="300" height="190"/><path d="M770 130 V320"/></g>
+          <g transform="translate(70 330)"><rect width="200" height="20" fill="#2a2531"/><rect x="6" y="-96" width="20" height="96" fill="#a8452f"/><rect x="30" y="-110" width="20" height="110" fill="#7f93a3"/><rect x="54" y="-88" width="20" height="88" fill="#cbbd98"/><rect x="78" y="-120" width="20" height="120" fill="#5f7f78"/><rect x="102" y="-100" width="20" height="100" fill="#8a7a5a"/><rect x="126" y="-92" width="20" height="92" fill="#b98a3a"/><rect x="150" y="-114" width="20" height="114" fill="#6b5f7a"/><rect x="174" y="-104" width="20" height="104" fill="#9a6a4c"/></g>
+          <circle id="s08-hz" cx="620" cy="720" r="430" fill="url(#s08-l)"/><circle id="s08-hz2" cx="1720" cy="560" r="560" fill="url(#s08-l)" opacity=".75"/><path d="M1720 0 V330" stroke="#2a2531" stroke-width="7"/><path d="M1640 330 H1800 L1840 392 H1600 Z" fill="#a8452f"/><ellipse cx="1720" cy="394" rx="60" ry="14" fill="#fff6d8"/>
+          <rect x="930" y="570" width="190" height="612" fill="#211d2c"/><g stroke="#8a6a50" stroke-width="18" fill="none"><path d="M930 1182 V570 H1120 V1182"/></g><path d="M1111 580 L1168 608 V1216 L1111 1182 Z" fill="#8a6a50"/><circle cx="1154" cy="850" r="8" fill="#e8c25a"/></svg>
+        <div id="s08-el" class="actores"></div><div id="s08-ella" class="actores"></div>
+      </div>
+    </div>
+    <div id="s08-s1" class="ucc-sub">Ciudad de México, 1965–1966</div>
+    <div id="s08-s2" class="ucc-sub">Mercedes Barcha, su esposa</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s08-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 5.13), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz: Escribió .17 · novela .75 · México 1.19 · endeudado 1.95 · mientras 2.65 · Mercedes 3.23 · sostenía 3.73 · casa 4.47
+      const el = $('el'), ella = $('ella'), r = UCC.rng(8);
+      // ---- él: teclea con los dos índices
+      const silla = UCC.h('div', '', el, 'position:absolute;left:70px;top:800px;width:90px;height:800px;z-index:1'); silla.innerHTML = '<svg width="90" height="800" viewBox="0 0 90 800"><path d="M20 10 C0 10 2 40 6 60 L26 420 L50 420 L36 40 C34 20 34 10 20 10 Z" fill="#8a6a50"/></svg>';
+      const g = UCC.gabo(el, { x: 205, y: 1590, alto: 870, z: 3, vista: 'perfil', mira: 'D' });
+      [g.antes.I, g.antes.D].forEach((a) => UCC.h('div', '', a, 'left:5px;top:54px;width:5.5px;height:15px;border-radius:3px;background:#b07650')); // los dos índices
+      const mqd = UCC.h('div', '', el, 'position:absolute;left:330px;top:780px;z-index:2'); mqd.innerHTML = UCC.maquina({ w: 310 }); const carro = mqd.querySelector('.mq-carro'), teclas = [...mqd.querySelectorAll('.mq-tecla')];
+      const mesa = UCC.h('div', '', el, 'position:absolute;left:0;top:0;z-index:5'); mesa.innerHTML = '<svg width="10" height="10" style="overflow:visible"><path d="M40 1002 H860 V1030 H40 Z" fill="#b08a64"/><path d="M60 1030 H840 V1960 H60 Z" fill="#6b4c3c"/><g fill="#7d5a48"><rect x="90" y="1060" width="340" height="180"/><rect x="460" y="1060" width="350" height="180"/><rect x="90" y="1270" width="340" height="560"/><rect x="460" y="1270" width="350" height="560"/></g><g fill="#e8c25a"><circle cx="260" cy="1150" r="11"/><circle cx="635" cy="1150" r="11"/></g></svg>';
+      const lam = UCC.h('div', '', el, 'position:absolute;left:0;top:0;z-index:1'); lam.innerHTML = '<svg width="10" height="10" style="overflow:visible"><path d="M560 1002 V720 Q560 680 600 680" stroke="#2a2531" stroke-width="12" fill="none"/><path d="M548 700 L580 640 H660 L700 700 Z" fill="#5f7f78"/><ellipse cx="624" cy="702" rx="60" ry="12" fill="#fff6d8"/><rect x="520" y="990" width="90" height="14" rx="6" fill="#2a2531"/></svg>';
+      tl.set(g.cabeza, { rotation: 8 }, 0);
+      A.mano(tl, g, 'I', 0, 392, 905, 0); A.mano(tl, g, 'D', 0, 362, 918, 0);
+      for (let i = 0; i < 25; i++) { // alternados y un poco irregulares
+        const t = 0.06 + i * 0.112 + r() * 0.02, d = i % 2 ? 'D' : 'I', x = d === 'D' ? 358 + (i % 3) * 8 : 392 + (i % 3) * 10, y = 962 - (x - 358) * 0.42;
+        A.mano(tl, g, d, t, x, y - 30, 0.05); A.mano(tl, g, d, t + 0.052, x, y - 54, 0.05);
+        const tc = teclas[(i * 2 + 1) % 5]; tl.to(tc, { y: 6, duration: 0.03 }, t + 0.03); tl.to(tc, { y: 0, duration: 0.05 }, t + 0.07);
+        tl.to(carro, { x: i % 9 === 8 ? 14 : 14 - (i % 9) * 4.5, duration: i % 9 === 8 ? 0.08 : 0.03, ease: 'none' }, t + 0.04);
+        tl.to(g.cabeza, { rotation: i % 2 ? 8 : 10, duration: 0.1 }, t);
+      }
+      const pap = mqd.querySelector('.mq-papel'); [0, 1].forEach((k) => { tl.to(pap, { y: -26, duration: 1.1, ease: 'none' }, 0.05 + k * 1.2); tl.set(pap, { y: 0 }, 1.16 + k * 1.2); });
+      // crece la pila de hojas… y la de cuentas
+      for (let i = 0; i < 17; i++) { const h = UCC.h('div', 's08-hj', el, `left:${650 + (r() - 0.5) * 10}px;top:${991 - i * 8}px;z-index:6`); if (i > 3) { tl.set(h, { opacity: 0, x: -160, y: -110, rotation: -30 }, 0); tl.set(h, { opacity: 1 }, 0.15 + (i - 4) * 0.17); tl.to(h, { x: 0, y: 0, rotation: 0, duration: 0.2, ease: 'power2.in' }, 0.15 + (i - 4) * 0.17); } }
+      const cuenta = (p, x, y, a, z) => { const c = UCC.h('div', 's08-ct', p, `left:${x}px;top:${y}px;z-index:${z}`); c.innerHTML = '<svg width="92" height="116" viewBox="0 0 92 116"><path d="M0 0 H92 V106 L80 116 L69 106 L57 116 L46 106 L34 116 L23 106 L11 116 L0 106 Z" fill="#f3dccb"/><path d="M14 22 H56 M14 40 H78 M14 56 H70" stroke="#8a7a86" stroke-width="5"/><path d="M14 80 H78" stroke="#a8452f" stroke-width="10"/></svg>'; tl.set(c, { rotation: a }, 0); return c; };
+      for (let i = 0; i < 7; i++) { const c = cuenta(el, 786 - (i % 2) * 14, 884 - i * 15, (i % 2 ? 8 : -7) + r() * 4, 7 + i), t = 1.05 + i * 0.2; tl.set(c, { x: 330, y: -190, opacity: 0 }, 0); tl.set(c, { opacity: 1 }, t); tl.to(c, { x: 0, y: 0, duration: 0.22, ease: 'power2.in' }, t); }
+      tl.fromTo('#s08-hz', { opacity: 0.85 }, { keyframes: { opacity: [0.85, 1, 0.9, 1, 0.85] }, duration: 3, ease: 'none' }, 0);
+
+      // ---- ella: recibe el cobro, hace cuentas, endereza la casa y pone el plato
+      const X = 900; // la cámara llega a world x = 900
+      const m = UCC.mercedes(ella, { x: X + 395, y: 1600, alto: 880, z: 3, vista: 'frente' }); A.respirar(tl, m, 2, 3, 1.2);
+      const me2 = UCC.h('div', '', ella, 'position:absolute;left:0;top:0;z-index:5'); me2.innerHTML = `<svg width="10" height="10" style="overflow:visible"><path d="M${X + 190} 1002 H${X + 1000} V1030 H${X + 190} Z" fill="#b08a64"/><path d="M${X + 214} 1030 H${X + 980} V1080 H${X + 214} Z" fill="#8a6a50"/><path d="M${X + 224} 1080 H${X + 976} L${X + 990} 1560 C${X + 800} 1590 ${X + 400} 1540 ${X + 210} 1570 Z" fill="#7f93a3"/><path d="M${X + 210} 1520 C${X + 400} 1490 ${X + 800} 1540 ${X + 990} 1510 L${X + 990} 1560 C${X + 800} 1590 ${X + 400} 1540 ${X + 210} 1570 Z" fill="#f6efdc"/><g stroke="#6b7f90" stroke-width="5">${[340, 460, 580, 700, 820].map((x) => `<path d="M${X + x} 1084 L${X + x + (x - 590) * .05} 1510"/>`).join('')}</g><path d="M${X + 240} 1560 V1960 M${X + 960} 1560 V1960" stroke="#5c4438" stroke-width="30"/>
+        <g transform="translate(${X + 300} 984)"><path d="M0 18 L14 -2 H128 L122 18 Z" fill="#fbf6e6" stroke="#b9ad92" stroke-width="2"/><path d="M22 4 H70 M19 11 H92 M80 4 H108" stroke="#39507a" stroke-width="3"/></g></svg>`;
+      // la mano del cobrador en la puerta
+      const marco = UCC.h('div', '', ella, 'position:absolute;left:878px;top:570px;width:330px;height:610px;overflow:hidden;z-index:2');
+      const cob = UCC.h('div', '', marco, `position:absolute;left:${X + 60 - 878}px;top:260px;width:0;height:0`); cob.innerHTML = `<div style="position:absolute;left:0;top:0;transform:rotate(90deg)"><div style="position:absolute;left:-50px;top:-38px">${UCC.antebrazo({ w: 100, piel: '#a8775a', manga: '#3b3944', largo: 900 })}</div></div>`;
+      tl.set(cob, { x: -330 }, 0); tl.to(cob, { x: 60, duration: 0.28, ease: 'power2.out' }, 2.66); tl.to(cob, { x: -330, duration: 0.3, ease: 'power2.in' }, 3.3);
+      const cp = cuenta(ella, X + 126, 790, 6, 4); tl.set(cp, { x: -130, opacity: 0 }, 0); tl.set(cp, { opacity: 1 }, 2.78); tl.to(cp, { x: 0, duration: 0.16, ease: 'power2.out' }, 2.78);
+      A.mano(tl, m, 'I', 0, X + 270, 985, 0); A.mano(tl, m, 'D', 0, X + 500, 985, 0);
+      A.mirar(tl, m, 2.6, -4, 1, 0.25, -7); const cm = UCC.enMano(m, 'I', cp.innerHTML, 92, 70, 70); tl.set(cm, { opacity: 0 }, 0); // la cuenta pasa a la mano de ella y después queda en la mesa
+      A.mano(tl, m, 'I', 2.86, X + 196, 858, 0.24, { nivel: cm }); tl.set(cm, { opacity: 1 }, 3.1); tl.set(cp, { opacity: 0 }, 3.1); A.mano(tl, m, 'I', 3.2, X + 318, 972, 0.28, { nivel: cm });
+      tl.set(cm, { opacity: 0 }, 3.46); tl.set(cp, { opacity: 1, x: 205, y: 133, rotation: 0, scaleX: 0.85, scaleY: 0.2 }, 3.46);
+      A.mirar(tl, m, 3.3, -2, 4, 0.2, 2);
+      // la casa (maqueta) tambalea con las cuentas encima; ella la endereza con una mano
+      const ca = UCC.h('div', '', ella, `position:absolute;left:${X + 520}px;top:772px;width:260px;height:232px;z-index:2`); ca.innerHTML = UCC.casa({ w: 224, h: 186, color: '#f6efdc', techo: 'teja', puerta: '#5f7f78' });
+      tl.set(ca, { transformOrigin: '100% 100%', rotation: 0 }, 0);
+      [[40, -70, -8], [96, -84, 9], [60, -98, -4], [104, -112, 7]].forEach(([x, y, a], i) => { const c = cuenta(ca, x, y, a, 2); tl.set(c, { scaleY: 0.82 }, 0); if (i > 1) { tl.set(c, { x: 360, y: -60, opacity: 0 }, 0); tl.set(c, { opacity: 1 }, 3.1 + i * 0.12); tl.to(c, { x: 0, y: 0, duration: 0.2, ease: 'power2.in' }, 3.1 + i * 0.12); } });
+      tl.to(ca, { keyframes: { rotation: [0, 3, -1, 4, 0, 5] }, duration: 0.9, ease: 'sine.inOut' }, 2.6); tl.to(ca, { rotation: 13, duration: 0.3, ease: 'power2.in' }, 3.5);
+      A.mirar(tl, m, 3.62, 5, 1, 0.16, 6); A.mano(tl, m, 'D', 3.6, X + 580, 842, 0.2); // la agarra por el alero
+      tl.to(ca, { rotation: 0, duration: 0.4, ease: 'back.out(1.6)' }, 3.86); A.mano(tl, m, 'D', 3.86, X + 556, 850, 0.4, { ease: 'back.out(1.6)' });
+      // y con la otra pone el plato en la mesa
+      const pl = UCC.h('div', '', ella, `position:absolute;left:${X + 200}px;top:950px;width:150px;height:56px;z-index:7`); pl.innerHTML = '<svg width="150" height="56" viewBox="0 0 150 56" style="overflow:visible"><ellipse cx="75" cy="44" rx="74" ry="12" fill="#cfd6d6"/><ellipse cx="75" cy="39" rx="74" ry="12" fill="#fbf6e6"/><path d="M30 36 C34 12 70 6 92 14 C112 12 122 26 120 36 Z" fill="#e9c98a"/><path d="M40 34 C44 22 60 20 68 34 Z" fill="#7a4a30"/><path d="M84 18 q8 -10 16 0 q-2 12 -14 10z" fill="#7f8f6a"/><ellipse cx="104" cy="46" rx="17" ry="9" fill="#c98f66"/><g class="va" stroke="#fbf6e6" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"><path d="M60 0 q-10 -14 0 -26 t0 -24 M90 2 q-10 -14 0 -26 t0 -24"/></g></svg>';
+      tl.set(pl, { y: 330, opacity: 0 }, 0); tl.set(pl, { opacity: 1, y: -70, x: 30 }, 4.2); A.mano(tl, m, 'I', 3.95, X + 334, 926, 0.25); tl.to(pl, { y: 0, x: 0, duration: 0.24, ease: 'power2.in' }, 4.28); A.mano(tl, m, 'I', 4.28, X + 304, 994, 0.24, { ease: 'power2.in' });
+      tl.to(pl.querySelector('.va'), { keyframes: { y: [0, -8, 0, -8] }, duration: 1, ease: 'sine.inOut' }, 4.25); A.mirar(tl, m, 4.3, -3, 3, 0.2, -4); A.mirar(tl, m, 4.65, 3, 0, 0.3, 4);
+      A.parpadear(tl, g, [0.7, 1.9]); A.parpadear(tl, m, [2.95, 4.15]); A.expresion(tl, m, 2.1, 'neutral', 0.01); A.expresion(tl, m, 3.55, 'preocupacion', 0.15); A.expresion(tl, m, 4.5, 'tranquilo', 0.2);
+      // paneo lento de él a ella
+      tl.fromTo('#s08-mundo', { x: 0 }, { x: -20, duration: 2.2, ease: 'sine.in' }, 0); tl.to('#s08-mundo', { x: -X, duration: 0.92, ease: 'power2.inOut' }, 2.21); tl.to('#s08-mundo', { x: -X - 16, duration: D - 3.15, ease: 'sine.out' }, 3.14);
+      tl.fromTo(cam, { scale: 1.1, transformOrigin: '360px 860px' }, { scale: 1.02, duration: 2.2, ease: 'sine.inOut' }, 0); tl.to(cam, { scale: 1.07, duration: D - 3, ease: 'sine.inOut' }, 3);
+      UCC.etiqueta(root, 'LO REAL', 'real');
+      UCC.rotulo(tl, '#s08-s1', 0.3, 2.85, { din: 0.25 }); tl.fromTo('#s08-s2', { opacity: 0, filter: 'blur(10px)' }, { opacity: 1, filter: 'blur(0px)', duration: 0.25, immediateRender: false }, 3.2);
+      UCC.acabado(tl, root, D, 0.42);
+      window.__timelines['s08'] = tl;
+    })();
+  </script>
+</template>

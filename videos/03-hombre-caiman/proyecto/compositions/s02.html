@@ -1,0 +1,152 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #bfe2ee; }
+    #s02-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s02-cam .capa { isolation: isolate; position: absolute; left: -120px; top: 0; width: 1320px; height: 1920px; }
+    #s02-t1 { top: 380px; font-size: 104px; }
+    #s02-t2 { top: 380px; font-size: 104px; }
+    #s02-t2 b { color: #f0b46a; }
+    .s02-batea { position: absolute; width: 90px; height: 28px; border-radius: 0 0 45px 45px / 0 0 28px 28px; background: #7a4e2c; box-shadow: inset 0 6px 0 #a06a3e; }
+    #s02-hat { position: absolute; left: 26px; top: -14px; width: 68px; height: 34px; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div id="s02-cam">
+      <div id="s02-cielo" class="capa">
+        <svg width="1320" height="1920" viewBox="0 0 1320 1920">
+          <defs><linearGradient id="s02-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb7e0"/><stop offset=".35" stop-color="#a9d8ea"/><stop offset=".46" stop-color="#f6ecc8"/></linearGradient></defs>
+          <rect width="1320" height="1920" fill="url(#s02-gc)"/>
+          <circle cx="1150" cy="640" r="70" fill="#fff6d0"/><circle cx="1150" cy="640" r="130" fill="#fff6d0" opacity=".3"/>
+          <g fill="#fff" opacity=".85"><ellipse cx="250" cy="220" rx="190" ry="40"/><ellipse cx="350" cy="196" rx="110" ry="46"/><ellipse cx="960" cy="300" rx="170" ry="34"/></g>
+        </svg>
+      </div>
+      <div id="s02-lejos" class="capa">
+        <svg width="1320" height="1920" viewBox="0 0 1320 1920">
+          <path d="M0 880 C120 850 220 870 340 852 C460 836 560 866 700 856 C840 846 980 870 1120 856 C1200 850 1260 860 1320 856 L1320 910 L0 910 Z" fill="#6f8a5a"/>
+          <path d="M0 900 L1320 900 L1320 916 L0 916 Z" fill="#d8c08a"/>
+          <rect y="914" width="1320" height="1006" fill="#b48452"/>
+          <g fill="#e6cfa0" opacity=".6"><rect x="200" y="940" width="160" height="5" rx="2"/><rect x="820" y="960" width="200" height="5" rx="2"/><rect x="560" y="1000" width="120" height="4" rx="2"/></g>
+        </svg>
+      </div>
+      <div id="s02-medio" class="capa"></div>
+      <div id="s02-mujeres" class="capa"></div>
+      <div id="s02-agua" class="capa">
+        <svg width="1320" height="1920" viewBox="0 0 1320 1920">
+          <path d="M0 986 C200 980 500 990 800 982 C1000 978 1200 988 1320 984 L1320 1920 L0 1920 Z" fill="#b07e4c" opacity=".96"/>
+          <g id="s02-ondas" stroke="#e6cfa0" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"><path d="M610 990 q40 -8 80 0"/><path d="M730 992 q40 -8 80 0"/><path d="M850 990 q40 -8 80 0"/></g>
+        </svg>
+      </div>
+      <div id="s02-saul" class="capa" style="left:0;width:1080px"></div>
+      <div id="s02-frente" class="capa">
+        <svg width="1320" height="1920" viewBox="0 0 1320 1920"><defs><linearGradient id="s02-gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#46602c"/><stop offset="1" stop-color="#223417"/></linearGradient></defs><path d="M0 1180 C200 1150 420 1170 640 1190 C860 1210 1100 1180 1320 1200 L1320 1920 L0 1920 Z" fill="url(#s02-gf)"/></svg>
+      </div>
+    </div>
+    <div id="s02-t1" class="ucc-tit">Cuenta la leyenda</div>
+    <div id="s02-t2" class="ucc-tit">El <b>chismoso</b> del río</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s02-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 7.1);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "Cuenta" 0.27 · "Saúl" 2.79 · "chismoso" 4.45 · "espiaba" 5.31 · "bañistas" 6.16 (segundos dentro de la escena)
+      const lejos = document.getElementById('s02-lejos'), medio = document.getElementById('s02-medio'), fr = document.getElementById('s02-frente');
+      // orilla de enfrente con árboles y matorral; garza en el playón; canoa lejana
+      UCC.poner(lejos, UCC.arbol({ w: 240, tronco: '#5d4a36', hoja: '#5f8a45', luz: '#7aa258', seed: 3 }), 260, 870, 0.8, 2);
+      UCC.poner(lejos, UCC.ceiba({}), 900, 868, 0.5, 2);
+      UCC.poner(lejos, UCC.matorral({ w: 500, h: 60, seed: 2 }), 560, 880, 1, 2);
+      UCC.poner(lejos, UCC.matorral({ w: 400, h: 50, seed: 6 }), 1200, 878, 1, 2);
+      UCC.poner(lejos, UCC.canoa({ w: 200 }), 1130, 950, 0.7, 3);
+      const gz = UCC.poner(medio, UCC.garza({}), 1180, 960, 0.55, 3);
+      // las lavanderas: lejos, vestidas y con pañoleta, lavando en bateas dentro del río
+      const muj = document.getElementById('s02-mujeres');
+      const cfg = [
+        { x: 600, piel: 'morena', falda: '#4d7fb0', ropa: '#f1ece0', pa: '#d8574a', mira: 'D' },
+        { x: 760, piel: 'trigueña', falda: '#c9853a', ropa: '#e9f0f2', pa: '#f3e3b0', mira: 'I' },
+        { x: 920, piel: 'oscura', falda: '#7a9a5a', ropa: '#f4e6d6', pa: '#4d7fb0', mira: 'I' },
+      ];
+      const ms = cfg.map((c, i) => {
+        const m = UCC.persona(muj, { x: c.x, y: 1030, alto: 200, z: 3, vista: 'tresq', mira: c.mira, piel: c.piel, pelo: { tipo: 'corto', color: 'negro' },
+          ropa: { tipo: 'liso', color: c.ropa, manga: 'corta' }, falda: { color: c.falda, largo: 96 }, calzado: 'descalzo', sombrero: 'capucha', sombreroColor: c.pa });
+        const bt = UCC.h('div', 's02-batea', muj, `left:${c.x - 45 + (c.mira === 'D' ? 30 : -30)}px;top:${1030 - 92}px;z-index:4`);
+        A.pose(tl, m, { hI: 40, cI: 40, hD: 46, cD: 30, gesto: 'tranquilo' });
+        // lavan: los brazos van y vienen sobre la batea, desfasados
+        for (let k = 0; k < 6; k++) A.brazo(tl, m, 'D', 0.15 + i * 0.13 + k * 0.42, k % 2 ? 46 : 62, k % 2 ? 30 : 12, 0.36, 'sine.inOut');
+        return m;
+      });
+      tl.fromTo('#s02-ondas', { x: -10 }, { x: 10, duration: D, ease: 'sine.inOut' }, 0);
+      // Saúl entre los juncos: cara de chismoso curioso (ojos muy abiertos, cuello estirado, mano en la oreja)
+      const sc = document.getElementById('s02-saul');
+      const s = UCC.persona(sc, { x: 380, y: 1952, alto: 1100, ojosVivos: true, z: 5, vista: 'tresq', mira: 'D', piel: 'trigueña', pelo: { tipo: 'corto', color: 'negro' },
+        ropa: { tipo: 'liso', color: '#ece4cc', manga: 'larga' }, pantalon: '#cdbf9a', calzado: 'descalzo', sombrero: 'paja', panuelo: '#b8402e' });
+      A.pose(tl, s, { hI: 8, cI: 20, hD: 10, cD: 30, mirar: [2, 0] });
+      tl.set(s.mov, { y: 110 }, 0);
+      // asoma la cabeza
+      tl.to(s.mov, { y: 0, duration: 0.6, ease: 'back.out(1.6)' }, 0.9);
+      A.expresion(tl, s, 1.2, 'sorpresa', 0.3);
+      // boca de curiosidad: cerrada y oscura (la "o" con labios rojos se leía como beso o piropo)
+      s.bocaTrazo.setAttribute('stroke', '#4a2a1c'); s.bocaAb.setAttribute('fill', '#2a1610');
+      tl.to(s.bocaAb, { attr: { ry: 0 }, duration: 0.3 }, 1.2);
+      tl.to(s.bocaTrazo, { attr: { d: 'M3 4 Q6 5 9 4' }, duration: 0.3 }, 1.2);
+      tl.to(s.bocaAb, { attr: { ry: 1.2 }, duration: 0.3 }, 1.6);
+      A.parpadear(tl, s, [2.1, 4.1]);
+      // "Saúl": estira el cuello y se lleva la mano a la oreja
+      tl.to(s.cabeza, { y: -9, duration: 0.4, ease: 'power2.out' }, 2.8);
+      A.mirar(tl, s, 2.8, 3, -1, 0.4, 6);
+      // el brazo queda escondido detrás del matorral: solo se ve la mano ahuecada (el brazo alzado se leía como una mancha blanca)
+      // mano ahuecada en la oreja (va pegada a la cabeza para que no se separe al estirar el cuello)
+      const oreja = UCC.h('div', '', s.cabeza, 'left:-9px;top:13px;width:15px;height:21px;border-radius:50% 40% 45% 55%;background:#b07650;box-shadow:inset -3px 0 0 #8e5c3e;opacity:0');
+      UCC.h('div', '', oreja, 'left:3px;top:-5px;width:6px;height:9px;border-radius:3px;background:#b07650');
+      tl.fromTo(oreja, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: 'back.out(2)', immediateRender: false }, 3.0);
+      tl.to(oreja, { opacity: 0, duration: 0.1 }, 5.6);
+      for (let k = 0; k < 3; k++) tl.to(s.cabeza, { rotation: k % 2 ? 4 : 9, duration: 0.5, ease: 'sine.inOut' }, 3.6 + k * 0.5);
+      // "espiaba": una lo ve y lo señala; las otras se voltean
+      const [m1, m2, m3] = ms;
+      A.mirar(tl, m2, 5.2, -3, 0, 0.25);
+      A.expresion(tl, m2, 5.25, 'sorpresa', 0.2);
+      A.brazo(tl, m2, 'D', 5.35, 95, 0, 0.25, 'back.out(2)');
+      A.brazo(tl, m2, 'I', 5.45, 40, 90, 0.3);
+      tl.set(m1.esp, { scaleX: -1 }, 5.62);
+      A.expresion(tl, m1, 5.62, 'sorpresa', 0.2);
+      A.mirar(tl, m3, 5.75, -3, 0, 0.25);
+      A.brazo(tl, m3, 'D', 5.85, 80, 20, 0.3);
+      // Saúl se agacha de golpe y sale corriendo entre los juncos; el sombrero se queda en el aire
+      A.expresion(tl, s, 5.55, 'sorpresa', 0.12);
+      tl.to(s.bocaAb, { attr: { ry: 1.5 }, duration: 0.12 }, 5.55);
+      tl.to(s.bocaAb, { attr: { ry: 3 }, duration: 0.12 }, 5.6);
+      tl.to(s.mov, { y: 140, duration: 0.28, ease: 'power3.in' }, 5.85);
+      const hatParts = s.cabeza.querySelectorAll('.pj-ala,.pj-copa,.pj-cinta');
+      tl.set(hatParts, { opacity: 0 }, 5.86);
+      const hat = UCC.h('div', '', s.pos, '');
+      hat.id = 's02-hat';
+      hat.innerHTML = '<svg width="68" height="34" viewBox="0 0 68 34"><ellipse cx="34" cy="27" rx="34" ry="6" fill="#d4b06a"/><path d="M17 27 C16 6 52 6 51 27 Z" fill="#d4b06a"/><rect x="17" y="17" width="34" height="4" fill="#5b3a24"/></svg>';
+      tl.set(hat, { opacity: 1, y: -9 }, 5.86);
+      tl.to(hat, { keyframes: { y: [-9, -40, -30, 40, 110], x: [0, -6, -14, -30, -46], rotation: [0, -14, -30, -60, -80] }, duration: 1.1, ease: 'none' }, 5.86);
+      // los juncos se sacuden en ola hacia la izquierda: va corriendo por dentro
+      const mats = [];
+      for (let k = 0; k < 7; k++) mats.push(UCC.poner(fr, UCC.juncos({ w: 220, h: 420, seed: 20 + k, n: 22 }), 500 - k * 90, 1300, 1, 3));
+      UCC.poner(fr, UCC.juncos({ w: 520, h: 560, seed: 41, n: 40, color: '#56722f', oscuro: '#3a5222' }), 1060, 1330, 1, 3);
+      UCC.poner(fr, UCC.matorral({ w: 700, h: 220, seed: 12, color: '#3f5a28', luz: '#5a7a38' }), 330, 1320, 1, 4);
+      UCC.poner(fr, UCC.matorral({ w: 600, h: 200, seed: 13, color: '#3f5a28', luz: '#5a7a38' }), 1000, 1330, 1, 4);
+      UCC.poner(fr, UCC.matorral({ w: 560, h: 330, seed: 17, color: '#3f5a28', luz: '#5a7a38' }), 290, 1330, 1, 5);
+      // primer plano: juncos altos con espigas y sombra del matorral
+      UCC.poner(fr, UCC.juncos({ w: 600, h: 700, seed: 51, n: 34, color: '#3f5a26', oscuro: '#2e441c' }), 200, 1960, 1, 6);
+      UCC.poner(fr, UCC.juncos({ w: 600, h: 640, seed: 52, n: 30, color: '#4a6a2c', oscuro: '#2e441c' }), 900, 1960, 1, 6);
+      mats.forEach((m, k) => {
+        tl.set(m, { transformOrigin: '50% 100%' }, 0);
+        tl.to(m, { keyframes: { rotation: [0, -7, 5, -2, 0] }, duration: 0.5, ease: 'sine.inOut' }, 6.0 + k * 0.12);
+        tl.to(m, { keyframes: { rotation: [0, 1.5, 0] }, duration: 1.6, ease: 'sine.inOut' }, 0.2 + k * 0.15);
+      });
+      tl.to(gz.querySelector('.gz-cuello'), { attr: { d: 'M56 72 C70 50 58 36 66 20 C70 12 78 10 82 16' }, duration: 0.5, ease: 'sine.inOut' }, 5.5);
+      UCC.rotulo(tl, '#s02-t1', 0.27, 4.2);
+      UCC.rotulo(tl, '#s02-t2', 4.45, null);
+      // paneo lento de derecha a izquierda
+      UCC.camara(tl, D, cam, { x: -50, scale: 1.04, transformOrigin: '540px 900px' }, { x: 50, scale: 1.06 }, [['#s02-cielo', 40, 0], ['#s02-lejos', 25, 0], ['#s02-frente', -60, 0]]);
+      UCC.acabado(tl, root, D, 0.32);
+      window.__timelines['s02'] = tl;
+    })();
+  </script>
+</template>

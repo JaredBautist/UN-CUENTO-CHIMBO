@@ -1,0 +1,125 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #55585a; }
+    .s02-plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+    .s02-plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    .s02-plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s02-calle3d { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; perspective: 900px; perspective-origin: 540px 700px; }
+    .s02-lado { position: absolute; top: 260px; width: 1400px; height: 760px; }
+    #s02-izq { left: 0; transform-origin: 0 50%; transform: rotateY(72deg); }
+    #s02-der { right: 0; transform-origin: 100% 50%; transform: rotateY(-72deg); }
+    #s02-t1, #s02-t2 { top: 330px; left: 60px; width: 960px; font-size: 100px; }
+    #s02-s1, #s02-s2 { top: 456px; left: 110px; width: 820px; font-size: 46px; font-weight: 600; line-height: 1.15; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <!-- PLANO A: Gaitán sale de su oficina a la acera de la Séptima (~1:05 p. m.), antes del hecho -->
+    <div id="s02-a" class="s02-plano">
+      <div id="s02-a-cam" class="s02-plano">
+        <div id="s02-muro" class="capa"></div>
+        <div id="s02-portal" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920">
+          <rect x="-20" y="1360" width="1120" height="150" fill="#9b968c"/><g stroke="#85807a" stroke-width="3"><path d="M120 1360 L90 1510 M330 1360 L320 1510 M540 1360 V1510 M750 1360 L760 1510 M960 1360 L990 1510"/></g>
+          <rect x="-20" y="1500" width="1120" height="16" fill="#cfc8b8"/><rect x="-20" y="1516" width="1120" height="520" fill="#56585a"/>
+          <g stroke="#8d9192" stroke-width="5" opacity=".7"><path d="M-20 1700 H1100 M-20 1760 H1100"/></g>
+          <path d="M396 1360 V960 Q540 850 684 960 V1360 Z" fill="#d5c8ad"/><path d="M428 1360 V972 Q540 884 652 972 V1360 Z" fill="#2a2420"/>
+          <path d="M428 1360 V972 Q540 884 652 972 V1360 Z" fill="url(#s02-pt)"/><defs><linearGradient id="s02-pt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14110f"/><stop offset="1" stop-color="#3a322c"/></linearGradient></defs>
+          <rect x="380" y="1340" width="320" height="22" fill="#bdb29a"/><path d="M520 884 h40 l-6 30 h-28 z" fill="#c2b59a"/></svg></div>
+        <div id="s02-gaitan" class="actores"></div>
+        <div id="s02-tranvia" class="actores"></div>
+        <div id="s02-gente" class="actores"></div>
+        <div id="s02-lluviaA" class="actores"></div>
+      </div>
+    </div>
+    <!-- PLANO B: la calle vacía, el sombrero en el piso mojado, humo sobre los techos -->
+    <div id="s02-b" class="s02-plano" style="opacity:0">
+      <div id="s02-b-cam" class="s02-plano">
+        <div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s02-cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d6164"/><stop offset=".4" stop-color="#8c8f8e"/></linearGradient>
+          <linearGradient id="s02-pis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55575a"/><stop offset="1" stop-color="#2f3133"/></linearGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s02-cb)"/></svg></div>
+        <div id="s02-humo" class="capa"></div>
+        <div id="s02-calle3d"><div id="s02-izq" class="s02-lado"></div><div id="s02-der" class="s02-lado"></div></div>
+        <div id="s02-piso" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920">
+          <rect x="-200" y="700" width="1480" height="1300" fill="#77797a"/><path d="M-200 1920 L500 700 L580 700 L1280 1920 Z" fill="url(#s02-pis)"/>
+          <path d="M-200 1920 L500 700 L470 700 L-400 1920 Z M1280 1920 L580 700 L610 700 L1480 1920 Z" fill="#6b6c6c"/>
+          <g stroke="#8d9192" stroke-width="5" opacity=".7"><path d="M528 700 L330 1920 M552 700 L750 1920"/><path d="M533 700 L390 1920 M547 700 L690 1920" stroke-width="3"/></g>
+          <g fill="#9aa3a8" opacity=".18"><ellipse cx="300" cy="1180" rx="160" ry="14"/><ellipse cx="760" cy="1420" rx="220" ry="18"/><ellipse cx="520" cy="980" rx="90" ry="8"/><ellipse cx="420" cy="1640" rx="260" ry="20"/></g>
+          <line x1="540" y1="250" x2="540" y2="700" stroke="#2c2a28" stroke-width="1.5" opacity=".6"/></svg></div>
+        <div id="s02-corren" class="actores"></div>
+        <div id="s02-som" class="actores"></div>
+        <div id="s02-lluviaB" class="actores"></div>
+      </div>
+    </div>
+    <div id="s02-t1" class="ucc-tit">9 de abril de 1948</div>
+    <div id="s02-s1" class="ucc-sub">asesinan a Jorge Eliécer Gaitán · Bogotá</div>
+    <div id="s02-t2" class="ucc-tit">La Violencia</div>
+    <div id="s02-s2" class="ucc-sub">liberales contra conservadores, desde&nbsp;1946‑47</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s02-' + s);
+      const root = $('a').parentElement, D = UCC.dur(root, 4.87), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): El .27 · nueve de abril .38–1.06 · cuarenta y ocho 1.24–1.72 · asesinan 1.72 · Gaitán 3.0 · y se desborda 3.89–4.71
+      const T = 1.72; // corte: el hecho NO se muestra
+      // ---- PLANO A ----
+      UCC.poner($('muro'), UCC.fachada({ w: 1500, pisos: 3, balcon: [1] }), 640, 1360, 1.5, 1);
+      // sale por la puerta a la acera: caminando, brazos abajo, sin gesto de discurso
+      const g = UCC.gaitan($('gaitan'), { x: 540, y: 1372, alto: 410, z: 3, vista: 'frente' });
+      A.pose(tl, g, { hI: 8, cI: 6, hD: 8, cD: 6, gesto: 'neutral' }); tl.set(g.ojos, { scaleY: 0.72 }, 0.02);
+      A.caminar(tl, g, 0, T, 0, { paso: 0.42, amp: 0.7 });
+      tl.fromTo(g.pos, { y: -26, scale: g.escala * 0.93 }, { y: 0, scale: g.escala, duration: T, ease: 'sine.out' }, 0);
+      tl.to(g.ojos, { scaleY: 0.1, duration: 0.05 }, 0.9); tl.to(g.ojos, { scaleY: 0.72, duration: 0.07 }, 0.98);
+      A.mirar(tl, g, 0.5, 3, 0, 0.5);
+      const tv = UCC.poner($('tranvia'), UCC.tranvia({}), 760, 1905, 0.95, 1);
+      tl.fromTo(tv, { x: 260 }, { x: -120, duration: T, ease: 'none' }, 0);
+      // transeúntes comunes por la acera, de espaldas (no una multitud reunida)
+      const ge = $('gente');
+      [[150, 1410, 430, 0, 'h', -300], [900, 1415, 430, 0.1, 'm', 260], [330, 1440, 450, 0.05, 'h2', -200]].forEach(([x, y, al, dl, k, dx]) => {
+        const mujer = k === 'm', c = { h: '#3d3a38', m: '#4a4540', h2: '#2f3033' }[k];
+        const p = UCC.persona(ge, { x, y, alto: al, z: 2 + Math.round(y / 100), espalda: true, piel: 'media', pelo: { tipo: mujer ? 'largo' : 'corto', color: 'negro' },
+          ropa: { tipo: 'liso', color: c, manga: 'larga' }, pantalon: '#2c2b2b', falda: mujer ? { color: c, largo: 110 } : null, sombrero: mujer ? null : 'fieltro', sombreroColor: '#2c2926' });
+        if (mujer) { A.pose(tl, p, { hI: 18, cI: 60 }); UCC.enMano(p, 'I', UCC.paraguas({}), 230, 60, 100); }
+        A.caminar(tl, p, 0, T, 0, { paso: 0.24, amp: 1 });
+        tl.fromTo(p.pos, { x: 0 }, { x: dx, duration: T + 0.2, ease: 'none' }, dl); // pasan de largo por la acera
+      });
+      UCC.particulas(tl, $('lluviaA'), { tipo: 'lluvia', n: 55, seed: 9, d: T + 0.1, color: 'rgba(205,212,215,.55)', viento: -40 });
+      tl.fromTo('#s02-a-cam', { scale: 1.0, y: -60, transformOrigin: '540px 1000px' }, { scale: 1.07, y: -50, duration: T, ease: 'sine.inOut' }, 0);
+      tl.set('#s02-a', { opacity: 0 }, T); tl.set('#s02-b', { opacity: 1 }, T);
+      // ---- PLANO B ----
+      UCC.poner($('izq'), UCC.fachada({ w: 700, pisos: 4, color: '#8d5640', balcon: [1, 2], seed: 1 }), 350, 760, 1, 1);
+      UCC.poner($('izq'), UCC.fachada({ w: 700, pisos: 3, color: '#7d5a48', balcon: [1], seed: 2 }), 1050, 760, 1, 1);
+      UCC.poner($('der'), UCC.fachada({ w: 700, pisos: 3, color: '#86503a', balcon: [2] }), 350, 760, 1, 1);
+      UCC.poner($('der'), UCC.fachada({ w: 700, pisos: 4, color: '#94604a', balcon: [1, 3] }), 1050, 760, 1, 1);
+      // columnas de humo sobre los techos, a lo lejos
+      const hu = $('humo'), rh = UCC.rng(21);
+      [[420, 620], [640, 560], [820, 640]].forEach(([x, y], k) => {
+        for (let i = 0; i < 7; i++) {
+          const b = UCC.h('div', '', hu, `position:absolute;left:${x - 60 + (rh() - .5) * 50}px;top:${y - i * 70}px;width:${120 + i * 26}px;height:${110 + i * 20}px;border-radius:50%;background:radial-gradient(circle,rgba(${60 + k * 10},${58 + k * 8},${56 + k * 6},.75),rgba(60,58,56,0) 70%)`);
+          tl.fromTo(b, { y: 40, scale: 0.7, opacity: 0 }, { y: -90 - i * 12, x: 40 + i * 8, scale: 1.15, opacity: 0.9 - i * 0.08, duration: D - T, ease: 'sine.out' }, T + i * 0.06);
+        }
+      });
+      // sombrero de fieltro en el piso mojado (sin nada más)
+      const som = UCC.poner($('som'), `<svg width="200" height="90" viewBox="0 0 200 90" style="overflow:visible"><ellipse cx="100" cy="74" rx="96" ry="12" fill="#8f979b" opacity=".35"/>
+        <ellipse cx="100" cy="62" rx="90" ry="17" fill="#2c2926"/><path d="M52 60 C50 30 64 14 100 14 C136 14 150 30 148 60 Z" fill="#35312d"/><path d="M84 16 Q100 26 116 16" stroke="#1f1c1a" stroke-width="4" fill="none"/>
+        <rect x="52" y="46" width="96" height="11" fill="#1c1a18"/><ellipse cx="100" cy="60" rx="50" ry="6" fill="#1c1a18" opacity=".6"/></svg>`, 430, 960, 0.95, 6);
+      tl.set(som, { rotation: -6, transformOrigin: '100px 70px' }, 0);
+      // gente que corre alejándose, de espaldas y pequeña
+      const co = $('corren');
+      [[300, 1000, 170, 0], [700, 1030, 180, 0.08], [560, 900, 120, 0.15], [420, 860, 100, 0.05], [640, 820, 80, 0.2]].forEach(([x, y, al, dl], i) => {
+        const p = UCC.persona(co, { x, y, alto: al, z: 3, espalda: true, piel: 'media', ropa: { tipo: 'liso', color: ['#3d3a38', '#2f3033', '#4a4540'][i % 3], manga: 'larga' }, pantalon: '#2c2b2b', sombrero: i % 2 ? 'fieltro' : null });
+        A.caminar(tl, p, T, D - T, 0, { paso: 0.2, amp: 1.4 });
+        tl.fromTo(p.pos, { x: 0, y: 0, scale: p.escala }, { x: (540 - x) * 0.45, y: -(y - 700) * 0.5, scale: p.escala * 0.55, duration: D - T, ease: 'none' }, T + dl);
+      });
+      UCC.particulas(tl, $('lluviaB'), { tipo: 'lluvia', n: 120, seed: 10, t0: T, d: D - T, color: 'rgba(205,212,215,.5)', viento: -40 });
+      // la cámara se eleva sobre la calle
+      tl.fromTo('#s02-b-cam', { y: -40, scale: 1.04, transformOrigin: '540px 900px' }, { y: 30, scale: 1.0, duration: D - T, ease: 'sine.out' }, T);
+      // rótulos: la fecha con la voz; "La Violencia" cuando se desborda
+      UCC.rotulo(tl, '#s02-t1', 0.15, 2.7); UCC.rotulo(tl, '#s02-s1', 0.3, 2.7);
+      UCC.rotulo(tl, '#s02-t2', 2.88, null); UCC.rotulo(tl, '#s02-s2', 3.02, null);
+      UCC.acabado(tl, root, D, 0.5);
+      window.__timelines['s02'] = tl;
+    })();
+  </script>
+</template>

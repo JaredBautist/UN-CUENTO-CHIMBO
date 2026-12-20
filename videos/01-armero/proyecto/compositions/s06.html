@@ -1,0 +1,111 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0c1620; }
+    #s06-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 2700px; }
+    #s06-cam .capa { position: absolute; left: 0; top: 0; width: 1080px; height: 2700px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s06-t1 { top: 340px; font-size: 120px; }
+    #s06-t2 { top: 340px; font-size: 80px; z-index: 6; }
+    #s06-t2 small { display: block; font-family: 'EB Garamond', serif; font-style: italic; text-transform: none; font-weight: 400; font-size: 48px; margin-top: 4px; text-shadow: 0 2px 6px #000, 0 0 18px rgba(0,0,0,.9); }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div id="s06-cam">
+      <div id="s06-cielo" class="capa">
+        <svg width="1080" height="2700" viewBox="0 0 1080 2700">
+          <defs><linearGradient id="s06-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070d14"/><stop offset=".45" stop-color="#16283a"/><stop offset="1" stop-color="#0d1822"/></linearGradient></defs>
+          <rect width="1080" height="2700" fill="url(#s06-gc)"/>
+          <g fill="#cfd8e0" opacity=".6"><circle cx="90" cy="420" r="2"/><circle cx="960" cy="300" r="2.4"/><circle cx="820" cy="520" r="1.6"/><circle cx="200" cy="200" r="1.8"/><circle cx="1010" cy="640" r="1.6"/></g>
+        </svg>
+      </div>
+      <div id="s06-columna" class="capa" style="filter:blur(14px)"></div>
+      <div id="s06-monte" class="capa">
+        <svg width="1080" height="2700" viewBox="0 0 1080 2700">
+          <defs>
+            <radialGradient id="s06-brasa" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb04a" stop-opacity=".95"/><stop offset=".4" stop-color="#e2641f" stop-opacity=".55"/><stop offset="1" stop-color="#7a2a10" stop-opacity="0"/></radialGradient>
+            <linearGradient id="s06-roca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c3440"/><stop offset="1" stop-color="#131b24"/></linearGradient>
+          </defs>
+          <path d="M-100 2700 L-100 1400 C120 1200 300 900 440 760 C480 724 600 724 640 760 C780 900 960 1200 1180 1400 L1180 2700Z" fill="url(#s06-roca)"/>
+          <ellipse id="s06-brillo" cx="540" cy="740" rx="260" ry="160" fill="url(#s06-brasa)"/>
+          <path id="s06-hielo" d="M440 760 C480 724 600 724 640 760 C700 820 760 900 830 1000 C780 990 750 1010 700 990 C660 1012 620 990 580 1006 C540 990 500 1010 460 994 C420 1010 380 990 330 1004 C370 920 400 840 440 760Z" fill="#dfe7ee"/>
+          <path id="s06-hielo-osc" d="M440 760 C480 724 600 724 640 760 C700 820 760 900 830 1000 C780 990 750 1010 700 990 C660 1012 620 990 580 1006 C540 990 500 1010 460 994 C420 1010 380 990 330 1004 C370 920 400 840 440 760Z" fill="#7c97ad" opacity="0"/>
+          <ellipse cx="540" cy="746" rx="70" ry="14" fill="#1b1310"/>
+          <g id="s06-grietas" stroke="#3a4a5a" stroke-width="5" fill="none" stroke-linecap="round">
+            <path pathLength="1" d="M520 760 L500 820 L520 880 L490 960"/>
+            <path pathLength="1" d="M600 770 L630 840 L610 900 L660 980"/>
+            <path pathLength="1" d="M460 800 L420 870 L400 960"/>
+            <path pathLength="1" d="M680 830 L730 900 L760 980"/>
+          </g>
+          <g id="s06-agua" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
+        </svg>
+      </div>
+    </div>
+    <div id="s06-t1" class="ucc-tit">No fue lava</div>
+    <div id="s06-velo" style="position:absolute;left:0;top:200px;width:1080px;height:420px;opacity:0;background:radial-gradient(ellipse 62% 56% at 50% 50%,rgba(8,12,20,.96),rgba(8,12,20,.85) 50%,rgba(8,12,20,0) 85%);z-index:5;pointer-events:none"></div>
+    <div id="s06-t2" class="ucc-tit">~10 % del glaciar<small>se derritió</small></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s06-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 6);
+      const tl = gsap.timeline({ paused: true });
+      const r = UCC.rng(6);
+      // columna de ceniza oscura (sin ríos de lava)
+      const col = document.getElementById('s06-columna');
+      for (let i = 0; i < 22; i++) {
+        const ph = i / 22; const sz = 120 + ph * 360;
+        const b = UCC.h('div', '', col, `position:absolute;left:0;top:0;width:${sz}px;height:${sz}px;border-radius:50%;background:${i % 3 ? '#3b3f45' : '#4a4d52'}`);
+        const x0 = 540 - sz / 2 + (r() - 0.5) * 140 * ph, y0 = 700 - sz / 2 - ph * 900;
+        tl.fromTo(b, { x: x0, y: y0, opacity: 0.95 }, { x: x0 + (r() - 0.3) * 80, y: y0 - 260, opacity: 0.85, duration: D, ease: 'none' }, 0);
+      }
+      const base = UCC.h('div', '', col, 'position:absolute;left:340px;top:560px;width:400px;height:240px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,150,60,.55),rgba(255,120,40,0) 70%)');
+      tl.fromTo(base, { opacity: 0.6 }, { opacity: 1, duration: D / 3, yoyo: true, repeat: 2, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#s06-brillo', { opacity: 0.6, transformOrigin: '50% 50%' }, { opacity: 1, duration: D / 4, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 0);
+      // el hielo se agrieta y se vuelve agua que corre ladera abajo
+      // voz: "erupción" 2.29 · "No fue lava" 3.24 · "derritió" 4.22 · "glaciar" 5.16 (segundos dentro de la escena)
+      const V = { erup: 2.2, lava: 3.2, derr: 4.15 };
+      // hilos de agua de deshielo: caminos irregulares con semilla, de distinto largo y grosor, algunos se ramifican
+      const agua = document.getElementById('s06-agua');
+      const ns = 'http://www.w3.org/2000/svg';
+      const suave = (pts) => { let d = `M${pts[0][0]} ${pts[0][1]}`; for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; const my = (y0 + y1) / 2; d += ` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; } return d; };
+      const hilos = [];
+      const ra = UCC.rng(61);
+      const fuentes = [[372, 1000, 1.0], [452, 996, 0.6], [530, 1004, 1.3], [598, 1000, 0.5], [688, 994, 0.9], [792, 1000, 0.7]];
+      fuentes.forEach(([x, y, g], k) => {
+        const pts = [[x, y]]; let cx = x, cy = y; const largo = 700 + ra() * 900; const deriva = (x - 580) * 0.004 + (ra() - 0.5) * 0.35;
+        while (cy < y + largo) { cy += 90 + ra() * 110; cx += (deriva + (ra() - 0.5) * 0.45) * 120; pts.push([cx, cy]); }
+        hilos.push([suave(pts), g, k]);
+        if (ra() > 0.4) { // ramal
+          const j = 2 + Math.floor(ra() * (pts.length - 3)); const b = [pts[j]]; let bx = pts[j][0], by = pts[j][1];
+          for (let n = 0; n < 4; n++) { by += 90 + ra() * 90; bx += (ra() - 0.3) * 140 * (k % 2 ? 1 : -1); b.push([bx, by]); }
+          hilos.push([suave(b), g * 0.5, k + 0.5]);
+        }
+      });
+      hilos.forEach(([d, g, k], i) => {
+        const ancho = document.createElementNS(ns, 'path'); ancho.setAttribute('d', d); ancho.setAttribute('pathLength', '1');
+        ancho.setAttribute('stroke', '#6c8fa3'); ancho.setAttribute('stroke-width', (10 + g * 14).toFixed(1)); ancho.setAttribute('opacity', '.7');
+        const brillo = document.createElementNS(ns, 'path'); brillo.setAttribute('d', d); brillo.setAttribute('pathLength', '1');
+        brillo.setAttribute('stroke', '#b9d3e0'); brillo.setAttribute('stroke-width', (2 + g * 3).toFixed(1)); brillo.setAttribute('opacity', '.55');
+        agua.appendChild(ancho); agua.appendChild(brillo);
+        const t0 = V.derr - 0.1 + (k % 1 ? 0.35 : 0) + ra() * 0.25;
+        const dd = Math.max(0.6, Math.min(1.3, D - t0 - 0.1) - ra() * 0.3);
+        tl.fromTo([ancho, brillo], { strokeDasharray: '1 1.2', strokeDashoffset: 1.1 }, { strokeDashoffset: 0, duration: dd, ease: 'power1.out' }, t0);
+      });
+      tl.fromTo('#s06-grietas path', { strokeDasharray: '1 1.2', strokeDashoffset: 1.1 }, { strokeDashoffset: 0, duration: 0.5, stagger: 0.1, ease: 'power2.out' }, V.derr - 0.3);
+      tl.fromTo('#s06-hielo-osc', { opacity: 0 }, { opacity: 0.75, duration: 1.2, ease: 'sine.inOut' }, V.derr);
+      // destello de la erupción
+      tl.fromTo('#s06-brillo', { scale: 1 }, { scale: 1.35, duration: 0.25, yoyo: true, repeat: 1, ease: 'power2.out' }, V.erup);
+      // cámara: sube por la montaña hasta la cumbre, se acerca, y cae siguiendo el agua
+      tl.fromTo(cam, { y: -620, scale: 1.05, transformOrigin: '540px 1300px' }, { y: -40, scale: 1, duration: V.erup, ease: 'power2.inOut' }, 0);
+      tl.to(cam, { y: -60, scale: 1.06, duration: V.derr - V.erup, ease: 'sine.inOut' }, V.erup);
+      tl.to(cam, { y: -780, scale: 1.04, duration: D - V.derr, ease: 'power2.inOut' }, V.derr);
+      tl.fromTo('#s06-cielo', { y: 0 }, { y: 200, duration: D, ease: 'none' }, 0);
+      UCC.rotulo(tl, '#s06-t1', V.lava, 4.4);
+      tl.fromTo('#s06-velo', { opacity: 0 }, { opacity: 1, duration: 0.35 }, 4.4); // el agua pasa por detrás del rótulo
+      UCC.rotulo(tl, '#s06-t2', 4.5, null);
+      UCC.acabado(tl, root, D, 0.6);
+      window.__timelines['s06'] = tl;
+    })();
+  </script>
+</template>

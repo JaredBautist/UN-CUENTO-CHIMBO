@@ -1,0 +1,1100 @@
+{
+ "fuente": "videos/06-izquierda-derecha/audio/voz-diego.words.json",
+ "texto_revisado_contra": "02-guion.md",
+ "estilo": {
+  "color": "#fbf7ee",
+  "borde": "#000",
+  "clave": "#f0b46a",
+  "zona_y": [
+   1020,
+   1260
+  ]
+ },
+ "bloques": [
+  {
+   "inicio": 0.05,
+   "fin": 0.959,
+   "texto": "Un fundador liberal",
+   "palabras": [
+    {
+     "texto": "Un",
+     "inicio": 0.05,
+     "fin": 0.159,
+     "clave": false
+    },
+    {
+     "texto": "fundador",
+     "inicio": 0.159,
+     "fin": 0.619,
+     "clave": true
+    },
+    {
+     "texto": "liberal",
+     "inicio": 0.619,
+     "fin": 0.959,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 0.959,
+   "fin": 2.199,
+   "texto": "y uno conservador",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 0.959,
+     "fin": 1.339,
+     "clave": false
+    },
+    {
+     "texto": "uno",
+     "inicio": 1.339,
+     "fin": 1.519,
+     "clave": false
+    },
+    {
+     "texto": "conservador",
+     "inicio": 1.519,
+     "fin": 2.199,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 2.199,
+   "fin": 3.099,
+   "texto": "estuvieron en",
+   "palabras": [
+    {
+     "texto": "estuvieron",
+     "inicio": 2.199,
+     "fin": 2.979,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 2.979,
+     "fin": 3.099,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 3.099,
+   "fin": 4.199,
+   "texto": "la misma conspiración",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 3.099,
+     "fin": 3.199,
+     "clave": false
+    },
+    {
+     "texto": "misma",
+     "inicio": 3.199,
+     "fin": 3.479,
+     "clave": true
+    },
+    {
+     "texto": "conspiración",
+     "inicio": 3.479,
+     "fin": 4.199,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 4.199,
+   "fin": 5.079,
+   "texto": "contra Bolívar.",
+   "palabras": [
+    {
+     "texto": "contra",
+     "inicio": 4.199,
+     "fin": 4.479,
+     "clave": false
+    },
+    {
+     "texto": "Bolívar.",
+     "inicio": 4.479,
+     "fin": 5.079,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 5.409,
+   "fin": 6.299,
+   "texto": "Ezequiel Rojas",
+   "palabras": [
+    {
+     "texto": "Ezequiel",
+     "inicio": 5.409,
+     "fin": 5.839,
+     "clave": true
+    },
+    {
+     "texto": "Rojas",
+     "inicio": 5.839,
+     "fin": 6.299,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 6.299,
+   "fin": 7.53,
+   "texto": "y Mariano Ospina:",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 6.299,
+     "fin": 6.539,
+     "clave": false
+    },
+    {
+     "texto": "Mariano",
+     "inicio": 6.539,
+     "fin": 6.939,
+     "clave": true
+    },
+    {
+     "texto": "Ospina:",
+     "inicio": 6.939,
+     "fin": 7.53,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 7.833,
+   "fin": 8.695,
+   "texto": "mismo club.",
+   "palabras": [
+    {
+     "texto": "mismo",
+     "inicio": 7.833,
+     "fin": 8.219,
+     "clave": true
+    },
+    {
+     "texto": "club.",
+     "inicio": 8.219,
+     "fin": 8.695,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 9.025,
+   "fin": 9.503,
+   "texto": "Unos veinte",
+   "palabras": [
+    {
+     "texto": "Unos",
+     "inicio": 9.025,
+     "fin": 9.263,
+     "clave": false
+    },
+    {
+     "texto": "veinte",
+     "inicio": 9.263,
+     "fin": 9.503,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 9.503,
+   "fin": 10.428,
+   "texto": "años después,",
+   "palabras": [
+    {
+     "texto": "años",
+     "inicio": 9.503,
+     "fin": 9.803,
+     "clave": false
+    },
+    {
+     "texto": "después,",
+     "inicio": 9.803,
+     "fin": 10.428,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 10.697,
+   "fin": 11.443,
+   "texto": "Rojas escribe",
+   "palabras": [
+    {
+     "texto": "Rojas",
+     "inicio": 10.697,
+     "fin": 11.103,
+     "clave": false
+    },
+    {
+     "texto": "escribe",
+     "inicio": 11.103,
+     "fin": 11.443,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 11.443,
+   "fin": 12.515,
+   "texto": "el programa liberal;",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 11.443,
+     "fin": 11.583,
+     "clave": false
+    },
+    {
+     "texto": "programa",
+     "inicio": 11.583,
+     "fin": 11.923,
+     "clave": true
+    },
+    {
+     "texto": "liberal;",
+     "inicio": 11.923,
+     "fin": 12.515,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 12.845,
+   "fin": 14.612,
+   "texto": "Ospina, el conservador.",
+   "palabras": [
+    {
+     "texto": "Ospina,",
+     "inicio": 12.845,
+     "fin": 13.492,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 13.769,
+     "fin": 13.865,
+     "clave": false
+    },
+    {
+     "texto": "conservador.",
+     "inicio": 13.865,
+     "fin": 14.612,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 14.942,
+   "fin": 15.493,
+   "texto": "Pero ojo:",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 14.942,
+     "fin": 15.082,
+     "clave": false
+    },
+    {
+     "texto": "ojo:",
+     "inicio": 15.082,
+     "fin": 15.493,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 15.823,
+   "fin": 17.103,
+   "texto": "liberal y conservador",
+   "palabras": [
+    {
+     "texto": "liberal",
+     "inicio": 15.823,
+     "fin": 16.147,
+     "clave": false
+    },
+    {
+     "texto": "y",
+     "inicio": 16.147,
+     "fin": 16.327,
+     "clave": false
+    },
+    {
+     "texto": "conservador",
+     "inicio": 16.327,
+     "fin": 17.103,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 17.325,
+   "fin": 18.027,
+   "texto": "no equivalen a",
+   "palabras": [
+    {
+     "texto": "no",
+     "inicio": 17.325,
+     "fin": 17.487,
+     "clave": true
+    },
+    {
+     "texto": "equivalen",
+     "inicio": 17.487,
+     "fin": 17.947,
+     "clave": true
+    },
+    {
+     "texto": "a",
+     "inicio": 17.947,
+     "fin": 18.027,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 18.027,
+   "fin": 19.06,
+   "texto": "izquierda y derecha.",
+   "palabras": [
+    {
+     "texto": "izquierda",
+     "inicio": 18.027,
+     "fin": 18.447,
+     "clave": false
+    },
+    {
+     "texto": "y",
+     "inicio": 18.447,
+     "fin": 18.527,
+     "clave": false
+    },
+    {
+     "texto": "derecha.",
+     "inicio": 18.527,
+     "fin": 19.06,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 19.39,
+   "fin": 20.516,
+   "texto": "Esas palabras nacen",
+   "palabras": [
+    {
+     "texto": "Esas",
+     "inicio": 19.39,
+     "fin": 19.616,
+     "clave": false
+    },
+    {
+     "texto": "palabras",
+     "inicio": 19.616,
+     "fin": 20.016,
+     "clave": false
+    },
+    {
+     "texto": "nacen",
+     "inicio": 20.016,
+     "fin": 20.516,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 20.516,
+   "fin": 21.275,
+   "texto": "en Francia,",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 20.516,
+     "fin": 20.676,
+     "clave": false
+    },
+    {
+     "texto": "Francia,",
+     "inicio": 20.676,
+     "fin": 21.275,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 21.573,
+   "fin": 23.421,
+   "texto": "en 1789:",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 21.573,
+     "fin": 21.696,
+     "clave": false
+    },
+    {
+     "texto": "1789:",
+     "inicio": 21.696,
+     "fin": 23.421,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 23.751,
+   "fin": 24.294,
+   "texto": "a la derecha",
+   "palabras": [
+    {
+     "texto": "a",
+     "inicio": 23.751,
+     "fin": 23.814,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 23.814,
+     "fin": 23.914,
+     "clave": false
+    },
+    {
+     "texto": "derecha",
+     "inicio": 23.914,
+     "fin": 24.294,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 24.294,
+   "fin": 25.034,
+   "texto": "se sentó quien",
+   "palabras": [
+    {
+     "texto": "se",
+     "inicio": 24.294,
+     "fin": 24.494,
+     "clave": false
+    },
+    {
+     "texto": "sentó",
+     "inicio": 24.494,
+     "fin": 24.834,
+     "clave": false
+    },
+    {
+     "texto": "quien",
+     "inicio": 24.834,
+     "fin": 25.034,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 25.034,
+   "fin": 25.814,
+   "texto": "quería dejar al",
+   "palabras": [
+    {
+     "texto": "quería",
+     "inicio": 25.034,
+     "fin": 25.334,
+     "clave": false
+    },
+    {
+     "texto": "dejar",
+     "inicio": 25.334,
+     "fin": 25.614,
+     "clave": false
+    },
+    {
+     "texto": "al",
+     "inicio": 25.614,
+     "fin": 25.814,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 25.814,
+   "fin": 26.975,
+   "texto": "rey tumbar leyes;",
+   "palabras": [
+    {
+     "texto": "rey",
+     "inicio": 25.814,
+     "fin": 26.034,
+     "clave": false
+    },
+    {
+     "texto": "tumbar",
+     "inicio": 26.034,
+     "fin": 26.414,
+     "clave": false
+    },
+    {
+     "texto": "leyes;",
+     "inicio": 26.414,
+     "fin": 26.975,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 27.231,
+   "fin": 28.039,
+   "texto": "a la izquierda,",
+   "palabras": [
+    {
+     "texto": "a",
+     "inicio": 27.231,
+     "fin": 27.294,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 27.294,
+     "fin": 27.374,
+     "clave": false
+    },
+    {
+     "texto": "izquierda,",
+     "inicio": 27.374,
+     "fin": 28.039,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 28.153,
+   "fin": 28.628,
+   "texto": "quien no.",
+   "palabras": [
+    {
+     "texto": "quien",
+     "inicio": 28.153,
+     "fin": 28.274,
+     "clave": false
+    },
+    {
+     "texto": "no.",
+     "inicio": 28.274,
+     "fin": 28.628,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 28.958,
+   "fin": 29.854,
+   "texto": "Aquí agarran fuerza",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "inicio": 28.958,
+     "fin": 29.134,
+     "clave": false
+    },
+    {
+     "texto": "agarran",
+     "inicio": 29.134,
+     "fin": 29.534,
+     "clave": false
+    },
+    {
+     "texto": "fuerza",
+     "inicio": 29.534,
+     "fin": 29.854,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 29.854,
+   "fin": 30.674,
+   "texto": "en los años veinte",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 29.854,
+     "fin": 29.974,
+     "clave": false
+    },
+    {
+     "texto": "los",
+     "inicio": 29.974,
+     "fin": 30.094,
+     "clave": false
+    },
+    {
+     "texto": "años",
+     "inicio": 30.094,
+     "fin": 30.334,
+     "clave": true
+    },
+    {
+     "texto": "veinte",
+     "inicio": 30.334,
+     "fin": 30.674,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 30.674,
+   "fin": 31.375,
+   "texto": "y treinta,",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 30.674,
+     "fin": 30.894,
+     "clave": false
+    },
+    {
+     "texto": "treinta,",
+     "inicio": 30.894,
+     "fin": 31.375,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 31.593,
+   "fin": 32.094,
+   "texto": "hasta dentro",
+   "palabras": [
+    {
+     "texto": "hasta",
+     "inicio": 31.593,
+     "fin": 31.794,
+     "clave": false
+    },
+    {
+     "texto": "dentro",
+     "inicio": 31.794,
+     "fin": 32.094,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 32.094,
+   "fin": 33.144,
+   "texto": "del Partido Liberal.",
+   "palabras": [
+    {
+     "texto": "del",
+     "inicio": 32.094,
+     "fin": 32.274,
+     "clave": false
+    },
+    {
+     "texto": "Partido",
+     "inicio": 32.274,
+     "fin": 32.634,
+     "clave": true
+    },
+    {
+     "texto": "Liberal.",
+     "inicio": 32.634,
+     "fin": 33.144,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 33.474,
+   "fin": 34.166,
+   "texto": "Hoy la izquierda",
+   "palabras": [
+    {
+     "texto": "Hoy",
+     "inicio": 33.474,
+     "fin": 33.586,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 33.586,
+     "fin": 33.706,
+     "clave": false
+    },
+    {
+     "texto": "izquierda",
+     "inicio": 33.706,
+     "fin": 34.166,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 34.166,
+   "fin": 35.506,
+   "texto": "suele priorizar igualdad",
+   "palabras": [
+    {
+     "texto": "suele",
+     "inicio": 34.166,
+     "fin": 34.466,
+     "clave": false
+    },
+    {
+     "texto": "priorizar",
+     "inicio": 34.466,
+     "fin": 34.946,
+     "clave": false
+    },
+    {
+     "texto": "igualdad",
+     "inicio": 34.946,
+     "fin": 35.506,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 35.506,
+   "fin": 36.603,
+   "texto": "y redistribución.",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 35.506,
+     "fin": 35.706,
+     "clave": false
+    },
+    {
+     "texto": "redistribución.",
+     "inicio": 35.706,
+     "fin": 36.603,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 36.933,
+   "fin": 37.984,
+   "texto": "La derecha suele",
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 36.933,
+     "fin": 37.024,
+     "clave": false
+    },
+    {
+     "texto": "derecha",
+     "inicio": 37.024,
+     "fin": 37.608,
+     "clave": true
+    },
+    {
+     "texto": "suele",
+     "inicio": 37.744,
+     "fin": 37.984,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 38.034,
+   "fin": 38.904,
+   "texto": "priorizar orden",
+   "palabras": [
+    {
+     "texto": "priorizar",
+     "inicio": 38.034,
+     "fin": 38.464,
+     "clave": false
+    },
+    {
+     "texto": "orden",
+     "inicio": 38.464,
+     "fin": 38.904,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 38.904,
+   "fin": 40.3,
+   "texto": "y libertad económica.",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 38.904,
+     "fin": 39.164,
+     "clave": false
+    },
+    {
+     "texto": "libertad",
+     "inicio": 39.164,
+     "fin": 39.604,
+     "clave": true
+    },
+    {
+     "texto": "económica.",
+     "inicio": 39.604,
+     "fin": 40.3,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 40.63,
+   "fin": 41.069,
+   "texto": "En mayo,",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 40.63,
+     "fin": 40.749,
+     "clave": false
+    },
+    {
+     "texto": "mayo,",
+     "inicio": 40.749,
+     "fin": 41.069,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 41.409,
+   "fin": 42.267,
+   "texto": "según Invamer,",
+   "palabras": [
+    {
+     "texto": "según",
+     "inicio": 41.409,
+     "fin": 41.649,
+     "clave": false
+    },
+    {
+     "texto": "Invamer,",
+     "inicio": 41.649,
+     "fin": 42.267,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 42.581,
+   "fin": 43.449,
+   "texto": "casi treinta y cinco",
+   "palabras": [
+    {
+     "texto": "casi",
+     "inicio": 42.581,
+     "fin": 42.769,
+     "clave": false
+    },
+    {
+     "texto": "treinta",
+     "inicio": 42.769,
+     "fin": 42.996,
+     "clave": true
+    },
+    {
+     "texto": "y",
+     "inicio": 42.996,
+     "fin": 43.222,
+     "clave": true
+    },
+    {
+     "texto": "cinco",
+     "inicio": 43.222,
+     "fin": 43.449,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 43.449,
+   "fin": 44.989,
+   "texto": "de cada cien quedaron",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 43.449,
+     "fin": 43.829,
+     "clave": false
+    },
+    {
+     "texto": "cada",
+     "inicio": 43.829,
+     "fin": 44.089,
+     "clave": false
+    },
+    {
+     "texto": "cien",
+     "inicio": 44.089,
+     "fin": 44.409,
+     "clave": false
+    },
+    {
+     "texto": "quedaron",
+     "inicio": 44.409,
+     "fin": 44.989,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 44.989,
+   "fin": 45.669,
+   "texto": "en el centro",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 44.989,
+     "fin": 45.109,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 45.109,
+     "fin": 45.249,
+     "clave": false
+    },
+    {
+     "texto": "centro",
+     "inicio": 45.249,
+     "fin": 45.669,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 45.669,
+   "fin": 46.658,
+   "texto": "o sin afinidad.",
+   "palabras": [
+    {
+     "texto": "o",
+     "inicio": 45.669,
+     "fin": 45.909,
+     "clave": false
+    },
+    {
+     "texto": "sin",
+     "inicio": 45.909,
+     "fin": 46.109,
+     "clave": true
+    },
+    {
+     "texto": "afinidad.",
+     "inicio": 46.109,
+     "fin": 46.658,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 49.808,
+   "fin": 50.547,
+   "texto": "En su casa,",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 49.808,
+     "fin": 49.886,
+     "clave": false
+    },
+    {
+     "texto": "su",
+     "inicio": 49.886,
+     "fin": 50.046,
+     "clave": false
+    },
+    {
+     "texto": "casa,",
+     "inicio": 50.046,
+     "fin": 50.547,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 50.877,
+   "fin": 51.597,
+   "texto": "¿cabe la política",
+   "palabras": [
+    {
+     "texto": "¿cabe",
+     "inicio": 50.877,
+     "fin": 51.057,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 51.057,
+     "fin": 51.177,
+     "clave": false
+    },
+    {
+     "texto": "política",
+     "inicio": 51.177,
+     "fin": 51.597,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 51.597,
+   "fin": 52.377,
+   "texto": "o se enfría",
+   "palabras": [
+    {
+     "texto": "o",
+     "inicio": 51.597,
+     "fin": 51.937,
+     "clave": false
+    },
+    {
+     "texto": "se",
+     "inicio": 51.937,
+     "fin": 52.077,
+     "clave": false
+    },
+    {
+     "texto": "enfría",
+     "inicio": 52.077,
+     "fin": 52.377,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 52.377,
+   "fin": 53.126,
+   "texto": "el sancocho?",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 52.377,
+     "fin": 52.497,
+     "clave": false
+    },
+    {
+     "texto": "sancocho?",
+     "inicio": 52.497,
+     "fin": 53.126,
+     "clave": true
+    }
+   ]
+  }
+ ]
+}

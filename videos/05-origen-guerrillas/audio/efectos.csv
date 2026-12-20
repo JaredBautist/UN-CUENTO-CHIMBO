@@ -1,0 +1,32 @@
+escena,inicio,sonido,desde,dura,nivel,entrada,salida,repite,hasta,filtro,que
+1,0.00,radio,0.00,1.80,-36,0.20,0.20,1.55,3.20,highpass=f=300,estática suave del radio desde el cuadro 0 (hasta ~5 s)
+1,0.00,viento,0.50,4.95,-37,0.3,0.4,,,,viento de montaña
+2,4.95,lluvia,6.00,1.72,-40,0.3,0.005,,,highpass=f=400,llovizna suave en la acera: se corta en seco en 6.67
+2,4.95,acera,4.00,1.72,-37,0.1,0.005,,,,pasos de los transeúntes en la acera mojada: se cortan en 6.67
+2,4.95,tranvia,3.50,1.72,-38,0.4,0.005,,,lowpass=f=2500,el tranvía pasa detrás de Gaitán: se corta en 6.67
+2,6.97,lluvia,8.00,2.85,-35,0.15,0.3,,,,vuelve la lluvia tras el silencio duro (6.67-6.97)
+2,6.97,corren,0.40,2.85,-36,0.1,0.4,,,lowpass=f=3000,pasos de la gente que corre de espaldas
+3,9.82,cascos,2.00,1.58,-39,0.3,0.4,,,lowpass=f=800,cascos lejanos de los jinetes llaneros (9.82-11.4)
+3,11.30,grillos,0.00,1.96,-38,0.3,0.3,,,,noche andina
+3,11.30,barro,0.00,1.60,-34,0.02,0.2,,,,pasos en barro subiendo la montaña
+4,13.26,reloj,0.00,4.66,-38,0.05,0.2,,,,tictac de la sala (13.26-17.92)
+4,15.21,silla,4.00,0.60,-33,0.02,0.15,,,,la silla presidencial pasa al otro lado
+4,16.31,silla,5.20,0.60,-33,0.02,0.15,,,,la silla vuelve
+4,17.60,puerta,6.80,0.80,-32,0,0.15,,,,puerta que se cierra (cae en «los demás»)
+4,17.92,alambre,8.00,1.12,-37,0.2,0.3,,,,viento en el alambre: corte a «La tierra»
+5,19.54,papel,0.25,0.60,-32,0.02,0.2,,,,trazo de luz sobre el mapa de papel (19.54-20.39)
+6,21.05,tic,1.78,0.12,-33,0,0.04,0.25,21.60,,tres fichas sobre la balanza
+6,21.60,crujido,0.00,0.60,-33,0.01,0.2,,,,la balanza cruje
+6,22.70,crujido,0.00,0.60,-36,0.01,0.2,,,,la balanza se mueve sin decidirse
+7,27.58,tic,1.78,0.12,-31,0,0.04,,,,punto FARC (Tolima)
+7,29.72,tic,1.78,0.12,-31,0,0.04,,,,punto ELN (Santander)
+7,32.83,tic,1.78,0.12,-31,0,0.04,,,,punto EPL (Córdoba)
+7,35.66,tic,1.78,0.12,-31,0,0.04,,,,punto M-19 (Bogotá)
+7,35.95,tele,0.00,3.60,-39,0.2,0.5,,,lowpass=f=4000,estática del televisor (35.95-39.55)
+7,36.35,reloj,0.00,0.91,-39,0.05,0.2,,,,el calendario se detiene (36.35-37.26)
+9,49.87,pluma,6.40,1.20,-34,0.05,0.2,,,,pluma sobre la hoja de 1990
+9,50.50,mirla,502.00,1.60,-38,0.2,0.4,,,,pájaros andinos de Facatativá (domina la mirla patiamarilla)
+9,52.32,pluma,7.40,1.10,-35,0.05,0.2,,,,pluma sobre la hoja de 2016
+9,53.00,mirla,504.00,1.60,-39,0.2,0.5,,,,pájaros andinos (segunda frase)
+10,54.39,apagar,0.80,0.35,-31,0,0.15,,,,clic del radio al apagarse
+10,54.39,radio,0.00,1.60,-40,0.02,1.2,,,highpass=f=300,la estática se va con el dial (54.39-55.99)

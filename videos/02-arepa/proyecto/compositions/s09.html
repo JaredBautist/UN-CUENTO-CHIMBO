@@ -1,0 +1,101 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6cc0ec; }
+    #s09-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s09-cam .capa { position: absolute; left: -110px; top: 0; width: 1300px; height: 1920px; }
+    #s09-tit { top: 360px; font-size: 118px; color: #fff6dc; }
+    #s09-tit b { color: #ffc94a; }
+    #s09-canal { top: 380px; font-size: 120px; color: #ffc94a; }
+    #s09-canal small { display: block; font-family: 'EB Garamond', serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 50px; color: #fff6dc; margin-top: 10px; }
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div id="s09-cam">
+      <div id="s09-cielo" class="capa">
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920">
+          <defs><linearGradient id="s09-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa6e6"/><stop offset=".55" stop-color="#cdeef8"/></linearGradient></defs>
+          <rect width="1300" height="1920" fill="url(#s09-gc)"/>
+          <g fill="#fff"><ellipse cx="260" cy="760" rx="180" ry="40"/><ellipse cx="330" cy="730" rx="100" ry="44"/><ellipse cx="1040" cy="830" rx="190" ry="36"/></g>
+        </svg>
+      </div>
+      <div id="s09-plaza" class="capa">
+        <div id="s09-casas"></div>
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920" style="position:absolute;left:0;top:0">
+          <rect x="0" y="1290" width="1300" height="630" fill="#d9b884"/>
+          <g stroke="#c4a06a" stroke-width="3"><path d="M0 1380 H1300 M0 1500 H1300 M0 1650 H1300 M0 1820 H1300"/></g>
+          <path id="s09-cuerda" d="M0 900 Q650 1010 1300 900" stroke="#5a4632" stroke-width="4" fill="none"/>
+        </svg>
+        <div id="s09-banderines"></div>
+      </div>
+      <div id="s09-gente" class="capa" style="left:0;width:1080px"></div>
+    </div>
+    <div id="s09-tit" class="ucc-tit">¿Cuál es la <b>mejor</b>?</div>
+    <div id="s09-canal" class="ucc-tit">Un Cuento Chimbo<small>historias de Colombia</small></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s09-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 5.73);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "¿Y la mejor arepa de tu región?" 0.06–1.6 · "Cuéntame en los comentarios" 2.18–3.6; después, el nombre del canal sin voz
+      // plaza de pueblo con casas de colores y banderines
+      const cs = document.getElementById('s09-casas');
+      [['#f4d06a', 0], ['#7ac0c8', 270], ['#f08a6a', 540], ['#b8d88a', 810], ['#f4efe6', 1080]].forEach(([c, x], i) => UCC.poner(cs, UCC.casa({ w: 250, h: 220, color: c, puerta: '#5a7a3a' }), x + 125, 1300, 1, 1));
+      const bn = document.getElementById('s09-banderines');
+      const cols = ['#ffcf3a', '#e8463a', '#2f9fe0', '#7ac04a', '#f08ac0'];
+      for (let i = 0; i < 18; i++) {
+        const x = 30 + i * 72, y = 900 + 110 * (1 - Math.pow((x - 650) / 650, 2)) - 8;
+        const f = UCC.h('div', '', bn, `position:absolute;left:${x}px;top:${y}px;width:44px;height:54px;background:${cols[i % 5]};clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0`);
+        tl.to(f, { keyframes: { rotation: [0, i % 2 ? 8 : -8, 0] }, duration: 1.2, ease: 'sine.inOut' }, (i % 4) * 0.2);
+        tl.to(f, { keyframes: { rotation: [0, i % 2 ? -6 : 6, 0] }, duration: 1.2, ease: 'sine.inOut' }, 2.6 + (i % 4) * 0.2);
+      }
+      const g = document.getElementById('s09-gente');
+      // fray Pedro Simón detrás, con su libro, que guiña
+      const fr = UCC.persona(g, { x: 442, y: 1420, alto: 560, z: 2, vista: 'frente', piel: 'clara', pelo: { tipo: 'corto', color: '#6a5a4a' },
+        ropa: { tipo: 'liso', color: '#7a5f45', manga: 'larga' }, falda: { color: '#7a5f45', largo: 160 }, cordon: true, calzado: 'sandalia' });
+      const lib = UCC.h('div', '', fr.antes.I, 'left:-14px;top:30px;width:42px;height:30px;border-radius:3px;background:#6b2e1e;box-shadow:inset 4px 0 0 #4a1e12');
+      A.pose(tl, fr, { hI: 20, cI: 80, gesto: 'tranquilo' });
+      tl.set(lib, { rotation: -60 }, 0);
+      // los cuatro de las regiones, en fila, levantan su arepa como en un brindis
+      const mk = (o) => UCC.persona(g, Object.assign({ y: 1700, alto: 560, z: 5, vista: 'frente' }, o));
+      const gente = [
+        [mk({ x: 150, piel: 'media', bigote: true, ropa: { tipo: 'liso', color: '#f4f1e8', manga: 'larga' }, pantalon: '#3d3a3a', calzado: 'alpargata', sombrero: 'aguadeño', carriel: true, ruana: { color: '#6e5a4a', color2: '#4e3e32', largo: 70 } }), 'paisa'],
+        [mk({ x: 345, piel: 'trigueña', pelo: { tipo: 'largo', color: 'negro' }, ropa: { tipo: 'liso', color: '#e9e1d2', manga: 'larga' }, falda: { color: '#2f3a5a', largo: 150 }, calzado: 'alpargata', sombrero: 'paja', sombreroColor: '#c8a65e', ruana: { color: '#5a4a52', color2: '#3e3238', largo: 86 } }), 'boyacense'],
+        [mk({ x: 540, piel: 'media', pelo: { tipo: 'cola', color: 'castaño' }, ropa: { tipo: 'liso', color: '#6a92c4' }, falda: { color: '#5a82b4', largo: 130 }, delantal: '#f6f2ea' }), 'santandereana'],
+        [mk({ x: 735, piel: 'oscura', pelo: { tipo: 'permanente', color: 'negro' }, ropa: { tipo: 'estampada', color: '#20a8a8', color2: '#ffd65a' }, falda: { color: '#e0507a', largo: 120 }, delantal: '#fbf8f0' }), 'huevo'],
+      ];
+      gente.forEach(([p, tipo], i) => {
+        // de frente el brazo gira ±(hombro − codo): la arepa se contrarrota para quedar derecha.
+        // La última levanta el brazo izquierdo para no meter la arepa bajo los botones de la derecha.
+        const L = i === 3 ? 'I' : 'D', sg = L === 'D' ? 1 : -1;
+        const ar = UCC.h('div', '', p.antes[L], 'left:-38px;top:20px;width:90px;height:60px');
+        ar.innerHTML = UCC.arepa(tipo, 90, { seed: 120 + i, mantequilla: true });
+        A.pose(tl, p, L === 'D' ? { hD: 14, cD: 40, hI: 8, cI: 6, gesto: 'tranquilo' } : { hI: 14, cI: 40, hD: 8, cD: 6, gesto: 'tranquilo' });
+        tl.set(ar, { rotation: sg * (14 - 40) }, 0);
+        const t = 0.35 + i * 0.12;
+        A.brazo(tl, p, L, t, 150, 0, 0.4, 'back.out(1.6)');
+        tl.to(ar, { rotation: sg * 150, duration: 0.4, ease: 'back.out(1.6)' }, t + 0.04);
+        A.expresion(tl, p, t + 0.1, 'tranquilo', 0.3);
+        A.respirar(tl, p, 0, D, 1.4 + i * 0.15);
+        A.parpadear(tl, p, [1.4 + i * 0.4, 3.9 + i * 0.2]);
+        // brindis: un saltito desfasado
+        tl.to(p.pj, { keyframes: { y: [0, -14, 0] }, duration: 0.35, ease: 'sine.inOut' }, 1.0 + i * 0.09);
+      });
+      // el fraile se asoma y guiña
+      tl.fromTo(fr.pos, { y: 40 }, { y: 0, duration: 0.4, ease: 'back.out(2)' }, 1.4);
+      A.mirar(tl, fr, 1.9, 2, 0, 0.25, 6);
+      tl.to(fr.ojos[1], { scaleY: 0.1, duration: 0.08 }, 2.3);
+      tl.to(fr.ojos[1], { scaleY: 1, duration: 0.1 }, 2.75);
+      tl.to(fr.cejas.D, { y: 2, duration: 0.08, yoyo: true, repeat: 1, repeatDelay: 0.3 }, 2.3);
+      // cámara que se aleja
+      UCC.camara(tl, D, cam, { scale: 1.22, transformOrigin: '520px 1300px' }, { scale: 1.0 }, [['#s09-cielo', 0, -20], ['#s09-plaza', 0, 10]]);
+      UCC.rotulo(tl, '#s09-tit', 0.3, 3.45);
+      UCC.rotulo(tl, '#s09-canal', 3.6, null);
+      tl.fromTo('#s09-canal', { scale: 0.85 }, { scale: 1, duration: 0.5, ease: 'back.out(2)' }, 3.6);
+      UCC.acabado(tl, root, D, 0.3);
+      window.__timelines['s09'] = tl;
+    })();
+  </script>
+</template>

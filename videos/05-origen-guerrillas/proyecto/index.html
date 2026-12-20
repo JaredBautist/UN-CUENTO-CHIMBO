@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/js/gsap.min.js"></script>
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#000}#root{width:100%;height:100%}</style>
+</head>
+<body>
+<!--
+  DURACIONES (amarradas a la voz de Ignacio, videos/05-origen-guerrillas/tiempos.json): se cambian SOLO en data-duration de cada escena.
+  Cada escena empieza cuando termina la anterior ("sNN + 0"). Despues de cambiar, pon en data-duration del #root la suma total.
+  Voz, subtitulos y musica los agrega el editor.
+-->
+<div id="root" data-composition-id="main" data-start="0" data-duration="58.42" data-width="1080" data-height="1920">
+  <!-- 01 Gancho: el radio en el rancho -->
+  <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0" data-duration="4.95" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 02 Bogota, 9 de abril de 1948 -->
+  <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="s01 + 0" data-duration="4.87" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 03 Guerrillas liberales y autodefensas campesinas -->
+  <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="s02 + 0" data-duration="3.44" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 04 Frente Nacional y la tierra -->
+  <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="s03 + 0" data-duration="5.78" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 05 Cuba, 1959 -->
+  <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="s04 + 0" data-duration="1.76" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 06 La balanza: entender no es justificar -->
+  <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" data-start="s05 + 0" data-duration="4.95" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 07 Nacen cuatro guerrillas (mapa) -->
+  <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07.html" data-start="s06 + 0" data-duration="14.37" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 08 Las victimas: velas en el mapa -->
+  <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" data-start="s07 + 0" data-duration="8.8" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 09 La paz: 1990 y 2016 -->
+  <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" data-start="s08 + 0" data-duration="4.87" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 10 Cierre: el radio se apaga -->
+  <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" data-start="s09 + 0" data-duration="4.63" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- Subtitulos (GENERADOS por ../audio/subtitulos.py) -->
+  <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="58.42" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:1000"></div>
+  <!-- Voz + musica + efectos (../audio/mezcla.py) -->
+  <audio id="mezcla" src="assets/audio/mezcla.wav" data-start="0" data-duration="58.42" data-track-index="2"></audio>
+</div>
+<script>window.__timelines["main"] = gsap.timeline({ paused: true });</script>
+</body>
+</html>

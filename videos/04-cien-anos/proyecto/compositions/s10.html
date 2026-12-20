@@ -1,0 +1,70 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1f4a34; }
+    #s10-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s10-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s10-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s10-tit { top: 318px; left: 60px; width: 860px; font-size: 116px; } #s10-tit b { color: #ffc861; display: block; margin-top: 12px; }
+    #s10-sub { top: 572px; left: 60px; width: 860px; font-size: 78px; font-weight: 700; color: #fffbe9; -webkit-text-stroke: 9px #2f1b10; }
+    #s10-a, #s10-b { position: absolute; inset: 0; } #s10-b { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
+    <div id="s10-cam">
+      <div id="s10-a"><div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><radialGradient id="s10m-g" cx=".43" cy=".47" r=".7"><stop offset="0" stop-color="#4f9a4a"/><stop offset=".45" stop-color="#2c6a3c"/><stop offset="1" stop-color="#12301f"/></radialGradient></defs><rect width="1280" height="1920" fill="url(#s10m-g)"/><path d="M-40 800 H1340 V1960 H-40 Z" fill="#6e4326"/><path d="M-40 796 H1340 V814 H-40 Z" fill="#94603a"/><g stroke="#573319" stroke-width="5" opacity=".7"><path d="M-40 1130 H1340 M-40 1370 H1340 M-40 1660 H1340"/></g><g transform="translate(330 1560)"><ellipse cx="0" cy="26" rx="150" ry="46" fill="#4a2b17" opacity=".6"/><ellipse cx="0" cy="10" rx="140" ry="44" fill="#f2e6c8"/><ellipse cx="0" cy="4" rx="104" ry="30" fill="#d9c79c"/><path d="M74 -70 C138 -84 140 -14 62 -14" stroke="#f2e6c8" stroke-width="17" fill="none"/><path d="M-84 -104 H84 C84 -30 58 8 0 8 C-58 8 -84 -30 -84 -104 Z" fill="#fbf3de"/><path d="M40 -104 H84 C84 -30 58 8 14 8 C36 -20 44 -60 40 -104 Z" fill="#e0d1a8"/><ellipse cx="0" cy="-104" rx="84" ry="22" fill="#fffaf0"/><ellipse cx="0" cy="-102" rx="70" ry="16" fill="#3a1f12"/></g><g transform="translate(700 1480) rotate(-16)"><rect width="330" height="24" fill="#f2c14e"/><rect y="15" width="330" height="9" fill="#cf972c"/><path d="M330 0 L384 12 L330 24 Z" fill="#f2dcb0"/><path d="M366 8 L384 12 L366 16 Z" fill="#2a2531"/><rect x="-30" width="30" height="24" fill="#e0567a"/></g></svg></div><div id="s10-lib" class="actores"></div></div>
+      <div id="s10-b"><div id="s10-mac" class="capa"></div><div id="s10-gente" class="actores"></div></div>
+    </div>
+    <div id="s10-tit" class="ucc-tit">¿Te sabes <b>el final?</b></div>
+    <div id="s10-sub" class="ucc-sub">Un Cuento Chimbo</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s10-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 7.25), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz: ¿El .25 · final .33 · No 1.10 · cuento 1.43 · ¿Ya 2.25 · sabes 2.45 · perdiste 3.37 · tantos 4.05 · Aurelianos 4.51
+      const T = 1.84, lb = $('lib'), r = UCC.rng(6);
+      // ---- corren las hojas hacia el final… y se cierra de golpe
+      const L = UCC.libro(lb, { x: 450, y: 772, k: 1.02, abierto: true });
+      [0, 1, 2, 3, 4, 5].forEach((i) => L.pasar(tl, 0.02 + i * 0.108, 0.098));
+      tl.to(L.el, { keyframes: { rotation: [0, -1, 1, -1, 1, 0] }, duration: 0.62, ease: 'none' }, 0.02);
+      L.cerrar(tl, 0.66, 0.2); // golpe en 0.86 (49,72 del video): cae en la pausa de la voz
+      tl.to(L.inner, { keyframes: { y: [0, 12, -8, 0] }, duration: 0.2 }, 0.86); tl.to('#s10-a', { keyframes: { x: [0, -14, 12, -8, 5, 0], y: [0, 10, -8, 5, 0, 0] }, duration: 0.32 }, 0.86);
+      for (let i = 0; i < 10; i++) { const s = i % 2 ? 1 : -1, h = UCC.poner(lb, UCC.humo(150), 450 + s * (150 + r() * 60), 1010 - r() * 120, 1, i < 5 ? 2 : 5); tl.set(h, { opacity: 0, scale: 0.3, transformOrigin: '50% 70%' }, 0); tl.set(h, { opacity: 0.8 }, 0.86); tl.to(h, { x: s * (90 + r() * 170), y: -40 - r() * 90, opacity: 0, scale: 1.5, duration: 0.55, ease: 'power2.out' }, 0.861 + r() * 0.04); }
+      // algo empuja desde adentro: la tapa brinca antes de que salgan los Aurelianos
+      [1.08, 1.22, 1.33].forEach((t, i) => tl.to(L.inner, { keyframes: { y: [0, -16 - i * 10, 0], rotation: [0, i % 2 ? 3 : -3, 0] }, duration: 0.12 }, t));
+      tl.fromTo('#s10-a', { scale: 1.02, transformOrigin: '450px 880px' }, { scale: 1.1, duration: 0.86, ease: 'sine.in' }, 0); tl.to('#s10-a', { scale: 1.2, duration: T - 0.88, ease: 'sine.in' }, 0.88);
+      const fl = UCC.h('div', '', root, 'position:absolute;inset:0;background:#fff6d8;opacity:0;z-index:40'); tl.to(fl, { opacity: 1, duration: 0.07 }, T - 0.07); tl.to(fl, { opacity: 0, duration: 0.25 }, T + 0.02);
+      // ---- Macondo alegre, con los Aurelianos regados y perdidos
+      tl.set('#s10-b', { opacity: 1 }, T - 0.01); tl.set('#s10-a', { opacity: 0 }, T + 0.01);
+      const mc = UCC.pueblo($('mac'), 'dia'), ge = $('gente'); tl.set(mc.rio, { y: 770 }, 0);
+      tl.fromTo(mc.brillo, { x: -20 }, { x: 40, duration: D - T, ease: 'sine.inOut' }, T); tl.fromTo(mc.nubes, { x: -20 }, { x: 90, duration: D - T, ease: 'none' }, T);
+      const cfg = [ // x, y, alto, vista, mira, sombrero, ropa, paseo px
+        [60, 1000, 225, 'perfil', 'D', 'vueltiao', ['rayas', '#f2e6cc', '#c8553a'], 130], [300, 985, 205, 'tresq', 'I', 'paja', ['liso', '#3f8a7a'], 0], [600, 985, 205, 'perfil', 'I', 'aguadeño', ['liso', '#d98a3a'], -120], [770, 1060, 270, 'tresq', 'D', 'gorra', ['cuadros', '#f0e0b8', '#4d7fb0'], 0], [1010, 1010, 230, 'perfil', 'I', 'paja', ['estampada', '#b8463a', '#f3d9a0'], -110],
+        [140, 1275, 370, 'tresq', 'I', 'paja', ['cuadros', '#f0e0b8', '#4d7fb0'], 0], [890, 1275, 370, 'perfil', 'I', 'vueltiao', ['liso', '#6a8f3f'], -150], [700, 945, 165, 'tresq', 'D', 'aguadeño', ['rayas', '#f2e6cc', '#3f8a7a'], 0], [190, 950, 165, 'perfil', 'D', 'gorra', ['liso', '#f3ead2'], 60]];
+      const salir = (p, t) => { const s = p.escala; tl.set(p.pos, { scale: 0 }, 0); tl.to(p.pos, { scale: s, duration: 0.3, ease: 'back.out(2)' }, t); tl.to(p.mov, { keyframes: { y: [0, -26, 0] }, duration: 0.34, ease: 'sine.inOut' }, t); };
+      cfg.forEach(([x, y, alto, v, mi, so, ro, dx], i) => {
+        const p = UCC.persona(ge, { x, y, alto, z: 2 + Math.round(y / 200), vista: v, mira: mi, piel: 'trigueña', pelo: { tipo: 'corto', color: i === 4 ? 'canoso' : 'negro' }, bigote: true, ojosVivos: true, ropa: { tipo: ro[0], color: ro[1], color2: ro[2], manga: i % 2 ? 'larga' : 'corta' }, pantalon: ['#6d6a5c', '#e2d6b8', '#4a5a6a', '#8a6a48'][i % 4], sombrero: so, sombreroColor: so === 'gorra' ? '#7a3f3a' : null });
+        salir(p, T + 0.04 + i * 0.07); A.expresion(tl, p, T + 0.1, 'preocupacion', 0.1);
+        for (let k = 0; k < 5; k++) { const t = T + 0.6 + i * 0.09 + k * 0.9; if (t < D - 0.4) { tl.set(p.cabeza, { scaleX: k % 2 ? 1 : -1 }, t + 0.06); tl.to(p.cabeza, { rotation: k % 2 ? 5 : -5, duration: 0.2 }, t + 0.1); } } // miran para un lado y para el otro
+        if (dx) { A.caminar(tl, p, T + 0.5 + i * 0.06, 1.6, dx, { paso: 0.34, amp: 0.8 }); A.caminar(tl, p, T + 2.9 + i * 0.06, 1.7, dx * 0.6, { paso: 0.36, amp: 0.8 }); }
+        else { A.brazo(tl, p, 'D', T + 0.7 + i * 0.1, 30, 112, 0.3); A.brazo(tl, p, 'D', T + 2.4 + i * 0.1, 6, 10, 0.3); A.brazo(tl, p, 'D', T + 3.5 + i * 0.1, 62, 8, 0.3); A.respirar(tl, p, T + 0.5, D - T - 0.6, 0.9); }
+        A.parpadear(tl, p, [T + 1.1 + i * 0.13, T + 3.2 + i * 0.11]);
+      });
+      UCC.poner(ge, UCC.begonias({ w: 260, seed: 3 }), 120, 1745, 1, 9); UCC.poner(ge, UCC.begonias({ w: 230, seed: 6, flor: '#f08a5a' }), 830, 1720, 1, 9);
+      // el del medio: se rinde, mira a cámara y encoge los hombros
+      const c = UCC.persona(ge, { x: 450, y: 1480, alto: 720, z: 9, vista: 'frente', piel: 'trigueña', pelo: { tipo: 'corto', color: 'negro' }, bigote: true, ojosVivos: true, ropa: { tipo: 'liso', color: '#f3ead2', manga: 'corta' }, pantalon: '#4a5a6a', sombrero: 'vueltiao' });
+      c.boca.style.top = '36px'; salir(c, T + 0.02); A.mano(tl, c, 'I', 0, 368, 1170, 0); A.mano(tl, c, 'D', 0, 532, 1170, 0); A.respirar(tl, c, T + 0.4, D - T - 0.5, 1.1);
+      A.mirar(tl, c, 2.5, -5, 0, 0.2, -6); A.mirar(tl, c, 3.15, 5, 0, 0.2, 6); A.expresion(tl, c, 2.6, 'preocupacion', 0.2); A.mirar(tl, c, 3.8, -4, 2, 0.2, -4); A.mirar(tl, c, 4.36, 0, 0, 0.18, 0); A.parpadear(tl, c, [3.0, 4.4, 5.6, 6.6]);
+      const hom = (t, y, d) => tl.to([c.brazos.I, c.brazos.D, c.torso], { y, duration: d, ease: y < -4 ? 'back.out(3)' : 'sine.inOut' }, t);
+      A.mano(tl, c, 'I', 4.5, 238, 905, 0.26, { codo: 1, ease: 'back.out(1.4)' }); A.mano(tl, c, 'D', 4.54, 662, 905, 0.26, { codo: -1, ease: 'back.out(1.4)' }); hom(4.54, -7, 0.22); tl.to(c.cabeza, { rotation: 8, duration: 0.25, ease: 'back.out(2)' }, 4.55); A.expresion(tl, c, 4.52, 'sorpresa', 0.16); tl.to(c.bocaAb, { attr: { ry: 0 }, duration: 0.05 }, 4.69); tl.to(c.bocaTrazo, { attr: { d: 'M2 4.6 Q6 2.8 10 4.6' }, duration: 0.1 }, 4.69);
+      hom(5.5, -2, 0.4); A.mano(tl, c, 'I', 5.5, 366, 1168, 0.45); A.mano(tl, c, 'D', 5.56, 534, 1168, 0.45); A.expresion(tl, c, 5.6, 'tranquilo', 0.3); tl.to(c.cabeza, { rotation: -4, duration: 0.6, ease: 'sine.inOut' }, 5.7); tl.to(c.cabeza, { rotation: 4, duration: 0.6, ease: 'sine.inOut' }, 6.4);
+      // la cámara se aleja y queda el nombre del canal
+      tl.fromTo('#s10-b', { scale: 1.16, transformOrigin: '450px 860px' }, { scale: 1.1, duration: 2.8, ease: 'sine.out' }, T); tl.to('#s10-b', { scale: 1, duration: D - 4.7, ease: 'sine.inOut' }, 4.7);
+      UCC.rotulo(tl, '#s10-tit', 2.2, null, { din: 0.25 }); UCC.rotulo(tl, '#s10-sub', 5.15, null, { din: 0.3 });
+      UCC.acabado(tl, root, D, 0.36);
+      window.__timelines['s10'] = tl;
+    })();
+  </script>
+</template>

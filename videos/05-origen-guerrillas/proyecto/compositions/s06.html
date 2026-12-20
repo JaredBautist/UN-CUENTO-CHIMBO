@@ -1,0 +1,52 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #d9c8a2; }
+    #s06-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s06-cam .capa { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s06-t { top: 322px; left: 60px; width: 960px; font-size: 96px; line-height: 1.08; }
+    #s06-s { top: 562px; left: 110px; width: 820px; font-size: 42px; line-height: 1.18; font-weight: 600; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div id="s06-cam">
+      <div class="capa"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="s06-p" cx=".5" cy=".5" r=".7"><stop offset="0" stop-color="#e8dab8"/><stop offset="1" stop-color="#b9a47c"/></radialGradient></defs>
+        <rect width="1080" height="1920" fill="url(#s06-p)"/>
+        <g stroke="#8a7656" stroke-width="1.2" opacity=".25"><path d="M0 1225 H1080"/><path d="M120 0 V1920 M960 0 V1920"/></g>
+        <ellipse cx="540" cy="1228" rx="340" ry="20" fill="#7d6a4e" opacity=".25"/></svg></div>
+      <div id="s06-bal" class="capa"></div>
+    </div>
+    <div id="s06-t" class="ucc-tit">Entender no es<br>justificar</div>
+    <div id="s06-s" class="ucc-sub">Comisión Histórica del Conflicto, 2015: los expertos no se pusieron de acuerdo</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s06-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 4.95);
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): Los historiadores discuten el peso de cada causa .16–2.78 · Entender no es justificar 3.08–4.68
+      // tres fichas (las tres chispas: el radio, la cerca, la isla) sobre una balanza antigua que no se decide
+      const f = (t, x) => `<g class="s06-f" data-x="${x}"><g transform="translate(${x} -34)">${UCC.ficha(t, 32)}</g></g>`;
+      const bz = UCC.poner($('bal'), UCC.balanzaAntigua({ izq: f('radio', -27) + f('cerca', 27), der: f('isla', 0) }), 540, 1225, 1.55, 2);
+      const brazo = bz.querySelector('.bz2-brazo'), pI = bz.querySelector('.bz2-platoI'), pD = bz.querySelector('.bz2-platoD');
+      tl.set(brazo, { svgOrigin: '200 92' }, 0); tl.set(pI, { svgOrigin: '52 96' }, 0); tl.set(pD, { svgOrigin: '348 96' }, 0);
+      const fichas = bz.querySelectorAll('.s06-f');
+      [0.25, 0.5, 0.75].forEach((t, i) => tl.fromTo(fichas[i], { y: -260, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: 'bounce.out' }, t));
+      // vaivén: nunca se queda quieta ni se decide
+      const ang = [0, -7, 5, -4, 4.5, -3.5, 3, -2.5, 2.5], dur = [0.45, 0.6, 0.55, 0.55, 0.55, 0.55, 0.6, 0.6];
+      let t = 0.55;
+      for (let i = 1; i < ang.length && t < D; i++) {
+        const d = dur[i - 1];
+        tl.to(brazo, { rotation: ang[i], duration: d, ease: 'sine.inOut' }, t);
+        tl.to([pI, pD], { rotation: -ang[i], duration: d, ease: 'sine.inOut' }, t);
+        t += d;
+      }
+      tl.fromTo(cam, { scale: 1, transformOrigin: '540px 900px' }, { scale: 1.035, duration: D, ease: 'sine.inOut' }, 0);
+      UCC.rotulo(tl, '#s06-s', 0.3, null, { din: 0.4 }); UCC.rotulo(tl, '#s06-t', 3.0, null, { din: 0.35 });
+      UCC.velo(root, { desde: 220, hasta: 720, fuerza: 0.7 });
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s06'] = tl;
+    })();
+  </script>
+</template>

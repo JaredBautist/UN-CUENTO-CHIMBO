@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #5f6b55; }
+    #s02-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 2600px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s02-anio { top: 340px; font-size: 170px; }
+    #s02-rio { position: absolute; left: 640px; top: 1180px; font-family: 'EB Garamond', serif; font-style: italic; font-size: 46px; color: #f4ecd9; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+    #s02-rio b { font-family: Oswald, sans-serif; font-style: normal; font-weight: 700; letter-spacing: .02em; }
+    #s02-volcan { position: absolute; left: 610px; top: 470px; font-family: 'EB Garamond', serif; font-style: italic; font-size: 40px; color: #f4ecd9; text-shadow: 0 2px 8px rgba(0,0,0,.7); }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div id="s02-cam">
+      <svg width="1080" height="2600" viewBox="0 0 1080 2600">
+        <defs>
+          <linearGradient id="s02-tierra" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8b8d7c"/><stop offset=".25" stop-color="#7d8a62"/><stop offset=".55" stop-color="#6f8f4c"/><stop offset=".8" stop-color="#9aa35a"/><stop offset="1" stop-color="#b3a66a"/>
+          </linearGradient>
+          <linearGradient id="s02-nieve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6ea"/></linearGradient>
+          <pattern id="s02-curvas" width="1080" height="60" patternUnits="userSpaceOnUse">
+            <path d="M0 30 C200 10 400 50 600 30 C800 10 1000 46 1080 30" stroke="#000" stroke-opacity=".06" stroke-width="2" fill="none"/>
+          </pattern>
+        </defs>
+        <rect width="1080" height="2600" fill="url(#s02-tierra)"/>
+        <rect width="1080" height="2600" fill="url(#s02-curvas)"/>
+        <!-- macizo del Ruiz: cono ancho y achatado -->
+        <linearGradient id="s02-roca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#66655d"/><stop offset=".6" stop-color="#727260"/><stop offset="1" stop-color="#7d8a62"/></linearGradient>
+        <path d="M-60 760 C120 640 260 520 400 420 C460 380 500 340 540 336 C590 334 630 372 690 420 C820 520 960 640 1140 760 C900 800 700 780 540 800 C380 820 160 790 -60 760 Z" fill="url(#s02-roca)"/>
+        <path d="M-60 900 C200 700 300 760 430 640 C380 760 300 820 -60 960Z M1140 900 C900 700 820 760 700 640 C760 780 860 820 1140 960Z" fill="#5e6a4c" opacity=".6"/>
+        <path d="M400 420 C460 380 500 340 540 336 C590 334 630 372 690 420 C650 440 620 430 600 450 C570 432 540 452 520 438 C490 456 460 432 430 446 Z" fill="url(#s02-nieve)"/>
+        <path d="M330 470 C380 460 420 480 440 470 L400 520 Z M700 450 C740 470 760 470 790 500 L720 500Z" fill="#eef2f3" opacity=".85"/>
+        <ellipse cx="545" cy="345" rx="40" ry="10" fill="#4a4844"/>
+        <g id="s02-humo" fill="#d8d6cf" opacity=".8">
+          <circle cx="548" cy="300" r="26"/><circle cx="566" cy="262" r="32"/><circle cx="596" cy="220" r="38"/><circle cx="640" cy="180" r="44"/>
+        </g>
+        <!-- cañón del Lagunilla -->
+        <path d="M520 460 C540 620 470 760 520 900 C570 1040 650 1120 600 1280 C560 1400 470 1480 500 1640 L520 1760" stroke="#4f5a3c" stroke-width="120" fill="none" stroke-linecap="round" opacity=".55"/>
+        <path d="M520 460 C540 620 470 760 520 900 C570 1040 650 1120 600 1280 C560 1400 470 1480 500 1640 L520 1760" stroke="#3e4a2f" stroke-width="60" fill="none" stroke-linecap="round" opacity=".6"/>
+        <path id="s02-agua" d="M520 460 C540 620 470 760 520 900 C570 1040 650 1120 600 1280 C560 1400 470 1480 500 1640 L520 1760 C540 1900 600 2050 640 2300" stroke="#7fb3c9" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <!-- lahar de 1845 -->
+        <path id="s02-lodo" pathLength="1" d="M520 460 C540 620 470 760 520 900 C570 1040 650 1120 600 1280 C560 1400 470 1480 500 1640 L520 1760" stroke="#7a5c40" stroke-width="44" fill="none" stroke-linecap="round" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+        <path id="s02-abanico" d="M520 1740 C420 1800 200 1950 120 2250 C300 2330 760 2340 960 2240 C880 1950 640 1800 540 1740 Z" fill="#8a6a4a" opacity=".85"/>
+        <g id="s02-casas"></g>
+      </svg>
+      <div id="s02-volcan">Nevado del Ruiz</div>
+      <div id="s02-rio">río <b>Lagunilla</b></div>
+    </div>
+    <div id="s02-anio" class="ucc-tit">1845</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s02-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 4);
+      const tl = gsap.timeline({ paused: true });
+      // casitas del pueblo que nace encima del abanico
+      const g = document.getElementById('s02-casas');
+      const r = UCC.rng(21); const casas = [];
+      for (let i = 0; i < 26; i++) {
+        const x = 260 + r() * 560, y = 1900 + r() * 330;
+        if (Math.abs(x - 540) > 380 - (y - 1880) * 0.2 + 260) continue;
+        const ns = 'http://www.w3.org/2000/svg';
+        const cg = document.createElementNS(ns, 'g');
+        cg.innerHTML = `<rect x="-16" y="-14" width="32" height="18" fill="#f4efe4"/><polygon points="-20,-14 20,-14 12,-26 -12,-26" fill="#a6532f"/>`;
+        cg.setAttribute('transform', `translate(${x.toFixed(0)} ${y.toFixed(0)})`);
+        const inner = document.createElementNS(ns, 'g'); inner.appendChild(cg); g.appendChild(inner);
+        casas.push(inner);
+      }
+      gsap.set(cam, { transformOrigin: '540px 1600px' });
+      UCC.camara(tl, D, cam, { y: 200, scale: 1 }, { y: -720, scale: 1.04 }, [], 'power1.inOut');
+      tl.fromTo('#s02-humo', { y: 0, opacity: 0.8 }, { y: -40, x: 30, opacity: 0.5, duration: D, ease: 'none' }, 0);
+      // tiempos amarrados a la voz (segundos dentro de la escena): "1845" 0.33 · "mandado lodo" 3.2 · "río" 4.6
+      const V = { anio: 0.3, lodo: 1.4, rio: 3.8, abanico: 3.7, casas: 4.3 };
+      tl.fromTo('#s02-lodo', { strokeDashoffset: 1.1 }, { strokeDashoffset: 0, duration: V.abanico - V.lodo, ease: 'power1.inOut' }, V.lodo);
+      tl.fromTo('#s02-abanico', { opacity: 0, scale: 0.4, transformOrigin: '50% 0%' }, { opacity: 0.85, scale: 1, duration: 0.9, ease: 'power2.out' }, V.abanico);
+      casas.forEach((c, i) => tl.fromTo(c, { scale: 0, transformOrigin: '50% 100%' }, { scale: 1, duration: 0.25, ease: 'back.out(1.6)' }, Math.min(V.casas + i * 0.03, D - 0.3)));
+      UCC.rotulo(tl, '#s02-anio', V.anio, 1.45);
+      tl.fromTo('#s02-rio', { opacity: 0 }, { opacity: 1, duration: 0.4 }, V.rio);
+      UCC.acabado(tl, root, D, 0.45);
+      window.__timelines['s02'] = tl;
+    })();
+  </script>
+</template>

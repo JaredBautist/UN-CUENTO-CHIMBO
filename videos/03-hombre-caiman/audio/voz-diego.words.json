@@ -1,0 +1,764 @@
+[
+  {
+    "id": "w0",
+    "text": "Cabeza",
+    "start": 0.299,
+    "end": 0.64
+  },
+  {
+    "id": "w1",
+    "text": "de",
+    "start": 0.725,
+    "end": 0.853
+  },
+  {
+    "id": "w2",
+    "text": "hombre,",
+    "start": 0.896,
+    "end": 1.344
+  },
+  {
+    "id": "w3",
+    "text": "cuerpo",
+    "start": 1.536,
+    "end": 1.877
+  },
+  {
+    "id": "w4",
+    "text": "de",
+    "start": 1.92,
+    "end": 2.005
+  },
+  {
+    "id": "w5",
+    "text": "caimán.",
+    "start": 2.048,
+    "end": 2.603
+  },
+  {
+    "id": "w6",
+    "text": "Y",
+    "start": 2.816,
+    "end": 2.901
+  },
+  {
+    "id": "w7",
+    "text": "salió",
+    "start": 2.944,
+    "end": 3.243
+  },
+  {
+    "id": "w8",
+    "text": "en",
+    "start": 3.285,
+    "end": 3.328
+  },
+  {
+    "id": "w9",
+    "text": "el",
+    "start": 3.371,
+    "end": 3.413
+  },
+  {
+    "id": "w10",
+    "text": "periódico.",
+    "start": 3.456,
+    "end": 4.459
+  },
+  {
+    "id": "w11",
+    "text": "Cuenta",
+    "start": 4.992,
+    "end": 5.2907
+  },
+  {
+    "id": "w12",
+    "text": "la",
+    "start": 5.333,
+    "end": 5.461
+  },
+  {
+    "id": "w13",
+    "text": "leyenda",
+    "start": 5.504,
+    "end": 5.845
+  },
+  {
+    "id": "w14",
+    "text": "que",
+    "start": 5.888,
+    "end": 6.016
+  },
+  {
+    "id": "w15",
+    "text": "en",
+    "start": 6.059,
+    "end": 6.101
+  },
+  {
+    "id": "w16",
+    "text": "Plato,",
+    "start": 6.144,
+    "end": 6.613
+  },
+  {
+    "id": "w17",
+    "text": "Magdalena,",
+    "start": 6.741,
+    "end": 7.403
+  },
+  {
+    "id": "w18",
+    "text": "Saúl",
+    "start": 7.509,
+    "end": 7.8507
+  },
+  {
+    "id": "w19",
+    "text": "Montenegro,",
+    "start": 7.893,
+    "end": 8.533
+  },
+  {
+    "id": "w20",
+    "text": "pescador",
+    "start": 8.661,
+    "end": 9.088
+  },
+  {
+    "id": "w21",
+    "text": "chismoso,",
+    "start": 9.173,
+    "end": 9.835
+  },
+  {
+    "id": "w22",
+    "text": "espiaba",
+    "start": 10.027,
+    "end": 10.624
+  },
+  {
+    "id": "w23",
+    "text": "a",
+    "start": 10.667,
+    "end": 10.709
+  },
+  {
+    "id": "w24",
+    "text": "las",
+    "start": 10.752,
+    "end": 10.837
+  },
+  {
+    "id": "w25",
+    "text": "bañistas",
+    "start": 10.88,
+    "end": 11.264
+  },
+  {
+    "id": "w26",
+    "text": "del",
+    "start": 11.307,
+    "end": 11.4347
+  },
+  {
+    "id": "w27",
+    "text": "río.",
+    "start": 11.477,
+    "end": 11.795
+  },
+  {
+    "id": "w28",
+    "text": "Un",
+    "start": 11.857,
+    "end": 12.07
+  },
+  {
+    "id": "w29",
+    "text": "brujo",
+    "start": 12.113,
+    "end": 12.4115
+  },
+  {
+    "id": "w30",
+    "text": "de",
+    "start": 12.454,
+    "end": 12.497
+  },
+  {
+    "id": "w31",
+    "text": "la",
+    "start": 12.54,
+    "end": 12.6248
+  },
+  {
+    "id": "w32",
+    "text": "Alta",
+    "start": 12.668,
+    "end": 12.838
+  },
+  {
+    "id": "w33",
+    "text": "Guajira",
+    "start": 12.924,
+    "end": 13.307
+  },
+  {
+    "id": "w34",
+    "text": "le",
+    "start": 13.393,
+    "end": 13.478
+  },
+  {
+    "id": "w35",
+    "text": "dio",
+    "start": 13.521,
+    "end": 13.6488
+  },
+  {
+    "id": "w36",
+    "text": "dos",
+    "start": 13.691,
+    "end": 13.9048
+  },
+  {
+    "id": "w37",
+    "text": "pócimas:",
+    "start": 13.947,
+    "end": 14.609
+  },
+  {
+    "id": "w38",
+    "text": "roja",
+    "start": 14.801,
+    "end": 15.3128
+  },
+  {
+    "id": "w39",
+    "text": "para",
+    "start": 15.355,
+    "end": 15.526
+  },
+  {
+    "id": "w40",
+    "text": "ser",
+    "start": 15.569,
+    "end": 15.6968
+  },
+  {
+    "id": "w41",
+    "text": "caimán,",
+    "start": 15.739,
+    "end": 16.316
+  },
+  {
+    "id": "w42",
+    "text": "blanca",
+    "start": 16.508,
+    "end": 16.9768
+  },
+  {
+    "id": "w43",
+    "text": "para",
+    "start": 17.02,
+    "end": 17.19
+  },
+  {
+    "id": "w44",
+    "text": "volver.",
+    "start": 17.233,
+    "end": 17.788
+  },
+  {
+    "id": "w45",
+    "text": "Un",
+    "start": 18.044,
+    "end": 18.1715
+  },
+  {
+    "id": "w46",
+    "text": "amigo",
+    "start": 18.214,
+    "end": 18.427
+  },
+  {
+    "id": "w47",
+    "text": "nuevo",
+    "start": 18.47,
+    "end": 18.726
+  },
+  {
+    "id": "w48",
+    "text": "se",
+    "start": 18.769,
+    "end": 18.854
+  },
+  {
+    "id": "w49",
+    "text": "asustó",
+    "start": 18.897,
+    "end": 19.2808
+  },
+  {
+    "id": "w50",
+    "text": "y",
+    "start": 19.409,
+    "end": 19.494
+  },
+  {
+    "id": "w51",
+    "text": "regó",
+    "start": 19.537,
+    "end": 19.75
+  },
+  {
+    "id": "w52",
+    "text": "la",
+    "start": 19.793,
+    "end": 19.835
+  },
+  {
+    "id": "w53",
+    "text": "blanca:",
+    "start": 19.878,
+    "end": 20.454
+  },
+  {
+    "id": "w54",
+    "text": "solo",
+    "start": 20.732,
+    "end": 20.988
+  },
+  {
+    "id": "w55",
+    "text": "le",
+    "start": 21.073,
+    "end": 21.158
+  },
+  {
+    "id": "w56",
+    "text": "salpicó",
+    "start": 21.201,
+    "end": 21.585
+  },
+  {
+    "id": "w57",
+    "text": "la",
+    "start": 21.628,
+    "end": 21.67
+  },
+  {
+    "id": "w58",
+    "text": "cabeza.",
+    "start": 21.713,
+    "end": 22.289
+  },
+  {
+    "id": "w59",
+    "text": "Solo",
+    "start": 22.566,
+    "end": 22.779
+  },
+  {
+    "id": "w60",
+    "text": "su",
+    "start": 22.822,
+    "end": 22.95
+  },
+  {
+    "id": "w61",
+    "text": "madre",
+    "start": 22.993,
+    "end": 23.2488
+  },
+  {
+    "id": "w62",
+    "text": "lo",
+    "start": 23.334,
+    "end": 23.419
+  },
+  {
+    "id": "w63",
+    "text": "cuidó,",
+    "start": 23.462,
+    "end": 23.867
+  },
+  {
+    "id": "w64",
+    "text": "hasta",
+    "start": 24.017,
+    "end": 24.2728
+  },
+  {
+    "id": "w65",
+    "text": "morir",
+    "start": 24.316,
+    "end": 24.5715
+  },
+  {
+    "id": "w66",
+    "text": "de",
+    "start": 24.657,
+    "end": 24.6995
+  },
+  {
+    "id": "w67",
+    "text": "tristeza.",
+    "start": 24.742,
+    "end": 25.456
+  },
+  {
+    "id": "w68",
+    "text": "Y",
+    "start": 25.744,
+    "end": 25.829
+  },
+  {
+    "id": "w69",
+    "text": "se",
+    "start": 25.872,
+    "end": 25.9997
+  },
+  {
+    "id": "w70",
+    "text": "dejó",
+    "start": 26.042,
+    "end": 26.2557
+  },
+  {
+    "id": "w71",
+    "text": "llevar",
+    "start": 26.298,
+    "end": 26.5117
+  },
+  {
+    "id": "w72",
+    "text": "hasta",
+    "start": 26.597,
+    "end": 26.81
+  },
+  {
+    "id": "w73",
+    "text": "Bocas",
+    "start": 26.853,
+    "end": 27.066
+  },
+  {
+    "id": "w74",
+    "text": "de",
+    "start": 27.109,
+    "end": 27.194
+  },
+  {
+    "id": "w75",
+    "text": "Ceniza.",
+    "start": 27.237,
+    "end": 27.977
+  },
+  {
+    "id": "w76",
+    "text": "¿Lo",
+    "start": 28.375,
+    "end": 28.858
+  },
+  {
+    "id": "w77",
+    "text": "del",
+    "start": 28.901,
+    "end": 28.986
+  },
+  {
+    "id": "w78",
+    "text": "periódico?",
+    "start": 29.029,
+    "end": 29.882
+  },
+  {
+    "id": "w79",
+    "text": "Virgilio",
+    "start": 30.224,
+    "end": 30.7357
+  },
+  {
+    "id": "w80",
+    "text": "Di",
+    "start": 30.778,
+    "end": 30.8637
+  },
+  {
+    "id": "w81",
+    "text": "Filippo",
+    "start": 30.906,
+    "end": 31.2477
+  },
+  {
+    "id": "w82",
+    "text": "la",
+    "start": 31.504,
+    "end": 31.589
+  },
+  {
+    "id": "w83",
+    "text": "publicó",
+    "start": 31.632,
+    "end": 31.93
+  },
+  {
+    "id": "w84",
+    "text": "en",
+    "start": 32.058,
+    "end": 32.144
+  },
+  {
+    "id": "w85",
+    "text": "la",
+    "start": 32.186,
+    "end": 32.229
+  },
+  {
+    "id": "w86",
+    "text": "prensa",
+    "start": 32.272,
+    "end": 32.5277
+  },
+  {
+    "id": "w87",
+    "text": "de",
+    "start": 32.57,
+    "end": 32.6557
+  },
+  {
+    "id": "w88",
+    "text": "Barranquilla",
+    "start": 32.698,
+    "end": 33.253
+  },
+  {
+    "id": "w89",
+    "text": "y",
+    "start": 33.381,
+    "end": 33.552
+  },
+  {
+    "id": "w90",
+    "text": "le",
+    "start": 33.594,
+    "end": 33.68
+  },
+  {
+    "id": "w91",
+    "text": "puso",
+    "start": 33.722,
+    "end": 33.9357
+  },
+  {
+    "id": "w92",
+    "text": "nombre.",
+    "start": 33.978,
+    "end": 34.661
+  },
+  {
+    "id": "w93",
+    "text": "Peñaranda",
+    "start": 35.045,
+    "end": 35.5997
+  },
+  {
+    "id": "w94",
+    "text": "la",
+    "start": 35.642,
+    "end": 35.77
+  },
+  {
+    "id": "w95",
+    "text": "volvió",
+    "start": 35.813,
+    "end": 36.026
+  },
+  {
+    "id": "w96",
+    "text": "cumbia,",
+    "start": 36.069,
+    "end": 36.567
+  },
+  {
+    "id": "w97",
+    "text": "\"Se",
+    "start": 36.723,
+    "end": 37.093
+  },
+  {
+    "id": "w98",
+    "text": "va",
+    "start": 37.136,
+    "end": 37.264
+  },
+  {
+    "id": "w99",
+    "text": "el",
+    "start": 37.306,
+    "end": 37.349
+  },
+  {
+    "id": "w100",
+    "text": "caimán\",",
+    "start": 37.392,
+    "end": 37.975
+  },
+  {
+    "id": "w101",
+    "text": "y",
+    "start": 38.074,
+    "end": 38.33
+  },
+  {
+    "id": "w102",
+    "text": "dio",
+    "start": 38.373,
+    "end": 38.501
+  },
+  {
+    "id": "w103",
+    "text": "la",
+    "start": 38.544,
+    "end": 38.586
+  },
+  {
+    "id": "w104",
+    "text": "vuelta",
+    "start": 38.629,
+    "end": 38.928
+  },
+  {
+    "id": "w105",
+    "text": "al",
+    "start": 38.97,
+    "end": 39.013
+  },
+  {
+    "id": "w106",
+    "text": "mundo.",
+    "start": 39.056,
+    "end": 39.531
+  },
+  {
+    "id": "w107",
+    "text": "Plato",
+    "start": 39.75,
+    "end": 40.0918
+  },
+  {
+    "id": "w108",
+    "text": "le",
+    "start": 40.134,
+    "end": 40.22
+  },
+  {
+    "id": "w109",
+    "text": "hace",
+    "start": 40.262,
+    "end": 40.39
+  },
+  {
+    "id": "w110",
+    "text": "festival",
+    "start": 40.476,
+    "end": 40.902
+  },
+  {
+    "id": "w111",
+    "text": "en",
+    "start": 40.945,
+    "end": 40.9878
+  },
+  {
+    "id": "w112",
+    "text": "diciembre.",
+    "start": 41.03,
+    "end": 41.99
+  },
+  {
+    "id": "w113",
+    "text": "Ojo:",
+    "start": 42.481,
+    "end": 42.972
+  },
+  {
+    "id": "w114",
+    "text": "el",
+    "start": 43.164,
+    "end": 43.249
+  },
+  {
+    "id": "w115",
+    "text": "caimán",
+    "start": 43.334,
+    "end": 43.6758
+  },
+  {
+    "id": "w116",
+    "text": "del",
+    "start": 43.718,
+    "end": 43.8038
+  },
+  {
+    "id": "w117",
+    "text": "Magdalena",
+    "start": 43.846,
+    "end": 44.401
+  },
+  {
+    "id": "w118",
+    "text": "está",
+    "start": 44.486,
+    "end": 44.87
+  },
+  {
+    "id": "w119",
+    "text": "En",
+    "start": 44.913,
+    "end": 45.041
+  },
+  {
+    "id": "w120",
+    "text": "Peligro.",
+    "start": 45.084,
+    "end": 45.539
+  },
+  {
+    "id": "w121",
+    "text": "¿Qué",
+    "start": 45.653,
+    "end": 45.9798
+  },
+  {
+    "id": "w122",
+    "text": "leyenda",
+    "start": 46.022,
+    "end": 46.406
+  },
+  {
+    "id": "w123",
+    "text": "de",
+    "start": 46.449,
+    "end": 46.534
+  },
+  {
+    "id": "w124",
+    "text": "tu",
+    "start": 46.577,
+    "end": 46.662
+  },
+  {
+    "id": "w125",
+    "text": "pueblo",
+    "start": 46.705,
+    "end": 46.961
+  },
+  {
+    "id": "w126",
+    "text": "contamos?",
+    "start": 47.004,
+    "end": 47.72673469387755
+  }
+]

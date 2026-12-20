@@ -1,0 +1,99 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #3fa9e0; }
+    #s04-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s04-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s04-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s04-tit { top: 420px; font-size: 92px; left: 80px; width: 850px; } #s04-tit b { color: #ffc861; display: block; }
+    #s04-a, #s04-b, #s04-c { position: absolute; inset: 0; } #s04-b, #s04-c { opacity: 0; }
+    .s04-pap { position: absolute; width: 74px; height: 58px; background: #fff6c8; box-shadow: 0 4px 8px rgba(0,0,0,.35); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div id="s04-cam">
+      <div id="s04-a"><div id="s04-mac" class="capa"></div><div id="s04-git" class="actores"></div></div>
+      <div id="s04-b"><div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s04-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3f5e"/><stop offset=".55" stop-color="#7a5f63"/><stop offset="1" stop-color="#4a3846"/></linearGradient><radialGradient id="s04-l"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".95"/><stop offset=".3" stop-color="#ffd46a" stop-opacity=".45"/><stop offset="1" stop-color="#ffb84a" stop-opacity="0"/></radialGradient></defs><rect width="1280" height="1920" fill="url(#s04-w)"/><g stroke="#3e3350" stroke-width="7" opacity=".55"><path d="M20 0 V1920"/><path d="M82 0 V1920"/><path d="M144 0 V1920"/><path d="M206 0 V1920"/><path d="M268 0 V1920"/><path d="M330 0 V1920"/><path d="M392 0 V1920"/><path d="M454 0 V1920"/><path d="M516 0 V1920"/><path d="M578 0 V1920"/><path d="M640 0 V1920"/><path d="M702 0 V1920"/><path d="M764 0 V1920"/><path d="M826 0 V1920"/><path d="M888 0 V1920"/><path d="M950 0 V1920"/><path d="M1012 0 V1920"/><path d="M1074 0 V1920"/><path d="M1136 0 V1920"/><path d="M1198 0 V1920"/><path d="M1260 0 V1920"/></g>
+          <rect x="430" y="130" width="330" height="180" fill="#111b40"/><g fill="#fff"><circle cx="470" cy="170" r="3"/><circle cx="560" cy="210" r="2.4"/><circle cx="720" cy="160" r="3"/><circle cx="650" cy="270" r="2"/></g><circle cx="610" cy="200" r="34" fill="#fdf6d8"/><g stroke="#35243a" stroke-width="14" fill="none"><rect x="430" y="130" width="330" height="180"/><path d="M595 130 V310"/></g>
+          <circle cx="560" cy="800" r="520" fill="url(#s04-l)" id="s04-halo"/></svg></div>
+        <div id="s04-cara" class="actores"></div></div>
+      <div id="s04-c"><div id="s04-noc" class="capa"></div><div id="s04-cosas" class="actores"></div></div>
+    </div>
+    <div id="s04-tit" class="ucc-tit">Nadie duerme, <b>todos olvidan</b></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s04-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 4.69), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz: gitanos .41 · inventos 1.13 · peste 2.27 · insomnio 2.75 · borra 3.49 · memoria 3.97
+      const T1 = 1.84, T2 = 3.1, r = UCC.rng(9);
+      // ---- de día: Melquíades, la maleta y el imán
+      const mc = UCC.pueblo($('mac'), 'dia'), gi = $('git');
+      tl.fromTo(mc.brillo, { x: -20 }, { x: 24, duration: T1, ease: 'sine.inOut' }, 0); tl.fromTo(mc.nubes, { x: 0 }, { x: 46, duration: T1, ease: 'none' }, 0);
+      tl.set(mc.rio, { y: 215 }, 0);
+      const mq = UCC.persona(gi, { x: 420, y: 1190, alto: 560, z: 5, vista: 'frente', piel: 'media', pelo: { tipo: 'largo', color: 'canoso' }, bigote: true, ojosVivos: true, ropa: { tipo: 'liso', color: '#35507a', manga: 'larga' }, pantalon: '#5a4636', calzado: 'bota', sombrero: 'paja', sombreroColor: '#4a3a30' });
+      UCC.h('div', '', mq.rasgos, 'left:8px;top:35px;width:24px;height:22px;border-radius:30% 30% 50% 50%;background:#9a948c').style.zIndex = 0; mq.rasgos.appendChild(mq.boca); mq.boca.style.top = '35px'; mq.bocaTrazo.setAttribute('stroke', '#5e2a22');
+      UCC.h('div', 'pj-chaleco', mq.torso, 'background:#8a3f4a');
+      const mal = UCC.poner(gi, UCC.maleta(300), 640, 1204, 1, 4);
+      const im = UCC.enMano(mq, 'I', UCC.iman(), 150, 50, 92);
+      A.pose(tl, mq, { gesto: 'tranquilo' }); A.mano(tl, mq, 'I', 0, 306, 985, 0, { nivel: im }); A.mano(tl, mq, 'D', 0, 530, 1010, 0); A.respirar(tl, mq, 0, T1, 0.9);
+      A.mano(tl, mq, 'D', 0.1, 570, 960, 0.3); A.hablar(tl, mq, 0.35, 0.6, 4);
+      A.mano(tl, mq, 'I', 0.4, 285, 880, 0.36, { nivel: im, ease: 'back.out(1.8)' }); // "inventos": lo alza, lejos de la cara
+      A.mirar(tl, mq, 0.45, -3, 0, 0.25, -4); A.parpadear(tl, mq, [0.25, 1.3]);
+      // ollas que salen volando de las casas y se le pegan al imán
+      [[700, 900, 118, 252, 752, -24], [110, 930, 96, 322, 776, 30], [860, 960, 108, 176, 800, -70], [560, 930, 86, 372, 840, 62], [60, 1000, 80, 236, 700, 12]].forEach(([x0, y0, w, x1, y1, a], i) => {
+        const ol = UCC.h('div', '', gi, `position:absolute;left:0;top:0;width:${w}px;height:${w * 0.83}px;z-index:8`); ol.innerHTML = UCC.olla({ w, color: ['#4a4c50', '#6a5044', '#54606a'][i % 3] });
+        const t = 0.82 + i * 0.09; tl.set(ol, { x: x0 - w / 2, y: y0, rotation: 0, opacity: 0 }, 0); tl.set(ol, { opacity: 1 }, t - 0.06);
+        tl.to(ol, { keyframes: { x: [x0 - w / 2, (x0 + x1) / 2 - w / 2, x1 - w / 2], y: [y0, Math.min(y0, y1) - 60, y1], rotation: [0, a * 4, a] }, duration: 0.3, ease: 'power1.in' }, t);
+        for (let k = 0; k < 5; k++) tl.to(ol, { rotation: a + (k % 2 ? 5 : -5), duration: 0.07 }, t + 0.31 + k * 0.07);
+      });
+      for (let k = 0; k < 4; k++) tl.to(im, { x: k % 2 ? 0 : -1.6, y: k % 2 ? 0 : 1.2, duration: 0.07 }, 1.12 + k * 0.09);
+      A.expresion(tl, mq, 1.2, 'sorpresa', 0.15); tl.to(mq.bocaAb, { attr: { ry: 1.6 }, duration: 0.1 }, 1.21);
+      const g0 = UCC.poner(gi, UCC.gallina({ w: 120 }), 840, 1040, 1, 3); tl.to(g0, { keyframes: { x: [0, 60, 170], y: [0, -34, 0] }, duration: 0.5 }, 1.0);
+      tl.fromTo('#s04-a', { scale: 1.12, transformOrigin: '330px 860px' }, { scale: 1.02, duration: 0.8, ease: 'sine.out' }, 0); tl.to('#s04-a', { scale: 1.1, duration: T1 - 0.8, ease: 'sine.in' }, 0.8);
+
+      // ---- de noche: nadie duerme
+      tl.set('#s04-b', { opacity: 1 }, T1); tl.set('#s04-a', { opacity: 0 }, T1 + 0.02);
+      const ca = $('cara');
+      const ja = UCC.joseArcadio(ca, { x: 265, y: 1890, alto: 1160, z: 4, vista: 'frente' }), ur = UCC.ursula(ca, { x: 660, y: 1885, alto: 1100, z: 5, vista: 'frente' });
+      [ja, ur].forEach((p, i) => { // ojos como platos, ojeras y cejas arriba; casi no parpadean
+        tl.set(p.ojos, { scale: 1.5 }, 0); p.ojos.forEach((e) => { const x = parseFloat(e.style.left); UCC.h('div', '', p.rasgos, `left:${x - 1.5}px;top:28px;width:10px;height:4px;border-radius:0 0 50% 50%;background:rgba(70,40,80,.35)`); });
+        tl.set([p.cejas.I, p.cejas.D], { y: -4 }, 0); tl.set(p.bocaTrazo, { attr: { d: 'M1.5 4 Q4 2.5 6 4 Q8 5.5 10.5 4' } }, 0);
+        for (let k = 0; k < 8; k++) tl.to(p.ojos, { x: (k % 2 ? 1 : -1) * 0.7, duration: 0.07 }, T1 + 0.1 + i * 0.05 + k * 0.17);
+        A.respirar(tl, p, T1, T2 - T1, 0.8);
+      });
+      A.mirar(tl, ja, T1 + 0.5, 3, 0, 0.12, 4); A.mirar(tl, ur, T1 + 0.62, -3, 0, 0.12, -4); A.mirar(tl, ja, T1 + 0.98, 0, 0, 0.12, 0); A.mirar(tl, ur, T1 + 1.04, 0, 0, 0.12, 0);
+      tl.fromTo('#s04-halo', { opacity: 0.8 }, { keyframes: { opacity: [0.8, 1, 0.75, 1] }, duration: T2 - T1, ease: 'none' }, T1);
+      tl.fromTo('#s04-b', { scale: 1, transformOrigin: '460px 850px' }, { scale: 1.09, duration: T2 - T1, ease: 'sine.out' }, T1);
+
+      // ---- "borra la memoria": papelitos a todo
+      tl.set('#s04-c', { opacity: 1 }, T2); tl.set('#s04-b', { opacity: 0 }, T2 + 0.02);
+      const mn = UCC.pueblo($('noc'), 'noche'), co = $('cosas');
+      mn.casas.forEach((c, i) => tl.to(c.querySelector('.cb-luz'), { keyframes: { opacity: [0.22, 0.4, 0.22] }, duration: 1.4, ease: 'sine.inOut' }, T2 + i * 0.05));
+      tl.set([mn.suelo, mn.lejos], { y: -40 }, 0); tl.set(mn.rio, { y: 90 }, 0);
+      const F = 1010;
+      const j2 = UCC.joseArcadio(co, { x: 190, y: F + 30, alto: 365, z: 6, vista: 'tresq', mira: 'D' });
+      tl.set(j2.ojos, { scale: 1.6 }, 0); A.expresion(tl, j2, 0.01, 'preocupacion', 0.01); tl.set(j2.ojos, { scale: 1.6 }, 0.05);
+      const si = UCC.poner(co, UCC.taburete({ w: 160 }), 330, F + 14, 1, 4), ol = UCC.poner(co, UCC.olla({ w: 130 }), 478, F, 1, 5), ga = UCC.poner(co, UCC.gallina({ w: 230 }), 655, F + 6, 1, 5);
+      const gar = ['M14 18 q8 -10 14 0 t14 0 t14 0 M14 32 h36 M14 44 q10 -8 20 0', 'M26 18 q12 -14 22 0 q2 10 -10 14 v6 M38 46 v2', 'M12 16 h44 M14 30 q8 -10 16 0 t16 0 M14 44 h24'];
+      const papel = (padre, x, y, a, g, t, k = 1) => { const p = UCC.h('div', 's04-pap', padre, `left:${x}px;top:${y}px;z-index:9`); p.innerHTML = `<svg width="74" height="58" viewBox="0 0 70 58"><path d="${gar[g]}" stroke="#3a2a4a" stroke-width="5" fill="none" stroke-linecap="round"/></svg>`;
+        tl.set(p, { rotation: a, scale: k * 1.9 }, 0); tl.set(p, { opacity: 1 }, t); tl.to(p, { scale: k, duration: 0.12, ease: 'power3.in' }, t); return p; };
+      // él le pega el primero a la silla
+      A.mano(tl, j2, 'I', 0, 215, 880, 0); A.mano(tl, j2, 'D', 0, 232, 860, 0); A.mano(tl, j2, 'D', T2 + 0.06, 282, 822, 0.2, { ease: 'power2.in' }); A.mirar(tl, j2, T2, 2, 2, 0.1, 6);
+      papel(co, 292, 786, -6, 1, T2 + 0.24); A.mano(tl, j2, 'D', T2 + 0.42, 240, 880, 0.2);
+      papel(co, 440, 930, 8, 1, T2 + 0.42); papel(co, 300, 900, 10, 0, T2 + 0.5, 0.8); papel(co, 490, 954, -12, 2, T2 + 0.56, 0.7);
+      const gp = ga.querySelector('.ga-cab'), gz = (x, y, a, g, t, k) => papel(co, x, y, a, g, t, k);
+      gz(600, 900, -8, 1, T2 + 0.62, 0.95); gz(666, 930, 12, 0, T2 + 0.7, 0.7); gz(566, 860, -20, 2, T2 + 0.76, 0.65);
+      tl.set(gp, { svgOrigin: '150 78' }, 0); [0, 1, 2, 3, 4].forEach((k) => tl.to(gp, { rotation: [14, -10, 18, -6, 12][k], duration: 0.1, ease: 'power3.out' }, T2 + 0.64 + k * 0.2));
+      const gj = ga.querySelector('.ga-ojos'); tl.set(gj, { svgOrigin: '168 42' }, 0); tl.to(gj, { scale: 1.35, duration: 0.12, ease: 'back.out(3)' }, T2 + 0.72); tl.to(ga.querySelector('.ga-pupila'), { keyframes: { x: [0, -5, 4, -4] }, duration: 0.7 }, T2 + 0.8);
+      const sg = UCC.h('div', '', co, 'position:absolute;left:768px;top:728px;width:62px;height:90px;z-index:9'); sg.innerHTML = '<svg width="62" height="90" viewBox="0 0 90 130"><path d="M16 36 C18 -2 78 0 72 40 C68 62 44 60 44 86 M44 112 v3" stroke="#2d1a10" stroke-width="28" fill="none" stroke-linecap="round"/><path d="M16 36 C18 -2 78 0 72 40 C68 62 44 60 44 86 M44 112 v3" stroke="#ffc861" stroke-width="16" fill="none" stroke-linecap="round"/></svg>';
+      tl.set(sg, { scale: 0, transformOrigin: '50% 100%' }, 0); tl.to(sg, { scale: 1, duration: 0.2, ease: 'back.out(3)' }, T2 + 0.9); [0, 1, 2].forEach((k) => tl.to(sg, { rotation: k % 2 ? -9 : 9, duration: 0.18, ease: 'sine.inOut' }, T2 + 1.06 + k * 0.17));
+      tl.fromTo('#s04-c', { scale: 1.02, transformOrigin: '300px 900px' }, { scale: 1.06, duration: 0.6, ease: 'none' }, T2); tl.to('#s04-c', { scale: 1.42, x: -235, y: -6, duration: 0.5, ease: 'power3.inOut' }, T2 + 0.6); tl.to('#s04-c', { scale: 1.47, x: -252, duration: D - T2 - 1.1, ease: 'none' }, T2 + 1.1);
+      UCC.etiqueta(root, 'EN LA NOVELA', 'novela');
+      UCC.rotulo(tl, '#s04-tit', 2.2, null, { din: 0.22 });
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s04'] = tl;
+    })();
+  </script>
+</template>

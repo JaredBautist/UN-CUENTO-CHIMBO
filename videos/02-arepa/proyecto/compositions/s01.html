@@ -1,0 +1,127 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #9fd6ef; }
+    #s01-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s01-cam .capa { position: absolute; left: -110px; top: 0; width: 1300px; height: 1920px; }
+    #s01-tit { top: 330px; left: 110px; width: 770px; font-size: 74px; color: #fff6dc; }
+    #s01-tit b { display: block; color: #ffc94a; font-weight: 700; font-size: 140px; line-height: .95; }
+    #s01-sub { top: 642px; font-size: 44px; }
+    #s01-caballo { position: absolute; left: 188px; top: 690px; width: 640px; height: 560px; transform-origin: 0 0; }
+    .s01-ar { position: absolute; width: 70px; height: 46px; filter: drop-shadow(0 3px 0 rgba(120,70,20,.45)); }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div id="s01-cam">
+      <div id="s01-cielo" class="capa">
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920">
+          <defs><linearGradient id="s01-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb4e6"/><stop offset=".45" stop-color="#a9dcf0"/><stop offset=".62" stop-color="#f8e7b8"/></linearGradient></defs>
+          <rect width="1300" height="1920" fill="url(#s01-gc)"/>
+          <circle cx="1080" cy="250" r="90" fill="#fff4c4"/><circle cx="1080" cy="250" r="150" fill="#fff4c4" opacity=".25"/>
+          <g fill="#fff" opacity=".85"><ellipse cx="260" cy="760" rx="150" ry="30"/><ellipse cx="330" cy="740" rx="90" ry="34"/><ellipse cx="980" cy="840" rx="170" ry="28"/></g>
+        </svg>
+      </div>
+      <div id="s01-cerros" class="capa">
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920">
+          <path d="M0 1130 C160 1040 300 1080 420 1050 C560 1010 680 1090 820 1060 C960 1030 1100 1070 1300 1040 L1300 1220 L0 1220 Z" fill="#b99a86"/>
+          <path d="M0 1170 C200 1120 380 1150 560 1130 C760 1110 980 1150 1300 1120 L1300 1220 L0 1220 Z" fill="#c9a77a"/>
+        </svg>
+      </div>
+      <div id="s01-suelo" class="capa">
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920" style="position:absolute;left:0;top:0">
+          <rect x="0" y="1200" width="1300" height="720" fill="#dcb46e"/>
+          <rect x="0" y="1200" width="1300" height="40" fill="#e6c487"/>
+          <g fill="#c99c58" opacity=".7"><ellipse cx="300" cy="1500" rx="280" ry="26"/><ellipse cx="1000" cy="1640" rx="320" ry="30"/><ellipse cx="560" cy="1800" rx="360" ry="34"/></g>
+          <g fill="#a98a6a"><ellipse cx="180" cy="1720" rx="40" ry="16"/><ellipse cx="1120" cy="1530" rx="30" ry="12"/><ellipse cx="820" cy="1860" rx="50" ry="18"/></g>
+        </svg>
+        <div id="s01-lejos"></div>
+      </div>
+      <div id="s01-medio" class="capa"></div>
+      <div id="s01-polvo" class="capa"></div>
+      <div id="s01-prota" class="capa" style="left:0;width:1080px">
+        <div id="s01-caballo"></div>
+      </div>
+      <div id="s01-frente" class="capa"></div>
+    </div>
+    <div id="s01-tit" class="ucc-tit">Las balas se volvieron <b>arepas</b></div>
+    <div id="s01-sub" class="ucc-sub">1561 · según fray Pedro Simón, 1627</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s01-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 6.23);
+      const tl = gsap.timeline({ paused: true });
+      // voz: "balas" 2.68 · "caballos" 3.70 · "arepas" 5.12 (segundos dentro de la escena)
+      const lejos = document.getElementById('s01-lejos');
+      const medio = document.getElementById('s01-medio');
+      // tierra semiárida de Barquisimeto: cardones, tunas, cují
+      UCC.poner(lejos, UCC.cardon({ h: 170, seed: 4 }), 330, 1215, 1, 1);
+      UCC.poner(lejos, UCC.arbol({ w: 220, tronco: '#6e5a45', hoja: '#8a9a4a', luz: '#a8b35e', seed: 8 }), 1170, 1220, 0.8, 1);
+      UCC.poner(medio, UCC.cardon({ h: 420, seed: 7 }), 1200, 1330, 1, 2);
+      UCC.poner(medio, UCC.cardon({ h: 300, seed: 3, color: '#7a956a' }), 150, 1290, 1, 2);
+      UCC.poner(document.getElementById('s01-frente'), UCC.tuna({}), 1130, 1880, 1.6, 6);
+      UCC.poner(document.getElementById('s01-frente'), UCC.tuna({ color: '#6f8f52' }), 110, 1900, 1.3, 6);
+      // jinetes del Rey a lo lejos (con morrión), uno entre las patas del caballo y otro a la izquierda
+      const j1 = UCC.poner(lejos, UCC.jinete({}), 720, 1235, 0.55, 2);
+      const j2 = UCC.poner(lejos, UCC.jinete({ color: '#4d3f34' }), 230, 1240, 0.5, 2);
+      const j3 = UCC.poner(lejos, UCC.jinete({ color: '#57473a' }), 880, 1232, 0.45, 2);
+      // el "puf" del arcabuz, lejísimos: solo humo blanco
+      const puf = UCC.poner(lejos, UCC.humo(110), 260, 1150, 1, 3);
+      // caballo criollo del bando del Rey, sano, mirando a la izquierda (cabeza lejos de los botones de la derecha)
+      const cw = document.getElementById('s01-caballo');
+      cw.innerHTML = UCC.caballo({ color: '#a2602f', manta: '#b0402e' });
+      tl.set(cw, { scaleX: -1.1, scaleY: 1.1, x: 704 }, 0);
+      const q = (s) => cw.querySelector(s);
+      const boca = q('.cb-boca'), cab = q('.cb-cab'), pup = q('.cb-pupila'), ceja = q('.cb-ceja'), oreja = q('.cb-oreja'), cola = q('.cb-cola'), pata = q('.cb-pataD');
+      // bolitas de masa pegadas al pelo (en coordenadas del caballo, antes del espejo)
+      const pos = [[470, 170, -24], [440, 228, 8], [404, 246, -6], [492, 118, -30], [515, 205, 14], [455, 140, 10], [430, 270, -4]]; // y ≤ 270: quedan por encima de la franja de subtítulos
+      const ars = pos.map(([x, y, r], i) => {
+        const d = UCC.h('div', 's01-ar', cw, `left:${x - 35}px;top:${y - 23}px`);
+        d.innerHTML = UCC.arepa('oro', 70, { seed: 11 + i });
+        tl.set(d, { rotation: r }, 0);
+        return d;
+      });
+      // al inicio (miniatura) ya hay 4 pegadas; 3 más llegan con "pegaron en los caballos"
+      tl.set(ars.slice(4), { scale: 0 }, 0);
+      // pose miniatura: cabeza volteada hacia las arepitas, ojo grande, ceja arriba
+      tl.set(cab, { rotation: 16, svgOrigin: '530 92' }, 0);
+      tl.set(pup, { attr: { cx: 540, cy: 104 } }, 0);
+      tl.set(ceja, { y: -7 }, 0);
+      tl.set(boca, { attr: { ry: 6 } }, 0);
+      tl.set(oreja, { rotation: -10, svgOrigin: '536 60' }, 0);
+      tl.set(cola, { svgOrigin: '124 238' }, 0);
+      tl.set(pata, { svgOrigin: '484 335' }, 0);
+      // 1) vuelve a mirar al frente, orejas paradas
+      tl.to(cab, { rotation: -4, duration: 0.55, ease: 'back.out(1.6)' }, 0.7);
+      tl.to(pup, { attr: { cx: 553, cy: 96 }, duration: 0.3 }, 0.75);
+      tl.to(ceja, { y: 0, duration: 0.3 }, 0.8);
+      tl.to(boca, { attr: { ry: 0 }, duration: 0.25 }, 0.8);
+      tl.to(oreja, { rotation: 8, duration: 0.3, ease: 'power2.out' }, 1.0);
+      // respira y mueve la cola (sin repeat infinito)
+      for (let i = 0; i < Math.ceil(D / 1.6); i++) tl.to(cw, { y: i % 2 ? 0 : -4, duration: 0.8, ease: 'sine.inOut' }, i * 0.8);
+      [0.3, 1.9, 3.4, 5.0].forEach((t, i) => tl.to(cola, { keyframes: { rotation: [0, i % 2 ? -10 : 9, 0] }, duration: 0.9, ease: 'sine.inOut' }, t));
+      // 2) "balas": puf lejano
+      tl.fromTo(puf, { scale: 0.2, opacity: 0, transformOrigin: '50% 90%' }, { scale: 1, opacity: 1, duration: 0.25, ease: 'power3.out' }, 2.62);
+      tl.to(puf, { scale: 1.6, opacity: 0, y: -40, duration: 1.4, ease: 'sine.out' }, 2.9);
+      tl.to(oreja, { rotation: -6, duration: 0.15 }, 2.75);
+      // 3) "pegaron en los caballos": plop, plop, plop
+      ars.slice(4).forEach((a, i) => tl.to(a, { keyframes: { scale: [0, 1.35, 0.85, 1] }, duration: 0.32, ease: 'power2.out' }, 3.05 + i * 0.22));
+      tl.to(cw, { x: 712, duration: 0.08, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 3.1);
+      tl.to(pata, { keyframes: { rotation: [0, -14, 0] }, duration: 0.45, ease: 'sine.inOut' }, 3.25);
+      // 4) se voltea a mirarlas: sorpresa cómica sostenida
+      tl.to(cab, { rotation: 18, duration: 0.45, ease: 'back.out(2)' }, 3.95);
+      tl.to(pup, { attr: { cx: 539, cy: 104, r: 7.5 }, duration: 0.3 }, 4.0);
+      tl.to(ceja, { y: -9, duration: 0.25, ease: 'back.out(3)' }, 4.05);
+      tl.to(boca, { attr: { ry: 7 }, duration: 0.2, ease: 'back.out(3)' }, 4.1);
+      tl.to(oreja, { rotation: -16, duration: 0.25, ease: 'back.out(3)' }, 4.1);
+      // "arepas": las arepitas rebotan
+      ars.forEach((a, i) => tl.to(a, { keyframes: { scaleY: [1, 0.8, 1.08, 1] }, duration: 0.3, ease: 'sine.inOut' }, 5.08 + i * 0.03));
+      tl.to(cab, { rotation: 22, duration: 0.6, ease: 'sine.inOut' }, 5.3);
+      // polvo en el aire y cámara que se acerca a las arepitas
+      UCC.particulas(tl, document.getElementById('s01-polvo'), { n: 40, seed: 12, d: D, w: 1300, color: 'rgba(236,210,160,.7)', viento: 90 });
+      UCC.camara(tl, D, cam, { scale: 1.0, transformOrigin: '470 940' }, { scale: 1.1 }, [['#s01-cielo', 30, 0], ['#s01-cerros', 20, 0], ['#s01-medio', -20, 0], ['#s01-frente', -60, 10]]);
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s01'] = tl;
+    })();
+  </script>
+</template>

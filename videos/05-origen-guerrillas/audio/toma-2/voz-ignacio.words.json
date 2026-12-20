@@ -1,0 +1,902 @@
+[
+  {
+    "id": "w0",
+    "text": "Antes",
+    "start": 0.299,
+    "end": 0.597
+  },
+  {
+    "id": "w1",
+    "text": "de",
+    "start": 0.64,
+    "end": 0.725
+  },
+  {
+    "id": "w2",
+    "text": "las",
+    "start": 0.768,
+    "end": 0.853
+  },
+  {
+    "id": "w3",
+    "text": "guerrillas",
+    "start": 0.896,
+    "end": 1.28
+  },
+  {
+    "id": "w4",
+    "text": "de",
+    "start": 1.323,
+    "end": 1.408
+  },
+  {
+    "id": "w5",
+    "text": "los",
+    "start": 1.451,
+    "end": 1.536
+  },
+  {
+    "id": "w6",
+    "text": "sesenta,",
+    "start": 1.579,
+    "end": 2.219
+  },
+  {
+    "id": "w7",
+    "text": "Colombia",
+    "start": 2.432,
+    "end": 2.816
+  },
+  {
+    "id": "w8",
+    "text": "ya",
+    "start": 2.859,
+    "end": 2.944
+  },
+  {
+    "id": "w9",
+    "text": "tenía",
+    "start": 2.987,
+    "end": 3.285
+  },
+  {
+    "id": "w10",
+    "text": "unos",
+    "start": 3.328,
+    "end": 3.4987
+  },
+  {
+    "id": "w11",
+    "text": "doscientos",
+    "start": 3.541,
+    "end": 4.096
+  },
+  {
+    "id": "w12",
+    "text": "mil",
+    "start": 4.181,
+    "end": 4.352
+  },
+  {
+    "id": "w13",
+    "text": "muertos.",
+    "start": 4.395,
+    "end": 5.12
+  },
+  {
+    "id": "w14",
+    "text": "El",
+    "start": 5.461,
+    "end": 5.5467
+  },
+  {
+    "id": "w15",
+    "text": "nueve",
+    "start": 5.632,
+    "end": 5.845
+  },
+  {
+    "id": "w16",
+    "text": "de",
+    "start": 5.888,
+    "end": 6.016
+  },
+  {
+    "id": "w17",
+    "text": "abril",
+    "start": 6.059,
+    "end": 6.229
+  },
+  {
+    "id": "w18",
+    "text": "del",
+    "start": 6.315,
+    "end": 6.4427
+  },
+  {
+    "id": "w19",
+    "text": "cuarenta",
+    "start": 6.485,
+    "end": 6.784
+  },
+  {
+    "id": "w20",
+    "text": "y",
+    "start": 6.912,
+    "end": 6.9547
+  },
+  {
+    "id": "w21",
+    "text": "ocho",
+    "start": 6.997,
+    "end": 7.2107
+  },
+  {
+    "id": "w22",
+    "text": "asesinan",
+    "start": 7.339,
+    "end": 8.064
+  },
+  {
+    "id": "w23",
+    "text": "a",
+    "start": 8.107,
+    "end": 8.149
+  },
+  {
+    "id": "w24",
+    "text": "Gaitán,",
+    "start": 8.192,
+    "end": 8.832
+  },
+  {
+    "id": "w25",
+    "text": "y",
+    "start": 9.088,
+    "end": 9.1307
+  },
+  {
+    "id": "w26",
+    "text": "se",
+    "start": 9.173,
+    "end": 9.301
+  },
+  {
+    "id": "w27",
+    "text": "desborda.",
+    "start": 9.344,
+    "end": 9.939
+  },
+  {
+    "id": "w28",
+    "text": "Surgen",
+    "start": 10.065,
+    "end": 10.406
+  },
+  {
+    "id": "w29",
+    "text": "guerrillas",
+    "start": 10.492,
+    "end": 10.8758
+  },
+  {
+    "id": "w30",
+    "text": "liberales",
+    "start": 10.961,
+    "end": 11.3878
+  },
+  {
+    "id": "w31",
+    "text": "y",
+    "start": 11.559,
+    "end": 11.601
+  },
+  {
+    "id": "w32",
+    "text": "autodefensas",
+    "start": 11.644,
+    "end": 12.326
+  },
+  {
+    "id": "w33",
+    "text": "campesinas.",
+    "start": 12.412,
+    "end": 13.436
+  },
+  {
+    "id": "w34",
+    "text": "El",
+    "start": 13.863,
+    "end": 13.9478
+  },
+  {
+    "id": "w35",
+    "text": "Frente",
+    "start": 13.991,
+    "end": 14.246
+  },
+  {
+    "id": "w36",
+    "text": "Nacional:",
+    "start": 14.332,
+    "end": 14.737
+  },
+  {
+    "id": "w37",
+    "text": "liberales",
+    "start": 14.844,
+    "end": 15.6118
+  },
+  {
+    "id": "w38",
+    "text": "y",
+    "start": 15.697,
+    "end": 15.7825
+  },
+  {
+    "id": "w39",
+    "text": "conservadores",
+    "start": 15.825,
+    "end": 16.422
+  },
+  {
+    "id": "w40",
+    "text": "se",
+    "start": 16.55,
+    "end": 16.678
+  },
+  {
+    "id": "w41",
+    "text": "turnan",
+    "start": 16.721,
+    "end": 17.02
+  },
+  {
+    "id": "w42",
+    "text": "el",
+    "start": 17.062,
+    "end": 17.1478
+  },
+  {
+    "id": "w43",
+    "text": "poder,",
+    "start": 17.191,
+    "end": 17.681
+  },
+  {
+    "id": "w44",
+    "text": "y",
+    "start": 17.916,
+    "end": 17.959
+  },
+  {
+    "id": "w45",
+    "text": "los",
+    "start": 18.001,
+    "end": 18.0865
+  },
+  {
+    "id": "w46",
+    "text": "demás,",
+    "start": 18.129,
+    "end": 18.598
+  },
+  {
+    "id": "w47",
+    "text": "por",
+    "start": 18.812,
+    "end": 18.9398
+  },
+  {
+    "id": "w48",
+    "text": "fuera.",
+    "start": 18.983,
+    "end": 19.366
+  },
+  {
+    "id": "w49",
+    "text": "La",
+    "start": 19.58,
+    "end": 19.7078
+  },
+  {
+    "id": "w50",
+    "text": "tierra,",
+    "start": 19.75,
+    "end": 20.22
+  },
+  {
+    "id": "w51",
+    "text": "sin",
+    "start": 20.39,
+    "end": 20.518
+  },
+  {
+    "id": "w52",
+    "text": "resolver.",
+    "start": 20.561,
+    "end": 21.308
+  },
+  {
+    "id": "w53",
+    "text": "Y",
+    "start": 21.585,
+    "end": 21.6278
+  },
+  {
+    "id": "w54",
+    "text": "llega",
+    "start": 21.671,
+    "end": 21.841
+  },
+  {
+    "id": "w55",
+    "text": "el",
+    "start": 21.884,
+    "end": 21.9265
+  },
+  {
+    "id": "w56",
+    "text": "ejemplo",
+    "start": 21.969,
+    "end": 22.2678
+  },
+  {
+    "id": "w57",
+    "text": "de",
+    "start": 22.311,
+    "end": 22.4385
+  },
+  {
+    "id": "w58",
+    "text": "Cuba.",
+    "start": 22.439,
+    "end": 22.915
+  },
+  {
+    "id": "w59",
+    "text": "Los",
+    "start": 23.135,
+    "end": 23.3059
+  },
+  {
+    "id": "w60",
+    "text": "historiadores",
+    "start": 23.349,
+    "end": 23.903
+  },
+  {
+    "id": "w61",
+    "text": "discuten",
+    "start": 23.946,
+    "end": 24.373
+  },
+  {
+    "id": "w62",
+    "text": "el",
+    "start": 24.415,
+    "end": 24.5006
+  },
+  {
+    "id": "w63",
+    "text": "peso",
+    "start": 24.543,
+    "end": 24.8419
+  },
+  {
+    "id": "w64",
+    "text": "de",
+    "start": 24.927,
+    "end": 25.0126
+  },
+  {
+    "id": "w65",
+    "text": "cada",
+    "start": 25.055,
+    "end": 25.183
+  },
+  {
+    "id": "w66",
+    "text": "causa.",
+    "start": 25.269,
+    "end": 25.994
+  },
+  {
+    "id": "w67",
+    "text": "Entender",
+    "start": 26.335,
+    "end": 26.6339
+  },
+  {
+    "id": "w68",
+    "text": "no",
+    "start": 26.89,
+    "end": 27.0606
+  },
+  {
+    "id": "w69",
+    "text": "es",
+    "start": 27.103,
+    "end": 27.1886
+  },
+  {
+    "id": "w70",
+    "text": "justificar.",
+    "start": 27.231,
+    "end": 28.149
+  },
+  {
+    "id": "w71",
+    "text": "Nacen",
+    "start": 28.511,
+    "end": 28.8099
+  },
+  {
+    "id": "w72",
+    "text": "cuatro",
+    "start": 28.895,
+    "end": 29.1939
+  },
+  {
+    "id": "w73",
+    "text": "guerrillas.",
+    "start": 29.237,
+    "end": 29.898
+  },
+  {
+    "id": "w74",
+    "text": "Las",
+    "start": 30.09,
+    "end": 30.2606
+  },
+  {
+    "id": "w75",
+    "text": "Farc,",
+    "start": 30.303,
+    "end": 30.73
+  },
+  {
+    "id": "w76",
+    "text": "en",
+    "start": 30.858,
+    "end": 30.943
+  },
+  {
+    "id": "w77",
+    "text": "el",
+    "start": 30.986,
+    "end": 31.0286
+  },
+  {
+    "id": "w78",
+    "text": "sur",
+    "start": 31.071,
+    "end": 31.2419
+  },
+  {
+    "id": "w79",
+    "text": "del",
+    "start": 31.327,
+    "end": 31.4126
+  },
+  {
+    "id": "w80",
+    "text": "Tolima.",
+    "start": 31.455,
+    "end": 32.074
+  },
+  {
+    "id": "w81",
+    "text": "El",
+    "start": 32.351,
+    "end": 32.479
+  },
+  {
+    "id": "w82",
+    "text": "e",
+    "start": 32.565,
+    "end": 32.65
+  },
+  {
+    "id": "w83",
+    "text": "ele",
+    "start": 32.693,
+    "end": 32.9059
+  },
+  {
+    "id": "w84",
+    "text": "ene,",
+    "start": 32.949,
+    "end": 33.759
+  },
+  {
+    "id": "w85",
+    "text": "en",
+    "start": 33.973,
+    "end": 34.1006
+  },
+  {
+    "id": "w86",
+    "text": "Santander.",
+    "start": 34.143,
+    "end": 34.954
+  },
+  {
+    "id": "w87",
+    "text": "El",
+    "start": 35.21,
+    "end": 35.381
+  },
+  {
+    "id": "w88",
+    "text": "e",
+    "start": 35.466,
+    "end": 35.551
+  },
+  {
+    "id": "w89",
+    "text": "pe",
+    "start": 35.637,
+    "end": 35.935
+  },
+  {
+    "id": "w90",
+    "text": "ele,",
+    "start": 36.021,
+    "end": 36.426
+  },
+  {
+    "id": "w91",
+    "text": "en",
+    "start": 36.618,
+    "end": 36.703
+  },
+  {
+    "id": "w92",
+    "text": "Córdoba.",
+    "start": 36.746,
+    "end": 37.393
+  },
+  {
+    "id": "w93",
+    "text": "Y",
+    "start": 37.614,
+    "end": 37.7
+  },
+  {
+    "id": "w94",
+    "text": "el",
+    "start": 37.742,
+    "end": 37.785
+  },
+  {
+    "id": "w95",
+    "text": "eme",
+    "start": 37.87,
+    "end": 37.9555
+  },
+  {
+    "id": "w96",
+    "text": "diecinueve,",
+    "start": 38.041,
+    "end": 38.745
+  },
+  {
+    "id": "w97",
+    "text": "tras",
+    "start": 38.937,
+    "end": 39.1075
+  },
+  {
+    "id": "w98",
+    "text": "unas",
+    "start": 39.15,
+    "end": 39.3635
+  },
+  {
+    "id": "w99",
+    "text": "elecciones",
+    "start": 39.406,
+    "end": 39.9609
+  },
+  {
+    "id": "w100",
+    "text": "que",
+    "start": 40.004,
+    "end": 40.0889
+  },
+  {
+    "id": "w101",
+    "text": "sus",
+    "start": 40.132,
+    "end": 40.2595
+  },
+  {
+    "id": "w102",
+    "text": "fundadores",
+    "start": 40.302,
+    "end": 40.814
+  },
+  {
+    "id": "w103",
+    "text": "llamaron",
+    "start": 40.9,
+    "end": 41.326
+  },
+  {
+    "id": "w104",
+    "text": "fraude.",
+    "start": 41.497,
+    "end": 42.605
+  },
+  {
+    "id": "w105",
+    "text": "Según",
+    "start": 42.902,
+    "end": 43.2
+  },
+  {
+    "id": "w106",
+    "text": "la",
+    "start": 43.243,
+    "end": 43.2858
+  },
+  {
+    "id": "w107",
+    "text": "Comisión",
+    "start": 43.328,
+    "end": 43.6698
+  },
+  {
+    "id": "w108",
+    "text": "de",
+    "start": 43.712,
+    "end": 43.798
+  },
+  {
+    "id": "w109",
+    "text": "la",
+    "start": 43.84,
+    "end": 43.883
+  },
+  {
+    "id": "w110",
+    "text": "Verdad,",
+    "start": 43.926,
+    "end": 44.416
+  },
+  {
+    "id": "w111",
+    "text": "hubo",
+    "start": 44.651,
+    "end": 44.864
+  },
+  {
+    "id": "w112",
+    "text": "más",
+    "start": 44.907,
+    "end": 45.0778
+  },
+  {
+    "id": "w113",
+    "text": "de",
+    "start": 45.12,
+    "end": 45.2058
+  },
+  {
+    "id": "w114",
+    "text": "cuatrocientos",
+    "start": 45.248,
+    "end": 45.8885
+  },
+  {
+    "id": "w115",
+    "text": "cincuenta",
+    "start": 45.931,
+    "end": 46.4005
+  },
+  {
+    "id": "w116",
+    "text": "mil",
+    "start": 46.486,
+    "end": 46.6138
+  },
+  {
+    "id": "w117",
+    "text": "homicidios,",
+    "start": 46.657,
+    "end": 47.424
+  },
+  {
+    "id": "w118",
+    "text": "con",
+    "start": 47.638,
+    "end": 47.723
+  },
+  {
+    "id": "w119",
+    "text": "víctimas",
+    "start": 47.766,
+    "end": 48.15
+  },
+  {
+    "id": "w120",
+    "text": "de",
+    "start": 48.235,
+    "end": 48.2778
+  },
+  {
+    "id": "w121",
+    "text": "guerrillas,",
+    "start": 48.321,
+    "end": 48.897
+  },
+  {
+    "id": "w122",
+    "text": "paramilitares",
+    "start": 49.003,
+    "end": 49.728
+  },
+  {
+    "id": "w123",
+    "text": "y",
+    "start": 49.856,
+    "end": 50.112
+  },
+  {
+    "id": "w124",
+    "text": "agentes",
+    "start": 50.155,
+    "end": 50.5818
+  },
+  {
+    "id": "w125",
+    "text": "del",
+    "start": 50.624,
+    "end": 50.7098
+  },
+  {
+    "id": "w126",
+    "text": "Estado.",
+    "start": 50.752,
+    "end": 51.478
+  },
+  {
+    "id": "w127",
+    "text": "El",
+    "start": 51.862,
+    "end": 51.99
+  },
+  {
+    "id": "w128",
+    "text": "eme",
+    "start": 52.032,
+    "end": 52.203
+  },
+  {
+    "id": "w129",
+    "text": "diecinueve",
+    "start": 52.246,
+    "end": 52.7578
+  },
+  {
+    "id": "w130",
+    "text": "firmó",
+    "start": 52.843,
+    "end": 53.184
+  },
+  {
+    "id": "w131",
+    "text": "la",
+    "start": 53.227,
+    "end": 53.312
+  },
+  {
+    "id": "w132",
+    "text": "paz",
+    "start": 53.355,
+    "end": 53.483
+  },
+  {
+    "id": "w133",
+    "text": "en",
+    "start": 53.611,
+    "end": 53.654
+  },
+  {
+    "id": "w134",
+    "text": "el",
+    "start": 53.697,
+    "end": 53.7818
+  },
+  {
+    "id": "w135",
+    "text": "noventa.",
+    "start": 53.825,
+    "end": 54.434
+  },
+  {
+    "id": "w136",
+    "text": "Las",
+    "start": 54.703,
+    "end": 54.8307
+  },
+  {
+    "id": "w137",
+    "text": "Farc,",
+    "start": 54.916,
+    "end": 55.364
+  },
+  {
+    "id": "w138",
+    "text": "en",
+    "start": 55.513,
+    "end": 55.599
+  },
+  {
+    "id": "w139",
+    "text": "el",
+    "start": 55.641,
+    "end": 55.684
+  },
+  {
+    "id": "w140",
+    "text": "dieciséis.",
+    "start": 55.727,
+    "end": 56.58
+  },
+  {
+    "id": "w141",
+    "text": "¿Te",
+    "start": 56.921,
+    "end": 57.305
+  },
+  {
+    "id": "w142",
+    "text": "lo",
+    "start": 57.348,
+    "end": 57.433
+  },
+  {
+    "id": "w143",
+    "text": "enseñaron",
+    "start": 57.476,
+    "end": 57.945
+  },
+  {
+    "id": "w144",
+    "text": "en",
+    "start": 57.988,
+    "end": 58.031
+  },
+  {
+    "id": "w145",
+    "text": "el",
+    "start": 58.073,
+    "end": 58.1587
+  },
+  {
+    "id": "w146",
+    "text": "colegio?",
+    "start": 58.201,
+    "end": 58.863
+  },
+  {
+    "id": "w147",
+    "text": "Cuéntanos",
+    "start": 59.14,
+    "end": 59.5667
+  },
+  {
+    "id": "w148",
+    "text": "con",
+    "start": 59.609,
+    "end": 59.737
+  },
+  {
+    "id": "w149",
+    "text": "respeto.",
+    "start": 59.78,
+    "end": 60.415
+  }
+]

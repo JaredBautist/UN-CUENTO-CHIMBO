@@ -1,0 +1,107 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #e6d8b8; }
+    #s07-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s07-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s07-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s07-s1 { top: 428px; font-size: 60px; font-weight: 600; color: #2a2531; -webkit-text-stroke: 5px #f6efdc; text-shadow: none; }
+    #s07-hoja { position: absolute; inset: 0; z-index: 30; overflow: hidden; } #s07-som { position: absolute; inset: 0; z-index: 29; background: #2a2531; }
+    #s07-mapa, #s07-tren { position: absolute; inset: 0; } #s07-tren { opacity: 0; }
+    #s07-letras { position: absolute; left: 0; top: 0; width: 460px; text-align: center; font-family: Oswald, sans-serif; font-weight: 700; font-size: 92px; letter-spacing: .07em; line-height: 124px; color: #f6efdc; }
+    #s07-letras span { display: inline-block; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div id="s07-cam">
+      <div id="s07-mapa"><svg class="capa" width="1280" height="1920" viewBox="-100 0 1280 1920"><rect x="-100" width="1280" height="1920" fill="#e6d8b8"/>
+          <path d="M-100 -20 H1180 V560 C1050 590 960 580 860 600 C780 612 700 606 600 622 C540 632 500 640 474 660 C446 690 400 676 356 690 C320 702 280 694 246 704 C180 730 120 800 70 850 C20 900 -40 930 -100 980 Z" fill="#b9c6c4"/><path d="M1180 560 C1050 590 960 580 860 600 C780 612 700 606 600 622 C540 632 500 640 474 660 C446 690 400 676 356 690 C320 702 280 694 246 704 C180 730 120 800 70 850 C20 900 -40 930 -100 980" fill="none" stroke="#2a2531" stroke-width="6"/>
+          <g stroke="#7f93a3" stroke-width="4" fill="none" stroke-linecap="round" id="s07-olas"><path d="M60 60 q16 -12 32 0 t32 0"/><path d="M271 101 q16 -12 32 0 t32 0"/><path d="M482 142 q16 -12 32 0 t32 0"/><path d="M693 183 q16 -12 32 0 t32 0"/><path d="M904 224 q16 -12 32 0 t32 0"/><path d="M115 265 q16 -12 32 0 t32 0"/><path d="M326 306 q16 -12 32 0 t32 0"/><path d="M537 347 q16 -12 32 0 t32 0"/><path d="M748 388 q16 -12 32 0 t32 0"/><path d="M959 429 q16 -12 32 0 t32 0"/><path d="M170 470 q16 -12 32 0 t32 0"/><path d="M381 511 q16 -12 32 0 t32 0"/></g>
+          <path d="M300 724 C330 706 380 716 384 752 C380 796 330 806 304 784 C286 766 284 740 300 724 Z" fill="#b9c6c4" stroke="#2a2531" stroke-width="4"/>
+          <path id="s07-rio" d="M246 704 C236 780 214 830 232 900 C252 980 180 1040 200 1130 C224 1230 130 1290 160 1400 C196 1520 120 1640 170 1780 L190 1960" fill="none" stroke="#7f93a3" stroke-width="17" stroke-linecap="round"/>
+          <g stroke="#2a2531" stroke-width="4" stroke-linejoin="round" fill="#a9a48c"><path d="M520 800 L590 690 L650 800 Z"/><path d="M760 800 L830 694 L900 800 Z"/><path d="M590 812 L690 640 L790 812 Z"/><path d="M700 820 L766 716 L832 820 Z" fill="#969178"/><path d="M540 826 L600 742 L662 826 Z" fill="#969178"/></g><path d="M690 640 L722 696 L704 690 L692 706 L676 690 L658 698 Z M830 694 L850 726 L836 722 L826 734 L812 722 Z" fill="#fbf6e6" stroke="#2a2531" stroke-width="3"/>
+          <g fill="none" stroke="#8a7a5a" stroke-width="3" opacity=".55"><path d="M380 1080 q22 -26 44 0 M400 1080 q14 -18 28 0"/><path d="M537 1142 q22 -26 44 0 M557 1142 q14 -18 28 0"/><path d="M694 1204 q22 -26 44 0 M714 1204 q14 -18 28 0"/><path d="M851 1266 q22 -26 44 0 M871 1266 q14 -18 28 0"/><path d="M1008 1328 q22 -26 44 0 M1028 1328 q14 -18 28 0"/><path d="M525 1390 q22 -26 44 0 M545 1390 q14 -18 28 0"/><path d="M682 1452 q22 -26 44 0 M702 1452 q14 -18 28 0"/><path d="M839 1514 q22 -26 44 0 M859 1514 q14 -18 28 0"/><path d="M996 1576 q22 -26 44 0 M1016 1576 q14 -18 28 0"/><path d="M513 1638 q22 -26 44 0 M533 1638 q14 -18 28 0"/><path d="M670 1700 q22 -26 44 0 M690 1700 q14 -18 28 0"/><path d="M827 1762 q22 -26 44 0 M847 1762 q14 -18 28 0"/></g>
+          <g transform="translate(900 1640)" stroke="#2a2531" stroke-width="5" fill="none"><circle r="92"/><circle r="76" stroke-width="2"/><path d="M0 -112 L18 0 L0 112 L-18 0 Z" fill="#a8452f"/><path d="M-112 0 L0 -18 L112 0 L0 18 Z" fill="#f6efdc"/></g></svg>
+        <div id="s07-pts" class="actores"></div></div>
+      <div id="s07-tren"><div id="s07-cielo" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s07-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc3a4"/><stop offset=".5" stop-color="#f0e6cc"/></linearGradient></defs><rect width="1280" height="1920" fill="url(#s07-g)"/><circle cx="980" cy="250" r="80" fill="#fbf6e6"/><g fill="#fbf6e6" opacity=".8"><ellipse cx="300" cy="200" rx="170" ry="26"/><ellipse cx="380" cy="180" rx="90" ry="30"/></g></svg></div>
+        <div id="s07-lejos" class="capa"><svg width="2000" height="1920" viewBox="0 0 2000 1920" style="overflow:visible"><path d="M-100 900 L200 700 L380 780 L600 620 L760 740 L940 660 L1200 820 L1500 700 L2100 880 V1100 H-100 Z" fill="#aab0a6"/><path d="M600 620 L650 660 L620 668 L596 650 L564 672 L552 654 Z M940 660 L976 684 L944 692 L912 682 Z" fill="#fbf6e6"/><path d="M-100 880 C300 830 700 880 1100 840 C1500 810 1800 870 2100 850 V1100 H-100 Z" fill="#959d84"/></svg></div>
+        <div id="s07-medio" class="capa"></div><div id="s07-cerca" class="capa"></div>
+        <div id="s07-via" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><path d="M0 990 H1280 V1920 H0 Z" fill="#b9a988"/><path d="M0 990 H1280 V1060 H0 Z" fill="#8f8270"/></svg><div id="s07-dur" style="position:absolute;left:0;top:1014px;width:2200px;height:26px;background:repeating-linear-gradient(90deg,#5c4a3e 0 46px,transparent 46px 92px)"></div><div style="position:absolute;left:0;top:1006px;width:1280px;height:9px;background:#3b3944"></div></div>
+        <div id="s07-conv" class="actores"></div><div id="s07-humo" class="actores"></div><div id="s07-frente" class="capa"></div></div>
+    </div>
+    <div id="s07-som" style="opacity:0"></div>
+    <div id="s07-hoja"><div id="s07-mesa" style="position:absolute;left:-100px;top:0"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><radialGradient id="s07m-g" cx=".43" cy=".47" r=".7"><stop offset="0" stop-color="#4f9a4a"/><stop offset=".45" stop-color="#2c6a3c"/><stop offset="1" stop-color="#12301f"/></radialGradient></defs><rect width="1280" height="1920" fill="url(#s07m-g)"/><path d="M-40 800 H1340 V1960 H-40 Z" fill="#6e4326"/><path d="M-40 796 H1340 V814 H-40 Z" fill="#94603a"/><g stroke="#573319" stroke-width="5" opacity=".7"><path d="M-40 1130 H1340 M-40 1370 H1340 M-40 1660 H1340"/></g><g transform="translate(330 1560)"><ellipse cx="0" cy="26" rx="150" ry="46" fill="#4a2b17" opacity=".6"/><ellipse cx="0" cy="10" rx="140" ry="44" fill="#f2e6c8"/><ellipse cx="0" cy="4" rx="104" ry="30" fill="#d9c79c"/><path d="M74 -70 C138 -84 140 -14 62 -14" stroke="#f2e6c8" stroke-width="17" fill="none"/><path d="M-84 -104 H84 C84 -30 58 8 0 8 C-58 8 -84 -30 -84 -104 Z" fill="#fbf3de"/><path d="M40 -104 H84 C84 -30 58 8 14 8 C36 -20 44 -60 40 -104 Z" fill="#e0d1a8"/><ellipse cx="0" cy="-104" rx="84" ry="22" fill="#fffaf0"/><ellipse cx="0" cy="-102" rx="70" ry="16" fill="#3a1f12"/></g><g transform="translate(700 1480) rotate(-16)"><rect width="330" height="24" fill="#f2c14e"/><rect y="15" width="330" height="9" fill="#cf972c"/><path d="M330 0 L384 12 L330 24 Z" fill="#f2dcb0"/><path d="M366 8 L384 12 L366 16 Z" fill="#2a2531"/><rect x="-30" width="30" height="24" fill="#e0567a"/></g></svg></div><div id="s07-lib" style="position:absolute;inset:0"></div></div>
+    <div id="s07-s1" class="ucc-sub">Aracataca, donde nació García Márquez</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s07-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 9.03), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz: ¿Y .25 · real .41 · inventado 1.79 · inspira 2.95 · Aracataca 3.69 · El nombre 5.01 · García 6.11 · finca 7.91 · bananera 8.23
+      const TT = 5.02;
+      // ---- se pasa la página con Macondo entero
+      const L = UCC.libro($('lib'), { x: 450, y: 788, k: 0.9, abierto: true }), pop = L.pop;
+      const rio = UCC.h('div', '', pop, 'position:absolute;left:-330px;top:0;z-index:1'); rio.innerHTML = `<svg width="660" height="110" viewBox="0 0 660 110" style="overflow:visible"><path d="M-10 70 C140 20 260 90 400 52 C520 20 600 50 676 30 L690 78 C600 96 500 70 420 96 C280 130 140 70 -24 112 Z" fill="#46b9c9"/><path d="M30 78 C150 48 260 102 400 74 C500 48 600 66 660 54" stroke="#e9fff6" stroke-width="6" fill="none"/></svg>`;
+      const pz = [[UCC.macondo({ h: 250 }), -290, -20, 1, 2], [UCC.casaBarro({ w: 190, seed: 1 }), -150, -10, 1, 3], [UCC.casaBarro({ w: 210, cana: '#e3b880', seed: 2 }), 60, -20, 1, 2], [UCC.banano({ h: 205, seed: 4 }), 215, -10, 1, 3], [UCC.casaBarro({ w: 170, seed: 3 }), 300, 10, 1, 4], [UCC.banano({ h: 190, seed: 2 }), -40, 10, 1, 4]].map(([s, x, y, k, z]) => UCC.poner(pop, s, x, y, k, z));
+      pz.forEach((e, i) => { tl.set(e, { transformOrigin: '50% 100%' }, 0); tl.to(e, { keyframes: { scaleY: [1, 1.05, 1], rotation: [0, i % 2 ? 1.5 : -1.5, 0] }, duration: 0.4 }, i * 0.02); });
+      UCC.joseArcadio(pop, { x: -205, y: 62, alto: 150, z: 6 }); UCC.ursula(pop, { x: -120, y: 66, alto: 142, z: 6 }); const gl = UCC.poner(pop, UCC.gallina({ w: 70 }), 215, 70, 1, 6); tl.to(gl, { keyframes: { y: [0, -16, 0] }, duration: 0.3 }, 0.15);
+      tl.set('#s07-hoja', { transformPerspective: 2600, transformOrigin: '0% 50%', rotationY: 0 }, 0); tl.to('#s07-hoja', { rotationY: -100, duration: 0.72, ease: 'power2.inOut' }, 0.42); tl.set('#s07-hoja', { opacity: 0 }, 1.12);
+      tl.set('#s07-som', { opacity: 0.55 }, 0.42); tl.to('#s07-som', { opacity: 0, duration: 0.6, ease: 'power1.in' }, 0.5);
+      const et = UCC.etiqueta(root, 'LO REAL', 'real'); tl.fromTo(et, { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.2, ease: 'power3.in' }, 0.92);
+      // ---- mapa: Sierra Nevada, Ciénaga Grande, río Magdalena y el punto en Aracataca
+      const pts = $('pts'), AX = 420, AY = 856, tinta = '#2a2531';
+      tl.fromTo('#s07-rio', { strokeDasharray: 1500, strokeDashoffset: -1500 }, { strokeDashoffset: 0, duration: 1.5, ease: 'power1.inOut' }, 1.0);
+      tl.fromTo('#s07-olas', { x: -20 }, { x: 34, duration: 4.4, ease: 'sine.inOut' }, 0.6);
+      const bus = UCC.h('div', '', pts, `position:absolute;left:${AX - 46}px;top:${AY - 46}px;width:92px;height:92px;border:6px solid ${tinta};border-radius:50%;background:rgba(246,239,220,.35)`); // lupa que busca a Macondo en el mapa y no lo encuentra
+      UCC.h('div', '', bus, `position:absolute;left:72px;top:74px;width:60px;height:14px;border-radius:7px;background:${tinta};transform:rotate(45deg);transform-origin:0 50%`);
+      tl.set(bus, { x: 420, y: -60, opacity: 0 }, 0); tl.to(bus, { opacity: 1, duration: 0.15 }, 1.1); tl.to(bus, { keyframes: { x: [420, 180, 300, -60, 60, 0], y: [-60, -20, 90, 60, -70, 0] }, duration: 2.1, ease: 'sine.inOut' }, 1.2); tl.to(bus, { scale: 0.2, opacity: 0, duration: 0.2, ease: 'power2.in' }, 3.42);
+      for (let k = 0; k < 4; k++) { const o = UCC.h('div', '', pts, `position:absolute;left:${AX - 50}px;top:${AY - 50}px;width:100px;height:100px;border-radius:50%;border:8px solid #a8452f;opacity:0`); tl.set(o, { opacity: 0.9, scale: 0.2 }, 3.55 + k * 0.4); tl.to(o, { opacity: 0, scale: 1.5, duration: 0.55, ease: 'power2.out' }, 3.56 + k * 0.4); }
+      const pu = UCC.h('div', '', pts, `position:absolute;left:${AX - 17}px;top:${AY - 17}px;width:34px;height:34px;border-radius:50%;background:#a8452f;border:5px solid #f6efdc;box-shadow:0 0 0 4px ${tinta}`); tl.set(pu, { scale: 0 }, 0); tl.to(pu, { scale: 1, duration: 0.2, ease: 'back.out(3)' }, 3.5); [0, 1, 2].forEach((k) => tl.to(pu, { keyframes: { scale: [1, 1.3, 1] }, duration: 0.36 }, 3.78 + k * 0.4));
+      // la casa de los abuelos: corredor largo con begonias
+      const cw = 430, casa = `<svg width="${cw}" height="196" viewBox="0 0 430 196" style="overflow:visible"><path d="M-8 190 H438" stroke="${tinta}" stroke-width="5"/><path d="M14 62 H416 V188 H14 Z" fill="#f6efdc" stroke="${tinta}" stroke-width="4"/><path d="M-10 66 L40 8 H390 L440 66 Z" fill="#8d8577" stroke="${tinta}" stroke-width="4"/><g stroke="${tinta}" stroke-width="2" opacity=".55">${Array.from({ length: 19 }, (_, i) => `<path d="M${44 + i * 19} 10 L${6 + i * 23} 64"/>`).join('')}</g><g fill="#7a8a86" stroke="${tinta}" stroke-width="3">${[52, 148, 244, 340].map((x) => `<path d="M${x} 90 h36 v96 h-36z M${x + 18} 90 v96"/>`).join('')}</g><g fill="#e9dcc0" stroke="${tinta}" stroke-width="3">${[8, 108, 208, 308, 408].map((x) => `<rect x="${x}" y="66" width="12" height="122"/>`).join('')}</g><path d="M14 150 H416" stroke="${tinta}" stroke-width="3"/></svg>`;
+      const cs = UCC.poner(pts, casa, 655, 1012, 0.8, 3); tl.set(cs, { transformOrigin: '0 100%' }, 0); tl.set(cs, { y: 196 * -0.2 }, 0); tl.fromTo(cs, { scaleX: 0.76, scaleY: 0 }, { scaleX: 0.8, scaleY: 0.8, duration: 0.4, ease: 'back.out(2.2)' }, 2.86);
+      [512, 586, 662, 738, 800].forEach((x, i) => { const b = UCC.poner(pts, UCC.begonias({ w: 54, seed: i + 1, flor: '#b8604f', hoja: '#7d8a66', barro: '#9a6a4c' }), x, 1018, 0.999, 4); A.brotar(tl, b, 3.06 + i * 0.07, 0.3); tl.to(b, { keyframes: { rotation: [0, 4, -4, 0] }, duration: 1.4, ease: 'sine.inOut' }, 3.5 + i * 0.05); });
+      UCC.rotulo(tl, '#s07-s1', 3.02, TT - 0.16, { din: 0.25 });
+      tl.fromTo('#s07-mapa', { scale: 1.25, transformOrigin: '430px 820px', y: -20 }, { scale: 1, y: 0, duration: 1.6, ease: 'power2.out' }, 0.5); tl.to('#s07-mapa', { scale: 1.04, duration: 1.2, ease: 'sine.inOut' }, 2.2); tl.to('#s07-mapa', { scale: 1.13, duration: TT - 3.4, ease: 'sine.inOut' }, 3.4);
+
+      // ---- el tren entre bananales
+      tl.set('#s07-tren', { opacity: 1, clipPath: 'inset(0px 0px 0px 1080px)' }, TT - 0.12); tl.to('#s07-tren', { clipPath: 'inset(0px 0px 0px 0px)', duration: 0.26, ease: 'power2.inOut' }, TT - 0.12); tl.set('#s07-mapa', { opacity: 0 }, TT + 0.16);
+      const V = 640, T0 = TT - 0.12, TF = 7.15, dF = D - TF; // corre parejo y frena suave frente al portal
+      const mover = (sel, f) => { tl.fromTo(sel, { x: 0 }, { x: -V * f * (TF - T0), duration: TF - T0, ease: 'none' }, T0); tl.to(sel, { x: -V * f * (TF - T0) - V * f * dF / 3, duration: dF, ease: 'power2.out' }, TF); };
+      mover('#s07-lejos', 0.08); mover('#s07-medio', 0.5); mover('#s07-cerca', 1); mover('#s07-frente', 1.7);
+      tl.fromTo('#s07-dur', { x: 0 }, { x: -92 * 13, duration: TF - T0, ease: 'none' }, T0); tl.to('#s07-dur', { x: -92 * 13 - 400, duration: dF, ease: 'power2.out' }, TF); $('dur').style.width = '3200px';
+      const me = $('medio'), ce = $('cerca'), fr = $('frente'), ink = { hoja: '#7f8f6a', tallo: '#a8a27c', fruta: '#97a35e' };
+      for (let i = 0; i < 11; i++) UCC.poner(me, UCC.banano(Object.assign({ h: 330, seed: 40 + i, racimo: i % 2 === 0 }, ink, { hoja: '#98a384' })), 60 + i * 215, 985, 1, 1);
+      const PX = 420 + V * (TF - T0) + V * dF / 3 + 100; // el portal queda centrado en x≈420 al frenar
+      for (let i = 0; i < 15; i++) { const x = -40 + i * 262; if (Math.abs(x - PX) > 330) UCC.poner(ce, UCC.banano(Object.assign({ h: 430, seed: 60 + i }, ink)), x, 1000, 1, 1); }
+      UCC.poner(ce, UCC.macondo({ h: 620, tronco: '#c3c2b8', hoja: '#8a9a6e', luz: '#a9b58a' }), PX + 350, 1000, 1, 2);
+      for (let i = 0; i < 12; i++) UCC.poner(fr, UCC.banano({ h: 900, seed: 80 + i, hoja: '#4f5a48', tallo: '#5c5a4a', racimo: false }), i * 480, 2250, 1, 1);
+      // portal de la finca
+      const po = UCC.h('div', '', ce, `position:absolute;left:${PX - 290}px;top:490px;width:580px;height:510px;z-index:3`);
+      po.innerHTML = '<svg width="580" height="510" viewBox="0 0 580 510" style="overflow:visible"><g fill="#6b5546" stroke="#2a2531" stroke-width="5"><rect x="10" y="60" width="38" height="450"/><rect x="532" y="60" width="38" height="450"/><rect x="-16" y="36" width="612" height="30" rx="6"/></g><path d="M120 66 V86 M460 66 V86" stroke="#2a2531" stroke-width="7"/><rect x="54" y="82" width="472" height="126" rx="8" fill="#39434a" stroke="#2a2531" stroke-width="6"/><rect x="66" y="92" width="448" height="106" rx="4" fill="none" stroke="#cbbd98" stroke-width="3"/></svg><div id="s07-letras" style="left:60px;top:81px"></div>';
+      'MACONDO'.split('').forEach((c, i) => { const s = UCC.h('span', '', $('letras')); s.textContent = c; tl.fromTo(s, { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.16, ease: 'power3.in' }, 7.86 + i * 0.075); });
+      // locomotora y vagón: la cámara viaja con el tren y se queda en la ventanilla
+      const co = $('conv'), tr = UCC.h('div', '', co, 'position:absolute;left:0;top:0;width:1500px;height:1920px;z-index:3');
+      const VW = 760, k = VW / 640, R = 1018, vy = R - 292 * k;
+      const vent = (i, html) => { const d = UCC.h('div', '', tr, `position:absolute;overflow:hidden;left:${[70, 210, 350, 490][i] * k - 2}px;top:${vy + 84 * k - 2}px;width:${96 * k + 4}px;height:${104 * k + 4}px;background:#d9c99c`); return d; };
+      const vs = [0, 1, 2, 3].map((i) => vent(i));
+      const gm = UCC.gabo(vs[2], { x: 50, y: 500, alto: 480, z: 2, vista: 'tresq', mira: 'D' }); [0, 3].forEach((i, j) => { const p = UCC.persona(vs[i], { x: 60, y: 470, alto: 440, z: 2, vista: 'tresq', mira: 'D', rostro: false, piel: '#8a7d78', pelo: { tipo: j ? 'largo' : 'corto', color: '#5c5250' }, ropa: { tipo: 'liso', color: '#a59a88', manga: 'larga' }, sombrero: j ? null : 'paja', sombreroColor: '#b9ad92' }); A.respirar(tl, p, T0, D - T0, 0.9 + j * 0.2); });
+      vs.forEach((v) => UCC.h('div', '', v, 'position:absolute;left:0;top:0;width:100%;height:100%;z-index:6;background:linear-gradient(115deg,rgba(255,255,255,.34) 0 18%,transparent 18% 34%,rgba(255,255,255,.2) 34% 42%,transparent 42%)'));
+      const vg = UCC.h('div', '', tr, `position:absolute;left:0;top:${vy}px;z-index:3`); vg.innerHTML = UCC.vagon({ w: VW, color: '#7d6a58', techo: '#3b3944' });
+      const lo = UCC.h('div', '', tr, `position:absolute;left:${VW + 26}px;top:${R - 292 * 1.12}px;z-index:3`); lo.innerHTML = UCC.locomotora({ w: 600 * 1.12 }); UCC.h('div', '', tr, `position:absolute;left:${VW - 8}px;top:${R - 84}px;width:60px;height:12px;background:#2a2531`);
+      const giros = V * (TF - T0) / 300; [vg, lo].forEach((e) => { A.rodar(tl, e, T0, TF - T0, giros); e.querySelectorAll('[data-eje]').forEach((w) => tl.to(w, { rotation: 360 * (giros + V * dF / 3 / 300), duration: dF, ease: 'power2.out' }, TF)); });
+      const bi = lo.querySelector('.lo-biela'); for (let i = 0; i < 24; i++) tl.to(bi, { keyframes: { x: [0, 16, 0, -16, 0], y: [-14, 0, 14, 0, -14] }, duration: 0.22 + i * i * 0.0009, ease: 'none' }, T0 + i * 0.16);
+      tl.fromTo(tr, { x: -VW + 40 }, { x: -VW + 60, duration: 0.75, ease: 'none' }, T0); tl.to(tr, { x: 20, duration: 0.95, ease: 'power2.inOut' }, T0 + 0.75);
+      for (let i = 0; i < 34; i++) tl.to(tr, { y: i % 2 ? 0 : -3, duration: 0.07 + i * 0.002, ease: 'sine.inOut' }, T0 + i * 0.12);
+      // humo de la chimenea que se va quedando atrás
+      const hm = $('humo'), r = UCC.rng(77); hm.style.zIndex = 2;
+      for (let i = 0; i < 24; i++) { const t = T0 + i * 0.15, dl = t - T0, cx = (dl < 0.75 ? -VW + 50 : dl < 1.7 ? -VW + 50 + (VW - 30) * (dl - 0.75) / 0.95 : 20) + VW + 26 + 535, h = UCC.poner(hm, UCC.humo(150), cx, 716, 1, 1); tl.set(h, { opacity: 0, scale: 0.35, transformOrigin: '50% 70%' }, 0); tl.set(h, { opacity: 0.62 }, t); tl.to(h, { x: -420 - r() * 160, y: -110 - r() * 80, scale: 1.8, opacity: 0, duration: 1.15, ease: 'power1.out' }, t + 0.001); }
+      // él mira pasar el portal
+      A.respirar(tl, gm, T0, D - T0, 1); A.parpadear(tl, gm, [6, 7.1, 8]); A.expresion(tl, gm, 7.9, 'sorpresa', 0.2); A.expresion(tl, gm, 8.35, 'tranquilo', 0.3); A.mirar(tl, gm, 6.2, 1, 0, 0.3, 3); A.mirar(tl, gm, 7.2, 3, -2, 0.35, -9); tl.to(gm.mov, { x: 5, duration: 0.5, ease: 'power2.out' }, 7.25); A.mirar(tl, gm, 8.3, 0, -3, 0.5, -13);
+      tl.fromTo('#s07-tren', { scale: 1.04, transformOrigin: '480px 850px' }, { scale: 1, duration: 0.9, ease: 'sine.out' }, T0); tl.to('#s07-tren', { scale: 1.3, duration: 1.0, ease: 'power2.inOut' }, 6.1); tl.to('#s07-tren', { scale: 1, duration: 0.75, ease: 'power2.inOut' }, 7.2); tl.to('#s07-tren', { scale: 1.05, duration: D - 7.95, ease: 'sine.inOut' }, 7.95);
+      UCC.acabado(tl, root, D, 0.34);
+      window.__timelines['s07'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,1184 @@
+{
+ "fuente": "canal/voces/completa-ignacio-narrador.words.json",
+ "texto_revisado_contra": "02-guion.md",
+ "estilo": {
+  "color": "#fbf7ee",
+  "borde": "#000",
+  "clave": "#f0b46a",
+  "zona_y": [
+   1020,
+   1260
+  ]
+ },
+ "bloques": [
+  {
+   "inicio": 0.299,
+   "fin": 1.536,
+   "texto": "Armero estaba construido",
+   "palabras": [
+    {
+     "texto": "Armero",
+     "inicio": 0.299,
+     "fin": 0.64,
+     "clave": false
+    },
+    {
+     "texto": "estaba",
+     "inicio": 0.683,
+     "fin": 0.939,
+     "clave": false
+    },
+    {
+     "texto": "construido",
+     "inicio": 0.981,
+     "fin": 1.536,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 1.579,
+   "fin": 2.176,
+   "texto": "sobre el lodo",
+   "palabras": [
+    {
+     "texto": "sobre",
+     "inicio": 1.579,
+     "fin": 1.792,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 1.835,
+     "fin": 1.877,
+     "clave": false
+    },
+    {
+     "texto": "lodo",
+     "inicio": 1.963,
+     "fin": 2.176,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 2.261,
+   "fin": 3.435,
+   "texto": "de otra tragedia.",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 2.261,
+     "fin": 2.347,
+     "clave": false
+    },
+    {
+     "texto": "otra",
+     "inicio": 2.389,
+     "fin": 2.603,
+     "clave": false
+    },
+    {
+     "texto": "tragedia.",
+     "inicio": 2.688,
+     "fin": 3.435,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 3.84,
+   "fin": 5.611,
+   "texto": "En 1845,",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 3.84,
+     "fin": 3.925,
+     "clave": false
+    },
+    {
+     "texto": "1845,",
+     "inicio": 3.968,
+     "fin": 5.611,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 5.76,
+   "fin": 6.784,
+   "texto": "el Ruiz ya había",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 5.76,
+     "fin": 6.016,
+     "clave": false
+    },
+    {
+     "texto": "Ruiz",
+     "inicio": 6.059,
+     "fin": 6.272,
+     "clave": false
+    },
+    {
+     "texto": "ya",
+     "inicio": 6.357,
+     "fin": 6.528,
+     "clave": false
+    },
+    {
+     "texto": "había",
+     "inicio": 6.571,
+     "fin": 6.784,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 6.827,
+   "fin": 7.637,
+   "texto": "mandado lodo por",
+   "palabras": [
+    {
+     "texto": "mandado",
+     "inicio": 6.827,
+     "fin": 7.168,
+     "clave": false
+    },
+    {
+     "texto": "lodo",
+     "inicio": 7.211,
+     "fin": 7.467,
+     "clave": false
+    },
+    {
+     "texto": "por",
+     "inicio": 7.509,
+     "fin": 7.637,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 7.68,
+   "fin": 8.832,
+   "texto": "ese mismo río.",
+   "palabras": [
+    {
+     "texto": "ese",
+     "inicio": 7.68,
+     "fin": 7.851,
+     "clave": false
+    },
+    {
+     "texto": "mismo",
+     "inicio": 7.893,
+     "fin": 8.149,
+     "clave": false
+    },
+    {
+     "texto": "río.",
+     "inicio": 8.235,
+     "fin": 8.832,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 9.173,
+   "fin": 10.069,
+   "texto": "Encima creció la",
+   "palabras": [
+    {
+     "texto": "Encima",
+     "inicio": 9.173,
+     "fin": 9.557,
+     "clave": false
+    },
+    {
+     "texto": "creció",
+     "inicio": 9.643,
+     "fin": 9.941,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 9.984,
+     "fin": 10.069,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 10.112,
+   "fin": 11.514,
+   "texto": "Ciudad Blanca del algodón.",
+   "palabras": [
+    {
+     "texto": "Ciudad",
+     "inicio": 10.112,
+     "fin": 10.368,
+     "clave": true
+    },
+    {
+     "texto": "Blanca",
+     "inicio": 10.411,
+     "fin": 10.752,
+     "clave": true
+    },
+    {
+     "texto": "del",
+     "inicio": 10.837,
+     "fin": 10.923,
+     "clave": false
+    },
+    {
+     "texto": "algodón.",
+     "inicio": 10.965,
+     "fin": 11.514,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 11.679,
+   "fin": 12.532,
+   "texto": "Hacía un año que",
+   "palabras": [
+    {
+     "texto": "Hacía",
+     "inicio": 11.679,
+     "fin": 12.02,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 12.063,
+     "fin": 12.106,
+     "clave": false
+    },
+    {
+     "texto": "año",
+     "inicio": 12.148,
+     "fin": 12.404,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 12.447,
+     "fin": 12.532,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 12.575,
+   "fin": 13.748,
+   "texto": "el volcán avisaba.",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 12.575,
+     "fin": 12.618,
+     "clave": false
+    },
+    {
+     "texto": "volcán",
+     "inicio": 12.66,
+     "fin": 12.959,
+     "clave": true
+    },
+    {
+     "texto": "avisaba.",
+     "inicio": 13.002,
+     "fin": 13.748,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 14.068,
+   "fin": 15.135,
+   "texto": "Un mapa ya marcaba",
+   "palabras": [
+    {
+     "texto": "Un",
+     "inicio": 14.068,
+     "fin": 14.196,
+     "clave": false
+    },
+    {
+     "texto": "mapa",
+     "inicio": 14.239,
+     "fin": 14.495,
+     "clave": false
+    },
+    {
+     "texto": "ya",
+     "inicio": 14.538,
+     "fin": 14.708,
+     "clave": false
+    },
+    {
+     "texto": "marcaba",
+     "inicio": 14.751,
+     "fin": 15.135,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 15.178,
+   "fin": 15.775,
+   "texto": "a Armero como",
+   "palabras": [
+    {
+     "texto": "a",
+     "inicio": 15.178,
+     "fin": 15.22,
+     "clave": false
+    },
+    {
+     "texto": "Armero",
+     "inicio": 15.263,
+     "fin": 15.519,
+     "clave": false
+    },
+    {
+     "texto": "como",
+     "inicio": 15.604,
+     "fin": 15.775,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 15.818,
+   "fin": 16.756,
+   "texto": "zona de lodo.",
+   "palabras": [
+    {
+     "texto": "zona",
+     "inicio": 15.818,
+     "fin": 16.074,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 16.116,
+     "fin": 16.202,
+     "clave": true
+    },
+    {
+     "texto": "lodo.",
+     "inicio": 16.244,
+     "fin": 16.756,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 17.055,
+   "fin": 17.496,
+   "texto": "El 13 de",
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 17.055,
+     "fin": 17.183,
+     "clave": false
+    },
+    {
+     "texto": "13",
+     "inicio": 17.226,
+     "fin": 17.334,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 17.388,
+     "fin": 17.496,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 17.55,
+   "fin": 18.932,
+   "texto": "noviembre cayó ceniza,",
+   "palabras": [
+    {
+     "texto": "noviembre",
+     "inicio": 17.55,
+     "fin": 18.036,
+     "clave": false
+    },
+    {
+     "texto": "cayó",
+     "inicio": 18.079,
+     "fin": 18.335,
+     "clave": false
+    },
+    {
+     "texto": "ceniza,",
+     "inicio": 18.378,
+     "fin": 18.932,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 19.103,
+   "fin": 19.658,
+   "texto": "y les pidieron",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 19.103,
+     "fin": 19.146,
+     "clave": false
+    },
+    {
+     "texto": "les",
+     "inicio": 19.188,
+     "fin": 19.274,
+     "clave": false
+    },
+    {
+     "texto": "pidieron",
+     "inicio": 19.316,
+     "fin": 19.658,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 19.7,
+   "fin": 20.895,
+   "texto": "quedarse en casa.",
+   "palabras": [
+    {
+     "texto": "quedarse",
+     "inicio": 19.7,
+     "fin": 20.084,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 20.127,
+     "fin": 20.17,
+     "clave": false
+    },
+    {
+     "texto": "casa.",
+     "inicio": 20.212,
+     "fin": 20.895,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 21.279,
+   "fin": 22.367,
+   "texto": "Pasadas las nueve,",
+   "palabras": [
+    {
+     "texto": "Pasadas",
+     "inicio": 21.279,
+     "fin": 21.748,
+     "clave": false
+    },
+    {
+     "texto": "las",
+     "inicio": 21.791,
+     "fin": 21.919,
+     "clave": false
+    },
+    {
+     "texto": "nueve,",
+     "inicio": 21.962,
+     "fin": 22.367,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 22.516,
+   "fin": 24.039,
+   "texto": "el Ruiz hizo erupción.",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 22.516,
+     "fin": 22.73,
+     "clave": false
+    },
+    {
+     "texto": "Ruiz",
+     "inicio": 22.772,
+     "fin": 22.986,
+     "clave": false
+    },
+    {
+     "texto": "hizo",
+     "inicio": 23.071,
+     "fin": 23.327,
+     "clave": false
+    },
+    {
+     "texto": "erupción.",
+     "inicio": 23.37,
+     "fin": 24.039,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 24.323,
+   "fin": 25.091,
+   "texto": "No fue lava:",
+   "palabras": [
+    {
+     "texto": "No",
+     "inicio": 24.323,
+     "fin": 24.451,
+     "clave": false
+    },
+    {
+     "texto": "fue",
+     "inicio": 24.494,
+     "fin": 24.622,
+     "clave": false
+    },
+    {
+     "texto": "lava:",
+     "inicio": 24.665,
+     "fin": 25.091,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 25.305,
+   "fin": 26.947,
+   "texto": "derritió parte del glaciar.",
+   "palabras": [
+    {
+     "texto": "derritió",
+     "inicio": 25.305,
+     "fin": 25.732,
+     "clave": false
+    },
+    {
+     "texto": "parte",
+     "inicio": 25.774,
+     "fin": 26.03,
+     "clave": false
+    },
+    {
+     "texto": "del",
+     "inicio": 26.073,
+     "fin": 26.201,
+     "clave": false
+    },
+    {
+     "texto": "glaciar.",
+     "inicio": 26.244,
+     "fin": 26.947,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 27.267,
+   "fin": 27.865,
+   "texto": "Hubo al menos",
+   "palabras": [
+    {
+     "texto": "Hubo",
+     "inicio": 27.267,
+     "fin": 27.481,
+     "clave": false
+    },
+    {
+     "texto": "al",
+     "inicio": 27.523,
+     "fin": 27.566,
+     "clave": false
+    },
+    {
+     "texto": "menos",
+     "inicio": 27.609,
+     "fin": 27.865,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 27.907,
+   "fin": 29.038,
+   "texto": "dos horas para salir.",
+   "palabras": [
+    {
+     "texto": "dos",
+     "inicio": 27.907,
+     "fin": 28.035,
+     "clave": true
+    },
+    {
+     "texto": "horas",
+     "inicio": 28.078,
+     "fin": 28.334,
+     "clave": true
+    },
+    {
+     "texto": "para",
+     "inicio": 28.419,
+     "fin": 28.547,
+     "clave": false
+    },
+    {
+     "texto": "salir.",
+     "inicio": 28.59,
+     "fin": 29.038,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 29.23,
+   "fin": 29.828,
+   "texto": "La alerta no",
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 29.23,
+     "fin": 29.358,
+     "clave": false
+    },
+    {
+     "texto": "alerta",
+     "inicio": 29.401,
+     "fin": 29.7,
+     "clave": true
+    },
+    {
+     "texto": "no",
+     "inicio": 29.742,
+     "fin": 29.828,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 29.87,
+   "fin": 30.638,
+   "texto": "llegó a tiempo.",
+   "palabras": [
+    {
+     "texto": "llegó",
+     "inicio": 29.87,
+     "fin": 30.126,
+     "clave": false
+    },
+    {
+     "texto": "a",
+     "inicio": 30.169,
+     "fin": 30.212,
+     "clave": false
+    },
+    {
+     "texto": "tiempo.",
+     "inicio": 30.254,
+     "fin": 30.638,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 30.809,
+   "fin": 31.15,
+   "texto": "Hacia las",
+   "palabras": [
+    {
+     "texto": "Hacia",
+     "inicio": 30.809,
+     "fin": 31.022,
+     "clave": false
+    },
+    {
+     "texto": "las",
+     "inicio": 31.065,
+     "fin": 31.15,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 31.193,
+   "fin": 31.94,
+   "texto": "once y media,",
+   "palabras": [
+    {
+     "texto": "once",
+     "inicio": 31.193,
+     "fin": 31.321,
+     "clave": true
+    },
+    {
+     "texto": "y",
+     "inicio": 31.534,
+     "fin": 31.577,
+     "clave": true
+    },
+    {
+     "texto": "media,",
+     "inicio": 31.619,
+     "fin": 31.94,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 32.132,
+   "fin": 32.857,
+   "texto": "a oscuras,",
+   "palabras": [
+    {
+     "texto": "a",
+     "inicio": 32.132,
+     "fin": 32.217,
+     "clave": false
+    },
+    {
+     "texto": "oscuras,",
+     "inicio": 32.26,
+     "fin": 32.857,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 33.07,
+   "fin": 33.923,
+   "texto": "el lodo sepultó",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 33.07,
+     "fin": 33.198,
+     "clave": false
+    },
+    {
+     "texto": "lodo",
+     "inicio": 33.241,
+     "fin": 33.454,
+     "clave": false
+    },
+    {
+     "texto": "sepultó",
+     "inicio": 33.497,
+     "fin": 33.923,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 33.966,
+   "fin": 34.649,
+   "texto": "la mayor parte",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 33.966,
+     "fin": 34.051,
+     "clave": false
+    },
+    {
+     "texto": "mayor",
+     "inicio": 34.094,
+     "fin": 34.307,
+     "clave": false
+    },
+    {
+     "texto": "parte",
+     "inicio": 34.393,
+     "fin": 34.649,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 34.691,
+   "fin": 35.406,
+   "texto": "del pueblo.",
+   "palabras": [
+    {
+     "texto": "del",
+     "inicio": 34.691,
+     "fin": 34.777,
+     "clave": false
+    },
+    {
+     "texto": "pueblo.",
+     "inicio": 34.862,
+     "fin": 35.406,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 35.652,
+   "fin": 36.377,
+   "texto": "Murieron más de",
+   "palabras": [
+    {
+     "texto": "Murieron",
+     "inicio": 35.652,
+     "fin": 36.036,
+     "clave": false
+    },
+    {
+     "texto": "más",
+     "inicio": 36.079,
+     "fin": 36.292,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 36.335,
+     "fin": 36.377,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 36.42,
+   "fin": 37.956,
+   "texto": "23.000 personas.",
+   "palabras": [
+    {
+     "texto": "23.000",
+     "inicio": 36.42,
+     "fin": 37.103,
+     "clave": true
+    },
+    {
+     "texto": "personas.",
+     "inicio": 37.145,
+     "fin": 37.956,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 38.383,
+   "fin": 39.321,
+   "texto": "Omayra Sánchez,",
+   "palabras": [
+    {
+     "texto": "Omayra",
+     "inicio": 38.383,
+     "fin": 38.724,
+     "clave": true
+    },
+    {
+     "texto": "Sánchez,",
+     "inicio": 38.767,
+     "fin": 39.321,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 39.407,
+   "fin": 40.367,
+   "texto": "de trece años,",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 39.407,
+     "fin": 39.492,
+     "clave": false
+    },
+    {
+     "texto": "trece",
+     "inicio": 39.535,
+     "fin": 39.791,
+     "clave": true
+    },
+    {
+     "texto": "años,",
+     "inicio": 39.833,
+     "fin": 40.367,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 40.601,
+   "fin": 42.351,
+   "texto": "resistió unas sesenta horas.",
+   "palabras": [
+    {
+     "texto": "resistió",
+     "inicio": 40.601,
+     "fin": 41.113,
+     "clave": false
+    },
+    {
+     "texto": "unas",
+     "inicio": 41.156,
+     "fin": 41.284,
+     "clave": false
+    },
+    {
+     "texto": "sesenta",
+     "inicio": 41.369,
+     "fin": 41.796,
+     "clave": true
+    },
+    {
+     "texto": "horas.",
+     "inicio": 41.881,
+     "fin": 42.351,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 42.607,
+   "fin": 42.991,
+   "texto": "Murió el",
+   "palabras": [
+    {
+     "texto": "Murió",
+     "inicio": 42.607,
+     "fin": 42.905,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 42.948,
+     "fin": 42.991,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 43.033,
+   "fin": 44.304,
+   "texto": "16 de noviembre.",
+   "palabras": [
+    {
+     "texto": "16",
+     "inicio": 43.033,
+     "fin": 43.175,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 43.246,
+     "fin": 43.389,
+     "clave": true
+    },
+    {
+     "texto": "noviembre.",
+     "inicio": 43.46,
+     "fin": 44.304,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 44.508,
+   "fin": 45.319,
+   "texto": "Hoy Armero es",
+   "palabras": [
+    {
+     "texto": "Hoy",
+     "inicio": 44.508,
+     "fin": 44.764,
+     "clave": false
+    },
+    {
+     "texto": "Armero",
+     "inicio": 44.849,
+     "fin": 45.148,
+     "clave": false
+    },
+    {
+     "texto": "es",
+     "inicio": 45.233,
+     "fin": 45.319,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 45.361,
+   "fin": 46.791,
+   "texto": "considerado camposanto,",
+   "palabras": [
+    {
+     "texto": "considerado",
+     "inicio": 45.361,
+     "fin": 45.959,
+     "clave": false
+    },
+    {
+     "texto": "camposanto,",
+     "inicio": 46.001,
+     "fin": 46.791,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 46.983,
+   "fin": 47.921,
+   "texto": "y Colombia creó",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 46.983,
+     "fin": 47.153,
+     "clave": false
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 47.196,
+     "fin": 47.58,
+     "clave": false
+    },
+    {
+     "texto": "creó",
+     "inicio": 47.665,
+     "fin": 47.921,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 47.964,
+   "fin": 48.647,
+   "texto": "su sistema de",
+   "palabras": [
+    {
+     "texto": "su",
+     "inicio": 47.964,
+     "fin": 48.092,
+     "clave": false
+    },
+    {
+     "texto": "sistema",
+     "inicio": 48.135,
+     "fin": 48.476,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 48.561,
+     "fin": 48.647,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 48.689,
+   "fin": 50.204,
+   "texto": "prevención de desastres.",
+   "palabras": [
+    {
+     "texto": "prevención",
+     "inicio": 48.689,
+     "fin": 49.201,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 49.244,
+     "fin": 49.329,
+     "clave": false
+    },
+    {
+     "texto": "desastres.",
+     "inicio": 49.372,
+     "fin": 50.204,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 50.566,
+   "fin": 51.804,
+   "texto": "Una alerta solo",
+   "palabras": [
+    {
+     "texto": "Una",
+     "inicio": 50.566,
+     "fin": 50.78,
+     "clave": false
+    },
+    {
+     "texto": "alerta",
+     "inicio": 50.822,
+     "fin": 51.164,
+     "clave": true
+    },
+    {
+     "texto": "solo",
+     "inicio": 51.377,
+     "fin": 51.804,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 51.846,
+   "fin": 52.614,
+   "texto": "salva si llega",
+   "palabras": [
+    {
+     "texto": "salva",
+     "inicio": 51.846,
+     "fin": 52.145,
+     "clave": true
+    },
+    {
+     "texto": "si",
+     "inicio": 52.23,
+     "fin": 52.358,
+     "clave": false
+    },
+    {
+     "texto": "llega",
+     "inicio": 52.401,
+     "fin": 52.614,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 52.742,
+   "fin": 53.374,
+   "texto": "a tiempo.",
+   "palabras": [
+    {
+     "texto": "a",
+     "inicio": 52.742,
+     "fin": 52.785,
+     "clave": false
+    },
+    {
+     "texto": "tiempo.",
+     "inicio": 52.828,
+     "fin": 53.374,
+     "clave": true
+    }
+   ]
+  }
+ ]
+}

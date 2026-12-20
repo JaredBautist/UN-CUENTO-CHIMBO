@@ -1,0 +1,175 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #060a0f; }
+    #s08-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s08-cam .capa { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s08-tit { top: 340px; font-size: 110px; }
+    #s08-tit small { display: block; font-family: 'EB Garamond', serif; font-style: italic; text-transform: none; font-weight: 400; font-size: 40px; margin-top: 4px; }
+    .s08-farol { position: absolute; width: 60px; height: 420px; }
+    .s08-luz { position: absolute; left: -170px; top: -150px; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(255,205,120,.55), rgba(255,180,90,.12) 45%, rgba(255,170,80,0) 70%); }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div id="s08-cam">
+      <div id="s08-cielo" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs><linearGradient id="s08-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1621"/><stop offset=".55" stop-color="#14283a"/><stop offset="1" stop-color="#0a121a"/></linearGradient></defs>
+          <defs><radialGradient id="s08-halo"><stop offset="0" stop-color="#6a84a0" stop-opacity=".55"/><stop offset="1" stop-color="#0a1621" stop-opacity="0"/></radialGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s08-gc)"/>
+          <ellipse id="s08-resplandor" opacity=".6" cx="760" cy="520" rx="620" ry="360" fill="url(#s08-halo)"/>
+          <g id="s08-nubes" style="filter:blur(6px)"><ellipse cx="200" cy="180" rx="420" ry="150" fill="#121e2a"/><ellipse cx="800" cy="140" rx="460" ry="160" fill="#142230"/><ellipse cx="1200" cy="260" rx="380" ry="140" fill="#101a25"/><ellipse cx="500" cy="380" rx="480" ry="140" fill="#1a2a3a"/><ellipse cx="1050" cy="460" rx="420" ry="120" fill="#182736"/><ellipse cx="150" cy="560" rx="380" ry="110" fill="#172533"/><ellipse cx="700" cy="640" rx="460" ry="100" fill="#1d2e3e"/><ellipse cx="1150" cy="720" rx="320" ry="80" fill="#1a2a39"/><ellipse cx="350" cy="800" rx="360" ry="70" fill="#1c2c3b"/></g>
+          <path id="s08-rayo" d="M260 120 L300 300 L250 320 L320 520 L280 540 L340 740" stroke="#eef3ff" stroke-width="7" fill="none" stroke-linejoin="bevel" opacity="0"/>
+        </svg>
+      </div>
+      <div id="s08-pueblo" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <g id="s08-sil" fill="#25394d">
+            <path d="M0 1160 L0 1000 L60 950 L260 950 L320 1000 L320 1160Z"/>
+            <path d="M330 1160 L330 1010 L380 960 L520 960 L570 1010 L570 1160Z"/>
+            <path d="M590 1160 L590 940 L660 940 L660 760 L680 730 L700 760 L700 940 L780 940 L780 1160Z"/>
+            <rect x="676" y="690" width="8" height="40"/><rect x="664" y="702" width="32" height="7"/>
+            <path d="M800 1160 L800 1000 L850 955 L1010 955 L1060 1000 L1060 1160Z"/>
+            <path d="M1070 1160 L1070 990 L1120 950 L1280 950 L1280 1160Z"/>
+          </g>
+          <!-- leve reflejo del resplandor de las nubes en techos y torre -->
+          <g stroke="#7f9db6" stroke-width="4" fill="none" stroke-linejoin="round" opacity=".45">
+            <path d="M0 1000 L60 950 L260 950 L320 1000"/><path d="M330 1010 L380 960 L520 960 L570 1010"/>
+            <path d="M590 940 L660 940 L660 760 L680 730 L700 760 L700 940 L780 940"/>
+            <path d="M800 1000 L850 955 L1010 955 L1060 1000"/><path d="M1070 990 L1120 950 L1280 950"/>
+          </g>
+          <g id="s08-ventanas" fill="#ffcf85">
+            <rect x="120" y="1040" width="40" height="50" opacity=".85"/><rect x="420" y="1050" width="36" height="46" opacity=".75"/>
+            <rect x="880" y="1040" width="40" height="50" opacity=".8"/><rect x="1150" y="1030" width="36" height="48" opacity=".7"/>
+          </g>
+          <rect x="0" y="1160" width="1280" height="760" fill="#0e1823"/>
+          <g fill="#14212e"><ellipse cx="300" cy="1420" rx="300" ry="20"/><ellipse cx="900" cy="1600" rx="360" ry="24"/></g>
+        </svg>
+        <div id="s08-faroles"></div>
+      </div>
+      <div id="s08-lodo" class="capa" style="left:0">
+        <!-- ola de lodo abstracta: capas con volumen, cresta que se enrolla, espuma y turbulencia (sin objetos) -->
+        <svg width="2600" height="1920" viewBox="0 0 2600 1920" style="position:absolute;left:0;top:0;overflow:visible">
+          <defs>
+            <filter id="s08-turb" x="-10%" y="-20%" width="120%" height="140%">
+              <feTurbulence id="s08-tn" type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="3" seed="3" result="n"/>
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="38" xChannelSelector="R" yChannelSelector="G" result="d"/>
+              <feTurbulence id="s08-tt" type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="7" result="t"/>
+              <feColorMatrix in="t" type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.07  0 0 0 0 0.05  0 0 0 2 -0.95" result="tm"/>
+              <feComposite in="tm" in2="d" operator="in" result="tex"/>
+              <feMerge><feMergeNode in="d"/><feMergeNode in="tex"/></feMerge>
+            </filter>
+            <linearGradient id="s08-gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e5743"/><stop offset=".4" stop-color="#4a3a2d"/><stop offset="1" stop-color="#2a211a"/></linearGradient>
+            <linearGradient id="s08-gm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a7058"/><stop offset=".5" stop-color="#5e4a39"/><stop offset="1" stop-color="#3a2d23"/></linearGradient>
+          </defs>
+          <!-- tres lenguas de lodo a distintas alturas; los contornos se generan abajo (ver olaLenguas) -->
+          <g filter="url(#s08-turb)" id="s08-lenguas"></g>
+          <g id="s08-gotas" fill="#d9c8a8" opacity=".8"></g>
+        </svg>
+      </div>
+      <div id="s08-lluvia" class="capa"></div>
+    </div>
+    <div id="s08-flash" style="position:absolute;inset:0;background:#dfe8ff;opacity:0;z-index:70;mix-blend-mode:screen"></div>
+    <div id="s08-negro" style="position:absolute;inset:0;background:#000;z-index:80"></div>
+    <div id="s08-tit" class="ucc-tit" style="z-index:85">11:30 p. m.<small>aproximadamente</small></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s08-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 6);
+      const tl = gsap.timeline({ paused: true });
+      // faroles del parque que se apagan uno por uno
+      const fc = document.getElementById('s08-faroles');
+      const luces = [];
+      [[160, 1180], [420, 1220], [700, 1200], [980, 1230], [1180, 1190]].forEach(([x, y], i) => {
+        const f = UCC.h('div', 's08-farol', fc, `left:${x - 30}px;top:${y - 420}px`);
+        f.innerHTML = '<svg width="60" height="420" viewBox="0 0 60 420"><rect x="26" y="40" width="8" height="380" fill="#0b1118"/><path d="M14 40 L46 40 L40 8 L20 8Z" fill="#0b1118"/><rect x="20" y="14" width="20" height="24" fill="#ffd590" class="bombillo"/></svg>';
+        const luz = UCC.h('div', 's08-luz', f);
+        luces.push([luz, f.querySelector('.bombillo')]);
+      });
+      // voz: "once y media" 0.4 · "a oscuras" 1.54 · "el lodo" 2.52 · "el pueblo" 4.14 (segundos dentro de la escena)
+      const tOff = 0.85, step = 0.14;
+      luces.forEach(([luz, b], i) => {
+        const t = tOff + [2, 0, 3, 1, 4][i] * step;
+        tl.to(luz, { opacity: 0.3, duration: 0.05 }, t);
+        tl.to(luz, { opacity: 0.9, duration: 0.05 }, t + 0.07);
+        tl.to(luz, { opacity: 0, duration: 0.12 }, t + 0.14);
+        tl.to(b, { attr: { fill: '#1b222a' }, duration: 0.12 }, t + 0.14);
+      });
+      tl.to('#s08-ventanas rect', { opacity: 0, duration: 0.1, stagger: 0.08 }, tOff + 4 * step + 0.1);
+      // a oscuras, pero la luna sigue dibujando el pueblo
+      tl.to('#s08-pueblo', { filter: 'brightness(0.7)', duration: 0.5 }, tOff + 4 * step + 0.2);
+      tl.fromTo('#s08-nubes', { x: 0 }, { x: -90, duration: D, ease: 'none' }, 0);
+      // relámpagos: el cielo y el pueblo se encienden un instante
+      [[1.75, 0.5], [2.95, 0.65], [3.6, 0.35]].forEach(([t, f]) => {
+        tl.fromTo('#s08-flash', { opacity: 0 }, { opacity: f * 0.55, duration: 0.04, ease: 'none' }, t);
+        tl.fromTo('#s08-resplandor', { opacity: 0.6 }, { opacity: 1, duration: 0.04, ease: 'none' }, t);
+        tl.to('#s08-resplandor', { opacity: 0.6, duration: 0.35, ease: 'power2.out' }, t + 0.06);
+        tl.to('#s08-flash', { opacity: 0, duration: 0.28, ease: 'power2.out' }, t + 0.06);
+        tl.fromTo('#s08-rayo', { opacity: 0 }, { opacity: f > 0.4 ? 1 : 0, duration: 0.03 }, t);
+        tl.to('#s08-rayo', { opacity: 0, duration: 0.18 }, t + 0.1);
+      });
+      // la ola de lodo entra de izquierda a derecha y crece; la masa hierve (semilla de la turbulencia a 12 fps)
+      const tOla = 2.3;
+      tl.set('#s08-lodo', { x: -2700, y: 140 }, 0);
+      tl.fromTo('#s08-lodo', { x: -2700, y: 140 }, { x: -1300, y: -60, duration: 1.7, ease: 'power1.in' }, tOla);
+      // ola: lenguas con borde ondulado en todo el contorno (sin lados rectos); la de abajo va adelante, a ras de suelo
+      const NS = 'http://www.w3.org/2000/svg';
+      const lg = document.getElementById('s08-lenguas'); const ro = UCC.rng(42);
+      // contorno de una lengua: lomo que baja hacia el frente (más gruesa atrás), nariz redondeada a ras de suelo
+      // y un frente que retrocede hacia abajo (más cerca de la cámara = más abajo), todo con ondas irregulares
+      const lengua = (top, amp, nx, ny, fill) => {
+        const lomo = (x) => ny - Math.min(ny - top, (nx - x) * 0.2);
+        let d = `M0 1940 L0 ${lomo(0)}`; let x = 0;
+        while (x < nx - 240) { const x2 = Math.min(nx - 240, x + 120 + ro() * 90); const y2 = lomo(x2) + (ro() - 0.5) * amp; d += ` Q${(x + x2) / 2} ${y2 - amp * (0.3 + ro() * 0.6)} ${x2} ${y2}`; x = x2; }
+        d += ` C${nx - 110} ${ny - 60} ${nx + 20} ${ny - 40} ${nx} ${ny}`;
+        let y = ny, fx = nx;
+        while (y < 1900) { const y2 = y + 80 + ro() * 50; const fx2 = fx - 25 - ro() * 45; d += ` Q${fx + 10 + ro() * 40} ${(y + y2) / 2 + (ro() - 0.5) * 20} ${fx2} ${y2}`; y = y2; fx = fx2; }
+        d += ` L${fx} 1940Z`;
+        const path = document.createElementNS(NS, 'path'); path.setAttribute('d', d); path.setAttribute('fill', fill);
+        return { path, d };
+      };
+      const capas = [ // [arriba, amplitud, nariz x, nariz y, color, adelanto extra en x]
+        [620, 120, 2150, 900, '#3e3027', 0],
+        [780, 100, 2380, 1030, 'url(#s08-gl)', 90],
+        [940, 80, 2590, 1160, 'url(#s08-gm)', 200],
+      ];
+      capas.forEach(([top, amp, nx, ny, fill, extra], i) => {
+        const g = document.createElementNS(NS, 'g'); lg.appendChild(g);
+        const { path } = lengua(top, amp, nx, ny, fill); g.appendChild(path);
+        // espuma: el mismo borde de arriba, entrecortado y claro
+        const esp = document.createElementNS(NS, 'path');
+        esp.setAttribute('d', path.getAttribute('d').replace(/^M0 1940 L/, 'M').split(' L')[0]);
+        esp.setAttribute('fill', 'none'); esp.setAttribute('stroke', '#d9c8a8'); esp.setAttribute('stroke-width', 10 + i * 4);
+        esp.setAttribute('stroke-dasharray', '60 22 26 30 90 16'); esp.setAttribute('stroke-linecap', 'round'); esp.setAttribute('opacity', '.8');
+        g.appendChild(esp);
+        // corrientes sobre la superficie que corren hacia el frente
+        for (let k = 0; k < 3; k++) {
+          const cy = top + 70 + k * 110 + i * 20; const c = document.createElementNS(NS, 'path');
+          c.setAttribute('d', `M${100 + k * 200} ${cy} C${800} ${cy - 30} ${1400} ${cy + 60} ${nx - 300 - k * 120} ${ny + 40 + k * 90}`);
+          c.setAttribute('fill', 'none'); c.setAttribute('stroke', '#8a7058'); c.setAttribute('stroke-width', 8); c.setAttribute('opacity', '.5');
+          c.setAttribute('stroke-dasharray', '140 90'); g.appendChild(c);
+          tl.fromTo(c, { strokeDashoffset: 0 }, { strokeDashoffset: -460, duration: D, ease: 'none' }, 0);
+        }
+        tl.fromTo(esp, { strokeDashoffset: 0 }, { strokeDashoffset: -300, duration: D, ease: 'none' }, 0);
+        if (extra) tl.fromTo(g, { x: -extra }, { x: extra * 0.5, duration: 1.7, ease: 'power1.in' }, tOla);
+      });
+      for (let f = 0; f * (1 / 12) < D; f++) { tl.set('#s08-tn', { attr: { seed: 3 + f } }, f / 12); tl.set('#s08-tt', { attr: { seed: 7 + f } }, f / 12); }
+      const gotas = document.getElementById('s08-gotas'); const rg = UCC.rng(88);
+      for (let i = 0; i < 26; i++) {
+        const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        const cx = 2050 + rg() * 560, cy = 880 + rg() * 280; c.setAttribute('cx', cx); c.setAttribute('cy', cy); c.setAttribute('r', 4 + rg() * 9); gotas.appendChild(c);
+        const t = tOla + rg() * 1.4;
+        tl.fromTo(c, { x: 0, y: 0, opacity: 0 }, { keyframes: { x: [0, 40 + rg() * 80], y: [0, -120 - rg() * 120], opacity: [1, 0] }, duration: 0.6, ease: 'none' }, t);
+      }
+      // fundido a negro cuando la voz dice "el pueblo"
+      tl.fromTo('#s08-negro', { opacity: 0 }, { opacity: 1, duration: D - 4.15, ease: 'power1.in' }, 4.15);
+      UCC.particulas(tl, document.getElementById('s08-lluvia'), { n: 110, seed: 13, d: D, w: 1280, tipo: 'lluvia', color: 'rgba(150,175,200,.35)' });
+      UCC.camara(tl, D, cam, { scale: 1.04, x: 0, transformOrigin: '540px 1100px' }, { scale: 1.12, x: -10 }, [['#s08-pueblo', -30, 0]]);
+      UCC.rotulo(tl, '#s08-tit', 0.35, 4.0);
+      UCC.acabado(tl, root, D, 0.7);
+      window.__timelines['s08'] = tl;
+    })();
+  </script>
+</template>

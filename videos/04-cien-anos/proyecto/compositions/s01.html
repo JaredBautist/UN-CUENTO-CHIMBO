@@ -1,0 +1,135 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #4d635e; }
+    #s01-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s01-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s01-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s01-tit { top: 340px; left: 90px; width: 800px; font-size: 98px; } #s01-tit b { color: #ffc861; display: block; font-size: 128px; }
+    #s01-n1, #s01-n2 { left: 90px; width: 800px; top: 576px; font-size: 48px; font-weight: 600; }
+    .s01-hoja { position: absolute; background: #fffaf0; box-shadow: 0 6px 14px rgba(30,20,10,.28), inset 0 0 0 2px #e6dbc2; }
+    .s01-mon { position: absolute; width: 50px; height: 26px; border-radius: 50%; background: #e9c15a; box-shadow: 0 7px 0 #a87a26, inset 0 0 0 4px #f7dc8e; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div id="s01-cam">
+      <div id="s01-fondo" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920">
+        <defs><linearGradient id="s01-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#41564f"/><stop offset=".5" stop-color="#6d857c"/></linearGradient><linearGradient id="s01-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b5"/><stop offset="1" stop-color="#e8c98a"/></linearGradient></defs>
+        <rect width="1280" height="1920" fill="url(#s01-g)"/><rect y="640" width="1280" height="330" fill="#a98560"/><g stroke="#8a6a4a" stroke-width="5"><path d="M0 660 H1280"/><path d="M80 660 V970 M240 660 V970 M400 660 V970 M560 660 V970 M720 660 V970 M880 660 V970 M1040 660 V970 M1200 660 V970"/></g>
+        <g fill="url(#s01-v)"><path d="M130 60 h200 v220 h-200z"/><path d="M950 60 h200 v220 h-200z"/></g><g stroke="#36463f" stroke-width="12" fill="none"><path d="M130 60 h200 v220 h-200z M230 60 v220 M130 170 h200"/><path d="M950 60 h200 v220 h-200z M1050 60 v220 M950 170 h200"/></g>
+        <circle cx="640" cy="170" r="84" fill="#f6efdc" stroke="#2f3d38" stroke-width="12"/><g stroke="#2a2531" stroke-width="5"><path d="M640 100 v14" transform="rotate(0 640 170)"/><path d="M640 100 v14" transform="rotate(30 640 170)"/><path d="M640 100 v14" transform="rotate(60 640 170)"/><path d="M640 100 v14" transform="rotate(90 640 170)"/><path d="M640 100 v14" transform="rotate(120 640 170)"/><path d="M640 100 v14" transform="rotate(150 640 170)"/><path d="M640 100 v14" transform="rotate(180 640 170)"/><path d="M640 100 v14" transform="rotate(210 640 170)"/><path d="M640 100 v14" transform="rotate(240 640 170)"/><path d="M640 100 v14" transform="rotate(270 640 170)"/><path d="M640 100 v14" transform="rotate(300 640 170)"/><path d="M640 100 v14" transform="rotate(330 640 170)"/></g><path d="M640 170 L606 140" stroke="#2a2531" stroke-width="9" stroke-linecap="round"/><path id="s01-seg" d="M640 182 L640 108" stroke="#a8452f" stroke-width="5" stroke-linecap="round"/>
+        <path d="M130 280 L330 280 L560 970 L180 970 Z M950 280 L1150 280 L1100 970 L700 970 Z" fill="#ffe9b5" opacity=".10"/></svg></div>
+      <div id="s01-gente" class="actores"></div>
+      <div id="s01-mesa" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s01-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98350"/><stop offset="1" stop-color="#8f5d36"/></linearGradient></defs>
+        <path d="M-60 962 L1340 962 L1340 1440 L-60 1440 Z" fill="url(#s01-m)"/><path d="M-60 955 H1340 V970 H-60 Z" fill="#d9a56c"/><g stroke="#7d4e2c" stroke-width="3" opacity=".5"><path d="M-60 1040 C300 1030 700 1060 1340 1040 M-60 1130 C400 1140 800 1110 1340 1136 M-60 1250 C300 1236 900 1262 1340 1246 M-60 1360 C500 1350 800 1376 1340 1360"/></g>
+        <path d="M-60 1436 H1340 V1470 H-60 Z" fill="#e0ad74"/><rect x="-60" y="1470" width="1400" height="500" fill="#5c3a25"/><rect x="30" y="1510" width="184" height="126" fill="#35211a"/><g transform="rotate(-3 120 1580)"><rect x="48" y="1566" width="140" height="64" fill="#f1e3c0"/><path d="M48 1566 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="66" y="1548" width="120" height="30" fill="#fbf6e6" transform="rotate(-4 120 1560)"/><rect x="30" y="1660" width="184" height="126" fill="#35211a"/><g transform="rotate(2 120 1730)"><rect x="48" y="1716" width="140" height="64" fill="#c99a62"/><path d="M48 1716 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="66" y="1698" width="120" height="30" fill="#fbf6e6" transform="rotate(-3 120 1710)"/><rect x="30" y="1810" width="184" height="126" fill="#35211a"/><g transform="rotate(0 120 1880)"><rect x="48" y="1866" width="140" height="64" fill="#f1e3c0"/><path d="M48 1866 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="66" y="1848" width="120" height="30" fill="#fbf6e6" transform="rotate(-2 120 1860)"/><rect x="234" y="1510" width="184" height="126" fill="#35211a"/><g transform="rotate(0 324 1580)"><rect x="252" y="1566" width="140" height="64" fill="#d7c39a"/><path d="M252 1566 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="270" y="1548" width="120" height="30" fill="#fbf6e6" transform="rotate(1 324 1560)"/><rect x="234" y="1660" width="184" height="126" fill="#35211a"/><g transform="rotate(-2 324 1730)"><rect x="252" y="1716" width="140" height="64" fill="#e8dcc4"/><path d="M252 1716 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="270" y="1698" width="120" height="30" fill="#fbf6e6" transform="rotate(2 324 1710)"/><rect x="234" y="1810" width="184" height="126" fill="#35211a"/><g transform="rotate(3 324 1880)"><rect x="252" y="1866" width="140" height="64" fill="#d7c39a"/><path d="M252 1866 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="270" y="1848" width="120" height="30" fill="#fbf6e6" transform="rotate(3 324 1860)"/><rect x="438" y="1510" width="184" height="126" fill="#35211a"/><g transform="rotate(3 528 1580)"><rect x="456" y="1566" width="140" height="64" fill="#c99a62"/><path d="M456 1566 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="474" y="1548" width="120" height="30" fill="#fbf6e6" transform="rotate(-3 528 1560)"/><rect x="438" y="1660" width="184" height="126" fill="#35211a"/><g transform="rotate(1 528 1730)"><rect x="456" y="1716" width="140" height="64" fill="#f1e3c0"/><path d="M456 1716 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="474" y="1698" width="120" height="30" fill="#fbf6e6" transform="rotate(-2 528 1710)"/><rect x="438" y="1810" width="184" height="126" fill="#35211a"/><g transform="rotate(-1 528 1880)"><rect x="456" y="1866" width="140" height="64" fill="#c99a62"/><path d="M456 1866 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="474" y="1848" width="120" height="30" fill="#fbf6e6" transform="rotate(-1 528 1860)"/><rect x="642" y="1510" width="184" height="126" fill="#35211a"/><g transform="rotate(-1 732 1580)"><rect x="660" y="1566" width="140" height="64" fill="#e8dcc4"/><path d="M660 1566 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="678" y="1548" width="120" height="30" fill="#fbf6e6" transform="rotate(2 732 1560)"/><rect x="642" y="1660" width="184" height="126" fill="#35211a"/><g transform="rotate(-3 732 1730)"><rect x="660" y="1716" width="140" height="64" fill="#d7c39a"/><path d="M660 1716 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="678" y="1698" width="120" height="30" fill="#fbf6e6" transform="rotate(3 732 1710)"/><rect x="642" y="1810" width="184" height="126" fill="#35211a"/><g transform="rotate(2 732 1880)"><rect x="660" y="1866" width="140" height="64" fill="#e8dcc4"/><path d="M660 1866 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="678" y="1848" width="120" height="30" fill="#fbf6e6" transform="rotate(4 732 1860)"/><rect x="846" y="1510" width="184" height="126" fill="#35211a"/><g transform="rotate(2 936 1580)"><rect x="864" y="1566" width="140" height="64" fill="#f1e3c0"/><path d="M864 1566 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="882" y="1548" width="120" height="30" fill="#fbf6e6" transform="rotate(-2 936 1560)"/><rect x="846" y="1660" width="184" height="126" fill="#35211a"/><g transform="rotate(0 936 1730)"><rect x="864" y="1716" width="140" height="64" fill="#c99a62"/><path d="M864 1716 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="882" y="1698" width="120" height="30" fill="#fbf6e6" transform="rotate(-1 936 1710)"/><rect x="846" y="1810" width="184" height="126" fill="#35211a"/><g transform="rotate(-2 936 1880)"><rect x="864" y="1866" width="140" height="64" fill="#f1e3c0"/><path d="M864 1866 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="882" y="1848" width="120" height="30" fill="#fbf6e6" transform="rotate(0 936 1860)"/><rect x="1050" y="1510" width="184" height="126" fill="#35211a"/><g transform="rotate(-2 1140 1580)"><rect x="1068" y="1566" width="140" height="64" fill="#d7c39a"/><path d="M1068 1566 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="1086" y="1548" width="120" height="30" fill="#fbf6e6" transform="rotate(3 1140 1560)"/><rect x="1050" y="1660" width="184" height="126" fill="#35211a"/><g transform="rotate(3 1140 1730)"><rect x="1068" y="1716" width="140" height="64" fill="#e8dcc4"/><path d="M1068 1716 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="1086" y="1698" width="120" height="30" fill="#fbf6e6" transform="rotate(4 1140 1710)"/><rect x="1050" y="1810" width="184" height="126" fill="#35211a"/><g transform="rotate(1 1140 1880)"><rect x="1068" y="1866" width="140" height="64" fill="#d7c39a"/><path d="M1068 1866 l70 36 l70 -36" stroke="#a88c62" stroke-width="3" fill="none"/></g><rect x="1086" y="1848" width="120" height="30" fill="#fbf6e6" transform="rotate(-4 1140 1860)"/>
+        <g transform="translate(200 1300) rotate(-7)"><rect width="230" height="130" fill="#f1e3c0"/><path d="M0 0 L115 70 L230 0" stroke="#bfa676" stroke-width="5" fill="none"/><rect x="180" y="84" width="36" height="32" fill="#4f6f9a"/></g><g transform="translate(330 1270) rotate(9)"><rect width="220" height="126" fill="#fbf6e6"/><path d="M0 0 L110 66 L220 0" stroke="#c9b991" stroke-width="5" fill="none"/></g>
+        <g transform="translate(760 1300)"><rect width="190" height="96" rx="12" fill="#2a2531"/><rect x="14" y="12" width="162" height="64" rx="8" fill="#39507a"/></g></svg></div>
+      <div id="s01-cosas" class="actores"></div>
+      <div id="s01-fx" class="actores"></div>
+    </div>
+    <div id="s01-tit" class="ucc-tit">¿Mandó la mitad <b>equivocada?</b></div>
+    <div id="s01-n1" class="ucc-sub">así lo contaba García Márquez</div>
+    <div id="s01-n2" class="ucc-sub" style="opacity:0">según él, costaba 82 pesos y tenían 53</div>
+    <div id="s01-burst" style="position:absolute;inset:0;z-index:40"></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s01-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 6.29), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (s de escena): contaba .72 · plata 2.22 · mandó 2.92 · correo 3.34 · libro 3.88 · ¡Y 4.73 · mitad 5.08 · equivocada 5.46
+      const gente = $('gente'), cosas = $('cosas'), fx = $('fx'), Y = 1659, r = UCC.rng(12);
+      const g = UCC.gabo(gente, { x: 168, y: Y, alto: 950, z: 2, vista: 'frente' });
+      const m = UCC.mercedes(gente, { x: 752, y: Y, alto: 950, z: 2, vista: 'frente' });
+      // monedas: en la palma derecha en la miniatura y el final; en la izquierda mientras las cuenta
+      const MON = '<svg width="60" height="60" viewBox="0 0 60 60" style="overflow:visible"><circle cx="20" cy="34" r="17" fill="#a87a26"/><circle cx="20" cy="31" r="17" fill="#e9c15a"/><circle cx="42" cy="30" r="17" fill="#a87a26"/><circle cx="42" cy="27" r="17" fill="#f2d272"/><circle cx="42" cy="27" r="11" fill="none" stroke="#b98a2e" stroke-width="2.5"/></svg>';
+      const mon = UCC.enMano(m, 'I', MON, 92, 30, 46), monD = UCC.enMano(m, 'D', MON, 128, 30, 50);
+      A.respirar(tl, g, 0, 5.3, 1.1); A.respirar(tl, m, 0.2, 5.2, 1.3);
+
+      // balanza y paquete
+      const bal = UCC.poner(cosas, UCC.balanza({ w: 320 }), 458, 1010, 1, 1);
+      const plato = bal.querySelector('.bz-plato'), aguja = bal.querySelector('.bz-aguja'); tl.set(aguja, { svgOrigin: '150 136', rotation: -60 }, 0);
+      const ent = UCC.poner(cosas, UCC.paquete({ k: 0.82 }), 462, 822, 1, 3);
+      const p1 = UCC.poner(cosas, UCC.paquete({ mitad: '1' }), 330, 1008, 1.06, 5), p2 = UCC.poner(cosas, UCC.paquete({ mitad: '2' }), 590, 1008, 1.06, 5);
+      const sello = UCC.h('div', '', p2, 'position:absolute;left:118px;top:20px;width:74px;height:74px;opacity:0');
+      sello.innerHTML = '<svg width="74" height="74" viewBox="0 0 74 74"><g fill="none" stroke="#2f4a7a" stroke-width="4"><circle cx="37" cy="37" r="33"/><circle cx="37" cy="37" r="22"/><path d="M4 30 q16 -8 33 0 t33 0 M4 44 q16 -8 33 0 t33 0" stroke-width="3.4"/></g></svg>';
+
+      // ---- t=0: la miniatura (él se agarra la cabeza, ella con las monedas)
+      const manosCabeza = (t, d) => { A.mano(tl, g, 'I', t, 104, 742, d); A.mano(tl, g, 'D', t, 232, 742, d); };
+      manosCabeza(0, 0); tl.set(g.cabeza, { rotation: -7 }, 0); tl.set(m.cabeza, { rotation: 4 }, 0);
+      A.mano(tl, m, 'D', 0, 872, 850, 0, { nivel: monD }); A.mano(tl, m, 'I', 0, 700, 1080, 0, { nivel: mon }); tl.set(mon, { opacity: 0 }, 0);
+      const caras = (t, d) => { A.expresion(tl, g, t, 'sorpresa', d); A.expresion(tl, m, t, 'preocupacion', d); }; caras(0, 0); A.parpadear(tl, m, [0.4, 2, 3.7, 4.6]); A.parpadear(tl, g, [1.6, 2.5, 4.2]);
+      tl.set(ent, { opacity: 0 }, 0);
+      tl.set(p1, { rotation: -4, transformOrigin: '50% 100%' }, 0); tl.set(p2, { rotation: 4, transformOrigin: '50% 100%' }, 0);
+      tl.to(g.cabeza, { rotation: 7, duration: 0.36, ease: 'sine.inOut' }, 0.05); tl.to(g.cabeza, { rotation: -5, duration: 0.34, ease: 'sine.inOut' }, 0.42);
+      tl.to(p1, { rotation: -7, duration: 0.7, ease: 'sine.inOut' }, 0); tl.to(p2, { rotation: 7, duration: 0.7, ease: 'sine.inOut' }, 0);
+      // hojas en blanco volando, a los lados del título
+      [[-50, 170, 120, -18], [900, 190, 130, 16], [960, 500, 110, -24], [-70, 560, 110, 20], [440, 700, 92, 12], [1000, 860, 80, 28], [310, 60, 100, 10], [640, 40, 96, -14]].forEach(([x, y, w, a], i) => {
+        const hj = UCC.h('div', 's01-hoja', fx, `left:${x}px;top:${y}px;width:${w}px;height:${w * 1.3}px`);
+        tl.fromTo(hj, { x: 0, y: 0, rotation: a }, { x: (i % 2 ? 1 : -1) * 34, y: -46 - (i % 3) * 18, rotation: a + (i % 2 ? 22 : -22), duration: 0.95, ease: 'sine.inOut' }, 0);
+        tl.set(hj, { opacity: 0 }, 0.95);
+      });
+      // ---- .72 "contaba": ráfaga de hojas y vuelta atrás, a cómo pasó
+      const burst = $('burst');
+      for (let i = 0; i < 10; i++) { // cubren solo la franja de la gente (ahí está el corte); el título queda siempre libre
+        const b = i < 8, w = b ? 300 : 170, hj = UCC.h('div', 's01-hoja', burst, `left:${b ? -60 + (i % 4) * 285 : 120 + (i - 8) * 560}px;top:${b ? (i < 4 ? 664 : 812) + (i % 2) * 14 : 1180 + (i - 8) * 90}px;width:${w}px;height:${b ? 290 : 220}px;background:${i % 2 ? '#fffaf0' : '#efe5cf'}`);
+        tl.set(hj, { x: 1500, rotation: -20 }, 0);
+        tl.to(hj, { x: 0, rotation: r() * 6 - 3, duration: 0.17, ease: 'power2.out' }, 0.68 + (i % 4) * 0.02);
+        tl.to(hj, { x: -1700, rotation: 24, duration: 0.2, ease: 'power2.in' }, 0.95 + (i % 4) * 0.02);
+      }
+      tl.set(ent, { opacity: 1 }, 0.93); tl.set([p1, p2], { opacity: 0, rotation: 0 }, 0.93);
+      A.mano(tl, g, 'I', 0.93, 96, 1060, 0.001); A.mano(tl, g, 'D', 0.93, 250, 1030, 0.001); tl.set(g.cabeza, { rotation: 0 }, 0.94); A.mirar(tl, g, 0.94, 3, 1, 0.01, 4); A.expresion(tl, g, 0.93, 'neutral', 0.01); A.expresion(tl, m, 0.93, 'neutral', 0.01);
+      tl.set(mon, { opacity: 1 }, 0.93); tl.set(monD, { opacity: 0 }, 0.93); A.mano(tl, m, 'I', 0.93, 692, 905, 0.001, { nivel: mon }); A.mano(tl, m, 'D', 0.93, 846, 1080, 0.001);
+      // la balanza baja
+      tl.set([plato, ent], { y: -14 }, 0.94); tl.to([plato, ent], { y: 12, duration: 0.22, ease: 'power2.in' }, 1.16); tl.to([plato, ent], { y: 4, duration: 0.3, ease: 'back.out(3)' }, 1.38);
+      tl.to(aguja, { keyframes: { rotation: [-60, 92, 60, 78, 72] }, duration: 0.8, ease: 'sine.inOut' }, 1.16);
+      // 1.8 "por falta de plata": ella cuenta monedas sobre el mostrador; no alcanza
+      UCC.rotulo(tl, '#s01-n2', 1.86, null); tl.to('#s01-n1', { opacity: 0, duration: 0.16 }, 1.7);
+      A.mirar(tl, m, 1.35, -2, 4, 0.25, -5);
+      [0, 1, 2].forEach((i) => {
+        const t = 1.55 + i * 0.36, x = 668 + i * 10, md = UCC.h('div', 's01-mon', cosas, `left:${x - 22}px;top:${996 - i * 10}px;z-index:${6 + i};opacity:0`);
+        A.mano(tl, m, 'I', t, 678, 962, 0.16, { nivel: mon }); A.mano(tl, m, 'I', t + 0.18, 700, 900, 0.16, { nivel: mon });
+        tl.set(md, { opacity: 1, y: -26 }, t + 0.13); tl.to(md, { y: 0, duration: 0.12, ease: 'bounce.out' }, t + 0.14);
+        tl.to(md, { opacity: 0, duration: 0.1 }, 3.3);
+      });
+      tl.set(mon, { opacity: 0 }, 2.62);
+      A.mirar(tl, g, 1.9, 4, 3, 0.25, 8); tl.to(m.cabeza, { keyframes: { rotation: [-5, 6, -6, 0] }, duration: 0.6, ease: 'sine.inOut' }, 2.2); A.expresion(tl, m, 2.1, 'preocupacion', 0.2); A.expresion(tl, g, 2.2, 'preocupacion', 0.2); // ella niega con la cabeza
+      // 2.92 "mandó": lo parten en dos, cada uno jala de su lado
+      A.mano(tl, g, 'D', 2.58, 306, 760, 0.24); A.mano(tl, m, 'I', 2.62, 616, 760, 0.24);
+      const a1 = { x: 47, y: -176 }, a2 = { x: -44, y: -176 };
+      tl.to(ent, { keyframes: { x: [0, -5, 5, -4, 0] }, duration: 0.16 }, 2.84);
+      tl.set(ent, { opacity: 0 }, 3.0); tl.set(p1, { opacity: 1, scale: 0.82, x: a1.x, y: a1.y, rotation: 0 }, 3.0); tl.set(p2, { opacity: 1, scale: 0.82, x: a2.x, y: a2.y, rotation: 0 }, 3.0);
+      tl.to(p1, { x: -6, y: -150, rotation: -13, duration: 0.2, ease: 'power3.out' }, 3.0); tl.to(p2, { x: 12, y: -150, rotation: 13, duration: 0.2, ease: 'power3.out' }, 3.0);
+      A.mano(tl, g, 'D', 3.0, 262, 790, 0.2, { ease: 'power3.out' }); A.mano(tl, m, 'I', 3.0, 664, 790, 0.2, { ease: 'power3.out' });
+      tl.to([plato], { y: -14, duration: 0.3, ease: 'back.out(3)' }, 3.0); tl.to(aguja, { rotation: -60, duration: 0.4, ease: 'back.out(2)' }, 3.0);
+      for (let i = 0; i < 9; i++) { // hojas que saltan al rasgar
+        const w = 50 + r() * 40, hj = UCC.h('div', 's01-hoja', cosas, `left:${430 + r() * 50}px;top:${700 + r() * 60}px;width:${w}px;height:${w * 1.3}px;z-index:4;opacity:0`);
+        tl.set(hj, { opacity: 1 }, 3.0); tl.to(hj, { keyframes: { x: [0, (r() - 0.5) * 340, (r() - 0.5) * 520], y: [0, -20 - r() * 25, 330], rotation: [0, 140, 260 * (r() - 0.5)] }, duration: 1.15, ease: 'none' }, 3.0); tl.set(hj, { opacity: 0 }, 4.15);
+      }
+      // 3.34 "por correo": ella entrega la "2"; el empleado la sella en "libro"
+      tl.to(p2, { x: 0, y: 0, rotation: 0, scale: 1.06, duration: 0.3, ease: 'power2.inOut' }, 3.3); A.mano(tl, m, 'I', 3.3, 694, 900, 0.3);
+      tl.to(p1, { x: -6, y: -20, rotation: -5, scale: 1.06, duration: 0.35, ease: 'power2.inOut' }, 3.36); A.mano(tl, g, 'D', 3.36, 244, 930, 0.35);
+      const emp = UCC.h('div', '', cosas, 'position:absolute;left:600px;top:866px;width:150px;height:500px;z-index:9');
+      emp.innerHTML = `<svg width="150" height="60" viewBox="0 0 150 60" style="position:absolute;left:0;top:-14px;overflow:visible"><circle cx="75" cy="50" r="52" fill="#5a3322"/><circle cx="75" cy="50" r="44" fill="#39507a"/></svg><div style="position:absolute;left:0;top:0">${UCC.antebrazo({ w: 150, largo: 1100 })}</div>`;
+      tl.set(emp, { x: 260, y: 1150, rotation: 14, scale: 1.1 }, 0); tl.to(emp, { x: 20, y: -10, rotation: 0, duration: 0.3, ease: 'power2.out' }, 3.5); tl.to(emp, { scale: 0.95, duration: 0.08, ease: 'power3.in' }, 3.82);
+      tl.set(sello, { opacity: 1 }, 3.9); tl.to(p2, { keyframes: { scaleY: [1.06, 0.99, 1.06] }, duration: 0.2 }, 3.89); tl.to(emp, { scale: 1.1, x: 0, duration: 0.12 }, 3.94); tl.to(emp, { x: 300, y: 1150, duration: 0.36, ease: 'power2.in' }, 4.1);
+      A.mano(tl, m, 'I', 4.1, 700, 1080, 0.35); tl.set(monD, { opacity: 1 }, 4.2); A.mano(tl, m, 'D', 4.2, 872, 850, 0.35, { nivel: monD }); A.mirar(tl, m, 4.3, -3, 2, 0.3, -3);
+      // 4.73 "¡Y era la mitad…": él baja los ojos a la "1"
+      A.mirar(tl, g, 4.45, 4, 5, 0.25, 10); tl.to(p1, { y: -34, rotation: 3, duration: 0.3, ease: 'power2.out' }, 4.55); A.mano(tl, g, 'D', 4.55, 244, 898, 0.3);
+      tl.to(g.cabeza, { rotation: 16, duration: 0.2 }, 4.95); tl.to(g.rasgos, { x: 7, y: 2, duration: 0.2 }, 4.95); tl.to(g.cabeza, { rotation: 6, duration: 0.16 }, 5.22); tl.to(g.rasgos, { x: 2, y: 5, duration: 0.16 }, 5.22);
+      // 5.46 "equivocada": se agarra la cabeza y todo se congela
+      manosCabeza(5.36, 0.16); tl.to(p1, { y: 0, rotation: -5, duration: 0.14, ease: 'power3.in' }, 5.36); tl.to(g.rasgos, { x: 0, y: 0, duration: 0.1 }, 5.4); caras(5.36, 0.12); tl.to(g.cabeza, { rotation: -7, duration: 0.14 }, 5.4);
+      tl.to(p2, { rotation: 5, duration: 0.14 }, 5.4); A.mirar(tl, m, 5.36, -3, 0, 0.14, -8);
+      tl.to('#s01-seg', { rotation: 34, svgOrigin: '640 170', duration: 5.5, ease: 'steps(6)' }, 0);
+      // cámara: se abre con la balanza, entra en el rasgón y clava el zoom en las dos mitades
+      tl.fromTo(cam, { scale: 1.04, transformOrigin: '458px 985px' }, { scale: 1, duration: 0.7, ease: 'sine.out' }, 0);
+      tl.set(cam, { scale: 1.02, x: -14 }, 0.93); tl.to(cam, { scale: 1, x: 0, duration: 1.7, ease: 'sine.inOut' }, 0.94); tl.to(cam, { scale: 1.07, duration: 2.3, ease: 'sine.inOut' }, 2.8);
+      tl.to(cam, { scale: 1.11, filter: 'sepia(.55) contrast(1.12) brightness(.96)', duration: 0.2, ease: 'power3.out' }, 5.5);
+      tl.to(cam, { scale: 1.135, duration: D - 5.7, ease: 'none' }, 5.7);
+      const fl = UCC.h('div', '', root, 'position:absolute;inset:0;background:#fffaf0;opacity:0;z-index:45'); tl.set(fl, { opacity: 0.28 }, 5.5); tl.to(fl, { opacity: 0, duration: 0.18 }, 5.53);
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s01'] = tl;
+    })();
+  </script>
+</template>

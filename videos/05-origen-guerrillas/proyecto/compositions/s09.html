@@ -1,0 +1,78 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #9fb3a8; }
+    #s09-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .s09-mundo { isolation: isolate; position: absolute; left: 0; top: 0; width: 2600px; height: 1920px; }
+    #s09-t1, #s09-t2 { top: 330px; left: 60px; width: 960px; font-size: 104px; }
+    #s09-s2 { top: 460px; left: 110px; width: 820px; font-size: 46px; font-weight: 600; line-height: 1.18; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div id="s09-cam">
+      <div id="s09-cielo" class="s09-mundo"><svg width="2600" height="1920" viewBox="0 0 2600 1920"><defs><linearGradient id="s09-c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7f9db0"/><stop offset=".45" stop-color="#e9d6b0"/></linearGradient>
+        <radialGradient id="s09-sol" cx="1" cy="0" r="1"><stop offset="0" stop-color="#f0b46a" stop-opacity=".95"/><stop offset=".6" stop-color="#f0b46a" stop-opacity=".3"/><stop offset="1" stop-color="#f0b46a" stop-opacity="0"/></radialGradient></defs>
+        <rect width="2600" height="1920" fill="url(#s09-c)"/><rect width="2600" height="1200" fill="url(#s09-sol)"/></svg></div>
+      <div id="s09-fondo" class="s09-mundo"></div>
+      <div id="s09-frente" class="s09-mundo"></div>
+    </div>
+    <div id="s09-t1" class="ucc-tit">Paz: M-19 · 1990</div>
+    <div id="s09-t2" class="ucc-tit">FARC · 2016</div>
+    <div id="s09-s2" class="ucc-sub">acuerdo final firmado en Bogotá, 24 de noviembre de 2016</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s09-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 4.87), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): El M-19 firmó la paz .17–1.75 · en el noventa 1.75–2.58 · Las FARC 2.91–3.6 · en el dieciséis 3.72–4.59
+      // fondo: la misma ladera de la escena 3, ahora de día y sin neblina
+      const fo = $('fondo');
+      fo.innerHTML = `<svg width="2600" height="1920" viewBox="0 0 2600 1920"><path d="M-20 780 L240 640 L460 700 L760 560 L1060 680 L1340 600 L1640 700 L1960 620 L2600 720 L2600 1300 L-20 1300 Z" fill="#8fa596"/>
+        <path d="M-20 1000 C400 900 900 840 1300 830 C1700 820 2100 860 2600 840 L2600 1920 L-20 1920 Z" fill="#79955e"/>
+        <g stroke="#5f7a48" stroke-width="5" opacity=".6"><path d="M200 1000 C600 930 1000 900 1500 900 M260 1060 C700 990 1100 960 1600 960"/></g>
+        <path d="M-20 1180 C600 1140 1400 1170 2600 1130 L2600 1920 L-20 1920 Z" fill="#6c8a52"/></svg>`;
+      [[1150, 860, 0.55, 3], [1290, 850, 0.45, 6], [420, 900, 0.5, 2]].forEach(([x, y, k, s]) => UCC.poner(fo, UCC.palmaCera({ h: 620, seed: s, tronco: '#ddd6c6', hoja: '#5f8456' }), x, y, k, 1));
+      UCC.poner(fo, UCC.rancho({ w: 260, pared: '#e8dcc2', paja: '#a08a5a' }), 430, 950, 0.7, 2);
+      UCC.poner(fo, UCC.cercaGuadua({ w: 520, h: 76, n: 6, color: '#b8a65a' }), 1020, 1000, 1, 3);
+      const mi = UCC.poner(fo, UCC.mirla({}), 1255, 940, 0.9, 4);
+      const cab = mi.querySelector('.mr-cab'); tl.set(cab, { svgOrigin: '66 30' }, 0);
+      [0.6, 1.4, 2.3, 3.1, 3.9].forEach((t, i) => tl.to(cab, { keyframes: { rotation: [0, i % 2 ? -14 : 10, 0] }, duration: 0.45 }, t));
+      // un campesino de espaldas siembra en la ladera
+      const c = UCC.persona(fo, { x: 700, y: 1000, alto: 190, z: 4, espalda: true, piel: 'trigueña', ropa: { tipo: 'liso', color: '#efe8d8', manga: 'larga' }, pantalon: '#6c6656', calzado: 'alpargata', sombrero: 'aguadeño', carriel: true });
+      A.pose(tl, c, { hI: 18, cI: 50, hD: 12, cD: 10 });
+      const sem = [];
+      for (let k = 0; k < 4; k++) {
+        const t = 0.3 + k * 1.15;
+        A.brazo(tl, c, 'D', t, 58, 18, 0.35, 'power2.out'); A.brazo(tl, c, 'D', t + 0.45, 12, 10, 0.5, 'sine.inOut');
+        for (let j = 0; j < 4; j++) { const s = UCC.h('div', '', fo, `position:absolute;left:${736 + j * 6}px;top:${925 + j * 3}px;width:6px;height:6px;border-radius:50%;background:#e7d39a;z-index:5;opacity:0`);
+          tl.set(s, { opacity: 1, x: 0, y: 0 }, t + 0.3); tl.to(s, { x: 20 + j * 12, y: 60 + j * 4, duration: 0.45, ease: 'power1.in' }, t + 0.3); tl.set(s, { opacity: 0 }, t + 0.76); }
+      }
+      // dos mesas sencillas, sin personas: 1990 y 2016
+      const fr = $('frente');
+      // sala sobria (la firma de 2016 fue en Bogotá): muro con dos ventanales que dejan ver la ladera; luz cálida en el piso
+      fr.insertAdjacentHTML('beforeend', `<svg width="2600" height="1920" viewBox="0 0 2600 1920" style="position:absolute;left:0;top:0;z-index:1">
+        <path fill-rule="evenodd" d="M0 0 H2600 V1150 H0 Z M230 560 H850 V1080 H230 Z M1090 560 H1710 V1080 H1090 Z M1950 560 H2570 V1080 H1950 Z" fill="#d8cdb9"/>
+        <rect x="0" y="1090" width="2600" height="60" fill="#8a6a4a"/><rect x="0" y="1086" width="2600" height="6" fill="#6e533a"/>
+        <rect x="0" y="1150" width="2600" height="770" fill="#6d4f36"/>
+        <g stroke="#5c4230" stroke-width="3">${Array.from({ length: 9 }, (_, k) => `<line x1="0" y1="${1190 + k * k * 10}" x2="2600" y2="${1190 + k * k * 10}"/>`).join('')}</g>
+        ${[230, 1090, 1950].map((x) => `<g fill="none" stroke="#efe7d6" stroke-width="14"><rect x="${x}" y="560" width="620" height="520"/><line x1="${x + 310}" y1="560" x2="${x + 310}" y2="1080"/><line x1="${x}" y1="760" x2="${x + 620}" y2="760" stroke-width="8"/></g>
+          <rect x="${x - 20}" y="1076" width="660" height="16" fill="#efe7d6"/>
+          <path d="M${x + 40} 1150 L${x + 600} 1150 L${x + 760} 1560 L${x + 120} 1560 Z" fill="#f0b46a" opacity=".2"/>`).join('')}</svg>`);
+      const m1 = UCC.poner(fr, UCC.mesaFirma({ texto: '1990' }), 540, 1250, 1.6, 5), m2 = UCC.poner(fr, UCC.mesaFirma({ texto: '2016' }), 1400, 1250, 1.6, 5);
+      [[m1, 0.95], [m2, 3.4]].forEach(([m, t]) => { const f = m.querySelector('.mf-firma'), L = 80; tl.fromTo(f, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.6, ease: 'sine.inOut' }, t); });
+      // paneo suave de una mesa a la otra (con parallax)
+      tl.fromTo('#s09-frente', { x: 0 }, { x: -860, duration: 1.2, ease: 'power2.inOut' }, 2.0);
+      tl.fromTo('#s09-fondo', { x: -40 }, { x: -480, duration: 1.2, ease: 'power2.inOut' }, 2.0);
+      tl.fromTo(cam, { scale: 1.16, transformOrigin: '540px 860px' }, { scale: 1.22, duration: D, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#s09-cielo', { x: 0 }, { x: -120, duration: D, ease: 'sine.inOut' }, 0);
+      UCC.rotulo(tl, '#s09-t1', 0.12, 2.7); UCC.rotulo(tl, '#s09-t2', 2.9, null); UCC.rotulo(tl, '#s09-s2', 3.02, null);
+      const calor = UCC.h('div', '', root, 'position:absolute;inset:0;z-index:70;pointer-events:none;background:linear-gradient(160deg,rgba(240,180,106,.0) 20%,rgba(240,180,106,.22) 100%);mix-blend-mode:soft-light');
+      tl.fromTo(calor, { opacity: 0.6 }, { opacity: 1, duration: D, ease: 'sine.inOut' }, 0);
+      UCC.velo(root, { desde: 200, hasta: 640, fuerza: 0.45, color: '40,34,26' });
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s09'] = tl;
+    })();
+  </script>
+</template>

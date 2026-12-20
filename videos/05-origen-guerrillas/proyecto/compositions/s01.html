@@ -1,0 +1,84 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2f343a; }
+    #s01-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s01-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s01-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s01-tit { top: 318px; left: 110px; width: 860px; font-size: 104px; line-height: 1.08; }
+    #s01-tit span { display: block; font-size: 60px; line-height: 1.12; margin-top: 8px; letter-spacing: .02em; }
+    #s01-nota { top: 610px; left: 110px; width: 820px; font-size: 37px; line-height: 1.2; font-weight: 600; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div id="s01-cam">
+      <div id="s01-cielo" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs>
+        <linearGradient id="s01-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262b33"/><stop offset=".33" stop-color="#4b4c4f"/><stop offset=".5" stop-color="#8a7764"/><stop offset=".56" stop-color="#a88b6d"/></linearGradient></defs>
+        <rect width="1280" height="1920" fill="url(#s01-g)"/></svg></div>
+      <div id="s01-lejos" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920">
+        <path d="M-40 860 L120 740 L260 790 L420 690 L560 760 L700 680 L860 770 L1000 720 L1150 790 L1320 740 L1320 1100 L-40 1100 Z" fill="#6c6a6c"/>
+        <path d="M-40 900 L160 820 L330 870 L520 800 L700 860 L900 810 L1100 870 L1320 830 L1320 1100 L-40 1100 Z" fill="#545558"/></svg></div>
+      <div id="s01-niebla1" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><filter id="s01-b" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="26"/></filter></defs>
+        <g filter="url(#s01-b)" fill="#d9d3c8" opacity=".55"><ellipse cx="300" cy="760" rx="300" ry="40"/><ellipse cx="900" cy="740" rx="340" ry="36"/><ellipse cx="620" cy="830" rx="420" ry="40"/></g></svg></div>
+      <div id="s01-medio" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920">
+        <path d="M-40 960 C120 900 260 870 420 880 C600 890 760 860 940 900 C1080 930 1200 900 1320 920 L1320 1200 L-40 1200 Z" fill="#3a3e3f"/></svg></div>
+      <div id="s01-palmas" class="capa"></div>
+      <div id="s01-niebla2" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><g filter="url(#s01-b)" fill="#e4ded2" opacity=".5"><ellipse cx="200" cy="930" rx="360" ry="44"/><ellipse cx="1000" cy="910" rx="380" ry="40"/></g></svg></div>
+      <div id="s01-rancho" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><linearGradient id="s01-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5c38"/><stop offset="1" stop-color="#5e3d24"/></linearGradient></defs>
+        <path d="M-20 0 H1100 V210 C1000 236 900 222 800 240 C700 226 600 244 500 232 C400 246 300 228 200 244 C100 230 40 240 -20 232 Z" fill="#2a2420"/>
+        <g stroke="#3d342c" stroke-width="3" opacity=".8">
+          <path d="M40 180 L60 236 M120 176 L128 240 M220 180 L214 244 M320 172 L330 232 M420 178 L414 242 M520 172 L526 232 M620 176 L616 240 M720 170 L730 236 M820 178 L812 240 M920 172 L930 230 M1020 176 L1014 234"/></g>
+        <rect x="-10" y="226" width="1100" height="16" fill="#4a3a2c"/>
+        <path d="M40 240 L92 240 L96 1030 L36 1030 Z" fill="#5a4330"/><path d="M76 240 L92 240 L96 1030 L80 1030 Z" fill="#3e2d20"/>
+        <path d="M988 240 L1040 240 L1046 1030 L984 1030 Z" fill="#5a4330"/>
+        <path d="M-20 1010 H1100 V1920 H-20 Z" fill="#2b221c"/>
+        <path d="M-20 998 L1100 998 L1100 1036 L-20 1036 Z" fill="url(#s01-m)"/><path d="M-20 994 H1100 V1004 H-20 Z" fill="#a8784a"/>
+        <path d="M-20 1036 H1100 V1080 H-20 Z" fill="#4a3220"/>
+        <g stroke="#6b4a2e" stroke-width="2" opacity=".6"><path d="M-20 1016 C300 1012 700 1022 1100 1014"/></g>
+        <path d="M-20 1080 H1100 V1150 H-20 Z" fill="#3c2a1c"/><g stroke="#2a1d14" stroke-width="3"><path d="M-20 1112 H1100"/></g><path d="M60 1150 L70 1560 L98 1560 L92 1150 Z M980 1150 L984 1560 L1012 1560 L1008 1150 Z" fill="#3a2a1e"/><path d="M-20 1540 C300 1520 700 1550 1100 1530 V1920 H-20 Z" fill="#3a2d22"/><g fill="#463729" opacity=".7"><ellipse cx="200" cy="1640" rx="90" ry="10"/><ellipse cx="640" cy="1720" rx="140" ry="12"/><ellipse cx="420" cy="1820" rx="110" ry="9"/></g></svg></div>
+      <div id="s01-mesa" class="actores"></div>
+    </div>
+    <div id="s01-tit" class="ucc-tit">200.000 muertos<span>antes de las guerrillas<br>de los 60</span></div>
+    <div id="s01-nota" class="ucc-sub">unos 200.000, según el estudio clásico de 1962 (Guzmán, Fals Borda y Umaña)</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s01-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 4.95);
+      const tl = gsap.timeline({ paused: true });
+      // voz: Antes .05 · guerrillas .55 · sesenta 1.25 · Colombia 2.16 · doscientos 3.23 · mil 3.61 · muertos 3.99–4.67
+      // palmas de cera en la loma de en medio (silueta al atardecer)
+      const pl = $('palmas');
+      [[170, 905, 0.62, 1], [300, 892, 0.5, 2], [520, 885, 0.7, 3], [690, 880, 0.46, 4], [880, 892, 0.58, 5], [1060, 905, 0.66, 6], [1180, 912, 0.42, 7]].forEach(([x, y, k, s]) =>
+        UCC.poner(pl, UCC.palmaCera({ h: 620, sil: '#2f3334', seed: s }), x, y, k, 1));
+      // mesa del rancho: radio de tubos, vela y sombrero colgado del horcón
+      const me = $('mesa');
+      const rad = UCC.poner(me, UCC.radio({}), 400, 1004, 0.98, 3);
+      const vel = UCC.poner(me, UCC.vela({ h: 60 }), 690, 1004, 1.25, 3);
+      const som = UCC.poner(me, UCC.sombreroColgado({}), 70, 836, 0.9, 4);
+      UCC.poner(me, UCC.taburete({ w: 170 }), 300, 1660, 1.25, 2);
+      UCC.poner(me, '<svg width="160" height="200" viewBox="0 0 160 200"><ellipse cx="80" cy="196" rx="64" ry="6" fill="rgba(0,0,0,.3)"/><path d="M58 10 H102 V30 C140 50 150 110 130 160 C118 186 100 196 80 196 C60 196 42 186 30 160 C10 110 20 50 58 30 Z" fill="#8a4e2e"/><path d="M100 30 C140 50 150 110 130 160 C118 186 100 196 80 196 C112 170 124 90 100 30 Z" fill="#6a3a22"/><rect x="54" y="4" width="52" height="10" rx="4" fill="#a0623a"/><path d="M40 90 C70 100 100 100 128 90" stroke="#c98a5a" stroke-width="4" fill="none" opacity=".6"/></svg>', 700, 1680, 1.1, 2);
+      // el radio ya está prendido en el cuadro 0 (miniatura)
+      const dial = rad.querySelector('.rd-dial'), halo = rad.querySelector('.rd-halo'), ag = rad.querySelector('.rd-aguja');
+      tl.set(dial, { opacity: 1 }, 0); tl.set(halo, { opacity: 0.85 }, 0);
+      [0.9, 1.6, 2.5, 3.3, 4.1].forEach((t, i) => tl.to(halo, { opacity: i % 2 ? 0.95 : 0.7, duration: 0.7, ease: 'sine.inOut' }, t - 0.7));
+      tl.fromTo(ag, { x: 0 }, { x: 10, duration: D, ease: 'sine.inOut' }, 0);
+      // la vela tiembla (llama con semilla)
+      const ll = vel.querySelector('.ve-llama'), r = UCC.rng(11); tl.set(ll, { svgOrigin: '30 74' }, 0);
+      for (let t = 0; t < D; t += 0.18) tl.to(ll, { scaleY: 0.9 + r() * 0.22, rotation: (r() - 0.5) * 8, duration: 0.18, ease: 'sine.inOut' }, t);
+      tl.fromTo(som, { rotation: -1.5, transformOrigin: '80px 4px' }, { rotation: 1.5, duration: D, ease: 'sine.inOut' }, 0);
+      // la neblina baja por la montaña
+      tl.fromTo('#s01-niebla1', { x: -30, y: -40, opacity: 0.9 }, { x: 40, y: 40, opacity: 1, duration: D, ease: 'none' }, 0);
+      tl.fromTo('#s01-niebla2', { x: 40, y: -20 }, { x: -50, y: 50, duration: D, ease: 'none' }, 0);
+      // dolly lento hacia el radio, con parallax
+      UCC.camara(tl, D - 0.4, cam, { scale: 1, transformOrigin: '400px 880px' }, { scale: 1.07 }, [['#s01-lejos', 14, 8, 0], ['#s01-medio', 22, 10, 0], ['#s01-palmas', 30, 12, 0]]);
+      tl.to(cam, { scale: 1.9, duration: 0.42, ease: 'power2.in' }, D - 0.42);
+      tl.to('#s01-tit, #s01-nota', { opacity: 0, filter: 'blur(8px)', duration: 0.24, ease: 'power2.in' }, D - 0.5);
+      // textos: quietos desde el cuadro 0 (es la miniatura); solo respiran un poco
+      tl.fromTo('#s01-tit', { scale: 1, transformOrigin: '50% 0%' }, { scale: 1.025, duration: D - 0.5, ease: 'sine.inOut' }, 0);
+      UCC.acabado(tl, root, D, 0.45);
+      window.__timelines['s01'] = tl;
+    })();
+  </script>
+</template>

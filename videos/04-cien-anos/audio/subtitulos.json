@@ -1,0 +1,1168 @@
+{
+ "fuente": "videos/04-cien-anos/audio/voz-diego.words.json",
+ "texto_revisado_contra": "02-guion.md",
+ "estilo": {
+  "color": "#fbf7ee",
+  "borde": "#000",
+  "clave": "#f0b46a",
+  "zona_y": [
+   1020,
+   1260
+  ]
+ },
+ "bloques": [
+  {
+   "inicio": 0.05,
+   "fin": 0.72,
+   "texto": "García Márquez",
+   "palabras": [
+    {
+     "texto": "García",
+     "inicio": 0.05,
+     "fin": 0.36,
+     "clave": false
+    },
+    {
+     "texto": "Márquez",
+     "inicio": 0.36,
+     "fin": 0.72,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 0.72,
+   "fin": 1.609,
+   "texto": "contaba que,",
+   "palabras": [
+    {
+     "texto": "contaba",
+     "inicio": 0.72,
+     "fin": 1.18,
+     "clave": false
+    },
+    {
+     "texto": "que,",
+     "inicio": 1.18,
+     "fin": 1.609,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 1.726,
+   "fin": 2.697,
+   "texto": "por falta de plata,",
+   "palabras": [
+    {
+     "texto": "por",
+     "inicio": 1.726,
+     "fin": 1.8,
+     "clave": false
+    },
+    {
+     "texto": "falta",
+     "inicio": 1.8,
+     "fin": 2.04,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 2.04,
+     "fin": 2.22,
+     "clave": false
+    },
+    {
+     "texto": "plata,",
+     "inicio": 2.22,
+     "fin": 2.697,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 2.924,
+   "fin": 3.7,
+   "texto": "mandó por correo",
+   "palabras": [
+    {
+     "texto": "mandó",
+     "inicio": 2.924,
+     "fin": 3.16,
+     "clave": false
+    },
+    {
+     "texto": "por",
+     "inicio": 3.16,
+     "fin": 3.34,
+     "clave": false
+    },
+    {
+     "texto": "correo",
+     "inicio": 3.34,
+     "fin": 3.7,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 3.7,
+   "fin": 4.382,
+   "texto": "medio libro.",
+   "palabras": [
+    {
+     "texto": "medio",
+     "inicio": 3.7,
+     "fin": 3.88,
+     "clave": true
+    },
+    {
+     "texto": "libro.",
+     "inicio": 3.88,
+     "fin": 4.382,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 4.732,
+   "fin": 4.965,
+   "texto": "¡Y era",
+   "palabras": [
+    {
+     "texto": "¡Y",
+     "inicio": 4.732,
+     "fin": 4.825,
+     "clave": false
+    },
+    {
+     "texto": "era",
+     "inicio": 4.825,
+     "fin": 4.965,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 4.965,
+   "fin": 6.118,
+   "texto": "la mitad equivocada!",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 4.965,
+     "fin": 5.085,
+     "clave": false
+    },
+    {
+     "texto": "mitad",
+     "inicio": 5.085,
+     "fin": 5.325,
+     "clave": true
+    },
+    {
+     "texto": "equivocada!",
+     "inicio": 5.465,
+     "fin": 6.118,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 6.468,
+   "fin": 7.06,
+   "texto": "¿Cuál libro?",
+   "palabras": [
+    {
+     "texto": "¿Cuál",
+     "inicio": 6.468,
+     "fin": 6.598,
+     "clave": false
+    },
+    {
+     "texto": "libro?",
+     "inicio": 6.598,
+     "fin": 7.06,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 7.324,
+   "fin": 8.377,
+   "texto": "Cien años de soledad.",
+   "palabras": [
+    {
+     "texto": "Cien",
+     "inicio": 7.324,
+     "fin": 7.518,
+     "clave": true
+    },
+    {
+     "texto": "años",
+     "inicio": 7.518,
+     "fin": 7.798,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 7.798,
+     "fin": 7.918,
+     "clave": true
+    },
+    {
+     "texto": "soledad.",
+     "inicio": 7.918,
+     "fin": 8.377,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 8.727,
+   "fin": 9.448,
+   "texto": "En la novela,",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 8.727,
+     "fin": 8.821,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 8.821,
+     "fin": 8.901,
+     "clave": false
+    },
+    {
+     "texto": "novela,",
+     "inicio": 8.901,
+     "fin": 9.448,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 9.562,
+   "fin": 10.801,
+   "texto": "José Arcadio Buendía",
+   "palabras": [
+    {
+     "texto": "José",
+     "inicio": 9.562,
+     "fin": 9.761,
+     "clave": false
+    },
+    {
+     "texto": "Arcadio",
+     "inicio": 9.761,
+     "fin": 10.321,
+     "clave": false
+    },
+    {
+     "texto": "Buendía",
+     "inicio": 10.321,
+     "fin": 10.801,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 10.801,
+   "fin": 12.221,
+   "texto": "y Úrsula huyen",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 10.801,
+     "fin": 11.141,
+     "clave": false
+    },
+    {
+     "texto": "Úrsula",
+     "inicio": 11.141,
+     "fin": 11.757,
+     "clave": false
+    },
+    {
+     "texto": "huyen",
+     "inicio": 11.986,
+     "fin": 12.221,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 12.221,
+   "fin": 13.001,
+   "texto": "de un fantasma",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 12.221,
+     "fin": 12.381,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 12.381,
+     "fin": 12.461,
+     "clave": false
+    },
+    {
+     "texto": "fantasma",
+     "inicio": 12.461,
+     "fin": 13.001,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 13.001,
+   "fin": 14.234,
+   "texto": "y fundan Macondo.",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 13.001,
+     "fin": 13.301,
+     "clave": false
+    },
+    {
+     "texto": "fundan",
+     "inicio": 13.301,
+     "fin": 13.641,
+     "clave": false
+    },
+    {
+     "texto": "Macondo.",
+     "inicio": 13.641,
+     "fin": 14.234,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 14.584,
+   "fin": 15.277,
+   "texto": "Llegan gitanos",
+   "palabras": [
+    {
+     "texto": "Llegan",
+     "inicio": 14.584,
+     "fin": 14.817,
+     "clave": false
+    },
+    {
+     "texto": "gitanos",
+     "inicio": 14.817,
+     "fin": 15.277,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 15.277,
+   "fin": 16.197,
+   "texto": "con inventos,",
+   "palabras": [
+    {
+     "texto": "con",
+     "inicio": 15.277,
+     "fin": 15.537,
+     "clave": false
+    },
+    {
+     "texto": "inventos,",
+     "inicio": 15.537,
+     "fin": 16.197,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 16.197,
+   "fin": 17.017,
+   "texto": "y una peste",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 16.197,
+     "fin": 16.517,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 16.517,
+     "fin": 16.677,
+     "clave": false
+    },
+    {
+     "texto": "peste",
+     "inicio": 16.677,
+     "fin": 17.017,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 17.017,
+   "fin": 17.897,
+   "texto": "de insomnio que",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 17.017,
+     "fin": 17.157,
+     "clave": false
+    },
+    {
+     "texto": "insomnio",
+     "inicio": 17.157,
+     "fin": 17.697,
+     "clave": true
+    },
+    {
+     "texto": "que",
+     "inicio": 17.697,
+     "fin": 17.897,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 17.897,
+   "fin": 18.925,
+   "texto": "borra la memoria.",
+   "palabras": [
+    {
+     "texto": "borra",
+     "inicio": 17.897,
+     "fin": 18.237,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 18.237,
+     "fin": 18.377,
+     "clave": false
+    },
+    {
+     "texto": "memoria.",
+     "inicio": 18.377,
+     "fin": 18.925,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 19.275,
+   "fin": 19.534,
+   "texto": "Hay más",
+   "palabras": [
+    {
+     "texto": "Hay",
+     "inicio": 19.275,
+     "fin": 19.374,
+     "clave": false
+    },
+    {
+     "texto": "más",
+     "inicio": 19.374,
+     "fin": 19.534,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 19.534,
+   "fin": 20.846,
+   "texto": "de veinte Aurelianos.",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 19.534,
+     "fin": 19.674,
+     "clave": false
+    },
+    {
+     "texto": "veinte",
+     "inicio": 19.674,
+     "fin": 19.994,
+     "clave": true
+    },
+    {
+     "texto": "Aurelianos.",
+     "inicio": 19.994,
+     "fin": 20.846,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 21.196,
+   "fin": 22.219,
+   "texto": "Uno es coronel,",
+   "palabras": [
+    {
+     "texto": "Uno",
+     "inicio": 21.196,
+     "fin": 21.39,
+     "clave": false
+    },
+    {
+     "texto": "es",
+     "inicio": 21.39,
+     "fin": 21.65,
+     "clave": false
+    },
+    {
+     "texto": "coronel,",
+     "inicio": 21.65,
+     "fin": 22.219,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 22.413,
+   "fin": 23.19,
+   "texto": "y pierde todas",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 22.413,
+     "fin": 22.49,
+     "clave": false
+    },
+    {
+     "texto": "pierde",
+     "inicio": 22.49,
+     "fin": 22.85,
+     "clave": false
+    },
+    {
+     "texto": "todas",
+     "inicio": 22.85,
+     "fin": 23.19,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 23.19,
+   "fin": 24.127,
+   "texto": "sus guerras.",
+   "palabras": [
+    {
+     "texto": "sus",
+     "inicio": 23.19,
+     "fin": 23.55,
+     "clave": false
+    },
+    {
+     "texto": "guerras.",
+     "inicio": 23.55,
+     "fin": 24.127,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 24.477,
+   "fin": 25.933,
+   "texto": "Remedios, la bella,",
+   "palabras": [
+    {
+     "texto": "Remedios,",
+     "inicio": 24.477,
+     "fin": 25.058,
+     "clave": true
+    },
+    {
+     "texto": "la",
+     "inicio": 25.058,
+     "fin": 25.418,
+     "clave": false
+    },
+    {
+     "texto": "bella,",
+     "inicio": 25.418,
+     "fin": 25.933,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 26.259,
+   "fin": 26.938,
+   "texto": "sube al cielo",
+   "palabras": [
+    {
+     "texto": "sube",
+     "inicio": 26.259,
+     "fin": 26.558,
+     "clave": true
+    },
+    {
+     "texto": "al",
+     "inicio": 26.558,
+     "fin": 26.758,
+     "clave": true
+    },
+    {
+     "texto": "cielo",
+     "inicio": 26.758,
+     "fin": 26.938,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 26.938,
+   "fin": 27.906,
+   "texto": "entre sábanas.",
+   "palabras": [
+    {
+     "texto": "entre",
+     "inicio": 26.938,
+     "fin": 27.238,
+     "clave": false
+    },
+    {
+     "texto": "sábanas.",
+     "inicio": 27.238,
+     "fin": 27.906,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 28.257,
+   "fin": 29.398,
+   "texto": "Después llueve",
+   "palabras": [
+    {
+     "texto": "Después",
+     "inicio": 28.257,
+     "fin": 28.898,
+     "clave": false
+    },
+    {
+     "texto": "llueve",
+     "inicio": 29.044,
+     "fin": 29.398,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 29.398,
+   "fin": 30.919,
+   "texto": "casi cinco años.",
+   "palabras": [
+    {
+     "texto": "casi",
+     "inicio": 29.398,
+     "fin": 29.818,
+     "clave": false
+    },
+    {
+     "texto": "cinco",
+     "inicio": 29.818,
+     "fin": 30.338,
+     "clave": true
+    },
+    {
+     "texto": "años.",
+     "inicio": 30.338,
+     "fin": 30.919,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 31.419,
+   "fin": 32.043,
+   "texto": "¿Y lo real?",
+   "palabras": [
+    {
+     "texto": "¿Y",
+     "inicio": 31.419,
+     "fin": 31.479,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 31.479,
+     "fin": 31.579,
+     "clave": false
+    },
+    {
+     "texto": "real?",
+     "inicio": 31.579,
+     "fin": 32.043,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 32.393,
+   "fin": 33.704,
+   "texto": "Macondo es inventado,",
+   "palabras": [
+    {
+     "texto": "Macondo",
+     "inicio": 32.393,
+     "fin": 32.723,
+     "clave": true
+    },
+    {
+     "texto": "es",
+     "inicio": 32.723,
+     "fin": 32.963,
+     "clave": false
+    },
+    {
+     "texto": "inventado,",
+     "inicio": 32.963,
+     "fin": 33.704,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 33.849,
+   "fin": 34.583,
+   "texto": "pero se inspira",
+   "palabras": [
+    {
+     "texto": "pero",
+     "inicio": 33.849,
+     "fin": 33.963,
+     "clave": false
+    },
+    {
+     "texto": "se",
+     "inicio": 33.963,
+     "fin": 34.123,
+     "clave": false
+    },
+    {
+     "texto": "inspira",
+     "inicio": 34.123,
+     "fin": 34.583,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 34.583,
+   "fin": 35.838,
+   "texto": "en Aracataca.",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 34.583,
+     "fin": 34.863,
+     "clave": false
+    },
+    {
+     "texto": "Aracataca.",
+     "inicio": 34.863,
+     "fin": 35.838,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 36.179,
+   "fin": 36.843,
+   "texto": "El nombre,",
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 36.179,
+     "fin": 36.283,
+     "clave": false
+    },
+    {
+     "texto": "nombre,",
+     "inicio": 36.283,
+     "fin": 36.843,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 36.963,
+   "fin": 38.263,
+   "texto": "contaba García Márquez,",
+   "palabras": [
+    {
+     "texto": "contaba",
+     "inicio": 36.963,
+     "fin": 37.283,
+     "clave": false
+    },
+    {
+     "texto": "García",
+     "inicio": 37.283,
+     "fin": 37.683,
+     "clave": false
+    },
+    {
+     "texto": "Márquez,",
+     "inicio": 37.683,
+     "fin": 38.263,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 38.533,
+   "fin": 39.083,
+   "texto": "salió de una",
+   "palabras": [
+    {
+     "texto": "salió",
+     "inicio": 38.533,
+     "fin": 38.823,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 38.823,
+     "fin": 38.923,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 38.923,
+     "fin": 39.083,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 39.083,
+   "fin": 40.023,
+   "texto": "finca bananera.",
+   "palabras": [
+    {
+     "texto": "finca",
+     "inicio": 39.083,
+     "fin": 39.403,
+     "clave": true
+    },
+    {
+     "texto": "bananera.",
+     "inicio": 39.403,
+     "fin": 40.023,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 40.373,
+   "fin": 41.293,
+   "texto": "Escribió la novela",
+   "palabras": [
+    {
+     "texto": "Escribió",
+     "inicio": 40.373,
+     "fin": 40.813,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 40.813,
+     "fin": 40.953,
+     "clave": false
+    },
+    {
+     "texto": "novela",
+     "inicio": 40.953,
+     "fin": 41.293,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 41.293,
+   "fin": 42.033,
+   "texto": "en México,",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 41.293,
+     "fin": 41.393,
+     "clave": false
+    },
+    {
+     "texto": "México,",
+     "inicio": 41.393,
+     "fin": 42.033,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 42.153,
+   "fin": 43.933,
+   "texto": "endeudado, mientras Mercedes",
+   "palabras": [
+    {
+     "texto": "endeudado,",
+     "inicio": 42.153,
+     "fin": 42.853,
+     "clave": false
+    },
+    {
+     "texto": "mientras",
+     "inicio": 42.853,
+     "fin": 43.433,
+     "clave": false
+    },
+    {
+     "texto": "Mercedes",
+     "inicio": 43.433,
+     "fin": 43.933,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 43.933,
+   "fin": 45.155,
+   "texto": "sostenía la casa.",
+   "palabras": [
+    {
+     "texto": "sostenía",
+     "inicio": 43.933,
+     "fin": 44.533,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 44.533,
+     "fin": 44.673,
+     "clave": false
+    },
+    {
+     "texto": "casa.",
+     "inicio": 44.673,
+     "fin": 45.155,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 45.505,
+   "fin": 46.198,
+   "texto": "¿Y el paquete?",
+   "palabras": [
+    {
+     "texto": "¿Y",
+     "inicio": 45.505,
+     "fin": 45.57,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 45.57,
+     "fin": 45.67,
+     "clave": false
+    },
+    {
+     "texto": "paquete?",
+     "inicio": 45.67,
+     "fin": 46.198,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 46.548,
+   "fin": 47.331,
+   "texto": "Su editor decía",
+   "palabras": [
+    {
+     "texto": "Su",
+     "inicio": 46.548,
+     "fin": 46.671,
+     "clave": false
+    },
+    {
+     "texto": "editor",
+     "inicio": 46.671,
+     "fin": 46.951,
+     "clave": false
+    },
+    {
+     "texto": "decía",
+     "inicio": 46.951,
+     "fin": 47.331,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 47.331,
+   "fin": 48.612,
+   "texto": "que le llegó completo.",
+   "palabras": [
+    {
+     "texto": "que",
+     "inicio": 47.331,
+     "fin": 47.571,
+     "clave": false
+    },
+    {
+     "texto": "le",
+     "inicio": 47.571,
+     "fin": 47.671,
+     "clave": false
+    },
+    {
+     "texto": "llegó",
+     "inicio": 47.671,
+     "fin": 47.931,
+     "clave": false
+    },
+    {
+     "texto": "completo.",
+     "inicio": 47.931,
+     "fin": 48.612,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 49.112,
+   "fin": 49.677,
+   "texto": "¿El final?",
+   "palabras": [
+    {
+     "texto": "¿El",
+     "inicio": 49.112,
+     "fin": 49.189,
+     "clave": false
+    },
+    {
+     "texto": "final?",
+     "inicio": 49.189,
+     "fin": 49.677,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 49.959,
+   "fin": 50.76,
+   "texto": "No te lo cuento.",
+   "palabras": [
+    {
+     "texto": "No",
+     "inicio": 49.959,
+     "fin": 50.069,
+     "clave": false
+    },
+    {
+     "texto": "te",
+     "inicio": 50.069,
+     "fin": 50.209,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 50.209,
+     "fin": 50.289,
+     "clave": false
+    },
+    {
+     "texto": "cuento.",
+     "inicio": 50.289,
+     "fin": 50.76,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 51.11,
+   "fin": 51.857,
+   "texto": "¿Ya lo sabes,",
+   "palabras": [
+    {
+     "texto": "¿Ya",
+     "inicio": 51.11,
+     "fin": 51.212,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 51.212,
+     "fin": 51.312,
+     "clave": false
+    },
+    {
+     "texto": "sabes,",
+     "inicio": 51.312,
+     "fin": 51.857,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 52.07,
+   "fin": 52.672,
+   "texto": "o te perdiste",
+   "palabras": [
+    {
+     "texto": "o",
+     "inicio": 52.07,
+     "fin": 52.132,
+     "clave": false
+    },
+    {
+     "texto": "te",
+     "inicio": 52.132,
+     "fin": 52.232,
+     "clave": false
+    },
+    {
+     "texto": "perdiste",
+     "inicio": 52.232,
+     "fin": 52.672,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 52.672,
+   "fin": 54.183,
+   "texto": "entre tantos Aurelianos?",
+   "palabras": [
+    {
+     "texto": "entre",
+     "inicio": 52.672,
+     "fin": 52.912,
+     "clave": false
+    },
+    {
+     "texto": "tantos",
+     "inicio": 52.912,
+     "fin": 53.372,
+     "clave": false
+    },
+    {
+     "texto": "Aurelianos?",
+     "inicio": 53.372,
+     "fin": 54.183,
+     "clave": true
+    }
+   ]
+  }
+ ]
+}

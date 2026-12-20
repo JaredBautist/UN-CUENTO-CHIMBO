@@ -1,0 +1,58 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1e1f20; }
+    #s08-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s08-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s08-t { top: 318px; left: 60px; width: 960px; font-size: 86px; line-height: 1.12; }
+    #s08-t span { display: block; font-size: 54px; line-height: 1.2; margin-top: 4px; color: #dcdad4; }
+    #s08-s1, #s08-s2 { top: 600px; left: 110px; width: 820px; font-size: 44px; font-weight: 600; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div id="s08-cam">
+      <div id="s08-papel" class="actores"></div>
+      <div id="s08-col" class="actores"></div>
+      <div id="s08-gris" class="actores" style="background:#1e1f20;opacity:0"></div>
+      <div id="s08-colgris" class="actores" style="opacity:0"></div>
+      <div id="s08-velas" class="actores"></div>
+    </div>
+    <div id="s08-t" class="ucc-tit">Más de 450.000 homicidios<span>1985–2018</span></div>
+    <div id="s08-s1" class="ucc-sub">Fuente: Comisión de la Verdad, 2022</div>
+    <div id="s08-s2" class="ucc-sub">víctimas de todos los actores armados</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s08-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 8.8);
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): Según la Comisión de la Verdad .17–1.72 · hubo más de cuatrocientos cincuenta mil homicidios 1.97–4.74
+      //   · con víctimas de guerrillas, paramilitares y agentes del Estado 4.86–8.64
+      const P = UCC.proy({ lon0: -75.9, lat0: 8.0, x0: 350, y0: 880, k: 50 });
+      $('papel').innerHTML = `<svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="s08-p" cx=".45" cy=".45" r=".75"><stop offset="0" stop-color="#ecdfbf"/><stop offset="1" stop-color="#bfa97e"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#s08-p)"/></svg>`;
+      $('col').innerHTML = UCC.mapaColombia({ P, tierra: '#cdb68a', tinta: '#5b4630', mar: '#6f7f7c' });
+      $('colgris').innerHTML = UCC.mapaColombia({ P, tierra: '#3a3b3c', tinta: '#8b8b88', mar: '#555' });
+      // el mapa se apaga
+      tl.to('#s08-gris', { opacity: 1, duration: 0.9, ease: 'sine.inOut' }, 0.1); tl.to('#s08-colgris', { opacity: 1, duration: 0.9, ease: 'sine.inOut' }, 0.1);
+      // velas iguales por todo el territorio (sin colores por bando), una a una
+      const poly = UCC.GEO.colombia.map((q) => P(q[0], q[1])), r = UCC.rng(450), xs = poly.map((q) => q[0]), ys = poly.map((q) => q[1]);
+      const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), vs = [];
+      while (vs.length < 170) { const x = x0 + r() * (x1 - x0), y = y0 + r() * (y1 - y0); if (UCC.enPoligono(x, y - 6, poly) && vs.every((v) => Math.hypot(v[0] - x, v[1] - y) > 22)) vs.push([x, y]); }
+      vs.sort((a, b) => a[1] - b[1]);
+      const orden = vs.map((v, i) => i); const rr = UCC.rng(7); for (let i = orden.length - 1; i > 0; i--) { const j = Math.floor(rr() * (i + 1)); [orden[i], orden[j]] = [orden[j], orden[i]]; }
+      vs.forEach(([x, y], i) => {
+        const el = UCC.poner($('velas'), UCC.velita({}), x, y, 0.85, 1);
+        const t = 0.9 + orden.indexOf(i) / vs.length * 6.8;
+        tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: 'sine.out' }, t);
+        const ll = el.querySelector('.vt-llama'); tl.fromTo(ll, { scaleY: 0.2, svgOrigin: '10 18' }, { scaleY: 1, duration: 0.4, ease: 'back.out(2)' }, t);
+      });
+      // cámara que se aleja muy lento
+      tl.fromTo(cam, { scale: 1.1, transformOrigin: '500px 900px' }, { scale: 1.0, duration: D, ease: 'sine.out' }, 0);
+      UCC.rotulo(tl, '#s08-s1', 0.25, 4.95, { din: 0.4 }); UCC.rotulo(tl, '#s08-t', 1.95, null, { din: 0.4 }); UCC.rotulo(tl, '#s08-s2', 5.15, null, { din: 0.4 });
+      UCC.velo(root, { desde: 220, hasta: 720, fuerza: 0.6, color: '20,20,22' });
+      UCC.acabado(tl, root, D, 0.5);
+      window.__timelines['s08'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,102 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f39a5a; }
+    #s06-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s06-cam .capa { position: absolute; left: -160px; top: 0; width: 1400px; height: 1920px; }
+    #s06-q { top: 380px; font-size: 72px; color: #fffaf0; -webkit-text-stroke: 2.5px rgba(60,20,30,.75); }
+    #s06-erepa { position: absolute; left: 90px; top: 330px; width: 900px; text-align: center; font-family: Oswald, sans-serif; font-weight: 700; font-size: 150px; line-height: 1; color: #ffc94a; text-shadow: 0 6px 20px rgba(80,30,10,.55); z-index: 50; }
+    #s06-erepa .l { display: inline-block; opacity: 0; }
+    #s06-erepa .eq { display: inline-block; opacity: 0; color: #fff6dc; font-size: 96px; }
+    #s06-sub { top: 650px; font-size: 46px; }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div id="s06-cam">
+      <div id="s06-cielo" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920">
+          <defs><linearGradient id="s06-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a7fc0"/><stop offset=".3" stop-color="#e98aa0"/><stop offset=".5" stop-color="#f7a65a"/><stop offset=".6" stop-color="#ffd98a"/></linearGradient>
+            <linearGradient id="s06-gm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a070"/><stop offset=".4" stop-color="#4a8ab0"/><stop offset="1" stop-color="#2f6a94"/></linearGradient></defs>
+          <rect width="1400" height="1920" fill="url(#s06-gc)"/>
+          <circle cx="980" cy="1110" r="110" fill="#ffe7a0"/><circle cx="980" cy="1110" r="200" fill="#ffe7a0" opacity=".25"/>
+          <rect x="0" y="1150" width="1400" height="300" fill="url(#s06-gm)"/>
+          <g fill="#ffe7a0" opacity=".85"><rect x="900" y="1170" width="160" height="6" rx="3"/><rect x="930" y="1200" width="100" height="5" rx="3"/><rect x="950" y="1232" width="70" height="5" rx="3"/></g>
+        </svg>
+        <div id="s06-olas"></div>
+      </div>
+      <div id="s06-costa" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920" style="position:absolute;left:0;top:0">
+          <path d="M0 1330 C200 1300 360 1320 520 1340 L520 1400 L0 1400 Z" fill="#3f6a3a"/>
+          <g stroke="#4a3a2a" stroke-width="5" fill="none"><path d="M60 1380 q10 40 30 50"/><path d="M120 1370 q-10 40 -30 60"/><path d="M200 1380 q10 40 30 50"/><path d="M300 1386 q-10 40 -30 50"/><path d="M400 1380 q10 40 30 50"/></g>
+          <g fill="#4f7a3a"><ellipse cx="100" cy="1320" rx="90" ry="40"/><ellipse cx="240" cy="1310" rx="110" ry="46"/><ellipse cx="420" cy="1330" rx="100" ry="38"/></g>
+          <path d="M-20 1430 C200 1400 500 1410 800 1420 C1100 1430 1300 1420 1420 1410 L1420 1920 L-20 1920 Z" fill="#e2c08a"/>
+          <path d="M-20 1430 C200 1400 500 1410 800 1420 C1100 1430 1300 1420 1420 1410 L1420 1440 C1100 1452 500 1440 -20 1460Z" fill="#f4dcae"/>
+          <g fill="#cfa66e" opacity=".6"><ellipse cx="300" cy="1700" rx="260" ry="22"/><ellipse cx="1000" cy="1820" rx="300" ry="24"/></g>
+        </svg>
+        <div id="s06-flora"></div>
+      </div>
+      <div id="s06-gente" class="capa"></div>
+    </div>
+    <div id="s06-q" class="ucc-sub">¿Y el nombre?</div>
+    <div id="s06-erepa"><span class="l">E</span><span class="l">R</span><span class="l">E</span><span class="l">P</span><span class="l">A</span> <span class="eq">= MAÍZ</span></div>
+    <div id="s06-sub" class="ucc-sub">versión más aceptada</div>
+    <div id="s06-marc"></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s06-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 7.19);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "¿Y el nombre?" 0.1–1.0 · "erepa" 2.74 · "maíz" 3.71 · "Medio punto" 5.5 · "Venezuela" 6.44
+      // costa seca de Cumaná al atardecer: cardones, tunas, cují, mar y manglar
+      const fl = document.getElementById('s06-flora');
+      UCC.poner(fl, UCC.cardon({ h: 460, seed: 9, color: '#6a8a5a' }), 1150, 1470, 1, 2);
+      UCC.poner(fl, UCC.cardon({ h: 300, seed: 5, color: '#5f7f50' }), 1300, 1440, 1, 1);
+      UCC.poner(fl, UCC.arbol({ w: 260, tronco: '#5a4632', hoja: '#7a8a3a', luz: '#9aa64e', seed: 12 }), 700, 1440, 1, 1);
+      UCC.poner(fl, UCC.tuna({}), 1000, 1560, 1.2, 3);
+      UCC.poner(fl, UCC.tuna({ color: '#6f8f52' }), 200, 1820, 1.5, 3);
+      const ol = document.getElementById('s06-olas');
+      for (let i = 0; i < 5; i++) {
+        const o = UCC.h('div', '', ol, `position:absolute;left:${80 + i * 260}px;top:${1300 + (i % 2) * 50}px;width:120px;height:6px;border-radius:3px;background:rgba(255,255,255,.6)`);
+        tl.fromTo(o, { x: -30, opacity: 0.2 }, { x: 40, opacity: 0.8, duration: D / 2, yoyo: true, repeat: 1, ease: 'sine.inOut' }, 0);
+      }
+      const g = document.getElementById('s06-gente');
+      // hombre cumanagoto: paño de algodón crudo, sin plumas, pintura ni adornos; levanta una mazorca
+      const ho = UCC.persona(g, { x: 560, y: 1760, alto: 680, z: 5, vista: 'tresq', mira: 'D', piel: '#8a5634', pelo: { tipo: 'corto', color: 'negro' },
+        ropa: { tipo: 'liso', color: '#8a5634', manga: 'corta' }, falda: { color: '#ece0c2', largo: 64 }, calzado: 'descalzo' });
+      // sin camisa: el torso es piel; el paño cubre de la cintura a medio muslo
+      const maz = UCC.h('div', '', ho.antes.D, 'left:-8px;top:30px;width:30px;height:96px');
+      maz.innerHTML = UCC.mazorca('amarillo', 30);
+      tl.set(maz, { rotation: 180, transformOrigin: '50% 30%' }, 0);
+      A.pose(tl, ho, { hD: 30, cD: 70, hI: 8, cI: 10, gesto: 'tranquilo', mirar: [1, 0] });
+      A.respirar(tl, ho, 0, D);
+      // la levanta y la mira con "erepa"
+      A.brazo(tl, ho, 'D', 1.9, 118, 40, 0.6);
+      A.mirar(tl, ho, 2.1, 1, -3, 0.4, -10);
+      A.expresion(tl, ho, 2.6, 'sorpresa', 0.25);
+      A.expresion(tl, ho, 3.3, 'tranquilo', 0.35);
+      A.mirar(tl, ho, 4.2, 0, 1, 0.4, 0);
+      A.brazo(tl, ho, 'I', 4.4, 30, 60, 0.4);
+      A.parpadear(tl, ho, [1.2, 3.9, 6.2]);
+      // rótulos: pregunta → EREPA (letras que flotan desde la mazorca) = MAÍZ → nota → marcador
+      UCC.rotulo(tl, '#s06-q', 0.1, 2.5);
+      const letras = document.querySelectorAll('#s06-erepa .l');
+      tl.set('#s06-erepa', { opacity: 1 }, 0);
+      tl.fromTo(letras, { y: 700, x: (i) => 60 - i * 40, opacity: 0, scale: 0.3, rotation: (i) => -20 + i * 8 }, { y: 0, x: 0, opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: 'back.out(1.4)', stagger: 0.07 }, 2.6);
+      tl.fromTo('#s06-erepa .eq', { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2)' }, 3.65);
+      letras.forEach((l, i) => tl.to(l, { y: i % 2 ? -8 : 8, duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: 1 }, 3.3 + i * 0.1));
+      UCC.rotulo(tl, '#s06-sub', 3.75, 5.15);
+      const m = UCC.marcador(document.getElementById('s06-marc'), { x: 230, y: 520, a: { sigla: 'COL', bandera: 'col', pts: '½' }, b: { sigla: 'VEN', bandera: 'ven', pts: '0' } });
+      tl.fromTo(m.el, { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: 'back.out(1.7)' }, 5.3);
+      // "Medio punto para Venezuela": VEN ½
+      tl.set(m.b, { textContent: '½' }, 5.5);
+      tl.fromTo(m.b, { scale: 1.8, color: '#ffffff' }, { scale: 1, color: '#ffc94a', duration: 0.4, ease: 'back.out(2.5)' }, 5.5);
+      tl.fromTo(m.ladoB, { backgroundColor: 'rgba(255,201,74,0)' }, { backgroundColor: 'rgba(255,201,74,.22)', borderRadius: '16px', duration: 0.3 }, 5.5);
+      // paneo de izquierda a derecha
+      UCC.camara(tl, D, cam, { x: 70, scale: 1.06, transformOrigin: '540px 1500px' }, { x: -70, scale: 1.0 }, [['#s06-cielo', -20, 0], ['#s06-costa', -60, 0], ['#s06-gente', -90, 0]]);
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s06'] = tl;
+    })();
+  </script>
+</template>

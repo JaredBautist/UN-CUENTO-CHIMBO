@@ -1,0 +1,90 @@
+<template>
+  <style>
+    /* común a las nueve escenas */ #root { position: absolute; inset: 0; overflow: hidden; }
+    .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; } .plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; } .plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; z-index: 95; -webkit-text-stroke-color: rgba(20,20,22,.75); } /* banda de lectura igual en todo el video */ .ucc-sub { font-family: 'EB Garamond', serif; font-weight: 600; color: #fbf7ee; line-height: 1.2; z-index: 95; left: 0 !important; right: 0; width: fit-content !important; max-width: 960px; margin: 0 auto; padding: 5px 22px 9px; background: rgba(18,20,22,.72); border-radius: 6px; -webkit-text-stroke: 0; }
+    #root { background: #4c4a4c; }
+    #s05-t1 { top: 324px; left: 40px; width: 1000px; font-size: 84px; white-space: nowrap; }
+    .s05-l { position: absolute; top: 452px; width: 470px; height: 78px; border-radius: 8px; z-index: 95; display: flex; align-items: center; justify-content: center; font-family: Oswald, sans-serif; font-weight: 700; font-size: 62px; line-height: 1; text-transform: uppercase; color: #fbf7ee; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
+    #s05-l1 { left: 50px; } #s05-l2 { left: 560px; }
+    .s05-d { position: absolute; top: 532px; width: 470px; text-align: center; z-index: 95; font-family: 'EB Garamond', serif; font-style: italic; font-weight: 600; font-size: 40px; line-height: 1.1; white-space: nowrap; color: #fbf7ee; background: rgba(18,20,22,.78); border-radius: 0 0 8px 8px; padding: 6px 4px 10px; }
+    #s05-d1 { left: 50px; } #s05-d2 { left: 560px; }
+    #s05-s1 { top: 622px; font-size: 44px; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+    <div id="s05-cam" class="plano">
+      <div id="s05-sala" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><linearGradient id="s05-p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8b87"/><stop offset="1" stop-color="#5e5b5c"/></linearGradient></defs>
+        <rect x="-60" y="-60" width="1200" height="1300" fill="#6d6a69"/><path d="M-60 -60 H1140 L760 250 H320 Z" fill="#7e7b78"/><rect x="320" y="250" width="440" height="480" fill="#a5a29b"/>
+        <g fill="#c9d6da"><path d="M352 560 V360 Q392 310 432 360 V560 Z M500 560 V360 Q540 310 580 360 V560 Z M648 560 V360 Q688 310 728 360 V560 Z"/></g><g stroke="#83807b" stroke-width="5"><path d="M392 330 V560 M540 330 V560 M688 330 V560 M352 450 H432 M500 450 H580 M648 450 H728"/></g>
+        <path d="M-60 -60 L320 250 V730 L-60 1000 Z M1140 -60 L760 250 V730 L1140 1000 Z" fill="#8a8782"/><g fill="#9d9a94"><path d="M40 30 L66 50 V900 L40 918 Z M180 140 L200 158 V810 L180 826 Z M1040 30 L1014 50 V900 L1040 918 Z M900 140 L880 158 V810 L900 826 Z"/></g>
+        <path d="M400 716 H680 L1140 1500 V1980 H-60 V1500 Z" fill="#8f7c68"/><g stroke="#7c6a58" stroke-width="3"><path d="M540 716 V1920 M480 716 L240 1500 M600 716 L840 1500 M440 716 L20 1500 M640 716 L1060 1500 M385 760 H695 M350 820 H730 M300 900 H780 M230 1020 H850 M130 1180 H950 M-40 1400 H1120"/></g></svg></div>
+      <div id="s05-gradas" class="actores"></div>
+      <div id="s05-luz" class="actores" style="filter:blur(30px)"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><linearGradient id="s05-i" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a97c35" stop-opacity=".62"/><stop offset="1" stop-color="#a97c35" stop-opacity=".3"/></linearGradient><linearGradient id="s05-e" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#199a99" stop-opacity=".62"/><stop offset="1" stop-color="#199a99" stop-opacity=".3"/></linearGradient></defs>
+        <path id="s05-li" d="M-60 640 H396 L396 780 L250 1140 H-60 Z" fill="url(#s05-i)" opacity="0"/><path id="s05-ld" d="M1140 640 H684 L684 780 L830 1140 H1140 Z" fill="url(#s05-e)" opacity="0"/></svg></div>
+      <div id="s05-centro" class="actores"></div>
+      <div id="s05-pres" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920">
+        <path d="M130 1270 H950 L1010 1400 H70 Z" fill="#6b4a38"/><path d="M130 1270 H950 L953 1277 H127 Z" fill="#8f6a52"/><rect x="70" y="1400" width="940" height="520" fill="#4d3428"/>
+        <path d="M250 1300 H400 L392 1360 H226 Z M690 1300 H830 L860 1360 H700 Z" fill="#f2ecdc"/><path d="M262 1314 H386 M256 1330 H384 M250 1346 H360 M704 1314 H820 M708 1330 H830 M712 1346 H810" stroke="#9a907e" stroke-width="4"/><path d="M196 1350 C186 1300 206 1270 226 1256 C226 1290 216 1320 204 1352 Z" fill="#f7f3e8"/><rect x="186" y="1344" width="32" height="26" rx="5" fill="#2b2a2e"/>
+        <path d="M290 1920 C290 1640 330 1520 450 1480 H630 C750 1520 790 1640 790 1920 Z" fill="#2e2c32"/><path d="M540 1500 V1920 M350 1920 C352 1760 366 1660 400 1590 M730 1920 C728 1760 714 1660 680 1590" stroke="#211f25" stroke-width="6" fill="none"/>
+        <g id="s05-cab"><rect x="494" y="1420" width="92" height="80" fill="#d9b394"/><ellipse cx="540" cy="1366" rx="84" ry="98" fill="#ece8de"/><path d="M462 1330 Q540 1290 618 1330 M458 1366 Q540 1330 622 1366 M466 1404 Q540 1372 614 1404" stroke="#cfcabd" stroke-width="7" fill="none"/><g fill="#e0dbcf"><ellipse cx="456" cy="1384" rx="22" ry="15"/><ellipse cx="624" cy="1384" rx="22" ry="15"/><ellipse cx="460" cy="1416" rx="22" ry="15"/><ellipse cx="620" cy="1416" rx="22" ry="15"/></g><path d="M522 1440 H558 L566 1600 Q540 1622 514 1600 Z" fill="#ece8de"/><path d="M490 1452 L540 1470 L590 1452 V1494 L540 1476 L490 1494 Z" fill="#1f1d22"/></g></svg>
+        <div id="s05-camp" style="position:absolute;left:800px;top:1262px;width:130px;height:150px"></div></div>
+    </div>
+    <div id="s05-t1" class="ucc-tit">Asamblea francesa&nbsp;·&nbsp;1789</div>
+    <div id="s05-l1" class="s05-l" style="background:#86612a">Izquierda:</div><div id="s05-l2" class="s05-l" style="background:#0b7878">Derecha:</div>
+    <div id="s05-d1" class="s05-d">en contra del veto absoluto</div><div id="s05-d2" class="s05-d">a favor del veto absoluto</div>
+    <div id="s05-s1" class="ucc-sub">veto absoluto: tumbar una ley para siempre</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s05-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 9.56), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // CÁMARA DETRÁS DEL PRESIDENTE: su derecha = la derecha del espectador.
+      // voz (relativa): Francia 1.45 · mil setecientos ochenta y nueve 2.47–4.19 · a la derecha 4.52–5.06 · rey 6.58 · tumbar leyes 6.8–7.74 · izquierda 8.14 · quien no 8.92–9.4
+      // gradas en espejo exacto: 4 filas por lado, 12 diputados por lado, los mismos tipos en cada puesto
+      const gr = $('gradas'), filas = [ // [borde exterior, borde interior, y del asiento, escala]
+        [176, 384, 800, 0.74, 4], [120, 336, 868, 0.9, 3], [20, 296, 956, 1.08, 3], [0, 252, 1066, 1.3, 2]];
+      const tipos = ['noble', 'clero', 'tercero', 'tercero', 'noble', 'clero', 'clero', 'tercero', 'noble', 'noble', 'tercero', 'clero'], pieles = ['clara', 'media', 'clara', 'clara', 'clara'], pelos = ['#5a4330', '#2b2320', '#7a6a58', '#4a3a30'];
+      const dps = []; let n = 0;
+      filas.forEach(([x0, x1, y, k, q], f) => {
+        for (let i = 0; i < q; i++, n++) {
+          const x = x0 + (x1 - x0) * (i + 0.5) / q;
+          [0, 1].forEach((lado) => { const e = UCC.poner(gr, UCC.diputado({ w: 100, tipo: tipos[n], piel: pieles[n % 5], pelo: pelos[n % 4], espejo: lado === 1 }), lado ? 1080 - x : x, y, k * 0.86, f * 2 + 1); dps.push({ e, lado, n, f, cab: e.querySelector('.dp-cab') }); });
+        }
+        const alto = 58 * k; // baranda de cada fila, en espejo
+        [0, 1].forEach((lado) => UCC.poner(gr, `<svg width="${x1 + 70 - (x0 - 120)}" height="${alto}" viewBox="0 0 ${x1 + 70 - (x0 - 120)} ${alto}"><g ${lado ? `transform="translate(${x1 + 70 - (x0 - 120)} 0) scale(-1 1)"` : ''}><rect width="100%" height="${alto}" fill="#5c4436"/><rect width="100%" height="${9 * k}" fill="#7d6150"/></g></svg>`, lado ? 1080 - (x0 - 120 + x1 + 10) / 2 : (x0 - 120 + x1 + 10) / 2, y + alto - 12 * k, 1, f * 2 + 2));
+      });
+      // se van sentando por parejas, un puesto a cada lado al mismo tiempo
+      const orden = [10, 1, 5, 8, 3, 0, 7, 11, 2, 6, 4, 9];
+      dps.forEach(({ e, n, cab, lado, f }) => { const t = orden.indexOf(n) < 5 ? -1 : 0.35 + (orden.indexOf(n) - 5) * 0.42, h = 130;
+        const falta = lado === 1 && n === 11; // puesto del que llega corriendo
+        const tt = falta ? 3.75 : t;
+        if (tt > 0) tl.fromTo(e.firstElementChild, { y: h, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'back.out(1.5)' }, tt);
+        tl.set(cab, { svgOrigin: '55 70' }, 0); const r = UCC.rng(n * 7 + 3); // conversan: cada pareja espejo se mueve igual
+        for (let s = 0.3 + r(); s < D - 0.6; s += 1.1 + r() * 0.7) { const g = (r() - 0.5) * 14; tl.to(cab, { rotation: g, duration: 0.4, ease: 'sine.inOut' }, s); }
+      });
+      // la silla cae en el pasillo, en todo el centro
+      const si = UCC.poner($('centro'), UCC.silla({ w: 200 }), 540, 1012, 0.82, 3).firstElementChild;
+      tl.fromTo(si, { y: -760, rotation: -14, transformOrigin: '100px 316px' }, { y: 0, rotation: 0, duration: 0.42, ease: 'power2.in' }, 0); tl.to(si, { keyframes: { y: [0, -34, 0, -9, 0] }, duration: 0.5, ease: 'sine.inOut' }, 0.42);
+      // gag: un diputado corre a buscar puesto y casi no llega
+      const co = UCC.decimononico($('centro'), { x: -90, y: 1150, alto: 400, z: 6, vista: 'perfil', mira: 'D', piel: 'clara', casaca: '#3d3c40', pelo: { tipo: 'corto', color: '#5a4330' }, pantalon: '#2c2b2f' });
+      A.expresion(tl, co, 0, 'sorpresa', 0.01); A.caminar(tl, co, 1.7, 1.95, 850, { paso: 0.18, amp: 1.15 }); tl.set(co.pos, { opacity: 0 }, 0); tl.set(co.pos, { opacity: 1 }, 1.7); tl.to(co.mov, { y: -30, duration: 0.14 }, 3.5); tl.to(co.pos, { opacity: 0, duration: 0.1 }, 3.6);
+      // campanilla del presidente y su cabeza mirando a un lado y al otro
+      const bell = $('camp'); bell.innerHTML = '<svg width="130" height="150" viewBox="0 0 130 150" style="overflow:visible"><g class="cp"><rect x="58" y="6" width="14" height="50" rx="6" fill="#4b3125"/><path d="M36 112 C42 100 40 60 65 54 C90 60 88 100 94 112 Z" fill="#cfc7b0"/><path d="M76 60 C88 70 88 100 94 112 H80 Z" fill="#a59d88"/><circle cx="65" cy="118" r="8" fill="#8d8672"/></g></svg>';
+      const cp = bell.querySelector('.cp'); tl.set(cp, { svgOrigin: '65 20' }, 0); [0.6, 3.9].forEach((t) => { tl.to(cp, { y: -26, duration: 0.15 }, t); tl.to(cp, { keyframes: { rotation: [0, 24, -24, 22, -20, 14, 0] }, duration: 0.7, ease: 'sine.inOut' }, t + 0.1); tl.to(cp, { y: 0, duration: 0.15 }, t + 0.8); });
+      tl.set('#s05-cab', { svgOrigin: '540 1500' }, 0); tl.to('#s05-cab', { rotation: 3, x: 6, duration: 0.5, ease: 'sine.inOut' }, 4.5); tl.to('#s05-cab', { rotation: -3, x: -6, duration: 0.5, ease: 'sine.inOut' }, 7.95);
+      // cada mitad se ilumina cuando la voz la nombra, hasta la misma intensidad
+      tl.to('#s05-ld', { opacity: 1, duration: 0.35, ease: 'power2.out' }, 4.55); tl.to('#s05-li', { opacity: 1, duration: 0.35, ease: 'power2.out' }, 8.0);
+      dps.forEach(({ e, lado, n }) => tl.to(e, { keyframes: { y: [0, -12, 0] }, duration: 0.35, ease: 'sine.inOut' }, (lado ? 4.6 : 8.05) + (n % 4) * 0.05));
+      tl.to(si, { keyframes: { rotation: [0, 7, 0] }, duration: 0.6, ease: 'sine.inOut' }, 4.7); tl.to(si, { keyframes: { rotation: [0, -7, 0] }, duration: 0.6, ease: 'sine.inOut' }, 8.15);
+      // cámara siempre centrada (para no favorecer ningún lado)
+      tl.fromTo(cam, { scale: 1.1, transformOrigin: '540px 900px' }, { scale: 1.0, duration: 1.2, ease: 'power3.out' }, 0); tl.to(cam, { scale: 1.06, duration: 3.2, ease: 'sine.inOut' }, 1.2); tl.to(cam, { scale: 1.02, duration: 2.4, ease: 'sine.inOut' }, 4.4); tl.to(cam, { scale: 1.07, duration: D - 6.8, ease: 'sine.inOut' }, 6.8);
+      UCC.rotulo(tl, '#s05-t1', 0.45, null, { din: 0.3 });
+      ['#s05-l1', '#s05-l2', '#s05-d1', '#s05-d2'].forEach((s) => UCC.rotulo(tl, s, 4.3, null, { din: 0.3 })); UCC.rotulo(tl, '#s05-s1', 5.0, null, { din: 0.3 });
+      UCC.velo(root, { desde: 420, hasta: 720, fuerza: 0.5, color: '24,24,27' });
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s05'] = tl;
+    })();
+  </script>
+</template>

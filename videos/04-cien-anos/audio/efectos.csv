@@ -1,0 +1,39 @@
+escena,inicio,sonido,desde,dura,nivel,entrada,salida,repite,hasta,filtro,que
+1,0.70,hojas,5.95,0.50,-28,0,0.2,,,,hojas que vuelan
+1,1.69,monedas,0.18,0.30,-28,0,0.1,0.36,2.60,,monedas (3)
+1,3.00,rasgar,0.20,0.60,-29,0,0.2,,,,él parte el paquete
+1,3.90,sello,0.13,0.30,-25,0,0.15,,,,sello de correos
+1,5.30,freno,0.04,0.20,-24,0,0.03,,,,freno de disco: termina justo cuando el dibujo se congela (5.50)
+2,6.29,pagina,0.10,0.46,-25,0,0.15,,,,hojas que vuelan hasta armar el libro
+2,6.75,sello,0.13,0.25,-27,0,0.12,,,lowpass=f=900,cae el libro
+2,7.29,pop,0.00,0.12,-29,0,0.04,0.15,7.70,,casas del desplegable (3)
+2,8.34,barrido,0.00,0.30,-24,0,0.1,,,,zambullida en la página
+3,8.55,grillos,0.00,4.36,-39,0.3,0.2,,,,grillos de noche
+3,11.22,fantasma,0.00,0.78,-29,0,0.08,,,,silbido del fantasma: su golpe cae entre «Úrsula» y «huyen»
+3,12.91,barrido,0.00,0.30,-28,0,0.1,,,,barrido a Macondo
+3,13.11,pop2,0.04,0.10,-29,0,0.03,0.13,13.70,,casas que brotan (5)
+3,13.50,gallo,0.18,0.85,-34,0.02,0.3,,,,gallo
+4,15.50,ollas,1.35,0.60,-29,0,0.2,,,,ollas contra el imán
+4,16.25,tictac,0.00,2.60,-38,0.1,0.2,,,,tictac de la noche en vela
+4,17.75,papelito,2.38,0.12,-30,0,0.05,,,,primer papelito
+4,17.93,papelito,2.38,0.08,-32,0,0.03,0.07,18.28,,ráfaga de papelitos (5)
+4,18.15,cacareo,1.95,0.35,-31,0.02,0.1,,,,cacareo
+5,19.12,pop,0.00,0.14,-26,0,0.04,0.20,19.60,,primeros tres Aurelianos
+5,19.66,pop,0.00,0.12,-31,0,0.04,0.12,20.50,,ráfaga de Aurelianos (7)
+5,22.55,marcador,0.00,0.06,-34,0,0.02,0.09,23.42,,contador de derrotas
+5,24.03,trompeta,0.17,0.40,-25,0.02,0.12,,,,trompeta desinflada: entra al terminar «guerras»
+6,24.32,sabana,4.45,0.50,-29,0.05,0.2,,,,sábanas al viento
+6,28.22,lluvia,0.00,2.95,-38,0.05,0.25,,,,aguacero
+6,28.22,trueno,4.20,1.80,-31,0,1.2,,,lowpass=f=1200,trueno lejano
+7,31.59,pagina,0.90,0.45,-29,0,0.15,,,,se pasa la página
+7,32.22,sello,0.08,0.35,-20,0,0.15,,,,sello LO REAL
+7,36.07,pito,0.40,0.90,-31,0.03,0.4,,,,pito del tren
+7,36.07,tren,0.00,4.00,-35,0.3,1.9,,,,traqueteo que se apaga al frenar
+8,40.26,maquina,1.00,2.74,-33,0,0.1,,,,tecleo
+8,42.20,timbre,0.00,0.40,-30,0,0.2,,,,retorno del carro
+8,44.72,plato,0.11,0.25,-28,0,0.08,,,,plato en la mesa
+9,45.79,abrir,0.50,0.70,-30,0,0.2,,,,se abre el paquete
+9,48.40,redoble,1.22,0.46,-27,0.1,0.03,,,,redoble corto hasta el corte
+10,48.88,pagina,0.90,0.67,-28,0,0.1,,,,hojas que corren
+10,49.72,cerrar,1.06,0.22,-12,0,0.1,,,,portazo del libro
+10,50.78,pop2,0.04,0.10,-25,0,0.03,0.11,51.08,,salen los Aurelianos (3)

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/js/gsap.min.js"></script>
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#000}#root{width:100%;height:100%}</style>
+</head>
+<body>
+<!--
+  DURACIONES (amarradas a la voz de Diego, videos/02-arepa/tiempos.json): se cambian SOLO en data-duration de cada escena.
+  Cada escena empieza cuando termina la anterior ("sNN + 0"); sus animaciones se estiran solas.
+  Despues de cambiar, pon en data-duration del #root la suma total. Voz, subtitulos y musica los agrega el editor.
+-->
+<div id="root" data-composition-id="main" data-start="0" data-duration="59.7" data-width="1080" data-height="1920">
+  <!-- 01 Las balas se volvieron arepas (gancho) -->
+  <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0" data-duration="6.23" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 02 Fray Pedro Simon escribe -->
+  <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="s01 + 0" data-duration="4.22" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 03 Mas vieja que Colombia y Venezuela -->
+  <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="s02 + 0" data-duration="3.33" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 04 Muiscas: piedra y budare -->
+  <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="s03 + 0" data-duration="5.78" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 05 Momil, Cordoba (COL 1/2) -->
+  <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="s04 + 0" data-duration="9.85" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 06 Erepa, cumanagoto (VEN 1/2) -->
+  <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" data-start="s05 + 0" data-duration="7.19" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 07 Empate y mantequilla -->
+  <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07.html" data-start="s06 + 0" data-duration="6.93" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 08 Cuatro regiones -->
+  <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" data-start="s07 + 0" data-duration="10.44" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- 09 Cierre: cual es la mejor -->
+  <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" data-start="s08 + 0" data-duration="5.73" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <!-- Subtitulos palabra a palabra (generados por ../audio/subtitulos.py) -->
+  <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="59.7" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:1000"></div>
+  <!-- Mezcla final voz + musica + SFX (../audio/mezcla.py) -->
+  <audio id="mezcla" src="assets/audio/mezcla.wav" data-start="0" data-duration="59.7" data-track-index="2"></audio>
+</div>
+<script>window.__timelines["main"] = gsap.timeline({ paused: true });</script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1d1c2a; }
+    .s05-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .s05-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s05-b { opacity: 0; }
+    #s05-tit { top: 360px; left: 60px; width: 960px; font-size: 104px; }
+    #s05-sub { top: 500px; left: 60px; width: 960px; font-size: 50px; }
+    #s05-hc, #s05-hc2 { position: absolute; left: 0; top: 0; width: 900px; height: 420px; }
+    #s05-tot { position: absolute; left: 0; top: 0; width: 130px; height: 80px; z-index: 7; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+    <!-- (a) de noche: la madre lo cuida en la orilla -->
+    <div id="s05-a" class="s05-cam">
+      <div id="s05-cielo" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs><linearGradient id="s05-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a30"/><stop offset=".42" stop-color="#3a3350"/><stop offset=".5" stop-color="#5a4658"/></linearGradient>
+            <radialGradient id="s05-lamp"><stop offset="0" stop-color="#ffd98a" stop-opacity=".75"/><stop offset=".4" stop-color="#f0a050" stop-opacity=".3"/><stop offset="1" stop-color="#f0a050" stop-opacity="0"/></radialGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s05-gc)"/>
+          <circle cx="1060" cy="760" r="34" fill="#f3e6c4"/><circle cx="1060" cy="760" r="90" fill="#f3e6c4" opacity=".12"/>
+          <path d="M0 880 C150 860 300 874 460 862 C620 850 800 872 1000 862 C1120 856 1220 866 1280 862 L1280 900 L0 900 Z" fill="#2a2636"/>
+          <rect y="896" width="1280" height="1024" fill="#3a3546"/>
+          <g fill="#e6c89a" opacity=".45"><rect x="1020" y="920" width="80" height="4" rx="2"/><rect x="1000" y="960" width="120" height="5" rx="2"/></g>
+          <path d="M0 1020 C300 1000 700 1016 1280 1004 L1280 1920 L0 1920 Z" fill="#5e5040"/>
+          <path d="M0 1020 C300 1000 700 1016 1280 1004 L1280 1030 C700 1040 300 1030 0 1046 Z" fill="#6e5e4a"/>
+        </svg>
+      </div>
+      <div id="s05-rancho" class="capa"></div>
+      <div id="s05-luz" class="capa" style="mix-blend-mode:screen">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920"><circle id="s05-halo" cx="430" cy="1180" r="520" fill="url(#s05-lamp)"/></svg>
+      </div>
+      <div id="s05-prota" class="capa" style="left:0;width:1080px">
+        <div id="s05-hc"></div>
+        <div id="s05-madre"></div>
+        <div id="s05-tot"></div>
+        <div id="s05-mechero"></div>
+      </div>
+      <div id="s05-frente" class="capa"></div>
+    </div>
+    <!-- (b) al amanecer: río abajo hasta Bocas de Ceniza, visto desde arriba -->
+    <div id="s05-b" class="s05-cam">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+        <defs><linearGradient id="s05-gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8fc0"/><stop offset=".5" stop-color="#f3b48a"/><stop offset="1" stop-color="#ffe0a8"/></linearGradient>
+          <linearGradient id="s05-gm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9fb0"/><stop offset="1" stop-color="#2f8a8a"/></linearGradient>
+          <radialGradient id="s05-gp" cx=".5" cy=".75" r=".55"><stop offset="0" stop-color="#7c4c26"/><stop offset=".6" stop-color="#8a6a40" stop-opacity=".7"/><stop offset="1" stop-color="#5f9a9a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="s05-refl" x1="0" y1="0" x2="1" y2="0"><stop offset=".2" stop-color="#f4a07a" stop-opacity="0"/><stop offset=".42" stop-color="#f4a07a" stop-opacity=".35"/><stop offset=".5" stop-color="#ffd08a" stop-opacity=".5"/><stop offset=".58" stop-color="#f4a07a" stop-opacity=".35"/><stop offset=".8" stop-color="#f4a07a" stop-opacity="0"/></linearGradient>
+          <linearGradient id="s05-gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3e2512"/><stop offset=".3" stop-color="#6a3f1e"/><stop offset=".5" stop-color="#7c4c26"/><stop offset=".7" stop-color="#6a3f1e"/><stop offset="1" stop-color="#3e2512"/></linearGradient></defs>
+        <rect width="1080" height="700" fill="url(#s05-gs)"/>
+        <circle cx="820" cy="660" r="60" fill="#fff2c8"/><circle cx="820" cy="660" r="140" fill="#fff2c8" opacity=".25"/>
+        <rect y="680" width="1080" height="420" fill="url(#s05-gm)"/>
+        <g stroke="#bfe6e6" stroke-width="3" opacity=".5" fill="none"><path d="M60 760 q30 -6 60 0"/><path d="M700 820 q40 -6 80 0"/><path d="M200 900 q40 -6 80 0"/><path d="M880 960 q30 -6 60 0"/></g>
+        <path d="M0 1060 C200 1040 360 1060 430 1000 L650 1000 C720 1060 880 1040 1080 1060 L1080 1920 L0 1920 Z" fill="#6f8a4a"/>
+        <path d="M0 1060 C200 1040 360 1060 430 1000 L440 1016 C360 1076 200 1060 0 1080 Z M650 1000 C720 1060 880 1040 1080 1060 L1080 1080 C880 1060 720 1076 640 1016 Z" fill="#e6cf98"/>
+        <path d="M418 1000 C356 1150 506 1300 366 1480 C246 1640 130 1780 36 1920 L1056 1920 C936 1780 694 1640 774 1480 C874 1300 674 1150 662 1000 Z" fill="#3c3a1e"/>
+        <path d="M430 1000 C370 1150 520 1300 380 1480 C260 1640 150 1780 60 1920 L1030 1920 C920 1780 680 1640 760 1480 C860 1300 660 1150 650 1000 Z" fill="url(#s05-gr)"/><path d="M430 1000 C370 1150 520 1300 380 1480 C260 1640 150 1780 60 1920 L1030 1920 C920 1780 680 1640 760 1480 C860 1300 660 1150 650 1000 Z" fill="url(#s05-refl)"/>
+        
+        <path d="M430 1000 C370 1150 520 1300 380 1480 C260 1640 150 1780 60 1920 M650 1000 C660 1150 860 1300 760 1480 C680 1640 920 1780 1030 1920" stroke="#24170b" stroke-width="16" opacity=".55" fill="none"/><g id="s05-cor" stroke="#e8b888" stroke-width="4" opacity=".45" fill="none" stroke-linecap="round"><path d="M500 1060 q10 -6 20 0 q10 6 20 0"/><path d="M580 1120 q11 -6 22 0 q11 6 22 0"/><path d="M470 1200 q12 -6 25 0 q12 6 25 0"/><path d="M600 1260 q13 -6 26 0 q13 6 26 0"/><path d="M430 1340 q14 -6 29 0 q14 6 29 0"/><path d="M560 1400 q15 -6 30 0 q15 6 30 0"/><path d="M650 1470 q16 -6 32 0 q16 6 32 0"/><path d="M400 1520 q16 -6 33 0 q16 6 33 0"/><path d="M520 1590 q18 -6 35 0 q18 6 35 0"/><path d="M690 1640 q18 -6 36 0 q18 6 36 0"/><path d="M340 1700 q19 -6 38 0 q19 6 38 0"/><path d="M560 1760 q20 -6 40 0 q20 6 40 0"/><path d="M450 1840 q21 -6 42 0 q21 6 42 0"/><path d="M700 1860 q21 -6 42 0 q21 6 42 0"/><path d="M250 1900 q20 -6 40 0 q20 6 40 0"/></g>
+        <g id="s05-brillos" fill="#ffe4b4"><ellipse cx="520" cy="1110" rx="22" ry="2.5"/><ellipse cx="560" cy="1200" rx="30" ry="2.5"/><ellipse cx="600" cy="1330" rx="34" ry="2.5"/><ellipse cx="540" cy="1420" rx="30" ry="2.5"/><ellipse cx="470" cy="1500" rx="40" ry="2.5"/><ellipse cx="560" cy="1580" rx="44" ry="2.5"/><ellipse cx="620" cy="1680" rx="46" ry="2.5"/><ellipse cx="500" cy="1760" rx="50" ry="2.5"/><ellipse cx="420" cy="1840" rx="52" ry="2.5"/><ellipse cx="640" cy="1880" rx="56" ry="2.5"/></g>
+        <path d="M430 1002 L414 900 L668 900 L650 1002 Z" fill="#7c4c26"/><ellipse id="s05-pluma" cx="541" cy="880" rx="250" ry="90" fill="url(#s05-gp)"/>
+        <g id="s05-taja" fill="#9a958a" stroke="#6e6a60" stroke-width="2"></g><g id="s05-espuma" stroke="#fbf6ea" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"><path d="M330 905 q25 -12 50 0 q25 12 50 0"/><path d="M650 902 q25 -12 50 0 q25 12 50 0"/><path d="M420 870 q30 -12 60 0 q30 12 60 0 q30 -12 60 0"/><path d="M300 840 q20 -8 40 0"/><path d="M740 845 q20 -8 40 0"/></g>
+        <g fill="#577a3a"><circle cx="120" cy="1300" r="40"/><circle cx="180" cy="1250" r="30"/><circle cx="900" cy="1350" r="44"/><circle cx="960" cy="1290" r="30"/><circle cx="60" cy="1600" r="50"/><circle cx="1010" cy="1650" r="46"/></g>
+        <g id="s05-buch"><g transform="translate(500 1320)"><ellipse cx="0" cy="0" rx="34" ry="12" fill="#4f7a30"/><circle cx="-14" cy="-4" r="11" fill="#6a9a3c"/><circle cx="8" cy="-6" r="12" fill="#5f8a36"/><circle cx="22" cy="0" r="9" fill="#6a9a3c"/><circle cx="2" cy="-14" r="5" fill="#b99ad8"/></g><g transform="translate(620 1640)"><ellipse cx="0" cy="0" rx="44" ry="14" fill="#4f7a30"/><circle cx="-20" cy="-4" r="13" fill="#6a9a3c"/><circle cx="6" cy="-7" r="15" fill="#5f8a36"/><circle cx="28" cy="-1" r="11" fill="#6a9a3c"/><circle cx="-2" cy="-18" r="6" fill="#b99ad8"/></g></g>
+        <g transform="translate(330 1760) rotate(-58)"><path d="M-60 0 C-40 14 40 14 64 0 C40 -6 -40 -6 -60 0 Z" fill="#a8743e" stroke="#2e1d0e" stroke-width="3"/><path d="M-52 0 C-30 8 30 8 56 0" stroke="#2e1d0e" stroke-width="3" fill="none"/></g>
+      </svg>
+      <div id="s05-hc2"></div>
+    </div>
+    <div id="s05-tit" class="ucc-tit">Bocas de Ceniza</div>
+    <div id="s05-sub" class="ucc-sub">Barranquilla, donde el río llega al mar</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const camA = document.getElementById('s05-a'), camB = document.getElementById('s05-b');
+      const root = camA.parentElement;
+      const D = UCC.dur(camA, 5.75);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "madre" 0.56 · "cuidó" 1.03 · "tristeza" 2.31 · "dejó" 3.61 · "Bocas" 4.42 · "Ceniza" 4.81
+      // rancho de bahareque con techo de palma, con la ventana encendida
+      const ran = document.getElementById('s05-rancho');
+      const rd = UCC.h('div', '', ran, 'position:absolute;left:90px;top:760px;width:300px;height:260px');
+      rd.innerHTML = `<svg width="300" height="260" viewBox="0 0 300 260"><path d="M10 110 L150 20 L290 110 Z" fill="#4a3e30"/><path d="M10 110 L150 20 L290 110" stroke="#2e2620" stroke-width="6" fill="none"/>
+        <rect x="40" y="108" width="220" height="150" fill="#6e6252"/><rect x="190" y="150" width="44" height="44" fill="#f3c070"/><rect x="80" y="150" width="50" height="108" fill="#3a2e24"/></svg>`;
+      UCC.poner(ran, UCC.palma({}), 1180, 1010, 0.6, 1);
+      UCC.poner(document.getElementById('s05-frente'), UCC.juncos({ w: 360, h: 420, seed: 61, color: '#2c3320', oscuro: '#1d2216', flor: '#3a2e22' }), 1100, 1960, 1, 2);
+      UCC.poner(document.getElementById('s05-frente'), UCC.juncos({ w: 300, h: 320, seed: 62, color: '#2c3320', oscuro: '#1d2216', flor: '#3a2e22' }), 60, 1960, 1, 2);
+      // mechero de kerosene: la luz tibia de la escena
+      const me = document.getElementById('s05-mechero');
+      me.innerHTML = '<div style="position:absolute;left:150px;top:1250px;width:40px;height:70px"><svg width="40" height="70" viewBox="0 0 40 70"><rect x="8" y="34" width="24" height="34" rx="4" fill="#7a5a3a"/><rect x="17" y="26" width="6" height="10" fill="#3a2e24"/><path class="s05-llama" d="M20 2 C28 14 26 26 20 28 C14 26 12 14 20 2 Z" fill="#ffc45a"/></svg></div>';
+      const llama = me.querySelector('.s05-llama');
+      for (let i = 0; i < Math.ceil(D / 0.25); i++) tl.to(llama, { scaleY: i % 2 ? 1 : 0.86, scaleX: i % 2 ? 1 : 1.08, svgOrigin: '20 28', duration: 0.25, ease: 'sine.inOut' }, i * 0.25);
+      for (let i = 0; i < Math.ceil(D / 0.5); i++) tl.to('#s05-halo', { attr: { r: i % 2 ? 520 : 495 }, duration: 0.5, ease: 'sine.inOut' }, i * 0.5);
+      // el Hombre Caimán, mirando a la izquierda, con la cabeza ladeada hacia ella
+      const hc = document.getElementById('s05-hc');
+      hc.innerHTML = UCC.hombreCaiman({ color: '#5e6a46', boca: 'neutral' });
+      tl.set(hc, { x: 474 + 900 * 0.9, y: 736, scaleX: -0.9, scaleY: 0.9, transformOrigin: '0 0' }, 0);
+      const q = (s) => hc.querySelector(s);
+      const cab = q('.hc-cab'), ojos = q('.hc-ojos'), pup = q('.hc-pupila'), cI = q('.hc-cejaI'), cD = q('.hc-cejaD'), boca = q('.hc-boca');
+      tl.set(cab, { svgOrigin: '716 60', rotation: 0 }, 0);
+      tl.set(pup, { x: 4, y: 3 }, 0);
+      tl.set(cI, { svgOrigin: '696 -20', rotation: -8 }, 0); tl.set(cD, { svgOrigin: '736 -20', rotation: 8 }, 0);
+      tl.to(cab, { rotation: 14, duration: 1.0, ease: 'sine.inOut' }, 0.3);
+      tl.to(ojos, { scaleY: 0.45, duration: 0.5, ease: 'sine.inOut' }, 1.0);
+      tl.to(boca, { attr: { d: UCC.BOCA_HC.sonrisa }, duration: 0.5 }, 1.0);
+      // la madre: mujer ribereña mayor, vestido de algodón y pañoleta, arrodillada; le acerca la totuma con ternura
+      const mw = document.getElementById('s05-madre');
+      const m = UCC.persona(mw, { x: 330, y: 1333, alto: 760, z: 5, vista: 'perfil', mira: 'D', piel: 'morena', pelo: { tipo: 'corto', color: 'canoso' },
+        ropa: { tipo: 'liso', color: '#9a6a8a', manga: 'larga' }, falda: { color: '#7a5a7a', largo: 108 }, calzado: 'descalzo', sombrero: 'capucha', sombreroColor: '#e9dcc0' });
+      A.arrodillar(tl, m, 4);
+      tl.set([m.shins.I, m.shins.D], { opacity: 0 }, 0); // la falda larga llega al piso: sin canillas que parezcan un tronco
+      A.pose(tl, m, { hI: 40, cI: 70, hD: 60, cD: 40, gesto: 'tranquilo', cabeza: 6 });
+      A.respirar(tl, m, 0, 2.2);
+      A.parpadear(tl, m, [0.8, 1.9]);
+      A.brazo(tl, m, 'D', 0.6, 80, 30, 0.6, 'sine.inOut');
+      tl.to(m.cabeza, { rotation: 10, duration: 0.8, ease: 'sine.inOut' }, 0.9);
+      // totuma con yuca y queso
+      const tot = document.getElementById('s05-tot');
+      tot.innerHTML = '<svg width="130" height="80" viewBox="0 0 130 80"><rect x="34" y="8" width="16" height="40" rx="6" fill="#f3ecd6" transform="rotate(-14 42 28)"/><rect x="54" y="4" width="16" height="44" rx="6" fill="#efe6cc" transform="rotate(8 62 26)"/><rect x="74" y="20" width="30" height="24" rx="3" fill="#fbf8ee"/><path d="M4 34 C4 70 126 70 126 34 Z" fill="#7a5a32"/><path d="M4 34 C30 42 100 42 126 34" stroke="#5a3e22" stroke-width="4" fill="none"/></svg>';
+      tl.set(tot, { x: 430, y: 935 }, 0);
+      tl.to(tot, { x: 455, y: 920, duration: 0.6, ease: 'sine.inOut' }, 0.6);
+      // fundido: la orilla vacía con la totuma sola (sin mostrar la muerte)
+      tl.to([m.pos, hc], { opacity: 0, duration: 0.6, ease: 'sine.inOut' }, 2.1);
+      tl.to(tot, { opacity: 0, duration: 0.5 }, 2.1);
+      tl.set(tot, { x: 470, y: 1300 }, 2.62);
+      tl.to(tot, { opacity: 1, duration: 0.4 }, 2.65);
+      tl.to('#s05-halo', { opacity: 0.35, duration: 0.8 }, 2.2);
+      tl.fromTo(camA, { scale: 1.08, transformOrigin: '520px 1000px' }, { scale: 1.0, duration: 3.4, ease: 'sine.inOut' }, 0);
+      // amanecer: flota río abajo entre buchones hasta donde el agua café se junta con el mar
+      tl.to(camB, { opacity: 1, duration: 0.45, ease: 'sine.inOut' }, 3.2);
+      const h2 = document.getElementById('s05-hc2');
+      h2.innerHTML = '<div style="position:absolute;left:60px;top:370px;width:820px;height:80px;border:7px solid rgba(250,236,200,.7);border-radius:50%"></div>' + UCC.hombreCaiman({ boca: 'neutral' });
+      // arranca ya por encima de la franja de subtítulos (cara ≈ y 1090 con la cámara a 1.45) y baja hasta la boca
+      tl.set(h2, { x: 383, y: 1035, scale: 0.36, transformOrigin: '0 0' }, 0);
+      tl.to(h2, { x: 450, y: 910, scale: 0.2, duration: D - 3.2, ease: 'sine.out' }, 3.2);
+      const taja = document.getElementById('s05-taja');
+      [[430, 1004, 402, 830], [650, 1004, 680, 830]].forEach(([x0, y0, x1, y1]) => {
+        for (let k = 0; k <= 12; k++) { const f = k / 12; taja.insertAdjacentHTML('beforeend', `<ellipse cx="${x0 + (x1 - x0) * f + (k % 2 ? 4 : -4)}" cy="${y0 + (y1 - y0) * f}" rx="${13 - f * 4}" ry="${9 - f * 3}"/>`); }
+      });
+      // corriente hacia el mar, brillos y espuma que va y viene
+      tl.fromTo('#s05-cor', { y: 40 }, { y: -60, duration: D - 3.2, ease: 'none' }, 3.2);
+      document.querySelectorAll('#s05-brillos ellipse').forEach((e, k) => {
+        for (let t = 3.2 + k * 0.13; t < D; t += 0.8) { tl.to(e, { opacity: 0.2, duration: 0.4, ease: 'sine.inOut' }, t); tl.to(e, { opacity: 1, duration: 0.4, ease: 'sine.inOut' }, t + 0.4); }
+      });
+      for (let t = 3.2; t < D; t += 0.9) { tl.to('#s05-espuma', { y: -10, opacity: 0.5, duration: 0.45, ease: 'sine.inOut' }, t); tl.to('#s05-espuma', { y: 0, opacity: 0.9, duration: 0.45, ease: 'sine.inOut' }, t + 0.45); }
+      tl.fromTo('#s05-buch', { y: 0 }, { y: -120, duration: D - 3.2, ease: 'none' }, 3.2);
+      tl.fromTo('#s05-pluma', { scaleY: 0.85 }, { scaleY: 1.1, svgOrigin: '541 900', duration: D - 3.2, ease: 'sine.inOut' }, 3.2);
+      tl.fromTo(camB, { scale: 1.45, transformOrigin: '540px 1300px' }, { scale: 1.0, duration: D - 3.2, ease: 'power1.inOut' }, 3.2);
+      UCC.rotulo(tl, '#s05-tit', 3.55, null);
+      UCC.rotulo(tl, '#s05-sub', 3.72, null);
+      UCC.acabado(tl, root, D, 0.45);
+      window.__timelines['s05'] = tl;
+    })();
+  </script>
+</template>

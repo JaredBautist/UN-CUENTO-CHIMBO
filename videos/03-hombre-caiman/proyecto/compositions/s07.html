@@ -1,0 +1,222 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #14243a; }
+    .s07-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+    .s07-cam .capa { isolation: isolate; position: absolute; left: -60px; top: 0; width: 1200px; height: 1920px; }
+    #s07-ta { top: 360px; left: 60px; width: 960px; font-size: 104px; }
+    #s07-ta b { color: #f0b46a; }
+    #s07-sa { top: 490px; left: 60px; width: 960px; font-size: 52px; }
+    #s07-tb { top: 340px; font-size: 90px; }
+    #s07-tb b { color: #f0b46a; }
+    #s07-sb { top: 548px; font-size: 52px; }
+    .s07-nota { position: absolute; left: 0; top: 0; width: 44px; height: 60px; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <!-- (a) Peñaranda en silueta y la cumbia que le da la vuelta al mundo -->
+    <div id="s07-a" class="s07-cam">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+        <defs><radialGradient id="s07-foco" cx=".35" cy=".52" r=".55"><stop offset="0" stop-color="#2f6a7a"/><stop offset="1" stop-color="#101c30"/></radialGradient>
+          <radialGradient id="s07-gl" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6fc0e0"/><stop offset="1" stop-color="#1f5a8a"/></radialGradient>
+          <clipPath id="s07-clipG"><circle cx="680" cy="860" r="150"/></clipPath></defs>
+        <rect width="1080" height="1920" fill="url(#s07-foco)"/>
+        <path d="M300 0 L520 0 L760 1920 L-80 1920 Z" fill="#f6e6b0" opacity=".08"/>
+        <!-- globo terráqueo (más arriba y un poco menor: lejos del subtítulo) -->
+        <g transform="translate(680 800) scale(.85) translate(-680 -860)">
+        <circle cx="680" cy="860" r="158" fill="#0e2a44" opacity=".5"/>
+        <circle cx="680" cy="860" r="150" fill="url(#s07-gl)"/>
+        <g clip-path="url(#s07-clipG)"><g id="s07-cont" fill="#7fb05a">
+          <path d="M560 720 C600 700 640 720 650 760 C660 800 620 820 630 860 C640 900 680 920 670 980 C660 1020 630 1010 620 980 C600 930 570 900 560 860 C550 820 530 760 560 720 Z"/>
+          <path d="M760 740 C800 730 840 760 830 800 C820 830 790 820 780 850 C770 880 800 920 780 950 C760 960 740 920 740 880 C740 840 720 780 760 740 Z"/>
+          <path d="M260 720 C300 700 340 720 350 760 C360 800 320 820 330 860 C340 900 380 920 370 980 C360 1020 330 1010 320 980 C300 930 270 900 260 860 C250 820 230 760 260 720 Z"/>
+          <path d="M460 740 C500 730 540 760 530 800 C520 830 490 820 480 850 C470 880 500 920 480 950 C460 960 440 920 440 880 C440 840 420 780 460 740 Z"/>
+        </g>
+        <g stroke="#cfe8f2" stroke-width="2" fill="none" opacity=".35"><ellipse cx="680" cy="860" rx="150" ry="50"/><ellipse cx="680" cy="860" rx="60" ry="150"/><path d="M530 860 H830"/></g></g>
+        <ellipse cx="680" cy="860" rx="250" ry="70" fill="none" stroke="#f0b46a" stroke-width="3" stroke-dasharray="6 14" opacity=".5" transform="rotate(-14 680 860)"/>
+        </g>
+        <!-- Peñaranda más arriba: cabeza y acordeón por encima de y≈1000 (subtítulo en 1036)
+        -->
+        <g transform="translate(300 960) scale(.85) translate(-300 -1160)">
+        <ellipse cx="320" cy="1560" rx="260" ry="40" fill="#0b1422" opacity=".6"/>
+        <!-- silueta con acordeón (sin rasgos ni detalle de ropa) -->
+        <g id="s07-pena" fill="#0c1220">
+          <circle cx="300" cy="840" r="62"/>
+          <path d="M238 812 C240 770 360 770 362 812 C380 816 392 824 386 832 C330 826 270 826 214 832 C208 824 220 816 238 812 Z"/>
+          <path d="M300 900 C230 904 214 950 212 1040 L220 1180 L264 1180 L264 1560 L310 1560 L316 1200 L330 1560 L376 1560 L380 1180 L392 1180 L396 1040 C394 950 372 904 300 900 Z"/><path d="M232 930 C196 960 190 1020 214 1070 M372 930 C410 960 420 1020 400 1070" stroke="#0c1220" stroke-width="38" stroke-linecap="round" fill="none"/>
+        </g>
+        <g id="s07-acord">
+          <rect x="196" y="990" width="72" height="170" rx="10" fill="#7a2e2a"/>
+          <g id="s07-fuelle"><rect x="268" y="996" width="80" height="158" fill="#e6d6b0"/><g stroke="#7a2e2a" stroke-width="5"></g>
+            <path d="M278 996 V1154 M292 996 V1154 M306 996 V1154 M320 996 V1154 M334 996 V1154" stroke="#a8946a" stroke-width="4"/></g>
+          <rect id="s07-acD" x="348" y="990" width="66" height="170" rx="10" fill="#7a2e2a"/>
+          <g fill="#f4efe0"><circle cx="216" cy="1020" r="6"/><circle cx="236" cy="1020" r="6"/><circle cx="216" cy="1046" r="6"/><circle cx="236" cy="1046" r="6"/><circle cx="216" cy="1072" r="6"/><circle cx="236" cy="1072" r="6"/></g>
+        </g>
+      </g>
+      </svg>
+      <div id="s07-notas"></div>
+    </div>
+    <!-- (b) Plato hoy, de fiesta en diciembre -->
+    <div id="s07-b" class="s07-cam">
+      <div id="s07-bcielo" class="capa">
+        <svg width="1200" height="1920" viewBox="0 0 1200 1920">
+          <defs><linearGradient id="s07-gn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101a36"/><stop offset=".5" stop-color="#2a2a5a"/><stop offset=".6" stop-color="#4a3a6a"/></linearGradient>
+            <linearGradient id="s07-haz" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+          <rect width="1200" height="1920" fill="url(#s07-gn)"/>
+          <g fill="#fff" opacity=".7"><circle cx="100" cy="120" r="2"/><circle cx="400" cy="80" r="1.6"/><circle cx="1050" cy="160" r="2"/><circle cx="760" cy="60" r="1.6"/></g>
+          <g id="s07-haces" opacity=".8">
+            <path id="s07-h1" d="M560 860 L420 200 L520 200 Z" fill="url(#s07-haz)" style="mix-blend-mode:screen"/>
+            <path id="s07-h2" d="M640 860 L700 200 L800 200 Z" fill="url(#s07-haz)" style="mix-blend-mode:screen"/>
+          </g>
+        </svg>
+      </div>
+      <div id="s07-pueblo" class="capa">
+        <svg width="1200" height="1920" viewBox="0 0 1200 1920">
+          <!-- casas de material pintadas, con rejas y balcón -->
+          <g><rect x="0" y="760" width="250" height="380" fill="#3f8a8a"/><rect x="0" y="748" width="262" height="16" fill="#2e6a6a"/>
+            <rect x="30" y="800" width="60" height="70" fill="#f6d07a"/><rect x="140" y="800" width="60" height="70" fill="#2a3a4a"/><g stroke="#1c2a2a" stroke-width="3"><path d="M30 812 H90 M30 836 H90 M30 858 H90 M45 800 V870 M60 800 V870 M75 800 V870"/></g>
+            <rect x="20" y="900" width="220" height="10" fill="#2e6a6a"/><g stroke="#1c2a2a" stroke-width="4"><path d="M20 900 V870 H240 V900"/><path d="M50 870 V900 M80 870 V900 M110 870 V900 M140 870 V900 M170 870 V900 M200 870 V900"/></g>
+            <rect x="40" y="960" width="70" height="180" fill="#2a1e16"/><rect x="150" y="960" width="60" height="70" fill="#f6d07a"/></g>
+          <g><rect x="250" y="840" width="170" height="300" fill="#d88a5a"/><rect x="244" y="830" width="182" height="14" fill="#a8603a"/><rect x="280" y="880" width="50" height="60" fill="#f6d07a"/><rect x="350" y="980" width="50" height="160" fill="#2a1e16"/></g>
+          <g><rect x="790" y="800" width="200" height="340" fill="#e2c84a"/><rect x="782" y="790" width="216" height="14" fill="#b89a2a"/><rect x="820" y="840" width="56" height="64" fill="#f6d07a"/><rect x="910" y="840" width="56" height="64" fill="#2a3a4a"/><rect x="850" y="960" width="60" height="180" fill="#2a1e16"/></g>
+          <g><rect x="990" y="740" width="210" height="400" fill="#c45a7a"/><rect x="984" y="730" width="222" height="14" fill="#8a3a56"/><rect x="1020" y="790" width="60" height="70" fill="#f6d07a"/><rect x="1110" y="790" width="60" height="70" fill="#f6d07a"/><rect x="1030" y="960" width="70" height="180" fill="#2a1e16"/></g>
+          <!-- tarima con estructura, luces y pantalla sin texto -->
+          <g><rect x="420" y="700" width="12" height="420" fill="#8a8e96"/><rect x="768" y="700" width="12" height="420" fill="#8a8e96"/><rect x="420" y="692" width="360" height="16" fill="#8a8e96"/>
+            <g stroke="#8a8e96" stroke-width="3"><path d="M426 708 L774 708"/><path d="M432 708 L460 692 L488 708 L516 692 L544 708 L572 692 L600 708 L628 692 L656 708 L684 692 L712 708 L740 692 L768 708"/></g>
+            <rect x="452" y="740" width="296" height="160" fill="#2a2050"/><rect id="s07-led" x="462" y="750" width="276" height="140" fill="#6a3aa0"/>
+            <rect x="400" y="1040" width="400" height="80" fill="#3a3040"/><rect x="400" y="1030" width="400" height="14" fill="#5a5060"/>
+            <g id="s07-focos"><circle cx="470" cy="716" r="10" fill="#ff5a7a"/><circle cx="540" cy="716" r="10" fill="#ffd25a"/><circle cx="610" cy="716" r="10" fill="#5ad0ff"/><circle cx="680" cy="716" r="10" fill="#7aff8a"/><circle cx="740" cy="716" r="10" fill="#ff8a3a"/></g>
+            <g fill="#120c1c"><circle cx="600" cy="938" r="22"/><path d="M576 962 C580 956 620 956 624 962 L630 1034 L570 1034 Z"/><rect x="582" y="972" width="36" height="34" rx="4" fill="#7a2e2a"/></g>
+          </g>
+          <!-- guirnaldas de bombillos -->
+          <path d="M0 780 Q300 900 600 790 Q900 900 1200 770" stroke="#222" stroke-width="2" fill="none"/>
+          <g id="s07-bombillos"></g>
+          <rect x="0" y="1120" width="1200" height="800" fill="#3a2e3a"/>
+          <!-- río, puerto y canoas -->
+          <path d="M0 1600 C200 1584 380 1606 560 1640 C580 1720 590 1820 600 1920 L0 1920 Z" fill="#26405e"/><path d="M0 1600 C200 1584 380 1606 560 1640" stroke="#c8b890" stroke-width="6" fill="none" opacity=".5"/>
+          <g id="s07-ondas" stroke="#9ec0e0" stroke-width="3" opacity=".6" fill="none"><path d="M40 1660 q40 -8 80 0"/><path d="M300 1650 q40 -8 80 0"/><path d="M420 1760 q40 -8 80 0"/><path d="M60 1900 q40 -8 80 0"/></g>
+          <ellipse id="s07-salpica" cx="0" cy="0" rx="150" ry="40" fill="none" stroke="#cfe2f2" stroke-width="5" opacity="0"/>
+        </svg>
+      </div>
+      <div id="s07-gente" class="capa" style="left:0;width:1080px"></div>
+      <div id="s07-red" class="capa" style="left:0;width:1080px"></div>
+      <div id="s07-fuego" class="capa" style="left:0;width:1080px"></div>
+    </div>
+    <div id="s07-ta" class="ucc-tit">“Se va el <b>caimán</b>”</div>
+    <div id="s07-sa" class="ucc-sub">José María Peñaranda</div>
+    <div id="s07-tb" class="ucc-tit">Festival en <b>diciembre</b></div>
+    <div id="s07-sb" class="ucc-sub">Plato, Magdalena</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const ca = document.getElementById('s07-a'), cb = document.getElementById('s07-b');
+      const root = ca.parentElement;
+      const D = UCC.dur(ca, 7.38);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "Peñaranda" 0.20 · "cumbia" 1.22 · "Se va el caimán" 1.87–2.9 · "mundo" 4.21 · "Plato" 4.90 · "festival" 5.63 · "diciembre" 6.18
+      const TB = 4.5; // barrido lateral entre (a) y (b)
+      // (a) el acordeón: el fuelle abre y cierra
+      const fu = document.getElementById('s07-fuelle'), acD = document.getElementById('s07-acD');
+      for (let i = 0; i < Math.ceil(TB / 0.4); i++) {
+        tl.to(fu, { scaleX: i % 2 ? 0.7 : 1.15, svgOrigin: '268 1075', duration: 0.4, ease: 'sine.inOut' }, i * 0.4);
+        tl.to(acD, { x: i % 2 ? -24 : 12, duration: 0.4, ease: 'sine.inOut' }, i * 0.4);
+      }
+      for (let i = 0; i < Math.ceil(TB / 0.4); i++) tl.to('#s07-pena', { rotation: i % 2 ? -1.5 : 1.5, svgOrigin: '300 1560', duration: 0.4, ease: 'sine.inOut' }, i * 0.4);
+      // el globo gira
+      tl.fromTo('#s07-cont', { x: 0 }, { x: 300, duration: TB, ease: 'none' }, 0);
+      // notas que salen del acordeón y le dan la vuelta al mundo
+      const nc = document.getElementById('s07-notas');
+      const cols = ['#f0b46a', '#fbf7ee', '#f0806a', '#9fe0c0'];
+      for (let i = 0; i < 9; i++) {
+        const n = UCC.h('div', 's07-nota', nc, '');
+        n.innerHTML = i % 2
+          ? `<svg width="44" height="60" viewBox="0 0 44 60"><path d="M14 8 L40 2 L40 44" stroke="${cols[i % 4]}" stroke-width="5" fill="none"/><path d="M14 8 L14 50" stroke="${cols[i % 4]}" stroke-width="5"/><ellipse cx="9" cy="50" rx="9" ry="7" fill="${cols[i % 4]}"/><ellipse cx="35" cy="44" rx="9" ry="7" fill="${cols[i % 4]}"/></svg>`
+          : `<svg width="44" height="60" viewBox="0 0 44 60"><path d="M22 4 L22 48 M22 4 C30 12 40 14 38 26" stroke="${cols[i % 4]}" stroke-width="5" fill="none"/><ellipse cx="15" cy="49" rx="10" ry="8" fill="${cols[i % 4]}"/></svg>`;
+        const t0 = 1.0 + i * 0.22;
+        // de la boca del acordeón hasta la órbita, y una vuelta alrededor del globo
+        const pts = []; const ang0 = Math.PI * 0.9;
+        for (let k = 0; k <= 8; k++) { const a = ang0 + k * Math.PI * 2 / 8; pts.push([680 + Math.cos(a) * 212 - 22, 800 + Math.sin(a) * 60 - 30 - Math.cos(a) * 51]); }
+        tl.set(n, { x: 351, y: 858, opacity: 0, scale: 0.5 }, 0);
+        tl.to(n, { opacity: 1, scale: 1, x: pts[0][0], y: pts[0][1], duration: 0.4, ease: 'power2.out' }, t0);
+        tl.to(n, { keyframes: { x: pts.map((p) => p[0]), y: pts.map((p) => p[1]) }, duration: 1.6, ease: 'none' }, t0 + 0.4);
+        tl.to(n, { opacity: 0, scale: 0.6, duration: 0.3 }, Math.min(t0 + 2.0, TB - 0.3));
+      }
+      tl.fromTo(ca, { scale: 1.12, transformOrigin: '500px 900px' }, { scale: 1.0, duration: TB, ease: 'sine.out' }, 0);
+      // barrido lateral
+      tl.set(cb, { x: 1080 }, 0);
+      tl.to(ca, { x: -1080, duration: 0.42, ease: 'power3.inOut' }, TB);
+      tl.to(cb, { x: 0, duration: 0.42, ease: 'power3.inOut' }, TB);
+      // (b) bombillos de colores en la guirnalda (parpadean)
+      const bom = []; const cb2 = ['#ffd25a', '#ff5a7a', '#5ad0ff', '#7aff8a'];
+      const bg = document.getElementById('s07-bombillos');
+      let svgB = '';
+      for (let i = 0; i < 24; i++) { const t = i / 23; const x = t * 1200; const half = t < 0.5 ? t * 2 : (t - 0.5) * 2; const y = (t < 0.5 ? 780 : 790) + Math.sin(half * Math.PI) * 60 + (t < 0.5 ? 10 * t : -20 * (t - 0.5)); svgB += `<circle class="s07-b${i % 2}" cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="8" fill="${cb2[i % 4]}"/>`; }
+      bg.innerHTML = svgB;
+      for (let i = 0; i < 8; i++) tl.to(cb.querySelectorAll('.s07-b' + (i % 2)), { opacity: i % 2 ? 1 : 0.4, duration: 0.18 }, TB + i * 0.36);
+      // haces de luz que barren y pantalla que cambia de color
+      tl.fromTo('#s07-h1', { rotation: -12 }, { rotation: 10, svgOrigin: '560 860', duration: D - TB, ease: 'sine.inOut' }, TB);
+      tl.fromTo('#s07-h2', { rotation: 12 }, { rotation: -10, svgOrigin: '640 860', duration: D - TB, ease: 'sine.inOut' }, TB);
+      ['#a03a6a', '#3a6aa0', '#6a3aa0', '#2a8a6a'].forEach((c, i) => tl.to('#s07-led', { attr: { fill: c }, duration: 0.3 }, TB + 0.4 + i * 0.6));
+      // público de espaldas, con brazos arriba
+      const g = document.getElementById('s07-gente');
+      let pub = '<svg width="1080" height="400" viewBox="0 0 1080 400" style="position:absolute;left:0;top:1060px">';
+      const rp = UCC.rng(77);
+      for (let i = 0; i < 16; i++) { const x = 30 + i * 66 + rp() * 20, y = 90 + rp() * 40, c = rp() > 0.5 ? '#1c1626' : '#261e32'; pub += `<g class="s07-pub" fill="${c}"><circle cx="${x}" cy="${y}" r="24"/><path d="M${x - 40} ${y + 140} C${x - 40} ${y + 50} ${x + 40} ${y + 50} ${x + 40} ${y + 140} Z"/>${i % 3 === 0 ? `<path d="M${x + 26} ${y + 40} L${x + 44} ${y - 40}" stroke="${c}" stroke-width="14" stroke-linecap="round"/>` : ''}</g>`; }
+      pub += '</svg>';
+      g.insertAdjacentHTML('beforeend', pub);
+      g.querySelectorAll('.s07-pub').forEach((p, i) => { for (let k = 0; k < 5; k++) tl.to(p, { y: k % 2 ? 0 : -8, duration: 0.28, ease: 'sine.inOut' }, TB + 0.1 + k * 0.28 + (i % 3) * 0.09); });
+      // bailarines con disfraz de Hombre Caimán (diseño del canal): capucha verde con hocico y cola
+      const disfraz = (x, piel, ropa, mira, fase) => {
+        const p = UCC.persona(g, { x, y: 1860, alto: 480, z: 6, vista: 'tresq', mira, piel, pelo: { tipo: 'corto', color: 'negro' },
+          ropa: { tipo: 'liso', color: ropa, manga: 'larga' }, pantalon: '#4a6a32', calzado: 'zapato', sombrero: 'capucha', sombreroColor: '#5e7a3e' });
+        const h = UCC.h('div', '', p.cabeza, 'left:26px;top:-4px;width:40px;height:16px;border-radius:4px 14px 10px 4px;background:#5e7a3e;box-shadow:inset 0 -4px 0 #3e5a2a');
+        UCC.h('div', '', h, 'left:6px;bottom:-4px;width:30px;height:5px;background:repeating-linear-gradient(90deg,#f4efe0 0 4px,transparent 4px 7px)');
+        UCC.h('div', '', p.cabeza, 'left:8px;top:-10px;width:9px;height:8px;border-radius:50%;background:#e8d36a;box-shadow:0 0 0 2px #3e5a2a');
+        UCC.h('div', '', p.pj, 'left:-26px;top:130px;width:60px;height:22px;background:#5e7a3e;clip-path:polygon(100% 0,100% 100%,0 70%)');
+        A.pose(tl, p, { hI: 120, cI: 40, hD: 140, cD: 30, gesto: 'tranquilo' });
+        for (let k = 0; k < 5; k++) {
+          const t = TB + 0.05 + k * 0.5 + fase;
+          A.brazo(tl, p, 'D', t, k % 2 ? 150 : 110, k % 2 ? 20 : 60, 0.25, 'sine.inOut');
+          A.brazo(tl, p, 'I', t + 0.12, k % 2 ? 100 : 140, k % 2 ? 50 : 20, 0.25, 'sine.inOut');
+          tl.to(p.pj, { y: k % 2 ? 0 : -14, rotation: k % 2 ? -4 : 4, duration: 0.25, ease: 'sine.inOut' }, t);
+        }
+        return p;
+      };
+      disfraz(560, 'trigueña', '#6f8f4a', 'D', 0);
+      disfraz(760, 'morena', '#6a8a46', 'I', 0.17);
+      // pescador en canoa lanzando la atarraya (la pesca artesanal del Magdalena sigue viva)
+      UCC.poner(g, UCC.canoa({ w: 380 }), 210, 1830, 1, 4);
+      const pe = UCC.persona(g, { x: 210, y: 1802, alto: 420, z: 5, vista: 'perfil', mira: 'D', piel: 'oscura', pelo: { tipo: 'corto', color: 'negro' },
+        ropa: { tipo: 'liso', color: '#f1ece0', manga: 'larga' }, pantalon: '#6f6a58', calzado: 'descalzo', sombrero: 'vueltiao' });
+      A.pose(tl, pe, { hI: -30, cI: 30, hD: -50, cD: 40 });
+      A.brazo(tl, pe, 'D', TB + 0.5, 150, 10, 0.35, 'power2.out');
+      A.brazo(tl, pe, 'I', TB + 0.55, 130, 20, 0.35, 'power2.out');
+      const red = UCC.h('div', '', document.getElementById('s07-red'), 'position:absolute;left:0;top:0;width:300px;height:120px;opacity:0');
+      red.innerHTML = '<svg width="300" height="120" viewBox="0 0 300 120"><ellipse cx="150" cy="60" rx="146" ry="56" fill="rgba(240,230,210,.18)" stroke="#e8e0cc" stroke-width="3"/><g stroke="#e8e0cc" stroke-width="2" opacity=".8"><path d="M150 4 V116 M80 10 L150 60 L220 10 M80 110 L150 60 L220 110 M4 60 H296"/></g><g fill="#a8a8a0"><circle cx="10" cy="64" r="5"/><circle cx="60" cy="108" r="5"/><circle cx="150" cy="116" r="5"/><circle cx="240" cy="108" r="5"/><circle cx="290" cy="64" r="5"/></g></svg>';
+      tl.set(red, { x: 220, y: 1420, scale: 0.15, transformOrigin: '150px 60px' }, 0);
+      tl.to(red, { opacity: 1, duration: 0.1 }, TB + 0.8);
+      tl.to(red, { keyframes: { x: [220, 240, 260], y: [1420, 880, 960], scale: [0.15, 0.9, 1.05] }, duration: 1.0, ease: 'power1.out' }, TB + 0.8);
+      // cae sobre el agua (franja de río al pie de la plaza) y salpica
+      tl.to(red, { x: 230, y: 1650, scaleY: 0.45, opacity: 0.75, duration: 0.6, ease: 'power2.in' }, TB + 1.8);
+      tl.set('#s07-salpica', { attr: { cx: 380, cy: 1680 } }, 0);
+      tl.fromTo('#s07-salpica', { opacity: 0.9, scale: 0.8, svgOrigin: '380 1680' }, { opacity: 0, scale: 1.4, duration: 0.7, ease: 'power1.out', immediateRender: false }, TB + 2.4);
+      tl.to(red, { opacity: 0.45, duration: 0.5 }, TB + 2.5);
+      // fuego artificial con "diciembre"
+      const fz = document.getElementById('s07-fuego');
+      const fw = UCC.h('div', '', fz, 'position:absolute;left:760px;top:150px;width:240px;height:240px;opacity:0');
+      fw.innerHTML = '<svg width="240" height="240" viewBox="0 0 240 240"><g stroke="#ffd25a" stroke-width="5" stroke-linecap="round">' + Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<path d="M${(120 + Math.cos(a) * 40).toFixed(0)} ${(120 + Math.sin(a) * 40).toFixed(0)} L${(120 + Math.cos(a) * 110).toFixed(0)} ${(120 + Math.sin(a) * 110).toFixed(0)}"/>`; }).join('') + '</g></svg>';
+      tl.fromTo(fw, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'power3.out' }, 6.1);
+      tl.to(fw, { opacity: 0, scale: 1.2, duration: 0.5, ease: 'power1.in' }, 6.6);
+      tl.fromTo('#s07-pueblo', { x: 0 }, { x: -40, duration: D - TB, ease: 'sine.inOut' }, TB);
+      tl.fromTo('#s07-bcielo', { x: 0 }, { x: -15, duration: D - TB, ease: 'sine.inOut' }, TB);
+      tl.fromTo(cb, { scale: 1.0, transformOrigin: '540px 1000px' }, { scale: 1.06, duration: D - TB, ease: 'sine.inOut' }, TB);
+      UCC.rotulo(tl, '#s07-sa', 0.2, TB - 0.25);
+      UCC.rotulo(tl, '#s07-ta', 1.87, TB - 0.25);
+      UCC.rotulo(tl, '#s07-sb', 4.9, null);
+      UCC.rotulo(tl, '#s07-tb', 5.63, null);
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s07'] = tl;
+    })();
+  </script>
+</template>

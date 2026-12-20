@@ -1,0 +1,52 @@
+<template>
+  <style>
+    /* común a las nueve escenas */ #root { position: absolute; inset: 0; overflow: hidden; }
+    .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; } .plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; } .plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; z-index: 95; -webkit-text-stroke-color: rgba(20,20,22,.75); } /* banda de lectura igual en todo el video */ .ucc-sub { font-family: 'EB Garamond', serif; font-weight: 600; color: #fbf7ee; line-height: 1.2; z-index: 95; left: 0 !important; right: 0; width: fit-content !important; max-width: 960px; margin: 0 auto; padding: 5px 22px 9px; background: rgba(18,20,22,.72); border-radius: 6px; -webkit-text-stroke: 0; }
+    #root { background: #b98f73; }
+    #s09-t1 { top: 326px; left: 40px; width: 1000px; font-size: 128px; } #s09-s1 { top: 486px; font-size: 54px; }
+    #s09-t2 { top: 330px; left: 40px; width: 1000px; font-size: 128px; } #s09-t3 { top: 494px; left: 40px; width: 1000px; font-size: 92px; }
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div id="s09-cam" class="plano"><div id="s09-patio" class="plano"></div><div id="s09-abuela" class="actores"></div></div>
+    <div id="s09-sombra" class="plano" style="background:radial-gradient(ellipse 620px 620px at 540px 1060px,rgba(22,24,27,.5),rgba(22,24,27,.9) 100%);opacity:0"></div>
+    <div id="s09-silla" class="actores plano"></div>
+    <div id="s09-t1" class="ucc-tit">¿Y en su casa?</div><div id="s09-s1" class="ucc-sub">cuéntenos con respeto</div>
+    <div id="s09-t2" class="ucc-tit">Síganos</div><div id="s09-t3" class="ucc-tit">Un Cuento Chimbo</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s09-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 5.64), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): En su casa .15–.95 · cabe la política 1.22 · o se enfría 1.94 · el sancocho 2.72–3.05
+      const { tia, tio, loros } = UCC.mesaDomingo($('patio'), tl, { dur: D, vapor: 2.6 }); // el vapor se acaba: se enfría el sancocho
+      // quietos con la cuchara en el aire, en espejo; después miran la silla
+      A.pose(tl, tia, { hI: 10, cI: 14 }); A.pose(tl, tio, { hD: 10, cD: 14 }); A.mano(tl, tia, 'D', 0, 380, 860, 0, { codo: -1 }); A.mano(tl, tio, 'I', 0, 700, 860, 0, { codo: 1 });
+      [[tia, 1], [tio, -1]].forEach(([p, s], i) => { A.expresion(tl, p, 0, 'sorpresa', 0.01); A.mirar(tl, p, 0, 4 * s, 0, 0.01, 2 * s); A.mirar(tl, p, 1.75 + i * 0.1, 3 * s, 3, 0.3, 4 * s); A.expresion(tl, p, 1.9 + i * 0.1, 'tranquilo', 0.3); A.parpadear(tl, p, [1.1 + i * 0.15]); });
+      loros.forEach((l, i) => { tl.set(l.cab, { scaleX: i ? 1 : -1 }, 0); tl.to(l.cab, { rotation: i ? 26 : -26, duration: 0.3, ease: 'power2.inOut' }, 0.35 + i * 0.15); tl.to(l.cab, { keyframes: { rotation: i ? [26, 34, 26] : [-26, -34, -26] }, duration: 0.6, ease: 'sine.inOut' }, 1.5 + i * 0.2); });
+      // la abuela trae la silla, la pone y mira a cámara
+      const ab = { y: 1640, alto: 860, z: 4, piel: 'trigueña', ojosVivos: true, pelo: { tipo: 'permanente', color: 'canoso' }, ropa: { tipo: 'liso', color: '#8d9a80', manga: 'larga' }, falda: { color: '#8d9a80', largo: 112 }, calzado: 'zapato' };
+      const p = UCC.persona($('abuela'), Object.assign({}, ab, { x: 1250, vista: 'perfil', mira: 'I' })), f = UCC.persona($('abuela'), Object.assign({}, ab, { x: 690 }));
+      [p, f].forEach((q) => { UCC.h('div', '', q.torso, `left:-3px;top:-2px;width:${q === p ? 42 : 54}px;height:38px;background:#efe9dc;border-radius:18px 18px 6px 6px;clip-path:polygon(0 0,100% 0,96% 70%,50% 100%,4% 70%)`); q.cabeza.querySelectorAll('.pj-pelo, .pj-peloatras').forEach((e) => { e.style.backgroundImage = 'radial-gradient(#aaa49b 3px,transparent 4px)'; }); A.expresion(tl, q, 0, 'tranquilo', 0.01); });
+      const si = UCC.poner($('silla'), UCC.silla({ w: 200 }), 400, 1700, 1.45, 5), sv = si.firstElementChild, TT = 1.5; // TT = la silla toca el piso
+      tl.set(f.pos, { opacity: 0 }, 0);
+      tl.fromTo(si, { x: 560, y: -120 }, { x: 0, duration: 1.2, ease: 'none' }, 0.05);
+      A.caminar(tl, p, 0.05, 1.2, -560, { paso: 0.3, sinBrazos: true }); p.x = 0;
+      ['I', 'D'].forEach((l, i) => A.mano(tl, p, l, 0, 1250 - 168 + i * 14, 1150 + i * 24, 0));
+      tl.to(si, { y: 0, duration: 0.22, ease: 'power2.in' }, TT - 0.22); tl.to(sv, { keyframes: { scaleY: [1, 0.96, 1] }, transformOrigin: '100px 316px', duration: 0.25 }, TT);
+      ['I', 'D'].forEach((l) => A.brazo(tl, p, l, TT - 0.2, 40, 14, 0.2));
+      tl.set(p.pos, { opacity: 0 }, TT + 0.12); tl.set(f.pos, { opacity: 1 }, TT + 0.12);
+      A.pose(tl, f, { hI: 40, cI: 10, hD: 8, cD: 8 }); A.mirar(tl, f, 0, -4, 2, 0.01, -3); A.mirar(tl, f, TT + 0.3, 0, 0, 0.3, 0); A.brazo(tl, f, 'I', TT + 0.35, 58, -8, 0.35); A.parpadear(tl, f, [2.4]); tl.to(f.cabeza, { rotation: 6, duration: 0.4, ease: 'sine.inOut' }, 2.2);
+      // cierre: la luz queda sobre la silla vacía, que es la del espectador
+      tl.to('#s09-sombra', { opacity: 1, duration: 0.5, ease: 'power2.inOut' }, 3.05); tl.to('#s09-abuela', { opacity: 0, duration: 0.6, ease: 'power1.inOut' }, 3.1);
+      tl.to(si, { x: 85, y: -420, scale: 2.0, duration: 1.1, ease: 'power3.inOut' }, 3.0); tl.to(si, { y: -445, scale: 2.1, x: 75, duration: D - 4.1, ease: 'sine.out' }, 4.1);
+      tl.fromTo(cam, { scale: 1.06, transformOrigin: '540px 900px' }, { scale: 1.0, duration: 1.5, ease: 'power2.out' }, 0); tl.to(cam, { scale: 1.08, duration: D - 1.5, ease: 'sine.inOut' }, 1.5);
+      UCC.rotulo(tl, '#s09-t1', 0.1, 3.0, { din: 0.25 }); UCC.rotulo(tl, '#s09-s1', 0.4, 3.0, { din: 0.25 }); UCC.rotulo(tl, '#s09-t2', 3.35, null, { din: 0.3 }); UCC.rotulo(tl, '#s09-t3', 3.5, null, { din: 0.3 });
+      UCC.velo(root, { desde: 440, hasta: 700, fuerza: 0.42, color: '24,28,30' });
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s09'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,181 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2b2a28; }
+    .s04-parte { position: absolute; inset: 0; overflow: hidden; }
+    #s04-b { opacity: 0; }
+    #s04-a-cam, #s04-b-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s04-a-cam .capa { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s04-fecha { top: 340px; font-size: 70px; }
+    #s04-zona { position: absolute; font-family: 'EB Garamond', serif; font-style: italic; font-size: 40px; color: #5b3a1f; }
+    #s04-armero { position: absolute; font-family: Oswald, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: .08em; color: #2a2522; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <!-- A: páramo, cráter humeante, técnicos y sismógrafo portátil -->
+    <div id="s04-a" class="s04-parte">
+      <div id="s04-a-cam">
+        <div id="s04-a-cielo" class="capa">
+          <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+            <defs><linearGradient id="s04-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f7f94"/><stop offset=".45" stop-color="#b9c0c1"/></linearGradient></defs>
+            <rect width="1280" height="1920" fill="url(#s04-gc)"/>
+          </svg>
+        </div>
+        <div id="s04-a-volcan" class="capa">
+          <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+            <path d="M-40 1060 C200 900 380 720 560 640 C600 620 680 618 720 640 C900 720 1080 900 1320 1060Z" fill="#6c625a"/>
+            <path d="M560 640 C600 620 680 618 720 640 C760 660 790 690 820 720 C780 716 760 730 730 712 C700 730 660 716 640 728 C600 712 570 730 520 700 C534 676 548 656 560 640Z" fill="#eef1f2"/>
+            <path d="M400 790 L460 760 L470 800Z M850 770 L920 820 L860 830Z" fill="#e4e8ea"/>
+            <ellipse cx="640" cy="636" rx="62" ry="12" fill="#45403b"/>
+            <g id="s04-humo" fill="#e2e0da" style="filter:blur(10px)"></g>
+          </svg>
+        </div>
+        <div id="s04-a-paramo" class="capa">
+          <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+            <defs><linearGradient id="s04-gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8a5e"/><stop offset="1" stop-color="#5f6040"/></linearGradient></defs>
+            <path d="M0 1000 C300 970 700 990 1280 960 L1280 1920 L0 1920Z" fill="url(#s04-gp)"/>
+            <g id="s04-pajonal" stroke="#b4a568" stroke-width="4" stroke-linecap="round" opacity=".8"></g>
+          </svg>
+        </div>
+        <div id="s04-a-gente" class="capa"></div>
+        <div id="s04-a-frente" class="capa"></div>
+      </div>
+    </div>
+    <!-- B: mesa de oficina, manos despliegan el mapa -->
+    <div id="s04-b" class="s04-parte">
+      <div id="s04-b-cam">
+        <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+          <defs>
+            <pattern id="s04-madera" width="1080" height="40" patternUnits="userSpaceOnUse">
+              <rect width="1080" height="40" fill="#7a5233"/><path d="M0 12 C300 6 600 18 1080 10" stroke="#6a4529" stroke-width="3" fill="none"/><path d="M0 30 C400 36 700 26 1080 32" stroke="#86603f" stroke-width="2" fill="none"/>
+            </pattern>
+          </defs>
+          <rect width="1080" height="1920" fill="url(#s04-madera)"/>
+          <rect x="760" y="1480" width="200" height="16" rx="4" fill="#d9c27a" transform="rotate(-18 860 1488)"/>
+          <circle cx="210" cy="1560" r="70" fill="#efe9de"/><circle cx="210" cy="1560" r="52" fill="#4a2f1f"/>
+        </svg>
+        <div id="s04-mapa" style="position:absolute;left:60px;top:500px;width:960px;height:788px">
+          <div id="s04-mapa-i" style="box-shadow:0 18px 40px rgba(0,0,0,.35);position:absolute;left:0;top:0;width:480px;height:788px;overflow:hidden;transform-origin:100% 50%">
+            <div class="s04-hoja" style="position:absolute;left:0;top:0;width:960px;height:788px"></div>
+          </div>
+          <div id="s04-mapa-d" style="box-shadow:0 18px 40px rgba(0,0,0,.35);position:absolute;left:480px;top:0;width:480px;height:788px;overflow:hidden;transform-origin:0% 50%">
+            <div class="s04-hoja" style="position:absolute;left:-480px;top:0;width:960px;height:788px"></div>
+          </div>
+        </div>
+        <div id="s04-manos"></div>
+      </div>
+      <div id="s04-fecha" class="ucc-tit">7 de octubre de 1985</div>
+    </div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const A0 = document.getElementById('s04-a');
+      const root = A0.parentElement;
+      const D = UCC.dur(A0, 6);
+      // voz: "Un mapa" 2.47 · "Armero" 3.66 · "zona de lodo" 4.22 (segundos dentro de la escena)
+      const T = Math.min(2.4, D * 0.5); // corte a la oficina
+      const tl = gsap.timeline({ paused: true });
+      const r = UCC.rng(4);
+      // --- A ---
+      const humo = document.getElementById('s04-humo');
+      const puffs = [];
+      for (let i = 0; i < 16; i++) {
+        const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        c.setAttribute('cx', 640); c.setAttribute('cy', 630); c.setAttribute('r', 30);
+        humo.appendChild(c); puffs.push(c);
+      }
+      puffs.forEach((c, i) => {
+        const ph = i / puffs.length; // cada bocanada arranca en otro punto de su ciclo
+        const jx = (r() - 0.5) * 90 * (0.3 + ph);
+        tl.fromTo(c, { attr: { cy: 610 - ph * 460, cx: 640 + ph * 180 + jx, r: 50 + ph * 90 }, opacity: 0.95 - ph * 0.5 },
+          { attr: { cy: 610 - ph * 460 - 140, cx: 640 + ph * 180 + jx + 70, r: 50 + ph * 90 + 40 }, opacity: Math.max(0.1, 0.8 - ph * 0.6), duration: T, ease: 'none' }, 0);
+      });
+      const paj = document.getElementById('s04-pajonal');
+      for (let i = 0; i < 120; i++) {
+        const x = r() * 1280, y = 1000 + Math.pow(r(), 0.7) * 900, L = 10 + (y - 1000) * 0.05;
+        paj.insertAdjacentHTML('beforeend', `<path d="M${x} ${y} l${-L * 0.4} ${-L} M${x} ${y} l0 ${-L * 1.1} M${x} ${y} l${L * 0.4} ${-L}"/>`);
+      }
+      const par = document.getElementById('s04-a-paramo');
+      [[180, 1040, 0.35], [330, 1030, 0.3], [960, 1050, 0.4], [1100, 1060, 0.38], [760, 1040, 0.28]].forEach(([x, y, s], i) => UCC.poner(par, UCC.frailejon({ seed: i + 1 }), x, y, s, 1));
+      const fr = document.getElementById('s04-a-frente');
+      [[120, 1800, 1.5], [1200, 1900, 1.7], [260, 1520, 0.8]].forEach(([x, y, s], i) => UCC.poner(fr, UCC.frailejon({ seed: i + 7, h: 260 }), x, y, s, 2));
+      // técnicos sin rostro identificable: uno de espaldas, otro con casco, gafas y tapabocas
+      const g = document.getElementById('s04-a-gente');
+      const t1 = UCC.persona(g, { x: 420, y: 1540, alto: 560, z: 3, espalda: true, sombrero: 'capucha', sombreroColor: '#8a4428', ropa: { tipo: 'chaqueta', color: '#b4552d', manga: 'larga' }, pantalon: '#3d3b36', calzado: 'bota' });
+      const t2 = UCC.persona(g, { x: 700, y: 1500, alto: 540, z: 2, piel: 'clara', sombrero: 'casco', sombreroColor: '#e6c229', gafas: true, tapabocas: '#8a8f7a', ropa: { tipo: 'chaqueta', color: '#2f4f73', manga: 'larga' }, pantalon: '#3a3530', calzado: 'bota' });
+      // sismógrafo portátil: caja con tambor y aguja
+      const sis = UCC.h('div', '', g, 'position:absolute;left:830px;top:1390px;width:300px;height:170px;z-index:4');
+      sis.innerHTML = `<svg width="300" height="170" viewBox="0 0 300 170">
+        <rect x="10" y="60" width="270" height="100" rx="8" fill="#3c4a52"/><rect x="10" y="60" width="270" height="14" fill="#2c383f"/>
+        <rect x="40" y="22" width="210" height="60" rx="30" fill="#f2efe4" stroke="#999" stroke-width="3"/>
+        <g id="s04-traza-g"><polyline id="s04-traza" fill="none" stroke="#1f3f7a" stroke-width="2.4" points=""/></g>
+        <g id="s04-aguja"><rect x="196" y="0" width="4" height="56" fill="#222"/><circle cx="198" cy="52" r="4" fill="#c0392b"/></g>
+        <circle cx="60" cy="120" r="8" fill="#e6c229"/><rect x="90" y="112" width="90" height="16" rx="3" fill="#1d262b"/></svg>`;
+      const pts = []; for (let i = 0; i <= 80; i++) { const x = 46 + i * 1.9; const amp = i > 40 ? 8 + (i - 40) * 0.45 : 3; pts.push(`${x.toFixed(1)},${(52 + Math.sin(i * 1.9) * amp * (0.6 + r() * 0.6)).toFixed(1)}`); }
+      document.getElementById('s04-traza').setAttribute('points', pts.join(' '));
+      tl.fromTo('#s04-traza-g', { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: T, ease: 'none' }, 0);
+      const ag = document.getElementById('s04-aguja');
+      for (let i = 0; i < Math.floor(T / 0.08); i++) tl.to(ag, { x: 0, y: (i % 2 ? 1 : -1) * (2 + (i / (T / 0.08)) * 10) * (0.5 + r()), duration: 0.08, ease: 'none' }, i * 0.08);
+      const AN = UCC.anim;
+      AN.pose(tl, t1, { hD: 24, cD: 70, cabeza: 4 });
+      AN.pose(tl, t2, { hI: 10, cI: 60, mirar: [4, 3], cabeza: 8 });
+      AN.brazo(tl, t2, 'D', 0.3, 60, 30, 0.5); // señala el sismógrafo
+      AN.brazo(tl, t1, 'I', 0.9, 20, 100, 0.5);
+      AN.respirar(tl, t1, 0, T); AN.respirar(tl, t2, 0.3, T - 0.3, 1.3);
+      tl.to(t1.cabeza, { rotation: 10, duration: 0.6, ease: 'sine.inOut' }, 0.5);
+      tl.fromTo('#s04-a-cam', { scale: 1, x: 0, y: 0, transformOrigin: '850px 1400px' }, { scale: 1.14, x: -20, y: -10, duration: T, ease: 'sine.inOut' }, 0);
+      [['#s04-a-cielo', 10], ['#s04-a-volcan', 0], ['#s04-a-paramo', -20], ['#s04-a-gente', -40], ['#s04-a-frente', -90]].forEach(([s, dx]) => tl.fromTo(s, { x: 0 }, { x: dx, duration: T, ease: 'sine.inOut' }, 0));
+      // --- corte: barrido vertical hacia la oficina ---
+      tl.fromTo('#s04-a', { y: 0, filter: 'blur(0px)' }, { y: -1920, filter: 'blur(14px)', duration: 0.35, ease: 'power3.in' }, T - 0.2);
+      tl.fromTo('#s04-b', { opacity: 0 }, { opacity: 1, duration: 0.01 }, T + 0.1);
+      tl.fromTo('#s04-b', { y: 1920, filter: 'blur(14px)' }, { y: 0, filter: 'blur(0px)', duration: 0.4, ease: 'power3.out' }, T + 0.1);
+      // --- B: mapa preliminar de amenaza ---
+      document.querySelectorAll('.s04-hoja').forEach((h) => { h.innerHTML = `<svg width="960" height="788" viewBox="0 0 780 640">
+        <rect width="780" height="640" fill="#efe7d2"/><rect x="14" y="14" width="752" height="612" fill="none" stroke="#a49473" stroke-width="3"/>
+        <path d="M60 520 C200 500 300 560 420 540 C560 520 640 560 740 540" stroke="#cbbd9a" stroke-width="2" fill="none"/><line x1="390" y1="14" x2="390" y2="626" stroke="#d6cbb0" stroke-width="2"/>
+        <path d="M60 160 C220 140 300 190 460 160 C600 140 680 180 740 170" stroke="#cbbd9a" stroke-width="2" fill="none"/>
+        <path d="M150 40 L210 120 L90 120Z" fill="#8f8574"/><path d="M150 40 L170 66 L130 66Z" fill="#fff"/>
+        <path d="M160 120 C200 220 300 280 380 330 C430 360 470 380 520 420" stroke="#4d7fa8" stroke-width="5" fill="none"/>
+        <path d="M120 120 C130 240 160 330 210 420" stroke="#4d7fa8" stroke-width="4" fill="none"/>
+        <circle cx="640" cy="260" r="6" fill="#2a2522"/><text x="628" y="266" text-anchor="end" font-family="Oswald" font-size="28" fill="#2a2522">Mariquita</text>
+        <circle cx="300" cy="560" r="6" fill="#2a2522"/><text x="312" y="566" font-family="Oswald" font-size="28" fill="#2a2522">Ambalema</text>
+        <circle cx="530" cy="432" r="9" fill="#2a2522"/></svg>`; });
+      const mapa = document.getElementById('s04-mapa');
+      // rótulos del mapa en coordenadas de la lámina 780×640 (la capa se escala igual que la hoja)
+      const ov = UCC.h('div', '', mapa, 'position:absolute;left:0;top:0;width:780px;height:640px;transform:scale(1.2308);transform-origin:0 0');
+      const mancha = UCC.h('div', '', ov, 'position:absolute;left:405px;top:340px;width:250px;height:190px;border-radius:48% 52% 40% 60%/55% 45% 55% 45%;background:radial-gradient(ellipse at 45% 45%,rgba(140,92,52,.6),rgba(140,92,52,.4) 60%,rgba(140,92,52,0) 72%)');
+      const lbl = UCC.h('div', '', ov, 'position:absolute;left:380px;top:415px;width:138px;text-align:right;font:700 30px Oswald,sans-serif;letter-spacing:.06em;color:#1e1a17;text-shadow:0 0 6px #f3ead4,0 0 3px #f3ead4');
+      lbl.textContent = 'ARMERO'; lbl.id = 's04-armero';
+      const zona = UCC.h('div', '', ov, 'position:absolute;left:400px;top:300px;font:italic 34px "EB Garamond",serif;color:#5b3a1f');
+      zona.textContent = 'zona de lodo'; zona.id = 's04-zona';
+      // manos con puños de camisa (vistas desde arriba, sin cuerpo ni cara)
+      const manos = document.getElementById('s04-manos');
+      const mano = (lado) => {
+        const m = UCC.h('div', '', manos, 'position:absolute;left:0;top:0;width:170px;height:260px');
+        const f = lado === 'I' ? '' : 'transform="translate(170 0) scale(-1 1)"';
+        m.innerHTML = `<svg width="170" height="260" viewBox="0 0 170 260"><g ${f}>
+          <rect x="44" y="150" width="92" height="120" rx="10" fill="#cfe0ea"/><rect x="44" y="150" width="92" height="16" fill="#b5c8d4"/>
+          <path d="M50 160 C40 110 52 70 72 56 L128 56 C144 74 146 118 134 160Z" fill="#c98f66"/>
+          <rect x="62" y="12" width="17" height="66" rx="8.5" fill="#c98f66"/><rect x="82" y="2" width="17" height="74" rx="8.5" fill="#c98f66"/>
+          <rect x="102" y="8" width="16" height="70" rx="8" fill="#c98f66"/><rect x="120" y="26" width="14" height="56" rx="7" fill="#c98f66"/>
+          <rect x="24" y="80" width="16" height="58" rx="8" fill="#c98f66" transform="rotate(-38 32 110)"/>
+          <path d="M66 14 h9 M86 4 h9 M106 10 h8" stroke="#e8c7ad" stroke-width="4" stroke-linecap="round"/></g></svg>`;
+        return m;
+      };
+      const mi = mano('I'), md = mano('D');
+      // la hoja llega doblada a la mitad y las manos la abren desde las esquinas de abajo; luego salen
+      tl.fromTo(['#s04-mapa-i', '#s04-mapa-d'], { scaleX: 0.3 }, { scaleX: 1, duration: 0.55, ease: 'power2.out' }, T + 0.1);
+      tl.fromTo(mi, { x: 330, y: 1150, rotation: 6 }, { x: -10, y: 1170, rotation: -8, duration: 0.55, ease: 'power2.out' }, T + 0.1);
+      tl.fromTo(md, { x: 580, y: 1150, rotation: -6 }, { x: 920, y: 1170, rotation: 8, duration: 0.55, ease: 'power2.out' }, T + 0.1);
+      tl.to([mi, md], { y: '+=700', duration: 0.5, ease: 'power2.in' }, T + 0.8);
+      tl.fromTo(mancha, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.8, ease: 'power2.out' }, 3.5);
+      tl.fromTo(lbl, { opacity: 0 }, { opacity: 1, duration: 0.3 }, 3.6);
+      tl.fromTo(zona, { opacity: 0 }, { opacity: 1, duration: 0.35 }, 4.15);
+      // zoom lento al nombre
+      tl.fromTo('#s04-b-cam', { scale: 1, transformOrigin: '712px 1737px' }, { scale: 1.06, duration: D - T, ease: 'sine.inOut' }, T); // origen bajo y zoom corto: ARMERO queda encima de la franja de subtítulos y el mapa bajo el rótulo
+      UCC.rotulo(tl, '#s04-fecha', T + 0.4, null);
+      UCC.acabado(tl, root, D, 0.5);
+      window.__timelines['s04'] = tl;
+    })();
+  </script>
+</template>

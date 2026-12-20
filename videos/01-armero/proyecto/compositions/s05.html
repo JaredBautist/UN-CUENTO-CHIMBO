@@ -1,0 +1,123 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #7d7f80; }
+    #s05-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s05-cam .capa { position: absolute; left: -110px; top: 0; width: 1300px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s05-tit { top: 340px; font-size: 92px; }
+    .s05-casa { position: absolute; top: 660px; height: 520px; }
+    .s05-hueco { position: absolute; bottom: 0; width: 124px; height: 300px; background: #1c1714; }
+    .s05-hoja { position: absolute; left: 0; top: 0; width: 124px; height: 300px; transform-origin: 0 50%; background: #6b4a2e; box-shadow: inset 0 0 0 8px #5a3d25, inset 0 -120px 0 -112px #4d331f; }
+    .s05-ven { position: absolute; top: 120px; width: 120px; height: 150px; background: #2a231e; }
+    .s05-ven i { position: absolute; top: 0; width: 5px; height: 150px; background: #3b3530; }
+    .s05-alfeizar { position: absolute; top: 270px; width: 136px; height: 12px; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+    <div id="s05-cam">
+      <div id="s05-cielo" class="capa">
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920">
+          <defs><linearGradient id="s05-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f5358"/><stop offset=".35" stop-color="#8d8f8e"/></linearGradient></defs>
+          <rect width="1300" height="1920" fill="url(#s05-gc)"/>
+          <g fill="#6a6c6e" opacity=".6"><ellipse cx="300" cy="200" rx="400" ry="90"/><ellipse cx="1000" cy="320" rx="420" ry="100"/></g>
+        </svg>
+      </div>
+      <div id="s05-calle" class="capa">
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920" style="position:absolute;left:0;top:0">
+          <rect x="0" y="1180" width="1300" height="140" fill="#9a9692"/>
+          <rect x="0" y="1180" width="1300" height="10" fill="#bdbab6"/>
+          <rect x="0" y="1320" width="1300" height="600" fill="#6d6a66"/>
+          <rect x="0" y="1320" width="1300" height="26" fill="#57534f"/>
+          <g fill="#a9a7a3" opacity=".5"><ellipse cx="300" cy="1500" rx="260" ry="20"/><ellipse cx="900" cy="1640" rx="320" ry="24"/><ellipse cx="500" cy="1800" rx="300" ry="22"/></g>
+        </svg>
+        <div id="s05-casas"></div>
+      </div>
+      <div id="s05-gente" class="capa"></div>
+      <div id="s05-ceniza" class="capa"></div>
+      <div id="s05-lluvia" class="capa"></div>
+    </div>
+    <div id="s05-tit" class="ucc-tit">Quédense en casa</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s05-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 5);
+      const tl = gsap.timeline({ paused: true });
+      const cont = document.getElementById('s05-casas');
+      // tres casas de fachada continua: blanca, verde menta, azul cielo; teja de barro con ceniza encima
+      const defs = [{ x: 0, w: 440, c: '#e9e5dc', p: 150 }, { x: 440, w: 420, c: '#c6dccb', p: 40 }, { x: 860, w: 440, c: '#c9dbe6', p: 250 }];
+      const hojas = [];
+      defs.forEach((d, i) => {
+        const casa = UCC.h('div', 's05-casa', cont, `left:${d.x}px;width:${d.w}px;background:${d.c};box-shadow:inset 0 -26px 0 ${UCC.shade(d.c, .8)}`);
+        const techo = UCC.h('div', '', cont, `position:absolute;left:${d.x - 10}px;top:560px;width:${d.w + 20}px;height:110px`);
+        techo.innerHTML = `<svg width="${d.w + 20}" height="110"><rect x="0" y="10" width="${d.w + 20}" height="100" fill="#8f4c30"/>
+          <path d="M0 10 H${d.w + 20} V30 Q${(d.w + 20) * 0.75} 40 ${(d.w + 20) / 2} 32 Q${(d.w + 20) / 4} 26 0 34Z" fill="#b7b4ae"/>
+          ${Array.from({ length: Math.floor(d.w / 14) }, (_, k) => `<line x1="${20 + k * 14}" y1="36" x2="${16 + k * 14}" y2="104" stroke="#6e3820" stroke-width="3" opacity=".5"/>`).join('')}
+          <rect y="100" width="${d.w + 20}" height="10" fill="#5e3220"/></svg>`;
+        const hueco = UCC.h('div', 's05-hueco', casa, `left:${d.p}px`);
+        hojas.push(UCC.h('div', 's05-hoja', hueco));
+        const vx = d.p < 200 ? d.p + 170 : d.p - 190;
+        const ven = UCC.h('div', 's05-ven', casa, `left:${vx}px`);
+        for (let k = 1; k < 6; k++) UCC.h('i', '', ven, `left:${k * 20 - 2}px`);
+        UCC.h('div', 's05-alfeizar', casa, `left:${vx - 8}px;background:${UCC.shade(d.c, .75)}`);
+        if (i === 1) { // radio de transistores en la ventana
+          const rad = UCC.h('div', '', casa, `position:absolute;left:${vx + 22}px;top:214px;width:90px;height:70px`);
+          rad.innerHTML = `<svg width="90" height="70" viewBox="0 0 90 70" style="overflow:visible">
+            <line x1="70" y1="14" x2="96" y2="-48" stroke="#999" stroke-width="2.5"/>
+            <rect x="4" y="14" width="80" height="46" rx="6" fill="#8b2e2a"/><rect x="10" y="20" width="36" height="34" rx="4" fill="#3a1d1b"/>
+            <g fill="#8b2e2a">${[0, 1, 2, 3].map((k) => `<rect x="12" y="${23 + k * 8}" width="32" height="3"/>`).join('')}</g>
+            <rect x="52" y="22" width="26" height="10" fill="#e8dcc0"/><circle cx="65" cy="45" r="7" fill="#d9c99a"/></svg>`;
+          const ondas = UCC.h('div', '', casa, `position:absolute;left:${vx + 80}px;top:150px;width:120px;height:120px`);
+          ondas.innerHTML = '<svg width="120" height="120"><g fill="none" stroke="#f4efe2" stroke-width="4" stroke-linecap="round"><path class="o" d="M20 70 q14 -20 0 -40"/><path class="o" d="M36 82 q24 -32 0 -64"/><path class="o" d="M52 94 q34 -44 0 -88"/></g></svg>';
+          ondas.querySelectorAll('.o').forEach((o, k) => {
+            for (let j = 0; j < Math.ceil(D / 0.9); j++) tl.fromTo(o, { opacity: 0 }, { opacity: 0.9, duration: 0.3, yoyo: true, repeat: 1, ease: 'sine.inOut' }, j * 0.9 + k * 0.15);
+          });
+        }
+      });
+      // las puertas empiezan abiertas
+      hojas.forEach((hj) => tl.set(hj, { scaleX: 0.18 }, 0));
+      const g = document.getElementById('s05-gente');
+      const A = UCC.anim;
+      // voz: "13 de noviembre" 0.33 · "cayó ceniza" 1.2 · "quedarse en casa" 2.8 (segundos dentro de la escena)
+      // madre y niño (uniforme escolar), de perfil, caminan de la mano hacia la primera casa y entran
+      const madre = UCC.persona(g, { x: 540, y: 1290, alto: 540, z: 4, vista: 'perfil', mira: 'I', piel: 'trigueña', pelo: { tipo: 'largo', color: 'negro' }, ropa: { tipo: 'estampada', color: '#2f6f8a', color2: '#e8e1c9' }, falda: { color: '#2f6f8a', largo: 92 } });
+      const nino = UCC.persona(g, { x: 640, y: 1300, alto: 380, z: 5, vista: 'perfil', mira: 'I', nino: true, piel: 'trigueña', ropa: { tipo: 'liso', color: '#f4f4f0' }, pantalon: '#1e2a4a' });
+      // vecino con sombrero de paja: se sacude la ceniza y mira al cielo, preocupado
+      const vec = UCC.persona(g, { x: 960, y: 1296, alto: 560, z: 4, vista: 'perfil', mira: 'D', piel: 'morena', bigote: true, sombrero: 'paja', ropa: { tipo: 'cuadros', color: '#c9b68a', color2: 'rgba(90,60,30,.35)' }, pantalon: '#5b5a50' });
+      const ent = Math.min(1.8, D * 0.43);
+      A.pose(tl, madre, { hI: -28, cI: 5, gesto: 'preocupacion' }); // el brazo de atrás lleva al niño
+      A.pose(tl, nino, { hD: 34, cD: 5, gesto: 'neutral' });
+      A.caminar(tl, madre, 0, ent, -310, { paso: 0.45, sinBrazos: true });
+      A.caminar(tl, nino, 0, ent, -310, { paso: 0.36, sinBrazos: true });
+      tl.to(madre.cabeza, { rotation: 6, duration: 0.35, ease: 'sine.inOut' }, 0.5); // mira al niño
+      tl.to(madre.cabeza, { rotation: 0, duration: 0.35, ease: 'sine.inOut' }, 1.1);
+      A.parpadear(tl, madre, [0.9]);
+      tl.to([madre.pos, nino.pos], { opacity: 0, duration: 0.3, ease: 'power1.in' }, ent);
+      tl.to(hojas[0], { scaleX: 1, duration: 0.4, ease: 'power2.in' }, ent + 0.3);
+      // el vecino: mano al sombrero, sacude la ceniza, mira arriba con preocupación
+      A.respirar(tl, vec, 0, 2.8);
+      A.brazo(tl, vec, 'D', 0.1, 150, 50, 0.3);
+      for (let k = 0; k < 4; k++) tl.to(vec.antes.D, { rotation: -50 + (k % 2 ? -25 : 15), duration: 0.11, ease: 'sine.inOut' }, 0.45 + k * 0.12);
+      A.brazo(tl, vec, 'D', 1.0, 0, 5, 0.3);
+      A.expresion(tl, vec, 1.15, 'preocupacion', 0.3);
+      A.mirar(tl, vec, 1.15, 1, -3, 0.45, -26);
+      A.parpadear(tl, vec, [1.9]);
+      const salida = Math.min(D - 1.2, 2.9);
+      A.mirar(tl, vec, salida - 0.25, 0, 0, 0.25, 0);
+      A.caminar(tl, vec, salida, 0.7, 160, { paso: 0.35 });
+      tl.to(vec.pos, { opacity: 0, duration: 0.25 }, salida + 0.55);
+      tl.to(hojas[2], { scaleX: 1, duration: 0.35, ease: 'power2.in' }, salida + 0.75);
+      tl.to(hojas[1], { scaleX: 1, duration: 0.4, ease: 'power2.in' }, ent + 0.85);
+      // ceniza gris fina y, al final, lluvia que empieza
+      UCC.particulas(tl, document.getElementById('s05-ceniza'), { n: 140, seed: 51, d: D, w: 1300, color: 'rgba(214,212,206,.85)', viento: 40 });
+      UCC.particulas(tl, document.getElementById('s05-lluvia'), { n: 60, seed: 77, d: D, w: 1300, tipo: 'lluvia', color: 'rgba(200,210,220,.5)' });
+      tl.fromTo('#s05-lluvia', { opacity: 0 }, { opacity: 0.8, duration: D * 0.3, ease: 'sine.in' }, D * 0.65);
+      // la cámara se aleja despacio
+      UCC.camara(tl, D, cam, { scale: 1.16, transformOrigin: '540px 1000px' }, { scale: 1.0 }, [['#s05-cielo', 0, 20], ['#s05-gente', -10, 0]]);
+      UCC.rotulo(tl, '#s05-tit', 2.75, null);
+      UCC.acabado(tl, root, D, 0.6);
+      window.__timelines['s05'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,89 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #3fa9e0; }
+    #s06-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s06-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s06-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s06-tit { top: 420px; left: 70px; width: 870px; font-size: 92px; } #s06-tit b { color: #ffc861; display: block; margin-top: 16px; }
+    #s06-a, #s06-b { position: absolute; inset: 0; } #s06-b { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div id="s06-cam">
+      <div id="s06-a"><div id="s06-mundo" class="actores">
+        <div class="capa" id="s06-cielo"><svg width="1280" height="1920" viewBox="0 0 1280 1920" style="overflow:visible"><defs><linearGradient id="s06-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f97d6"/><stop offset=".55" stop-color="#86cfee"/><stop offset="1" stop-color="#eaf7e2"/></linearGradient><radialGradient id="s06-s"><stop offset="0" stop-color="#fffbe0"/><stop offset=".3" stop-color="#fff3b8" stop-opacity=".7"/><stop offset="1" stop-color="#fff3b8" stop-opacity="0"/></radialGradient></defs><rect x="-100" y="-1500" width="1480" height="2600" fill="url(#s06-g)"/><circle cx="560" cy="-260" r="560" fill="url(#s06-s)"/></svg></div>
+        <div id="s06-patio" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920" style="overflow:visible"><path d="M-100 900 H1400 V2100 H-100 Z" fill="#d6a368"/><path d="M-100 900 C200 880 500 912 800 892 C1000 880 1200 900 1400 890 V960 H-100 Z" fill="#7fae4a"/><path d="M-100 1500 C200 1470 700 1520 1400 1480 V2100 H-100 Z" fill="#c08a52"/></svg></div>
+        <div id="s06-sab" class="actores"></div><div id="s06-gente" class="actores"></div><div id="s06-sab2" class="actores"></div></div></div>
+      <div id="s06-b"><div id="s06-mac" class="capa"></div><div id="s06-char" class="actores"></div><div id="s06-gal" class="actores"></div><div id="s06-lluvia" class="actores"></div></div>
+    </div>
+    <div id="s06-tit" class="ucc-tit" style="opacity:0">4 años, 11 meses <b>y 2 días</b></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s06-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 6.87), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz: Remedios .18 · bella 1.12 · sube 1.96 · cielo 2.46 · sábanas 2.94 · Después 3.96 · llueve 4.74 · cinco años 5.52
+      const TC = 3.92, pa = $('patio'), sa = $('sab'), ge = $('gente'), s2 = $('sab2');
+      // ---- patio con sábanas al sol
+      UCC.poner(pa, UCC.casaBarro({ w: 420, cana: '#f2dfb4' }), 250, 985, 1, 2); UCC.poner(pa, UCC.banano({ h: 520, seed: 6 }), 1130, 1010, 1, 1); UCC.poner(pa, UCC.arbol({ w: 330, seed: 4, hoja: '#4c8a3c', luz: '#7fb84e' }), 860, 960, 0.8, 1); UCC.poner(pa, UCC.begonias({ w: 150, seed: 3 }), 480, 1020, 1, 3); UCC.poner(pa, UCC.begonias({ w: 130, seed: 5, flor: '#f08a5a' }), 70, 1030, 1, 3);
+      const cuerda = UCC.h('div', '', sa, 'position:absolute;left:0;top:0'); cuerda.innerHTML = '<svg width="1080" height="10" viewBox="0 0 1080 10" style="overflow:visible"><path d="M-60 690 Q250 742 540 700 T1140 690" stroke="#f3e9cf" stroke-width="6" fill="none"/><path d="M540 1120 L540 660" stroke="#7a5232" stroke-width="18" stroke-linecap="round"/></svg>';
+      const lz = (cap, x, y, w, hh, amp, z, t0) => { const e = UCC.poner(cap, UCC.sabana({ w, h: hh, color: x === 590 ? '#c9dcea' : '#fdfaf0' }), x + w / 2, y + hh, 1, z); A.ondear(tl, e, t0, TC, { w, h: hh, amp }); return e; };
+      lz(sa, 20, 712, 210, 330, 16, 2, 0); lz(sa, 262, 720, 230, 340, 20, 2, 0.05); lz(sa, 900, 700, 230, 340, 18, 2, 0.02);
+      const otra = UCC.h('div', '', s2, 'position:absolute;left:0;top:0'); otra.innerHTML = '<svg width="1080" height="10" viewBox="0 0 1080 10" style="overflow:visible"><path d="M-60 1296 Q400 1370 1140 1290" stroke="#f3e9cf" stroke-width="8" fill="none"/></svg>';
+      lz(s2, -60, 1320, 400, 560, 30, 3, 0); lz(s2, 730, 1316, 420, 560, -30, 3, 0.08);
+      // Remedios: silueta de luz, vestido blanco sencillo
+      const re = UCC.persona(ge, { x: 400, y: 1160, alto: 470, z: 5, vista: 'frente', rostro: false, piel: '#f4cfa0', pelo: { tipo: 'corto', color: '#4a2c1c' }, ropa: { tipo: 'liso', color: '#fffdf2', manga: 'corta' }, falda: { color: '#fffaf0', largo: 150 }, calzado: 'descalzo' });
+      // vestido acampanado con cinta, melena oscura hasta la cintura y ojos cerrados, tranquila
+      re.falda.style.left = '14px'; re.falda.style.width = '92px'; re.falda.style.clipPath = 'polygon(30% 0,70% 0,100% 100%,0 100%)'; UCC.h('div', '', re.pj, 'left:37px;top:114px;width:46px;height:8px;border-radius:3px;background:#f2c98a');
+      const mel = UCC.h('div', '', re.cabeza, 'left:-5px;top:0px;width:50px;height:60px;border-radius:25px 25px 16px 16px;background:#4a2c1c'); re.cabeza.insertBefore(mel, re.cabeza.firstChild); re.pj.insertBefore(re.cabeza, re.torso); tl.to(mel, { keyframes: { skewX: [0, 3, -3, 3, -2] }, duration: 3.8, ease: 'sine.inOut' }, 0);
+      const oj = UCC.h('div', '', re.rasgos, 'left:0;top:0;width:40px;height:48px'); oj.innerHTML = '<svg width="40" height="48" viewBox="0 0 40 48"><path d="M10 24 Q14 27 18 24 M22 24 Q26 27 30 24 M15 35 Q20 38.5 25 35" stroke="#8a5a3c" stroke-width="1.8" fill="none" stroke-linecap="round"/><g fill="#e0567a"><circle cx="33" cy="12" r="3.4"/><circle cx="37" cy="15" r="3.4"/><circle cx="32" cy="17" r="3"/></g></svg>';
+      re.pos.style.filter = 'drop-shadow(0 0 26px rgba(255,244,190,.95))'; const halo = UCC.h('div', '', re.mov, 'position:absolute;left:-110px;top:-90px;width:340px;height:440px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,250,214,.95),rgba(255,240,180,0))'); re.mov.insertBefore(halo, re.mov.firstChild);
+      tl.fromTo(halo, { scale: 0.8, opacity: 0.55 }, { scale: 1.2, opacity: 1, duration: 2.2, ease: 'sine.inOut' }, 0);
+      A.mano(tl, re, 'I', 0, 340, 960, 0); A.mano(tl, re, 'D', 0, 460, 960, 0); A.respirar(tl, re, 0, 1.6, 0.8); tl.to(re.cabeza, { rotation: -5, duration: 0.8, ease: 'sine.inOut' }, 0.4); tl.to(re.cabeza, { rotation: 4, duration: 1, ease: 'sine.inOut' }, 1.3);
+      tl.to(re.pj.querySelector('.pj-sombra'), { opacity: 0, scale: 0.4, duration: 0.5 }, 1.7);
+      A.mano(tl, re, 'I', 1.55, 292, 915, 0.8, { ease: 'sine.inOut' }); A.mano(tl, re, 'D', 1.65, 508, 915, 0.8, { ease: 'sine.inOut' });
+      tl.to(re.mov, { y: -10, duration: 0.5, ease: 'sine.inOut' }, 1.2); tl.to(re.mov, { y: -790, duration: TC - 1.7, ease: 'sine.in' }, 1.7); tl.to(re.mov, { scale: 0.3, transformOrigin: '50% 50%', duration: TC - 2.3, ease: 'sine.in' }, 2.3); tl.to(re.mov, { opacity: 0, duration: 0.4 }, TC - 0.45);
+      for (let k = 0; k < 3; k++) tl.to(re.mov, { x: k % 2 ? -12 : 14, duration: 0.72, ease: 'sine.inOut' }, 1.75 + k * 0.72); tl.to(re.falda, { keyframes: { skewX: [0, 6, -5, 6, 0] }, duration: 2.2, ease: 'sine.inOut' }, 1.7);
+      // sábanas que la acompañan al subir
+      [[190, 880, 150, 190, -14, 1.75], [520, 900, 160, 200, 12, 1.95], [330, 1040, 130, 160, 6, 2.15]].forEach(([x, y, w, hh, a, t], i) => { const e = lz(ge, x, y, w, hh, 22, 4, 0); tl.set(e, { opacity: 0, rotation: a, transformOrigin: '50% 50%' }, 0); tl.to(e, { opacity: 0.96, duration: 0.2 }, t - 0.1); tl.to(e, { y: -1190 - i * 30, x: (1 - i) * 40, rotation: a * -2, scale: 0.28, duration: TC - t + 0.05, ease: 'sine.in' }, t - 0.1); tl.to(e, { opacity: 0, duration: 0.35 }, TC - 0.4); });
+      // Úrsula descuelga una sábana: la tiene agarrada por el borde y la ve subir
+      const ur = UCC.ursula(ge, { x: 800, y: 1180, alto: 470, z: 6, vista: 'tresq', mira: 'I' });
+      const pun = UCC.h('div', '', ge, 'position:absolute;left:0;top:0;z-index:5'); pun.innerHTML = '<svg width="10" height="10" style="overflow:visible"><path id="s06-pt" d="M556 698 C606 705 668 703 716 694 C722 760 716 830 712 884 C690 936 704 990 706 1040 C672 1020 640 1054 606 1034 C588 1026 572 1042 552 1030 C566 920 550 800 556 698 Z" fill="#d5e5ef"/><path d="M704 880 C670 850 640 790 628 730 M702 886 C650 880 606 850 590 790 M700 892 C670 930 650 970 644 1010 M698 890 C650 910 610 950 596 990" stroke="#a9c2d2" stroke-width="6" fill="none" stroke-linecap="round"/></svg>';
+      for (let k = 0; k < 5; k++) tl.to('#s06-pt', { attr: { d: k % 2 ? 'M556 698 C606 705 668 703 716 694 C722 760 716 830 712 884 C690 936 704 990 706 1040 C672 1020 640 1054 606 1034 C588 1026 572 1042 552 1030 C566 920 550 800 556 698 Z' : 'M556 698 C606 705 668 703 716 694 C718 760 722 830 712 884 C676 938 678 994 668 1046 C640 1026 612 1058 580 1040 C560 1032 548 1046 530 1034 C548 920 558 800 556 698 Z' }, duration: 0.7, ease: 'sine.inOut' }, k * 0.72);
+      A.mano(tl, ur, 'I', 0, 706, 884, 0); ur.brazos.I.style.filter = 'brightness(.93)'; A.mano(tl, ur, 'D', 0, 832, 985, 0); A.parpadear(tl, ur, [0.8, 2.9]); A.respirar(tl, ur, 0, 3.8, 1);
+      A.mirar(tl, ur, 1.7, 2, -4, 0.5, -16); A.expresion(tl, ur, 1.75, 'sorpresa', 0.3); tl.to(ur.bocaAb, { attr: { ry: 1.3 }, duration: 0.1 }, 2.06); tl.to(ur.cabeza, { rotation: -24, duration: 1.2, ease: 'sine.inOut' }, 2.4);
+      // la cámara sube con ella al cielo despejado
+      tl.fromTo('#s06-a', { scale: 1.08, transformOrigin: '450px 900px' }, { scale: 1, duration: 2, ease: 'sine.inOut' }, 0);
+      tl.to('#s06-mundo', { y: 800, duration: TC - 1.9, ease: 'sine.in' }, 1.9);
+
+      // ---- corte: otro día, ya lloviendo
+      tl.set('#s06-b', { opacity: 1 }, TC); tl.set('#s06-a', { opacity: 0 }, TC + 0.02);
+      const mc = UCC.pueblo($('mac'), 'lluvia'); tl.fromTo(mc.brillo, { x: -22 }, { x: 26, duration: D - TC, ease: 'sine.inOut' }, TC); tl.fromTo(mc.nubes, { x: -30 }, { x: 60, duration: D - TC, ease: 'none' }, TC);
+      const ch = $('char'), ga = $('gal');
+      const loma = UCC.h('div', '', ch, 'position:absolute;left:0;top:0'); loma.innerHTML = '<svg width="1080" height="10" viewBox="0 0 1080 10" style="overflow:visible"><path d="M-40 1010 C160 966 640 960 900 1000 C1000 1014 1100 1060 1140 1140 L1140 1240 C800 1290 300 1290 -40 1230 Z" fill="#7a6a58"/><path d="M-40 1010 C160 966 640 960 900 1000 C1000 1014 1100 1060 1140 1140 L1120 1140 C1060 1070 980 1036 880 1022 C620 990 180 994 -40 1036 Z" fill="#6f9078"/><g fill="#93adb5"><ellipse cx="240" cy="1100" rx="150" ry="26"/><ellipse cx="640" cy="1150" rx="200" ry="30"/><ellipse cx="860" cy="1070" rx="90" ry="16"/></g></svg>';
+      const gl = UCC.h('div', '', ga, 'position:absolute;left:0;top:0;width:1080px;height:1920px'); const g = UCC.poner(gl, UCC.gallina({ w: 250 }), 420, 1012, 1, 4);
+      const par = UCC.poner(gl, UCC.hojaParaguas(350), 408, 962, 1, 5); tl.set(par, { transformOrigin: '50% 100%' }, 0);
+      // el ala sostiene el tallo del paraguas
+      const ala = UCC.h('div', '', gl, 'position:absolute;left:0;top:0;z-index:6'); ala.innerHTML = '<svg width="10" height="10" style="overflow:visible"><path d="M352 930 C360 902 392 894 426 902 C436 908 434 922 424 926 C410 930 404 934 398 944 C380 954 358 950 352 930 Z" fill="#82471f"/><path d="M412 904 L428 908 M408 914 L426 917" stroke="#633415" stroke-width="4" stroke-linecap="round"/></svg>'; g.querySelector('.ga-ala').style.opacity = 0;
+      const gc = g.querySelector('.ga-cab'), go = g.querySelector('.ga-ojos'), gp = g.querySelector('.ga-pupila'); tl.set(gc, { svgOrigin: '150 78' }, 0); tl.set(go, { svgOrigin: '168 42' }, 0);
+      for (let k = 0; k < 7; k++) { tl.to([par, ala], { rotation: k % 2 ? -2.5 : 2.5, duration: 0.42, ease: 'sine.inOut' }, TC + k * 0.42); }
+      tl.set(ala, { transformOrigin: '408px 952px' }, 0);
+      tl.to(gc, { rotation: -14, duration: 0.16, ease: 'power3.out' }, TC + 0.5); tl.to(gp, { y: -4, duration: 0.12 }, TC + 0.5); tl.to(gc, { rotation: 10, duration: 0.14, ease: 'power3.out' }, TC + 1.25); tl.to(gp, { y: 2, x: 3, duration: 0.12 }, TC + 1.25); tl.to(gc, { rotation: -4, duration: 0.14, ease: 'power3.out' }, TC + 1.9); tl.to(gp, { y: 0, x: 0, duration: 0.12 }, TC + 1.9); tl.to(gc, { rotation: 6, duration: 0.14, ease: 'power3.out' }, TC + 2.45);
+      [0.8, 1.6, 2.2, 2.35].forEach((t) => { tl.to(go, { scaleY: 0.1, duration: 0.05 }, TC + t); tl.to(go, { scaleY: 1, duration: 0.07 }, TC + t + 0.07); });
+      // lluvia y salpicaduras
+      const ra = UCC.rng(11); for (let i = 0; i < 330; i++) { // cada gota cae en bucle: la densidad no baja al final; una de cada tres es goterón
+        const g3 = i % 3 === 0, v = 0.62 + ra() * 0.25, x = ra() * 1300 - 40, e = UCC.h('div', '', $('lluvia'), `position:absolute;left:${x}px;top:0;width:${g3 ? 7 : 3.5}px;height:${g3 ? 120 : 70}px;border-radius:4px;background:rgba(232,244,248,.85);opacity:${g3 ? 0.75 : 0.4 + ra() * 0.4}`);
+        tl.fromTo(e, { x: 0, y: -160, rotation: 6 }, { x: -220, y: 1960, rotation: 6, duration: v, ease: 'none', repeat: Math.ceil((D - TC) / v) }, TC - ra() * v);
+      }
+      const r = UCC.rng(31); for (let k = 0; k < 90; k++) { const t = TC + r() * (D - TC - 0.3), e = UCC.h('div', '', ch, `position:absolute;left:${r() * 1060}px;top:${1060 + r() * 130}px;width:72px;height:20px;border:5px solid rgba(232,244,247,.9);border-radius:50%;opacity:0`); tl.set(e, { opacity: 0.9, scale: 0.15 }, t); tl.to(e, { opacity: 0, scale: 1.2, duration: 0.32, ease: 'power2.out' }, t + 0.001); }
+      const ray = UCC.h('div', '', root, 'position:absolute;inset:0;background:#eef6fa;opacity:0;z-index:30'); tl.set(ray, { opacity: 0.75 }, TC); tl.to(ray, { opacity: 0, duration: 0.22 }, TC + 0.03);
+      tl.fromTo('#s06-b', { scale: 1.16, transformOrigin: '420px 900px' }, { scale: 1.02, duration: D - TC, ease: 'sine.out' }, TC);
+      const et = UCC.etiqueta(root, 'EN LA NOVELA', 'novela');
+      UCC.rotulo(tl, '#s06-tit', 4.72, null, { din: 0.25 });
+      UCC.acabado(tl, root, D, 0.38);
+      window.__timelines['s06'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,67 @@
+{
+ "voz": "videos/05-origen-guerrillas/audio/voz-ignacio.wav",
+ "total": 58.42,
+ "recortes": 3,
+ "escenas": [
+  {
+   "escena": 1,
+   "inicio": 0,
+   "duracion": 4.95,
+   "texto": "Antes de las guerrillas de los sesenta, Colombia ya tenía unos doscientos mil muertos."
+  },
+  {
+   "escena": 2,
+   "inicio": 4.95,
+   "duracion": 4.87,
+   "texto": "El nueve de abril del cuarenta y ocho asesinan a Gaitán, y se desborda."
+  },
+  {
+   "escena": 3,
+   "inicio": 9.82,
+   "duracion": 3.44,
+   "texto": "Surgen guerrillas liberales y autodefensas campesinas."
+  },
+  {
+   "escena": 4,
+   "inicio": 13.26,
+   "duracion": 5.78,
+   "texto": "El Frente Nacional: liberales y conservadores se turnan el poder, y los demás, por fuera."
+  },
+  {
+   "escena": 5,
+   "inicio": 19.04,
+   "duracion": 1.76,
+   "texto": "Y llega el ejemplo de Cuba."
+  },
+  {
+   "escena": 6,
+   "inicio": 20.8,
+   "duracion": 4.95,
+   "texto": "Los historiadores discuten el peso de cada causa. Entender no es justificar."
+  },
+  {
+   "escena": 7,
+   "inicio": 25.75,
+   "duracion": 14.37,
+   "texto": "Nacen cuatro guerrillas. Las FARC, en el sur del Tolima. El ELN, en Santander. El EPL, en Córdoba. Y el M-19, tras unas elecciones que sus fundadores llamaron fraude."
+  },
+  {
+   "escena": 8,
+   "inicio": 40.12,
+   "duracion": 8.8,
+   "texto": "Según la Comisión de la Verdad, hubo más de cuatrocientos cincuenta mil homicidios, con víctimas de guerrillas, paramilitares y agentes del Estado."
+  },
+  {
+   "escena": 9,
+   "inicio": 48.92,
+   "duracion": 4.87,
+   "texto": "El M-19 firmó la paz en el noventa. Las FARC, en el dieciséis."
+  },
+  {
+   "escena": 10,
+   "inicio": 53.79,
+   "duracion": 4.63,
+   "texto": "¿Te lo enseñaron en el colegio? Cuéntanos con respeto."
+  }
+ ]
+}

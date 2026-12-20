@@ -1,0 +1,51 @@
+<template>
+  <style>
+    /* común a las nueve escenas */ #root { position: absolute; inset: 0; overflow: hidden; }
+    .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; } .plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; } .plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; z-index: 95; -webkit-text-stroke-color: rgba(20,20,22,.75); } /* banda de lectura igual en todo el video */ .ucc-sub { font-family: 'EB Garamond', serif; font-weight: 600; color: #fbf7ee; line-height: 1.2; z-index: 95; left: 0 !important; right: 0; width: fit-content !important; max-width: 960px; margin: 0 auto; padding: 5px 22px 9px; background: rgba(18,20,22,.72); border-radius: 6px; -webkit-text-stroke: 0; }
+    #root { background: #3a3d40; }
+    #s08-t1 { top: 306px; left: 20px; width: 1040px; font-size: 68px; line-height: 1.1; white-space: nowrap; }
+    #s08-ficha { position: absolute; left: 30px; top: 394px; width: 1020px; z-index: 95; padding: 10px 8px 14px; border-radius: 8px; background: #141618; color: #fbf7ee; text-align: center; font-family: 'EB Garamond', serif; font-style: italic; font-weight: 600; font-size: 38px; line-height: 1.25; white-space: nowrap; }
+    #s08-ficha p.n { font-weight: 800; }
+    .s08-g { position: absolute; top: 619px; z-index: 94; text-align: center; color: #fbf7ee; font-family: Oswald, sans-serif; font-weight: 700; text-transform: uppercase; line-height: 1; white-space: nowrap; }
+    .s08-g span { display: block; font-size: 34px; } .s08-g b { display: block; margin-top: 8px; font-size: 62px; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div id="s08-piso" class="plano"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><rect width="1080" height="1920" fill="#3a3d40"/><g stroke="#33363a" stroke-width="4"><path d="M0 240 H1080 M0 480 H1080 M0 720 H1080 M0 960 H1080 M0 1200 H1080 M0 1440 H1080 M0 1680 H1080 M270 0 V1920 M540 0 V1920 M810 0 V1920"/></g></svg></div>
+    <div id="s08-sillas" class="plano"></div>
+    <div id="s08-abre" class="plano"></div>
+    <div id="s08-t1" class="ucc-tit">Afinidad política · mayo de 2026</div>
+    <div id="s08-ficha"><p>Encuesta de Invamer para Noticias Caracol y Blu Radio</p><p>13-20 may. 2026 · 3.800 encuestas presenciales · 152 municipios</p><p>Margen de diseño 3 % · confianza 95 %</p><p class="n">Todas las encuestas se ven afectadas por márgenes de error</p></div>
+    <div id="s08-g0" class="s08-g"><span>Izquierda</span><b>28,2 %</b></div><div id="s08-g1" class="s08-g"><span>Centro</span><b>18,5 %</b></div><div id="s08-g2" class="s08-g"><span>Derecha</span><b>37,1 %</b></div><div id="s08-g3" class="s08-g"><span>Sin afinidad</span><b>16,3 %</b></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s08-' + s);
+      const root = $('piso').parentElement, D = UCC.dur(root, 9.19), L = UCC.LADOS;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): En mayo .16 · Invamer 1.18 · casi treinta y cinco 2.11 · centro 4.78 · sin afinidad 5.44–6.2 · silencio hasta 9.19 (lectura)
+      // cien sillas iguales: 28 + 19 + 37 + 16; los cuatro grupos entran a la vez y todas con la misma duración
+      const G = [[28, 4, L.izq], [19, 3, L.centro], [37, 6, L.der], [16, 3, L.sin]], C = 56, R = 37, sep = 36, Y = 756;
+      console.assert(G.reduce((a, g) => a + g[0], 0) === 100, 'deben ser 100 sillas');
+      let x = 38; const grupos = [];
+      G.forEach(([n, cols, c], i) => {
+        const w = cols * C, caja = UCC.h('div', 's08-caja', $('sillas'), `position:absolute;left:${x}px;top:${Y}px;width:${w}px;height:${7 * R}px`);
+        for (let k = 0; k < n; k++) { const s = UCC.h('div', 's08-s', caja, `position:absolute;left:${(k % cols) * C + 8}px;top:${Math.floor(k / cols) * R}px;width:44px;height:38px`); s.innerHTML = UCC.sillaArriba(c, 40);
+          tl.fromTo(s, { opacity: 0, scale: 1.7, y: -40 }, { opacity: 1, scale: 1, y: 0, duration: 0.3, ease: 'power2.in' }, 0.05 + (k / (n - 1)) * 0.45); }
+        const g = $('g' + i); g.style.left = (x + w / 2 - 110) + 'px'; g.style.width = '220px'; // rótulo y cifra visibles desde el primer cuadro, los cuatro igual
+        grupos.push(caja); x += w + sep;
+      });
+      // con la voz, centro y sin afinidad se levantan apenas; nada se apaga
+      tl.to(grupos[1], { y: -9, duration: 0.3, ease: 'power2.out' }, 4.75); tl.to(grupos[3], { y: -9, duration: 0.3, ease: 'power2.out' }, 5.42); tl.to([grupos[1], grupos[3]], { y: 0, duration: 0.35, ease: 'sine.inOut' }, 6.1);
+      // la mesa del domingo, desde arriba, se abre en dos y deja ver las sillas
+      const mesa = (l) => `<svg width="540" height="1300" viewBox="${l ? 540 : 0} 0 540 1300"><rect width="1080" height="1300" fill="#e9e4d6"/><g stroke="#cfc8b6" stroke-width="10"><path d="M0 40 H1080 M0 70 H1080"/></g></svg>`;
+      const ab = [0, 1].map((l) => { const e = UCC.h('div', '', $('abre'), `position:absolute;left:${l * 540}px;top:0px;width:540px;height:280px;overflow:hidden`); e.style.top = '748px'; e.innerHTML = mesa(l); tl.fromTo(e, { x: 0 }, { x: l ? 560 : -560, duration: 0.4, ease: 'power3.inOut' }, 0); return e; });
+      // abajo, la mesa completa vista desde arriba (debajo de la franja de subtítulos)
+      const m = UCC.poner($('piso'), `<svg width="860" height="500" viewBox="0 0 860 500" style="overflow:visible"><rect x="14" y="20" width="860" height="500" rx="26" fill="rgba(0,0,0,.3)"/><rect width="860" height="500" rx="26" fill="#e3ddcd"/><rect x="18" y="18" width="824" height="464" rx="18" fill="none" stroke="#cbc4b2" stroke-width="7"/>${[[150, 130], [150, 370], [710, 130], [710, 370]].map(([a, b]) => `<circle cx="${a}" cy="${b + 6}" r="76" fill="rgba(0,0,0,.14)"/><circle cx="${a}" cy="${b}" r="74" fill="#fbf8f0"/><circle cx="${a}" cy="${b}" r="52" fill="#e9e3d2"/><circle cx="${a - 14}" cy="${b - 8}" r="14" fill="#d8cfae"/><circle cx="${a + 18}" cy="${b + 10}" r="12" fill="#7f9a62"/>`).join('')}<circle cx="430" cy="258" r="132" fill="rgba(0,0,0,.18)"/><rect x="276" y="228" width="308" height="44" rx="22" fill="#43464a"/><circle cx="430" cy="250" r="126" fill="#5a5d61"/><circle cx="430" cy="250" r="108" fill="#cbb984"/><circle cx="390" cy="220" r="24" fill="#efe6c8"/><circle cx="470" cy="280" r="28" fill="#efe6c8"/><circle cx="460" cy="206" r="18" fill="#dcc765"/><circle cx="396" cy="292" r="20" fill="#dcc765"/><path d="M420 246 l20 10 M370 256 l14 12 M498 230 l12 14" stroke="#5c8a3e" stroke-width="7"/><path d="M470 250 L640 190" stroke="#b9bcc0" stroke-width="14" stroke-linecap="round"/></svg>`, 540, 1800, 0.96, 2);
+      tl.fromTo('#s08-piso', { scale: 1.06, transformOrigin: '540px 960px' }, { scale: 1, duration: 6.1, ease: 'sine.out' }, 0);
+      UCC.acabado(tl, root, D, 0.25);
+      window.__timelines['s08'] = tl;
+    })();
+  </script>
+</template>

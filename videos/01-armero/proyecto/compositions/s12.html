@@ -1,0 +1,74 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #e8c79a; }
+    #s12-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s12-cam .capa { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s12-preg { top: 340px; font-size: 84px; }
+    #s12-canal { top: 540px; font-size: 54px; }
+    #s12-canal b { font-family: Oswald, sans-serif; font-style: normal; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 40px; display: block; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+  </style>
+  <div id="root" data-composition-id="s12" data-width="1080" data-height="1920">
+    <div id="s12-cam">
+      <div id="s12-cielo" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs>
+            <linearGradient id="s12-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f4c74"/><stop offset=".22" stop-color="#5e7fa3"/><stop offset=".36" stop-color="#a9c2d4"/><stop offset=".5" stop-color="#f3d9ae"/></linearGradient>
+            <radialGradient id="s12-sol" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6dc"/><stop offset=".3" stop-color="#ffe2a8" stop-opacity=".6"/><stop offset="1" stop-color="#ffd590" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1280" height="1920" fill="url(#s12-gc)"/>
+          <circle cx="260" cy="900" r="320" fill="url(#s12-sol)"/>
+          <path d="M0 980 L200 930 L380 900 L520 820 L600 760 L660 748 L720 762 L820 830 L1000 900 L1280 920 L1280 1100 L0 1100Z" fill="#8a93ad"/>
+          <path d="M600 760 L660 748 L720 762 L760 790 L726 786 L700 798 L670 788 L640 798 L612 790 L586 794Z" fill="#fbfaf7"/>
+        </svg>
+      </div>
+      <div id="s12-valle" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <path d="M0 1040 C300 990 600 1030 900 1000 C1100 980 1200 1010 1280 1000 L1280 1920 L0 1920Z" fill="#6f9e4c"/>
+          <path d="M0 1120 C300 1080 700 1120 1280 1080 L1280 1920 L0 1920Z" fill="#5d8f3e"/>
+          <g fill="#4a7a32"><circle cx="160" cy="1090" r="40"/><circle cx="200" cy="1080" r="30"/><circle cx="980" cy="1060" r="44"/><circle cx="1030" cy="1070" r="30"/><circle cx="560" cy="1080" r="26"/></g>
+          <path d="M0 1400 C400 1360 800 1420 1280 1370 L1280 1920 L0 1920Z" fill="#4f8236"/>
+        </svg>
+      </div>
+      <div id="s12-frente" class="capa">
+        <div id="s12-cruz" style="position:absolute;left:520px;top:1120px;width:320px;height:760px">
+          <svg width="320" height="760" viewBox="0 0 320 760">
+            <rect x="136" y="0" width="48" height="760" fill="#f7f5ee"/><rect x="136" y="0" width="12" height="760" fill="#000" opacity=".06"/>
+            <rect x="30" y="150" width="260" height="44" fill="#f7f5ee"/><rect x="30" y="186" width="260" height="8" fill="#000" opacity=".06"/>
+            <g transform="translate(206 150) rotate(-18)">
+              <path d="M0 0 C-40 10 -80 8 -120 18" stroke="#6f8a4a" stroke-width="5" fill="none"/>
+              <g transform="translate(0 -4)">
+                <ellipse rx="12" ry="24" fill="#fbfaf5" transform="rotate(0) translate(0 -16)"/><ellipse rx="12" ry="24" fill="#f1efe6" transform="rotate(72) translate(0 -16)"/>
+                <ellipse rx="12" ry="24" fill="#fbfaf5" transform="rotate(144) translate(0 -16)"/><ellipse rx="12" ry="24" fill="#f1efe6" transform="rotate(216) translate(0 -16)"/>
+                <ellipse rx="12" ry="24" fill="#fbfaf5" transform="rotate(288) translate(0 -16)"/><circle r="9" fill="#e8c35a"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920" style="position:absolute;left:0;top:0"><g id="s12-pasto"></g></svg>
+      </div>
+    </div>
+    <div class="ucc-velo" style="position:absolute;left:0;top:200px;width:1080px;height:640px;background:radial-gradient(ellipse 64% 50% at 50% 50%,rgba(12,22,34,.62),rgba(12,22,34,0) 72%);pointer-events:none"></div>
+    <div id="s12-preg" class="ucc-tit">¿Conocías esta historia?</div>
+    <div id="s12-canal" class="ucc-sub">Un Cuento Chimbo<b>historias de Colombia</b></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s12-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 7);
+      const tl = gsap.timeline({ paused: true });
+      const r = UCC.rng(12);
+      let ph = '';
+      for (let i = 0; i < 120; i++) { const x = r() * 1280, y = 1500 + r() * 420, L = 16 + (y - 1500) * 0.08; ph += `<path d="M${x} ${y} q${(r() - 0.5) * 12} ${-L / 2} ${(r() - 0.5) * 20} ${-L}" stroke="${r() > 0.5 ? '#3f7d2f' : '#6aa64a'}" stroke-width="${3 + r() * 4}" fill="none" stroke-linecap="round"/>`; }
+      document.getElementById('s12-pasto').innerHTML = ph;
+      UCC.camara(tl, D, cam, { scale: 1.12, y: 40, transformOrigin: '600px 1300px' }, { scale: 1.0, y: 0 }, [['#s12-cielo', 0, -30], ['#s12-valle', -15, 10], ['#s12-frente', -50, 0]]);
+      tl.fromTo(document.getElementById('s12-preg').previousElementSibling, { opacity: 0 }, { opacity: 1, duration: 0.6 }, 3.0);
+      UCC.rotulo(tl, '#s12-preg', 3.2, null); // la voz termina en 2.8
+      UCC.rotulo(tl, '#s12-canal', 3.9, null, { din: 0.6 });
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s12'] = tl;
+    })();
+  </script>
+</template>

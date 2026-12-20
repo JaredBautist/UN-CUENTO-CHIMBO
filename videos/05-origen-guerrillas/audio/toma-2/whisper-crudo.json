@@ -1,0 +1,717 @@
+[
+ {
+  "text": "Antes",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "text": "de",
+  "start": 0.54,
+  "end": 0.68
+ },
+ {
+  "text": "las",
+  "start": 0.68,
+  "end": 0.82
+ },
+ {
+  "text": "guerrillas",
+  "start": 0.82,
+  "end": 1.24
+ },
+ {
+  "text": "de",
+  "start": 1.24,
+  "end": 1.38
+ },
+ {
+  "text": "los",
+  "start": 1.38,
+  "end": 1.52
+ },
+ {
+  "text": "60,",
+  "start": 1.52,
+  "end": 1.92
+ },
+ {
+  "text": "Colombia",
+  "start": 2.3,
+  "end": 2.74
+ },
+ {
+  "text": "ya",
+  "start": 2.74,
+  "end": 2.92
+ },
+ {
+  "text": "tenía",
+  "start": 2.92,
+  "end": 3.2
+ },
+ {
+  "text": "unos",
+  "start": 3.2,
+  "end": 3.5
+ },
+ {
+  "text": "200",
+  "start": 3.5,
+  "end": 3.98
+ },
+ {
+  "text": ".000",
+  "start": 3.98,
+  "end": 4.26
+ },
+ {
+  "text": "muertos.",
+  "start": 4.26,
+  "end": 4.7
+ },
+ {
+  "text": "El",
+  "start": 5.0,
+  "end": 5.56
+ },
+ {
+  "text": "9",
+  "start": 5.56,
+  "end": 5.8
+ },
+ {
+  "text": "de",
+  "start": 5.8,
+  "end": 5.94
+ },
+ {
+  "text": "abril",
+  "start": 5.94,
+  "end": 6.24
+ },
+ {
+  "text": "del",
+  "start": 6.24,
+  "end": 6.42
+ },
+ {
+  "text": "48",
+  "start": 6.42,
+  "end": 7.08
+ },
+ {
+  "text": "asesinan",
+  "start": 7.08,
+  "end": 8.06
+ },
+ {
+  "text": "a",
+  "start": 8.06,
+  "end": 8.18
+ },
+ {
+  "text": "Gaitán",
+  "start": 8.18,
+  "end": 8.62
+ },
+ {
+  "text": "y",
+  "start": 8.62,
+  "end": 9.12
+ },
+ {
+  "text": "se",
+  "start": 9.12,
+  "end": 9.28
+ },
+ {
+  "text": "desborda.",
+  "start": 9.28,
+  "end": 9.84
+ },
+ {
+  "text": "Surgen",
+  "start": 10.26,
+  "end": 10.6
+ },
+ {
+  "text": "guerrillas",
+  "start": 10.6,
+  "end": 11.06
+ },
+ {
+  "text": "liberales",
+  "start": 11.06,
+  "end": 11.62
+ },
+ {
+  "text": "y",
+  "start": 11.62,
+  "end": 11.82
+ },
+ {
+  "text": "autodefensas",
+  "start": 11.82,
+  "end": 12.54
+ },
+ {
+  "text": "campesinas.",
+  "start": 12.54,
+  "end": 13.18
+ },
+ {
+  "text": "El",
+  "start": 13.58,
+  "end": 14.18
+ },
+ {
+  "text": "Frente",
+  "start": 14.18,
+  "end": 14.46
+ },
+ {
+  "text": "Nacional,",
+  "start": 14.46,
+  "end": 14.92
+ },
+ {
+  "text": "liberales",
+  "start": 15.26,
+  "end": 15.8
+ },
+ {
+  "text": "y",
+  "start": 15.8,
+  "end": 15.94
+ },
+ {
+  "text": "conservadores",
+  "start": 15.94,
+  "end": 16.6
+ },
+ {
+  "text": "se",
+  "start": 16.6,
+  "end": 16.86
+ },
+ {
+  "text": "turnan",
+  "start": 16.86,
+  "end": 17.22
+ },
+ {
+  "text": "el",
+  "start": 17.22,
+  "end": 17.34
+ },
+ {
+  "text": "poder,",
+  "start": 17.34,
+  "end": 17.64
+ },
+ {
+  "text": "y",
+  "start": 17.82,
+  "end": 18.16
+ },
+ {
+  "text": "los",
+  "start": 18.16,
+  "end": 18.28
+ },
+ {
+  "text": "demás,",
+  "start": 18.28,
+  "end": 18.56
+ },
+ {
+  "text": "por",
+  "start": 18.78,
+  "end": 19.12
+ },
+ {
+  "text": "fuera,",
+  "start": 19.12,
+  "end": 19.4
+ },
+ {
+  "text": "la",
+  "start": 19.66,
+  "end": 19.88
+ },
+ {
+  "text": "tierra,",
+  "start": 19.88,
+  "end": 20.18
+ },
+ {
+  "text": "sin",
+  "start": 20.56,
+  "end": 20.7
+ },
+ {
+  "text": "resolver.",
+  "start": 20.7,
+  "end": 21.14
+ },
+ {
+  "text": "Y",
+  "start": 21.14,
+  "end": 21.8
+ },
+ {
+  "text": "llega",
+  "start": 21.8,
+  "end": 21.98
+ },
+ {
+  "text": "el",
+  "start": 21.98,
+  "end": 22.12
+ },
+ {
+  "text": "ejemplo",
+  "start": 22.12,
+  "end": 22.4
+ },
+ {
+  "text": "de",
+  "start": 22.4,
+  "end": 22.56
+ },
+ {
+  "text": "Cuba.",
+  "start": 22.56,
+  "end": 22.82
+ },
+ {
+  "text": "Los",
+  "start": 23.06,
+  "end": 23.5
+ },
+ {
+  "text": "historiadores",
+  "start": 23.5,
+  "end": 24.06
+ },
+ {
+  "text": "discuten",
+  "start": 24.06,
+  "end": 24.54
+ },
+ {
+  "text": "el",
+  "start": 24.54,
+  "end": 24.72
+ },
+ {
+  "text": "peso",
+  "start": 24.72,
+  "end": 25.04
+ },
+ {
+  "text": "de",
+  "start": 25.04,
+  "end": 25.2
+ },
+ {
+  "text": "cada",
+  "start": 25.2,
+  "end": 25.42
+ },
+ {
+  "text": "causa.",
+  "start": 25.42,
+  "end": 25.78
+ },
+ {
+  "text": "Entender",
+  "start": 26.48,
+  "end": 26.98
+ },
+ {
+  "text": "no",
+  "start": 26.98,
+  "end": 27.2
+ },
+ {
+  "text": "es",
+  "start": 27.2,
+  "end": 27.38
+ },
+ {
+  "text": "justificar.",
+  "start": 27.38,
+  "end": 27.96
+ },
+ {
+  "text": "Nacen",
+  "start": 28.26,
+  "end": 28.98
+ },
+ {
+  "text": "cuatro",
+  "start": 28.98,
+  "end": 29.34
+ },
+ {
+  "text": "guerrillas,",
+  "start": 29.34,
+  "end": 29.9
+ },
+ {
+  "text": "las",
+  "start": 30.18,
+  "end": 30.46
+ },
+ {
+  "text": "FARC",
+  "start": 30.46,
+  "end": 30.86
+ },
+ {
+  "text": "en",
+  "start": 30.86,
+  "end": 31.12
+ },
+ {
+  "text": "el",
+  "start": 31.12,
+  "end": 31.24
+ },
+ {
+  "text": "sur",
+  "start": 31.24,
+  "end": 31.42
+ },
+ {
+  "text": "del",
+  "start": 31.42,
+  "end": 31.6
+ },
+ {
+  "text": "Tolima,",
+  "start": 31.6,
+  "end": 31.98
+ },
+ {
+  "text": "el",
+  "start": 32.52,
+  "end": 32.76
+ },
+ {
+  "text": "ELN",
+  "start": 32.76,
+  "end": 33.8
+ },
+ {
+  "text": "en",
+  "start": 33.8,
+  "end": 34.28
+ },
+ {
+  "text": "Santander,",
+  "start": 34.28,
+  "end": 34.86
+ },
+ {
+  "text": "el",
+  "start": 35.36,
+  "end": 35.64
+ },
+ {
+  "text": "EPL",
+  "start": 35.64,
+  "end": 36.36
+ },
+ {
+  "text": "en",
+  "start": 36.36,
+  "end": 36.9
+ },
+ {
+  "text": "Córdoba",
+  "start": 36.9,
+  "end": 37.38
+ },
+ {
+  "text": "y",
+  "start": 37.38,
+  "end": 37.88
+ },
+ {
+  "text": "el",
+  "start": 37.88,
+  "end": 38.02
+ },
+ {
+  "text": "M",
+  "start": 38.02,
+  "end": 38.16
+ },
+ {
+  "text": "-19",
+  "start": 38.16,
+  "end": 38.64
+ },
+ {
+  "text": "tras",
+  "start": 38.64,
+  "end": 39.26
+ },
+ {
+  "text": "unas",
+  "start": 39.26,
+  "end": 39.54
+ },
+ {
+  "text": "elecciones",
+  "start": 39.54,
+  "end": 40.04
+ },
+ {
+  "text": "que",
+  "start": 40.04,
+  "end": 40.26
+ },
+ {
+  "text": "sus",
+  "start": 40.26,
+  "end": 40.46
+ },
+ {
+  "text": "fundadores",
+  "start": 40.46,
+  "end": 40.98
+ },
+ {
+  "text": "llamaron",
+  "start": 40.98,
+  "end": 41.56
+ },
+ {
+  "text": "fraude.",
+  "start": 41.56,
+  "end": 42.56
+ },
+ {
+  "text": "Según",
+  "start": 43.02,
+  "end": 43.36
+ },
+ {
+  "text": "la",
+  "start": 43.36,
+  "end": 43.48
+ },
+ {
+  "text": "Comisión",
+  "start": 43.48,
+  "end": 43.82
+ },
+ {
+  "text": "de",
+  "start": 43.82,
+  "end": 43.96
+ },
+ {
+  "text": "la",
+  "start": 43.96,
+  "end": 44.06
+ },
+ {
+  "text": "Verdad,",
+  "start": 44.06,
+  "end": 44.44
+ },
+ {
+  "text": "hubo",
+  "start": 44.58,
+  "end": 45.04
+ },
+ {
+  "text": "más",
+  "start": 45.04,
+  "end": 45.24
+ },
+ {
+  "text": "de",
+  "start": 45.24,
+  "end": 45.36
+ },
+ {
+  "text": "450",
+  "start": 45.36,
+  "end": 46.02
+ },
+ {
+  "text": ".000",
+  "start": 46.02,
+  "end": 46.74
+ },
+ {
+  "text": "homicidios",
+  "start": 46.74,
+  "end": 47.44
+ },
+ {
+  "text": "con",
+  "start": 47.44,
+  "end": 47.9
+ },
+ {
+  "text": "víctimas",
+  "start": 47.9,
+  "end": 48.32
+ },
+ {
+  "text": "de",
+  "start": 48.32,
+  "end": 48.46
+ },
+ {
+  "text": "guerrillas,",
+  "start": 48.46,
+  "end": 49.0
+ },
+ {
+  "text": "paramilitares",
+  "start": 49.26,
+  "end": 49.96
+ },
+ {
+  "text": "y",
+  "start": 49.96,
+  "end": 50.32
+ },
+ {
+  "text": "agentes",
+  "start": 50.32,
+  "end": 50.74
+ },
+ {
+  "text": "del",
+  "start": 50.74,
+  "end": 50.92
+ },
+ {
+  "text": "Estado.",
+  "start": 50.92,
+  "end": 51.22
+ },
+ {
+  "text": "El",
+  "start": 51.6,
+  "end": 52.18
+ },
+ {
+  "text": "M",
+  "start": 52.18,
+  "end": 52.36
+ },
+ {
+  "text": "-19",
+  "start": 52.36,
+  "end": 52.76
+ },
+ {
+  "text": "firmó",
+  "start": 52.76,
+  "end": 53.36
+ },
+ {
+  "text": "la",
+  "start": 53.36,
+  "end": 53.46
+ },
+ {
+  "text": "paz",
+  "start": 53.46,
+  "end": 53.74
+ },
+ {
+  "text": "en",
+  "start": 53.74,
+  "end": 53.86
+ },
+ {
+  "text": "el",
+  "start": 53.86,
+  "end": 53.98
+ },
+ {
+  "text": "90,",
+  "start": 53.98,
+  "end": 54.34
+ },
+ {
+  "text": "las",
+  "start": 54.78,
+  "end": 55.08
+ },
+ {
+  "text": "FARC",
+  "start": 55.08,
+  "end": 55.5
+ },
+ {
+  "text": "en",
+  "start": 55.5,
+  "end": 55.8
+ },
+ {
+  "text": "el",
+  "start": 55.8,
+  "end": 55.9
+ },
+ {
+  "text": "16.",
+  "start": 55.9,
+  "end": 56.36
+ },
+ {
+  "text": "¿Te",
+  "start": 56.86,
+  "end": 57.5
+ },
+ {
+  "text": "lo",
+  "start": 57.5,
+  "end": 57.6
+ },
+ {
+  "text": "enseñaron",
+  "start": 57.6,
+  "end": 58.1
+ },
+ {
+  "text": "en",
+  "start": 58.1,
+  "end": 58.24
+ },
+ {
+  "text": "el",
+  "start": 58.24,
+  "end": 58.36
+ },
+ {
+  "text": "colegio?",
+  "start": 58.36,
+  "end": 58.8
+ },
+ {
+  "text": "Cuéntanos",
+  "start": 59.04,
+  "end": 59.76
+ },
+ {
+  "text": "con",
+  "start": 59.76,
+  "end": 59.92
+ },
+ {
+  "text": "respeto.",
+  "start": 59.92,
+  "end": 60.38
+ }
+]

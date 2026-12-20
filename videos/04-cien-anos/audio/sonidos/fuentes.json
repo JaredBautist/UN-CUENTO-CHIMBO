@@ -1,0 +1,506 @@
+{
+ "rasgar": {
+  "id": 804974,
+  "archivo": "sonidos/sfx/rasgar.mp3",
+  "titulo": "Paper Tear",
+  "autor": "filo123",
+  "pagina": "https://freesound.org/people/filo123/sounds/804974/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "monedas": {
+  "id": 492017,
+  "archivo": "sonidos/sfx/monedas.mp3",
+  "titulo": "Coins Shuffle",
+  "autor": "adgawrhbshbffsfgvsrf",
+  "pagina": "https://freesound.org/people/adgawrhbshbffsfgvsrf/sounds/492017/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "sello": {
+  "id": 683031,
+  "archivo": "sonidos/sfx/sello.mp3",
+  "titulo": "Thump.mp3",
+  "autor": "mpuffenbarger",
+  "pagina": "https://freesound.org/people/mpuffenbarger/sounds/683031/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "freno": {
+  "id": 71853,
+  "archivo": "sonidos/sfx/freno.mp3",
+  "titulo": "record_scratch.wav",
+  "autor": "ludvique",
+  "pagina": "https://freesound.org/people/ludvique/sounds/71853/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "hojas": {
+  "id": 573068,
+  "archivo": "sonidos/sfx/hojas.mp3",
+  "titulo": "page_flipping.wav",
+  "autor": "j1987",
+  "pagina": "https://freesound.org/people/j1987/sounds/573068/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "pagina": {
+  "id": 136778,
+  "archivo": "sonidos/sfx/pagina.mp3",
+  "titulo": "Page Turn",
+  "autor": "davidbain",
+  "pagina": "https://freesound.org/people/davidbain/sounds/136778/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "pop": {
+  "id": 221091,
+  "archivo": "sonidos/sfx/pop.mp3",
+  "titulo": "cartoon pop or drip",
+  "autor": "AlaskaRobotics",
+  "pagina": "https://freesound.org/people/AlaskaRobotics/sounds/221091/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "pop2": {
+  "id": 401542,
+  "archivo": "sonidos/sfx/pop2.mp3",
+  "titulo": "Pop Sound",
+  "autor": "ConarB13",
+  "pagina": "https://freesound.org/people/ConarB13/sounds/401542/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "grillos": {
+  "id": 453862,
+  "archivo": "sonidos/sfx/grillos.mp3",
+  "titulo": "crickets night forest with 2 sharp close cicadas back and forth.flac",
+  "autor": "kyles",
+  "pagina": "https://freesound.org/people/kyles/sounds/453862/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "fantasma": {
+  "id": 403002,
+  "archivo": "sonidos/sfx/fantasma.mp3",
+  "titulo": "classic dizzy take slide whistle.wav",
+  "autor": "martian",
+  "pagina": "https://freesound.org/people/martian/sounds/403002/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "gallo": {
+  "id": 435507,
+  "archivo": "sonidos/sfx/gallo.mp3",
+  "titulo": "Rooster Crow 2",
+  "autor": "BenjaminNelan",
+  "pagina": "https://freesound.org/people/BenjaminNelan/sounds/435507/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "ollas": {
+  "id": 209002,
+  "archivo": "sonidos/sfx/ollas.mp3",
+  "titulo": "Pots and Pans Clatter 1",
+  "autor": "OwlStorm",
+  "pagina": "https://freesound.org/people/OwlStorm/sounds/209002/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "tictac": {
+  "id": 459998,
+  "archivo": "sonidos/sfx/tictac.mp3",
+  "titulo": "Clock Ticking",
+  "autor": "florianreichelt",
+  "pagina": "https://freesound.org/people/florianreichelt/sounds/459998/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "papelito": {
+  "id": 474580,
+  "archivo": "sonidos/sfx/papelito.mp3",
+  "titulo": "Sticky Note.mp3",
+  "autor": "Keegan_Miner",
+  "pagina": "https://freesound.org/people/Keegan_Miner/sounds/474580/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "cacareo": {
+  "id": 155145,
+  "archivo": "sonidos/sfx/cacareo.mp3",
+  "titulo": "chicken-clucking-shortened.mp3",
+  "autor": "sampa.sp.br",
+  "pagina": "https://freesound.org/people/sampa.sp.br/sounds/155145/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "marcador": {
+  "id": 721513,
+  "archivo": "sonidos/sfx/marcador.mp3",
+  "titulo": "Points_Tick1",
+  "autor": "BaggoNotes",
+  "pagina": "https://freesound.org/people/BaggoNotes/sounds/721513/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "trompeta": {
+  "id": 362206,
+  "archivo": "sonidos/sfx/trompeta.mp3",
+  "titulo": "horn_fail_wahwah_1.wav",
+  "autor": "TaranP",
+  "pagina": "https://freesound.org/people/TaranP/sounds/362206/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "sabana": {
+  "id": 389417,
+  "archivo": "sonidos/sfx/sabana.mp3",
+  "titulo": "Comforter Cloth Pass.wav",
+  "autor": "RossBell",
+  "pagina": "https://freesound.org/people/RossBell/sounds/389417/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "trueno": {
+  "id": 243782,
+  "archivo": "sonidos/sfx/trueno.mp3",
+  "titulo": "peal of thunder - distant",
+  "autor": "bastipictures",
+  "pagina": "https://freesound.org/people/bastipictures/sounds/243782/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "lluvia": {
+  "id": 188655,
+  "archivo": "sonidos/sfx/lluvia.mp3",
+  "titulo": "1 Minute Rain (Medium)",
+  "autor": "yzhamua",
+  "pagina": "https://freesound.org/people/yzhamua/sounds/188655/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "tren": {
+  "id": 619241,
+  "archivo": "sonidos/sfx/tren.mp3",
+  "titulo": "Steam Train Chugging.wav",
+  "autor": "LordPie1337",
+  "pagina": "https://freesound.org/people/LordPie1337/sounds/619241/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "pito": {
+  "id": 345905,
+  "archivo": "sonidos/sfx/pito.mp3",
+  "titulo": "Train whistle",
+  "autor": "basoap",
+  "pagina": "https://freesound.org/people/basoap/sounds/345905/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "maquina": {
+  "id": 455044,
+  "archivo": "sonidos/sfx/maquina.mp3",
+  "titulo": "Typewriter Typing.wav",
+  "autor": "escritor1",
+  "pagina": "https://freesound.org/people/escritor1/sounds/455044/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "plato": {
+  "id": 138345,
+  "archivo": "sonidos/sfx/plato.mp3",
+  "titulo": "Saucer on the table",
+  "autor": "LansProductions",
+  "pagina": "https://freesound.org/people/LansProductions/sounds/138345/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "abrir": {
+  "id": 197179,
+  "archivo": "sonidos/sfx/abrir.mp3",
+  "titulo": "Paper Crumpled 001",
+  "autor": "razrox",
+  "pagina": "https://freesound.org/people/razrox/sounds/197179/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "redoble": {
+  "id": 197763,
+  "archivo": "sonidos/sfx/redoble.mp3",
+  "titulo": "drum roll",
+  "autor": "owowowwo",
+  "pagina": "https://freesound.org/people/owowowwo/sounds/197763/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "cerrar": {
+  "id": 707336,
+  "archivo": "sonidos/sfx/cerrar.mp3",
+  "titulo": "Slamming book closed rapidly, loud.wav",
+  "autor": "mht23SD",
+  "pagina": "https://freesound.org/people/mht23SD/sounds/707336/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "barrido": {
+  "id": 60026,
+  "archivo": "sonidos/sfx/barrido.mp3",
+  "titulo": "Swosh swoosh whoosh air sound, free, high quality",
+  "autor": "qubodup",
+  "pagina": "https://freesound.org/people/qubodup/sounds/60026/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "marimba_a": {
+  "id": 373579,
+  "archivo": "sonidos/instrumentos/marimba_a.mp3",
+  "titulo": "Marimba - C3 (Marimba_hit_Outrigger_C2_loud_01.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/373579/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "marimba_b": {
+  "id": 373583,
+  "archivo": "sonidos/instrumentos/marimba_b.mp3",
+  "titulo": "Marimba - E#4 (Marimba_hit_Outrigger_F3_loud_01.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/373583/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "marimba_c": {
+  "id": 373580,
+  "archivo": "sonidos/instrumentos/marimba_c.mp3",
+  "titulo": "Marimba - C5 (Marimba_hit_Outrigger_C4_loud_01.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/373580/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "marimba_d": {
+  "id": 373586,
+  "archivo": "sonidos/instrumentos/marimba_d.mp3",
+  "titulo": "Marimba - F#5 (Marimba_hit_Outrigger_G4_loud_01.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/373586/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "marimba_e": {
+  "id": 373584,
+  "archivo": "sonidos/instrumentos/marimba_e.mp3",
+  "titulo": "Marimba - E#6 (Marimba_hit_Outrigger_F5_loud_01.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/373584/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "trompeta_a": {
+  "id": 374124,
+  "archivo": "sonidos/instrumentos/trompeta_a.mp3",
+  "titulo": "Trumpet - staccato - E#4 (Sum_SHTrumpet_stac_F3_v3_rr2.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374124/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "trompeta_b": {
+  "id": 374116,
+  "archivo": "sonidos/instrumentos/trompeta_b.mp3",
+  "titulo": "Trumpet - staccato - A#4 (Sum_SHTrumpet_stac_A#3_v3_rr2.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374116/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "trompeta_c": {
+  "id": 374089,
+  "archivo": "sonidos/instrumentos/trompeta_c.mp3",
+  "titulo": "Trumpet - staccato - D5 (Sum_SHTrumpet_stac_D4_v3_rr1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374089/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "trompeta_d": {
+  "id": 374125,
+  "archivo": "sonidos/instrumentos/trompeta_d.mp3",
+  "titulo": "Trumpet - staccato - E#5 (Sum_SHTrumpet_stac_F4_v3_rr2.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374125/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "trompeta_e": {
+  "id": 374120,
+  "archivo": "sonidos/instrumentos/trompeta_e.mp3",
+  "titulo": "Trumpet - staccato - C6 (Sum_SHTrumpet_stac_C5_v3_rr2.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374120/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "acordeon_G": {
+  "id": 560845,
+  "archivo": "sonidos/instrumentos/acordeon_G.mp3",
+  "titulo": "Accordion Major G.mp3",
+  "autor": "Miles_Thompson",
+  "pagina": "https://freesound.org/people/Miles_Thompson/sounds/560845/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "acordeon_C": {
+  "id": 560822,
+  "archivo": "sonidos/instrumentos/acordeon_C.mp3",
+  "titulo": "Accordion Major C.mp3",
+  "autor": "Miles_Thompson",
+  "pagina": "https://freesound.org/people/Miles_Thompson/sounds/560822/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "acordeon_D": {
+  "id": 560853,
+  "archivo": "sonidos/instrumentos/acordeon_D.mp3",
+  "titulo": "Accordion Major D.mp3",
+  "autor": "Miles_Thompson",
+  "pagina": "https://freesound.org/people/Miles_Thompson/sounds/560853/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "acordeon_Em": {
+  "id": 560850,
+  "archivo": "sonidos/instrumentos/acordeon_Em.mp3",
+  "titulo": "Accordion Minor E.mp3",
+  "autor": "Miles_Thompson",
+  "pagina": "https://freesound.org/people/Miles_Thompson/sounds/560850/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "acordeon_Am": {
+  "id": 560821,
+  "archivo": "sonidos/instrumentos/acordeon_Am.mp3",
+  "titulo": "Accordion Minor A.mp3",
+  "autor": "Miles_Thompson",
+  "pagina": "https://freesound.org/people/Miles_Thompson/sounds/560821/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "acordeon_B": {
+  "id": 560833,
+  "archivo": "sonidos/instrumentos/acordeon_B.mp3",
+  "titulo": "Accordion Major B.mp3",
+  "autor": "Miles_Thompson",
+  "pagina": "https://freesound.org/people/Miles_Thompson/sounds/560833/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "conga_tono": {
+  "id": 512069,
+  "archivo": "sonidos/instrumentos/conga_tono.mp3",
+  "titulo": "Quinto (B) - Tone",
+  "autor": "Sassaby",
+  "pagina": "https://freesound.org/people/Sassaby/sounds/512069/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "conga_tono2": {
+  "id": 512071,
+  "archivo": "sonidos/instrumentos/conga_tono2.mp3",
+  "titulo": "Quinto (C) -Tone",
+  "autor": "Sassaby",
+  "pagina": "https://freesound.org/people/Sassaby/sounds/512071/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "conga_slap": {
+  "id": 512068,
+  "archivo": "sonidos/instrumentos/conga_slap.mp3",
+  "titulo": "Quinto (C#) - Slap",
+  "autor": "Sassaby",
+  "pagina": "https://freesound.org/people/Sassaby/sounds/512068/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "conga_slap2": {
+  "id": 512070,
+  "archivo": "sonidos/instrumentos/conga_slap2.mp3",
+  "titulo": "White Conga (E) - slap",
+  "autor": "Sassaby",
+  "pagina": "https://freesound.org/people/Sassaby/sounds/512070/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "conga_grave": {
+  "id": 512073,
+  "archivo": "sonidos/instrumentos/conga_grave.mp3",
+  "titulo": "WhiteLowDrum(D)-Slap",
+  "autor": "Sassaby",
+  "pagina": "https://freesound.org/people/Sassaby/sounds/512073/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "campana": {
+  "id": 533091,
+  "archivo": "sonidos/instrumentos/campana.mp3",
+  "titulo": "Mambo Bell - Body",
+  "autor": "Sassaby",
+  "pagina": "https://freesound.org/people/Sassaby/sounds/533091/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "timbal": {
+  "id": 533095,
+  "archivo": "sonidos/instrumentos/timbal.mp3",
+  "titulo": "Timbales - High (Macho)",
+  "autor": "Sassaby",
+  "pagina": "https://freesound.org/people/Sassaby/sounds/533095/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "guiro": {
+  "id": 375654,
+  "archivo": "sonidos/instrumentos/guiro.mp3",
+  "titulo": "Guiro (gurio_long4.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/375654/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "guiro_corto": {
+  "id": 653547,
+  "archivo": "sonidos/instrumentos/guiro_corto.mp3",
+  "titulo": "Frog Guiro hit 1",
+  "autor": "voxlab",
+  "pagina": "https://freesound.org/people/voxlab/sounds/653547/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "maraca": {
+  "id": 375706,
+  "archivo": "sonidos/instrumentos/maraca.mp3",
+  "titulo": "Maraca (maraca5.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/375706/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "maraca2": {
+  "id": 375705,
+  "archivo": "sonidos/instrumentos/maraca2.mp3",
+  "titulo": "Maraca (maraca4.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/375705/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ },
+ "timbre": {
+  "id": 345955,
+  "archivo": "sonidos/sfx/timbre.mp3",
+  "titulo": "Typewriter bell & carriage reset",
+  "autor": "knufds",
+  "pagina": "https://freesound.org/people/knufds/sounds/345955/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-16"
+ }
+}

@@ -1,0 +1,67 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #a9d8ee; }
+    #s08-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s08-cam .capa { isolation: isolate; position: absolute; left: -80px; top: 0; width: 1240px; height: 1920px; }
+    #s08-tit { top: 360px; font-size: 130px; color: #f0b46a; }
+    #s08-sub { top: 520px; left: 60px; width: 960px; font-size: 52px; }
+    #s08-cm { position: absolute; left: 0; top: 0; width: 900px; height: 260px; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div id="s08-cam">
+      <div id="s08-cielo" class="capa">
+        <svg width="1240" height="1920" viewBox="0 0 1240 1920">
+          <defs><linearGradient id="s08-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9ad6"/><stop offset=".42" stop-color="#a9d8ee"/><stop offset=".48" stop-color="#e8f2ea"/></linearGradient>
+            <linearGradient id="s08-ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ccbd8"/><stop offset=".3" stop-color="#7aa8a0"/><stop offset="1" stop-color="#4f7a66"/></linearGradient></defs>
+          <rect width="1240" height="1920" fill="url(#s08-gc)"/>
+          <g fill="#fff" opacity=".9"><ellipse cx="200" cy="180" rx="180" ry="44"/><ellipse cx="300" cy="150" rx="110" ry="52"/><ellipse cx="1000" cy="250" rx="200" ry="40"/><ellipse cx="900" cy="230" rx="100" ry="44"/></g>
+          <path d="M0 860 C200 840 400 852 600 844 C800 836 1000 850 1240 842 L1240 880 L0 880 Z" fill="#5f8a4a"/>
+          <rect y="876" width="1240" height="1044" fill="url(#s08-ga)"/>
+          <g fill="#fff" opacity=".35"><ellipse cx="220" cy="910" rx="160" ry="8"/><ellipse cx="980" cy="920" rx="190" ry="8"/></g>
+          <!-- playón de arena -->
+          <path d="M40 1100 C80 1010 300 980 620 990 C900 996 1140 1030 1200 1110 C1100 1150 800 1160 600 1158 C300 1156 100 1150 40 1100 Z" fill="#e2c98e"/>
+          <path d="M40 1100 C100 1150 300 1156 600 1158 C800 1160 1100 1150 1200 1110 L1200 1124 C1100 1166 800 1176 600 1174 C300 1172 100 1166 40 1116 Z" fill="#c4a670"/>
+          <g fill="#5f8a3a"><ellipse cx="200" cy="1400" rx="60" ry="14"/><ellipse cx="900" cy="1560" rx="80" ry="16"/><ellipse cx="420" cy="1720" rx="70" ry="14"/></g>
+          <g id="s08-brillos" fill="#fff" opacity=".5"><rect x="140" y="1300" width="120" height="5" rx="2"/><rect x="700" y="1380" width="160" height="5" rx="2"/><rect x="380" y="1500" width="140" height="5" rx="2"/><rect x="820" y="1700" width="120" height="5" rx="2"/></g>
+        </svg>
+      </div>
+      <div id="s08-medio" class="capa"></div>
+      <div id="s08-prota" class="capa" style="left:0;width:1080px"><div id="s08-cm"></div></div>
+      <div id="s08-frente" class="capa"></div>
+    </div>
+    <div id="s08-tit" class="ucc-tit">En peligro</div>
+    <div id="s08-sub" class="ucc-sub">caimán aguja · caza vedada desde 1969</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s08-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 3.36);
+      const tl = gsap.timeline({ paused: true });
+      // voz: "Ojo" 0.25 · "caimán" 1.10 · "Magdalena" 1.62 · "está" 2.26 · "En Peligro" 2.68–3.3
+      const medio = document.getElementById('s08-medio'), fr = document.getElementById('s08-frente');
+      UCC.poner(medio, UCC.juncos({ w: 300, h: 200, seed: 81 }), 1080, 1040, 1, 2);
+      const gz = UCC.poner(medio, UCC.garza({}), 1110, 1090, 0.9, 3);
+      UCC.poner(fr, UCC.juncos({ w: 420, h: 520, seed: 82, color: '#4f6a30', oscuro: '#3a5222' }), 80, 1960, 1, 2);
+      UCC.poner(fr, UCC.buchon({}), 760, 1830, 1.6, 2);
+      // caimán aguja real, tranquilo, tomando sol con la boca abierta (ojo arriba de la franja de subtítulos)
+      const cw = document.getElementById('s08-cm');
+      cw.innerHTML = UCC.caiman({ abierta: 18 });
+      tl.set(cw, { x: 960, y: 831, scaleX: -1, scaleY: 1, transformOrigin: '0 0' }, 0);
+      const cola = cw.querySelector('.cm-cola');
+      tl.set(cola, { svgOrigin: '392 170' }, 0);
+      tl.to(cola, { keyframes: { rotation: [0, 3, -2, 0] }, duration: D, ease: 'sine.inOut' }, 0);
+      UCC.anim.parpadear(tl, { ojos: [cw.querySelector('.cm-ojo')] }, [1.4]);
+      for (let i = 0; i < Math.ceil(D / 1.1); i++) tl.to(cw.querySelector('.cm-cuerpo'), { scaleY: i % 2 ? 1 : 1.015, svgOrigin: '500 230', duration: 1.1, ease: 'sine.inOut' }, i * 1.1);
+      tl.to(gz.querySelector('.gz-cuello'), { attr: { d: 'M56 72 C70 50 58 36 66 20 C70 12 78 10 82 16' }, duration: 0.7, ease: 'sine.inOut' }, 1.0);
+      tl.fromTo('#s08-brillos', { x: -10 }, { x: 10, duration: D, ease: 'sine.inOut' }, 0);
+      UCC.camara(tl, D, cam, { scale: 1.0, transformOrigin: '300px 950px' }, { scale: 1.12 }, [['#s08-cielo', 20, 0], ['#s08-frente', -50, 10]]);
+      UCC.rotulo(tl, '#s08-sub', 0.25, null);
+      UCC.rotulo(tl, '#s08-tit', 2.26, null);
+      UCC.acabado(tl, root, D, 0.3);
+      window.__timelines['s08'] = tl;
+    })();
+  </script>
+</template>

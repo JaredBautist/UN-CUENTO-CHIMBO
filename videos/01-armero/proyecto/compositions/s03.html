@@ -1,0 +1,138 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #9ccbe6; }
+    #s03-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s03-cam .capa { position: absolute; left: -200px; top: 0; width: 1600px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s03-tit { top: 340px; font-size: 104px; }
+    #s03-anio { top: 462px; font-size: 46px; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <div id="s03-cam">
+      <div id="s03-cielo" class="capa">
+        <svg width="1600" height="1920" viewBox="0 0 1600 1920">
+          <defs><linearGradient id="s03-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fa3d6"/><stop offset=".35" stop-color="#a9d3ec"/><stop offset=".45" stop-color="#e3f0f2"/></linearGradient></defs>
+          <rect width="1600" height="1920" fill="url(#s03-gc)"/>
+          <g id="s03-nubes" fill="#fff" opacity=".9">
+            <ellipse cx="300" cy="230" rx="120" ry="34"/><ellipse cx="360" cy="210" rx="70" ry="36"/>
+            <ellipse cx="1100" cy="180" rx="150" ry="38"/><ellipse cx="1040" cy="160" rx="80" ry="40"/>
+          </g>
+        </svg>
+      </div>
+      <div id="s03-lejos" class="capa">
+        <svg width="1600" height="1920" viewBox="0 0 1600 1920">
+          <path d="M0 700 L180 640 L360 650 L520 600 L700 590 L820 548 L870 540 L920 552 L1040 600 L1240 620 L1420 600 L1600 640 L1600 760 L0 760Z" fill="#8fa7bd"/>
+          <path d="M820 548 L870 540 L920 552 L935 562 L905 560 L885 568 L860 560 L838 566Z" fill="#fff"/>
+          <path d="M0 730 C300 700 600 720 900 705 C1200 690 1400 715 1600 700 L1600 780 L0 780Z" fill="#7d9a7c"/>
+        </svg>
+      </div>
+      <div id="s03-campo" class="capa">
+        <svg width="1600" height="1920" viewBox="0 0 1600 1920">
+          <defs><pattern id="s03-algodon" width="34" height="22" patternUnits="userSpaceOnUse">
+            <rect width="34" height="22" fill="#5d8a3e"/><rect y="14" width="34" height="8" fill="#4f7a34"/>
+            <circle cx="8" cy="8" r="5" fill="#fbfaf4"/><circle cx="24" cy="12" r="4" fill="#fbfaf4"/><circle cx="17" cy="4" r="3" fill="#f1efe6"/>
+          </pattern></defs>
+          <rect x="0" y="760" width="1600" height="140" fill="url(#s03-algodon)"/>
+          <rect x="0" y="842" width="1600" height="26" fill="#c9b48a"/>
+        </svg>
+        <div id="s03-camion" style="position:absolute;left:0;top:0"></div>
+      </div>
+      <div id="s03-avion" style="position:absolute;left:0;top:0;width:260px;height:90px"></div>
+      <div id="s03-plaza" class="capa">
+        <svg width="1600" height="1920" viewBox="0 0 1600 1920">
+          <rect x="0" y="880" width="1600" height="1040" fill="#d8cdb4"/>
+          <rect x="0" y="880" width="1600" height="16" fill="#b9ab8e"/>
+          <g stroke="#c4b79b" stroke-width="3"><line x1="0" y1="1080" x2="1600" y2="1080"/><line x1="0" y1="1320" x2="1600" y2="1320"/><line x1="0" y1="1600" x2="1600" y2="1600"/></g>
+          <path d="M0 640 Q300 690 620 650 Q900 615 1200 660 Q1400 690 1600 650" stroke="#2a2a2a" stroke-width="2.5" fill="none"/>
+        </svg>
+        <div id="s03-tortolas" style="position:absolute;left:0;top:0"></div>
+      </div>
+      <div id="s03-gente" class="capa"></div>
+      <div id="s03-frente" class="capa">
+        <svg width="1600" height="1920" viewBox="0 0 1600 1920">
+          <rect x="140" y="1540" width="420" height="46" rx="8" fill="#b8b2a6"/><rect x="170" y="1586" width="36" height="70" fill="#9d978b"/><rect x="494" y="1586" width="36" height="70" fill="#9d978b"/>
+          <g fill="#3f6a2e"><circle cx="1350" cy="1820" r="170"/><circle cx="1500" cy="1740" r="160"/><circle cx="60" cy="1880" r="150"/><circle cx="1200" cy="1900" r="120"/></g>
+          <g fill="#56873c"><circle cx="1320" cy="1760" r="90"/><circle cx="100" cy="1830" r="80"/></g>
+        </svg>
+      </div>
+    </div>
+    <div id="s03-tit" class="ucc-tit">Ciudad Blanca</div>
+    <div id="s03-anio" class="ucc-sub">Armero, Tolima · 1985</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s03-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 3);
+      const tl = gsap.timeline({ paused: true });
+      const plaza = document.getElementById('s03-plaza');
+      UCC.poner(plaza, UCC.poste({ h: 300 }), 260, 900, 1, 1);
+      UCC.poner(plaza, UCC.poste({ h: 300 }), 1220, 900, 1, 1);
+      UCC.poner(plaza, UCC.iglesia({}), 560, 900, 1.0, 2);
+      UCC.poner(plaza, UCC.ceiba({}), 1150, 905, 1.0, 3);
+      UCC.poner(plaza, UCC.palma({ h: 330 }), 300, 905, 1, 2);
+      UCC.poner(plaza, UCC.casa({ w: 200, h: 130, color: '#f4f0e6' }), 60, 900, 1, 1);
+      UCC.poner(plaza, UCC.casa({ w: 200, h: 130, color: '#cfe3d3' }), 1480, 900, 1, 1);
+      // tórtolas en el cable
+      const tor = document.getElementById('s03-tortolas'); const birds = [];
+      [[700, 641], [760, 636], [1000, 640], [1060, 645]].forEach(([x, y]) => {
+        const b = UCC.h('div', '', tor, `position:absolute;left:${x - 14}px;top:${y - 24}px;width:30px;height:26px`);
+        b.innerHTML = '<svg width="30" height="26"><ellipse cx="14" cy="15" rx="11" ry="8" fill="#9b8a78"/><path d="M4 14 L-2 22 L8 18Z" fill="#7d6e60"/><g class="cab"><circle cx="23" cy="9" r="5" fill="#a79584"/><path d="M27 9 l4 1 l-4 1z" fill="#333"/></g><circle cx="24" cy="8" r="1.1" fill="#111"/></svg>';
+        birds.push(b.querySelector('.cab'));
+      });
+      birds.forEach((c, i) => { tl.fromTo(c, { rotation: 0, svgOrigin: '23 12' }, { rotation: -18, duration: 0.18, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 0.3 + i * 0.5); });
+      // camión de estacas cargado de algodón
+      const cam2 = document.getElementById('s03-camion');
+      cam2.innerHTML = `<svg width="300" height="130" viewBox="0 0 300 130">
+        <rect x="10" y="40" width="190" height="60" fill="#6b4b2e"/>
+        <g fill="#8a6a46">${[0, 1, 2, 3, 4, 5, 6].map((i) => `<rect x="${14 + i * 30}" y="30" width="7" height="70"/>`).join('')}</g>
+        <path d="M6 44 C20 0 70 10 100 18 C140 0 190 10 204 44Z" fill="#fbfaf4"/><circle cx="60" cy="26" r="16" fill="#f1efe6"/><circle cx="150" cy="22" r="18" fill="#f6f5ee"/>
+        <path d="M200 52 L250 52 L278 76 L282 100 L200 100Z" fill="#2f5d8a"/><path d="M214 58 L246 58 L266 78 L214 78Z" fill="#cfe3f0"/>
+        <rect x="200" y="96" width="86" height="8" fill="#222"/>
+        <circle cx="60" cy="108" r="17" fill="#222"/><circle cx="60" cy="108" r="7" fill="#888"/><circle cx="240" cy="108" r="17" fill="#222"/><circle cx="240" cy="108" r="7" fill="#888"/></svg>`;
+      // avioneta fumigadora (ala baja, amarilla)
+      const av = document.getElementById('s03-avion');
+      av.innerHTML = `<svg width="260" height="90" viewBox="0 0 260 90">
+        <path d="M20 44 C40 30 180 30 230 40 L246 46 L230 54 C180 60 60 60 20 52Z" fill="#e8c23a"/>
+        <path d="M20 44 L4 22 L24 22 L44 42Z" fill="#d5ac2a"/><path d="M90 54 L170 54 L160 66 L96 66Z" fill="#c99d22"/>
+        <path d="M128 34 C134 20 160 20 166 34Z" fill="#a5d2e6"/><rect x="246" y="26" width="5" height="40" rx="2" fill="#555"/>
+        <circle cx="120" cy="76" r="7" fill="#333"/><line x1="120" y1="60" x2="120" y2="70" stroke="#555" stroke-width="3"/></svg>`;
+      tl.fromTo(av, { x: -300, y: 500, rotation: -2 }, { x: 1200, y: 480, rotation: 1, duration: D, ease: 'none' }, 0);
+      tl.fromTo(cam2, { x: 1450, y: 750 }, { x: 900, y: 750, duration: D, ease: 'none' }, 0);
+      tl.fromTo('#s03-nubes', { x: 0 }, { x: 40, duration: D, ease: 'none' }, 0);
+
+      // vecinos frente a la iglesia: él con sombrero de paja y guayabera, ella con vestido, un niño de uniforme
+      const g = document.getElementById('s03-gente');
+      // él y ella conversan de tres cuartos (se miran); un niño de uniforme y un señor pasan de perfil
+      const el = UCC.persona(g, { x: 660, y: 1290, alto: 620, z: 5, vista: 'tresq', mira: 'D', piel: 'trigueña', bigote: true, sombrero: 'paja', ropa: { tipo: 'guayabera', color: '#f1ede0' }, pantalon: '#6d6a5c' });
+      const ella = UCC.persona(g, { x: 960, y: 1296, alto: 585, z: 5, vista: 'tresq', mira: 'I', piel: 'media', pelo: { tipo: 'permanente', color: 'castaño' }, ropa: { tipo: 'estampada', color: '#d8574a', color2: '#f6d7a7' }, falda: { color: '#d8574a', largo: 92 } });
+      const nino = UCC.persona(g, { x: 330, y: 1360, alto: 440, z: 6, vista: 'perfil', mira: 'D', nino: true, piel: 'morena', ropa: { tipo: 'liso', color: '#f7f7f4' }, pantalon: '#1e2a4a' });
+      const senor = UCC.persona(g, { x: 1420, y: 1110, alto: 380, z: 4, vista: 'perfil', mira: 'I', piel: 'morena', sombrero: 'vueltiao', ropa: { tipo: 'cuadros', color: '#7a9cc0', color2: 'rgba(255,255,255,.3)' }, pantalon: '#4b4a40' });
+      const A = UCC.anim;
+      A.pose(tl, el, { hI: 8, cI: 20, gesto: 'tranquilo' });
+      A.pose(tl, ella, { hI: 10, cI: 95, hD: 12, cD: 100, gesto: 'tranquilo' });
+      A.hablar(tl, el, 0.1, D - 0.3, 5);
+      A.brazo(tl, el, 'D', 0.2, 40, 70, 0.4);
+      A.brazo(tl, el, 'D', 0.9, 20, 45, 0.4);
+      A.brazo(tl, el, 'D', 1.6, 45, 80, 0.4);
+      A.respirar(tl, el, 0, D);
+      A.respirar(tl, ella, 0.3, D - 0.3, 1.3);
+      A.parpadear(tl, ella, [0.7, 2.1]); A.parpadear(tl, el, [1.4]);
+      tl.to(ella.cabeza, { rotation: -5, duration: 0.3, ease: 'sine.inOut' }, 1.0);
+      tl.to(ella.cabeza, { rotation: 1, duration: 0.35, ease: 'sine.inOut' }, 1.35);
+      A.expresion(tl, ella, 1.05, 'sorpresa', 0.2);
+      A.expresion(tl, ella, 1.5, 'tranquilo', 0.3);
+      A.caminar(tl, nino, 0, D, 280, { paso: 0.36 });
+      A.caminar(tl, senor, 0, D, -300, { paso: 0.5 });
+
+      UCC.camara(tl, D, cam, { scale: 1.06, x: 0 }, { scale: 1.06, x: 0 }, [
+        ['#s03-cielo', -20, 0], ['#s03-lejos', -40, 0], ['#s03-campo', -90, 0], ['#s03-plaza', -170, 0], ['#s03-gente', -190, 0], ['#s03-frente', -300, 0],
+      ], 'none');
+      UCC.rotulo(tl, '#s03-tit', 1.05, null); // voz: "Ciudad Blanca" 1.11
+      UCC.rotulo(tl, '#s03-anio', 1.35, null);
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s03'] = tl;
+    })();
+  </script>
+</template>

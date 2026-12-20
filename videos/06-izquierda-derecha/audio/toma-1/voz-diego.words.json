@@ -1,0 +1,782 @@
+[
+  {
+    "id": "w0",
+    "text": "Un",
+    "start": 0.256,
+    "end": 0.469
+  },
+  {
+    "id": "w1",
+    "text": "fundador",
+    "start": 0.512,
+    "end": 0.896
+  },
+  {
+    "id": "w2",
+    "text": "liberal",
+    "start": 0.981,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "y",
+    "start": 1.493,
+    "end": 1.664
+  },
+  {
+    "id": "w4",
+    "text": "uno",
+    "start": 1.707,
+    "end": 1.8347
+  },
+  {
+    "id": "w5",
+    "text": "conservador",
+    "start": 1.877,
+    "end": 2.4747
+  },
+  {
+    "id": "w6",
+    "text": "estuvieron",
+    "start": 2.603,
+    "end": 3.285
+  },
+  {
+    "id": "w7",
+    "text": "en",
+    "start": 3.328,
+    "end": 3.371
+  },
+  {
+    "id": "w8",
+    "text": "la",
+    "start": 3.413,
+    "end": 3.4987
+  },
+  {
+    "id": "w9",
+    "text": "misma",
+    "start": 3.541,
+    "end": 3.84
+  },
+  {
+    "id": "w10",
+    "text": "conspiración",
+    "start": 3.883,
+    "end": 4.5227
+  },
+  {
+    "id": "w11",
+    "text": "contra",
+    "start": 4.565,
+    "end": 4.821
+  },
+  {
+    "id": "w12",
+    "text": "Bolívar.",
+    "start": 4.864,
+    "end": 5.483
+  },
+  {
+    "id": "w13",
+    "text": "Ezequiel",
+    "start": 5.717,
+    "end": 6.144
+  },
+  {
+    "id": "w14",
+    "text": "Rojas",
+    "start": 6.187,
+    "end": 6.613
+  },
+  {
+    "id": "w15",
+    "text": "y",
+    "start": 6.699,
+    "end": 6.8267
+  },
+  {
+    "id": "w16",
+    "text": "Mariano",
+    "start": 6.869,
+    "end": 7.253
+  },
+  {
+    "id": "w17",
+    "text": "Ospina:",
+    "start": 7.339,
+    "end": 7.872
+  },
+  {
+    "id": "w18",
+    "text": "mismo",
+    "start": 8.149,
+    "end": 8.533
+  },
+  {
+    "id": "w19",
+    "text": "club.",
+    "start": 8.619,
+    "end": 9.002
+  },
+  {
+    "id": "w20",
+    "text": "Unos",
+    "start": 9.171,
+    "end": 9.427
+  },
+  {
+    "id": "w21",
+    "text": "veinte",
+    "start": 9.47,
+    "end": 9.64
+  },
+  {
+    "id": "w22",
+    "text": "años",
+    "start": 9.811,
+    "end": 10.024
+  },
+  {
+    "id": "w23",
+    "text": "después,",
+    "start": 10.067,
+    "end": 10.558
+  },
+  {
+    "id": "w24",
+    "text": "Rojas",
+    "start": 10.707,
+    "end": 11.2618
+  },
+  {
+    "id": "w25",
+    "text": "escribe",
+    "start": 11.347,
+    "end": 11.688
+  },
+  {
+    "id": "w26",
+    "text": "el",
+    "start": 11.731,
+    "end": 11.7738
+  },
+  {
+    "id": "w27",
+    "text": "programa",
+    "start": 11.816,
+    "end": 12.115
+  },
+  {
+    "id": "w28",
+    "text": "liberal;",
+    "start": 12.243,
+    "end": 12.841
+  },
+  {
+    "id": "w29",
+    "text": "Ospina,",
+    "start": 13.182,
+    "end": 13.843
+  },
+  {
+    "id": "w30",
+    "text": "el",
+    "start": 14.12,
+    "end": 14.2058
+  },
+  {
+    "id": "w31",
+    "text": "conservador.",
+    "start": 14.248,
+    "end": 15.145
+  },
+  {
+    "id": "w32",
+    "text": "Pero",
+    "start": 15.443,
+    "end": 15.656
+  },
+  {
+    "id": "w33",
+    "text": "ojo:",
+    "start": 15.742,
+    "end": 16.126
+  },
+  {
+    "id": "w34",
+    "text": "liberal",
+    "start": 16.339,
+    "end": 16.723
+  },
+  {
+    "id": "w35",
+    "text": "y",
+    "start": 16.851,
+    "end": 16.8938
+  },
+  {
+    "id": "w36",
+    "text": "conservador",
+    "start": 16.936,
+    "end": 17.491
+  },
+  {
+    "id": "w37",
+    "text": "no",
+    "start": 17.662,
+    "end": 18.0458
+  },
+  {
+    "id": "w38",
+    "text": "equivalen",
+    "start": 18.088,
+    "end": 18.515
+  },
+  {
+    "id": "w39",
+    "text": "a",
+    "start": 18.558,
+    "end": 18.6005
+  },
+  {
+    "id": "w40",
+    "text": "izquierda",
+    "start": 18.643,
+    "end": 19.07
+  },
+  {
+    "id": "w41",
+    "text": "y",
+    "start": 19.113,
+    "end": 19.155
+  },
+  {
+    "id": "w42",
+    "text": "derecha.",
+    "start": 19.155,
+    "end": 19.698
+  },
+  {
+    "id": "w43",
+    "text": "Esas",
+    "start": 19.942,
+    "end": 20.241
+  },
+  {
+    "id": "w44",
+    "text": "palabras",
+    "start": 20.284,
+    "end": 20.71
+  },
+  {
+    "id": "w45",
+    "text": "nacen",
+    "start": 20.796,
+    "end": 21.137
+  },
+  {
+    "id": "w46",
+    "text": "en",
+    "start": 21.18,
+    "end": 21.2225
+  },
+  {
+    "id": "w47",
+    "text": "Francia,",
+    "start": 21.265,
+    "end": 21.991
+  },
+  {
+    "id": "w48",
+    "text": "en",
+    "start": 22.204,
+    "end": 22.3318
+  },
+  {
+    "id": "w49",
+    "text": "mil",
+    "start": 22.375,
+    "end": 22.545
+  },
+  {
+    "id": "w50",
+    "text": "setecientos",
+    "start": 22.631,
+    "end": 23.2278
+  },
+  {
+    "id": "w51",
+    "text": "ochenta",
+    "start": 23.27,
+    "end": 23.569
+  },
+  {
+    "id": "w52",
+    "text": "y",
+    "start": 23.612,
+    "end": 23.697
+  },
+  {
+    "id": "w53",
+    "text": "nueve:",
+    "start": 23.74,
+    "end": 24.23
+  },
+  {
+    "id": "w54",
+    "text": "a",
+    "start": 24.508,
+    "end": 24.593
+  },
+  {
+    "id": "w55",
+    "text": "la",
+    "start": 24.636,
+    "end": 24.678
+  },
+  {
+    "id": "w56",
+    "text": "derecha",
+    "start": 24.721,
+    "end": 25.062
+  },
+  {
+    "id": "w57",
+    "text": "se",
+    "start": 25.105,
+    "end": 25.233
+  },
+  {
+    "id": "w58",
+    "text": "sentó",
+    "start": 25.276,
+    "end": 25.617
+  },
+  {
+    "id": "w59",
+    "text": "quien",
+    "start": 25.66,
+    "end": 25.8305
+  },
+  {
+    "id": "w60",
+    "text": "quería",
+    "start": 25.873,
+    "end": 26.1718
+  },
+  {
+    "id": "w61",
+    "text": "dejar",
+    "start": 26.215,
+    "end": 26.471
+  },
+  {
+    "id": "w62",
+    "text": "al",
+    "start": 26.513,
+    "end": 26.5558
+  },
+  {
+    "id": "w63",
+    "text": "rey",
+    "start": 26.599,
+    "end": 26.8118
+  },
+  {
+    "id": "w64",
+    "text": "tumbar",
+    "start": 26.855,
+    "end": 27.153
+  },
+  {
+    "id": "w65",
+    "text": "leyes;",
+    "start": 27.238,
+    "end": 27.772
+  },
+  {
+    "id": "w66",
+    "text": "a",
+    "start": 28.006,
+    "end": 28.049
+  },
+  {
+    "id": "w67",
+    "text": "la",
+    "start": 28.092,
+    "end": 28.134
+  },
+  {
+    "id": "w68",
+    "text": "izquierda,",
+    "start": 28.177,
+    "end": 28.753
+  },
+  {
+    "id": "w69",
+    "text": "quien",
+    "start": 28.86,
+    "end": 29.1158
+  },
+  {
+    "id": "w70",
+    "text": "no.",
+    "start": 29.159,
+    "end": 29.532
+  },
+  {
+    "id": "w71",
+    "text": "Aquí",
+    "start": 29.777,
+    "end": 30.0335
+  },
+  {
+    "id": "w72",
+    "text": "agarran",
+    "start": 30.076,
+    "end": 30.3748
+  },
+  {
+    "id": "w73",
+    "text": "fuerza",
+    "start": 30.418,
+    "end": 30.7588
+  },
+  {
+    "id": "w74",
+    "text": "en",
+    "start": 30.802,
+    "end": 30.844
+  },
+  {
+    "id": "w75",
+    "text": "los",
+    "start": 30.887,
+    "end": 30.972
+  },
+  {
+    "id": "w76",
+    "text": "años",
+    "start": 31.015,
+    "end": 31.2708
+  },
+  {
+    "id": "w77",
+    "text": "veinte",
+    "start": 31.314,
+    "end": 31.5268
+  },
+  {
+    "id": "w78",
+    "text": "y",
+    "start": 31.698,
+    "end": 31.74
+  },
+  {
+    "id": "w79",
+    "text": "treinta,",
+    "start": 31.783,
+    "end": 32.273
+  },
+  {
+    "id": "w80",
+    "text": "hasta",
+    "start": 32.423,
+    "end": 32.679
+  },
+  {
+    "id": "w81",
+    "text": "dentro",
+    "start": 32.721,
+    "end": 32.977
+  },
+  {
+    "id": "w82",
+    "text": "del",
+    "start": 33.02,
+    "end": 33.105
+  },
+  {
+    "id": "w83",
+    "text": "Partido",
+    "start": 33.148,
+    "end": 33.532
+  },
+  {
+    "id": "w84",
+    "text": "Liberal.",
+    "start": 33.575,
+    "end": 34.215
+  },
+  {
+    "id": "w85",
+    "text": "Hoy",
+    "start": 34.556,
+    "end": 34.7268
+  },
+  {
+    "id": "w86",
+    "text": "la",
+    "start": 34.77,
+    "end": 34.8548
+  },
+  {
+    "id": "w87",
+    "text": "izquierda",
+    "start": 34.898,
+    "end": 35.2815
+  },
+  {
+    "id": "w88",
+    "text": "suele",
+    "start": 35.324,
+    "end": 35.5375
+  },
+  {
+    "id": "w89",
+    "text": "priorizar",
+    "start": 35.623,
+    "end": 36.092
+  },
+  {
+    "id": "w90",
+    "text": "igualdad",
+    "start": 36.135,
+    "end": 36.5615
+  },
+  {
+    "id": "w91",
+    "text": "y",
+    "start": 36.732,
+    "end": 36.8175
+  },
+  {
+    "id": "w92",
+    "text": "redistribución.",
+    "start": 36.86,
+    "end": 37.82
+  },
+  {
+    "id": "w93",
+    "text": "La",
+    "start": 38.012,
+    "end": 38.268
+  },
+  {
+    "id": "w94",
+    "text": "derecha",
+    "start": 38.311,
+    "end": 38.609
+  },
+  {
+    "id": "w95",
+    "text": "suele",
+    "start": 38.78,
+    "end": 39.121
+  },
+  {
+    "id": "w96",
+    "text": "priorizar",
+    "start": 39.249,
+    "end": 39.676
+  },
+  {
+    "id": "w97",
+    "text": "orden",
+    "start": 39.761,
+    "end": 40.188
+  },
+  {
+    "id": "w98",
+    "text": "y",
+    "start": 40.273,
+    "end": 40.3588
+  },
+  {
+    "id": "w99",
+    "text": "libertad",
+    "start": 40.401,
+    "end": 40.785
+  },
+  {
+    "id": "w100",
+    "text": "económica.",
+    "start": 40.913,
+    "end": 41.608
+  },
+  {
+    "id": "w101",
+    "text": "En",
+    "start": 41.834,
+    "end": 41.9617
+  },
+  {
+    "id": "w102",
+    "text": "mayo,",
+    "start": 42.004,
+    "end": 42.431
+  },
+  {
+    "id": "w103",
+    "text": "según",
+    "start": 42.559,
+    "end": 42.9
+  },
+  {
+    "id": "w104",
+    "text": "Invamer,",
+    "start": 42.943,
+    "end": 43.498
+  },
+  {
+    "id": "w105",
+    "text": "casi",
+    "start": 43.796,
+    "end": 44.0097
+  },
+  {
+    "id": "w106",
+    "text": "treinta",
+    "start": 44.095,
+    "end": 44.436
+  },
+  {
+    "id": "w107",
+    "text": "y",
+    "start": 44.479,
+    "end": 44.5217
+  },
+  {
+    "id": "w108",
+    "text": "cinco",
+    "start": 44.564,
+    "end": 44.948
+  },
+  {
+    "id": "w109",
+    "text": "de",
+    "start": 44.991,
+    "end": 45.076
+  },
+  {
+    "id": "w110",
+    "text": "cada",
+    "start": 45.119,
+    "end": 45.247
+  },
+  {
+    "id": "w111",
+    "text": "cien",
+    "start": 45.375,
+    "end": 45.631
+  },
+  {
+    "id": "w112",
+    "text": "quedaron",
+    "start": 45.844,
+    "end": 46.228
+  },
+  {
+    "id": "w113",
+    "text": "en",
+    "start": 46.271,
+    "end": 46.3137
+  },
+  {
+    "id": "w114",
+    "text": "el",
+    "start": 46.356,
+    "end": 46.4417
+  },
+  {
+    "id": "w115",
+    "text": "centro",
+    "start": 46.484,
+    "end": 46.911
+  },
+  {
+    "id": "w116",
+    "text": "o",
+    "start": 46.996,
+    "end": 47.167
+  },
+  {
+    "id": "w117",
+    "text": "sin",
+    "start": 47.21,
+    "end": 47.295
+  },
+  {
+    "id": "w118",
+    "text": "afinidad.",
+    "start": 47.338,
+    "end": 48.212
+  },
+  {
+    "id": "w119",
+    "text": "En",
+    "start": 48.618,
+    "end": 48.703
+  },
+  {
+    "id": "w120",
+    "text": "su",
+    "start": 48.746,
+    "end": 48.8737
+  },
+  {
+    "id": "w121",
+    "text": "casa,",
+    "start": 48.916,
+    "end": 49.386
+  },
+  {
+    "id": "w122",
+    "text": "¿cabe",
+    "start": 49.599,
+    "end": 50.0257
+  },
+  {
+    "id": "w123",
+    "text": "la",
+    "start": 50.068,
+    "end": 50.111
+  },
+  {
+    "id": "w124",
+    "text": "política",
+    "start": 50.154,
+    "end": 50.623
+  },
+  {
+    "id": "w125",
+    "text": "o",
+    "start": 50.751,
+    "end": 50.9217
+  },
+  {
+    "id": "w126",
+    "text": "se",
+    "start": 50.964,
+    "end": 51.0497
+  },
+  {
+    "id": "w127",
+    "text": "enfría",
+    "start": 51.092,
+    "end": 51.391
+  },
+  {
+    "id": "w128",
+    "text": "el",
+    "start": 51.434,
+    "end": 51.476
+  },
+  {
+    "id": "w129",
+    "text": "sancocho?",
+    "start": 51.476,
+    "end": 52.19
+  }
+]

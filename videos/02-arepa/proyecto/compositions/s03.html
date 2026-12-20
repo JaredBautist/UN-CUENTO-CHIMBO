@@ -1,0 +1,72 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f4e6c4; }
+    #s03-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s03-cam .capa { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s03-tit { top: 350px; left: 100px; width: 880px; font-size: 92px; color: #fff6dc; }
+    #s03-tit b { color: #ffc94a; }
+    #s03-papel { position: absolute; inset: 0; background: #f4e6c4; z-index: 20; }
+    .s03-ban { position: absolute; width: 190px; height: 330px; transform-origin: 6px 100%; }
+    #s03-arepa { position: absolute; left: 250px; top: 1180px; width: 580px; height: 383px; transform-origin: 50% 100%; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <div id="s03-cam">
+      <div id="s03-mapa" class="capa">
+        <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+          <defs><linearGradient id="s03-gm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9fc6"/><stop offset=".5" stop-color="#7cc6dc"/></linearGradient>
+            <pattern id="s03-ola" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M5 15 q10 -8 20 0 t20 0" stroke="#bfe6f0" stroke-width="2.5" fill="none" opacity=".6"/></pattern></defs>
+          <rect width="1080" height="1920" fill="url(#s03-gm)"/>
+          <rect width="1080" height="1000" fill="url(#s03-ola)"/>
+          <path d="M-20 1030 L70 960 C140 920 200 900 260 880 C320 850 370 820 420 806 L470 730 C500 708 540 722 528 764 L566 810 L600 870 L622 820 L640 770 C668 760 676 800 700 806 C760 800 820 790 880 806 C920 812 950 800 980 806 L1010 850 C1040 870 1070 880 1100 900 L1100 1920 L-20 1920 Z" fill="#e9d29a"/>
+          <path d="M-20 1030 L70 960 C140 920 200 900 260 880 C320 850 370 820 420 806 L470 730 C500 708 540 722 528 764 L566 810 L600 870 L622 820 L640 770 C668 760 676 800 700 806 C760 800 820 790 880 806 C920 812 950 800 980 806 L1010 850 C1040 870 1070 880 1100 900" stroke="#c9a45e" stroke-width="8" fill="none"/>
+          <ellipse cx="594" cy="930" rx="34" ry="56" fill="#7cc6dc"/>
+          <g fill="#7aa05a" opacity=".55"><ellipse cx="200" cy="1500" rx="240" ry="160"/><ellipse cx="900" cy="1700" rx="260" ry="180"/><ellipse cx="520" cy="1880" rx="300" ry="120"/></g>
+          <g fill="#b88a52"><path d="M180 1300 l40 -70 l40 70z"/><path d="M240 1220 l36 -64 l36 64z"/><path d="M300 1140 l34 -60 l34 60z"/><path d="M360 1060 l32 -56 l32 56z"/><path d="M440 1000 l30 -54 l30 54z"/><path d="M520 1030 l28 -50 l28 50z"/><path d="M690 900 l30 -50 l30 50z"/><path d="M780 880 l28 -46 l28 46z"/><path d="M120 1400 l40 -70 l40 70z"/></g>
+          <path d="M330 1500 C320 1300 360 1150 330 980 C320 920 300 880 300 870" stroke="#4f9fc6" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M1060 880 C980 960 900 1000 820 1080 C760 1140 700 1180 640 1300" stroke="#4f9fc6" stroke-width="11" fill="none" stroke-linecap="round"/>
+          
+          <rect x="20" y="20" width="1040" height="1880" fill="none" stroke="#c9a45e" stroke-width="6" opacity=".6"/>
+        </svg>
+      </div>
+      <div id="s03-ban" class="capa"></div>
+      <div id="s03-arepa"></div>
+    </div>
+    <div id="s03-papel"></div>
+    <div id="s03-tit" class="ucc-tit">Más vieja que <b>Colombia</b> y <b>Venezuela</b></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s03-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 3.33);
+      const tl = gsap.timeline({ paused: true });
+      // voz: "más vieja" 1.0 · "Colombia" 1.78 · "Venezuela" 2.67 (segundos dentro de la escena)
+      // la página del libro se vuelve mapa (sin fronteras): el papel crema se abre en barrido
+      tl.fromTo('#s03-papel', { clipPath: 'inset(0% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 100%)', duration: 0.45, ease: 'power2.inOut' }, 0);
+      const bc = document.getElementById('s03-ban');
+      const col = UCC.h('div', 's03-ban', bc, 'left:150px;top:960px'); col.innerHTML = UCC.bandera('col', 180);
+      const ven = UCC.h('div', 's03-ban', bc, 'left:690px;top:900px'); ven.innerHTML = UCC.bandera('ven', 180);
+      // se clavan
+      tl.fromTo(col, { y: -700, rotation: -10 }, { y: 0, rotation: 0, duration: 0.35, ease: 'power3.in' }, 0.25);
+      tl.fromTo(ven, { y: -700, rotation: 10 }, { y: 0, rotation: 0, duration: 0.35, ease: 'power3.in' }, 0.42);
+      tl.to(col, { keyframes: { scaleY: [1, 0.92, 1.03, 1] }, duration: 0.3 }, 0.6);
+      tl.to(ven, { keyframes: { scaleY: [1, 0.92, 1.03, 1] }, duration: 0.3 }, 0.77);
+      // ondean
+      [col, ven].forEach((b, k) => { const t = b.querySelector('.bn-tela'); for (let i = 0; i < Math.ceil(D / 0.5); i++) tl.to(t, { skewY: (i + k) % 2 ? 3 : -3, scaleX: (i + k) % 2 ? 0.97 : 1, transformOrigin: '0 50%', duration: 0.5, ease: 'sine.inOut' }, i * 0.5); });
+      // arepa dorada gigante cae en medio, más grande que las dos banderas
+      const ar = document.getElementById('s03-arepa'); ar.innerHTML = UCC.arepa('oro', 580, { seed: 31 });
+      tl.fromTo(ar, { y: -1500, rotation: -8 }, { y: 0, rotation: 0, duration: 0.42, ease: 'power3.in' }, 1.15);
+      tl.to(ar, { keyframes: { scaleY: [1, 0.8, 1.06, 1], scaleX: [1, 1.12, 0.97, 1] }, duration: 0.4, ease: 'sine.out' }, 1.57);
+      tl.to('#s03-ban', { keyframes: { y: [0, 14, -6, 0] }, duration: 0.3 }, 1.57);
+      // las banderitas se inclinan como mirándola
+      tl.to(col, { rotation: 14, duration: 0.4, ease: 'back.out(2)' }, 1.75);
+      tl.to(ven, { rotation: -14, duration: 0.4, ease: 'back.out(2)' }, 1.95);
+      // cámara sube en contrapicado
+      UCC.camara(tl, D, cam, { y: -160, scale: 1.18, transformOrigin: '540px 1300px' }, { y: 60, scale: 1.0 }, [['#s03-mapa', 0, -40]]);
+      UCC.rotulo(tl, '#s03-tit', 0.35, null);
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s03'] = tl;
+    })();
+  </script>
+</template>

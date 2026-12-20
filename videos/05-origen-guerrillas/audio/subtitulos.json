@@ -1,0 +1,1205 @@
+{
+ "fuente": "videos/05-origen-guerrillas/audio/voz-ignacio.words.json",
+ "texto_revisado_contra": "02-guion.md",
+ "estilo": {
+  "color": "#fbf7ee",
+  "borde": "#000",
+  "clave": "#a9c4cf",
+  "zona_y": [
+   1020,
+   1260
+  ]
+ },
+ "bloques": [
+  {
+   "inicio": 0.05,
+   "fin": 0.991,
+   "texto": "Antes de las guerrillas",
+   "palabras": [
+    {
+     "texto": "Antes",
+     "inicio": 0.05,
+     "fin": 0.271,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 0.271,
+     "fin": 0.411,
+     "clave": false
+    },
+    {
+     "texto": "las",
+     "inicio": 0.411,
+     "fin": 0.551,
+     "clave": false
+    },
+    {
+     "texto": "guerrillas",
+     "inicio": 0.551,
+     "fin": 0.991,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 0.991,
+   "fin": 2.016,
+   "texto": "de los sesenta,",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 0.991,
+     "fin": 1.111,
+     "clave": false
+    },
+    {
+     "texto": "los",
+     "inicio": 1.111,
+     "fin": 1.251,
+     "clave": false
+    },
+    {
+     "texto": "sesenta,",
+     "inicio": 1.251,
+     "fin": 2.016,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 2.155,
+   "fin": 2.931,
+   "texto": "Colombia ya tenía",
+   "palabras": [
+    {
+     "texto": "Colombia",
+     "inicio": 2.155,
+     "fin": 2.471,
+     "clave": false
+    },
+    {
+     "texto": "ya",
+     "inicio": 2.471,
+     "fin": 2.651,
+     "clave": false
+    },
+    {
+     "texto": "tenía",
+     "inicio": 2.651,
+     "fin": 2.931,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 2.931,
+   "fin": 4.674,
+   "texto": "unos doscientos mil muertos.",
+   "palabras": [
+    {
+     "texto": "unos",
+     "inicio": 2.931,
+     "fin": 3.231,
+     "clave": false
+    },
+    {
+     "texto": "doscientos",
+     "inicio": 3.231,
+     "fin": 3.611,
+     "clave": true
+    },
+    {
+     "texto": "mil",
+     "inicio": 3.611,
+     "fin": 3.991,
+     "clave": true
+    },
+    {
+     "texto": "muertos.",
+     "inicio": 3.991,
+     "fin": 4.674,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 5.224,
+   "fin": 5.572,
+   "texto": "El nueve",
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 5.224,
+     "fin": 5.332,
+     "clave": false
+    },
+    {
+     "texto": "nueve",
+     "inicio": 5.332,
+     "fin": 5.572,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 5.572,
+   "fin": 6.192,
+   "texto": "de abril del",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 5.572,
+     "fin": 5.712,
+     "clave": false
+    },
+    {
+     "texto": "abril",
+     "inicio": 5.712,
+     "fin": 6.012,
+     "clave": false
+    },
+    {
+     "texto": "del",
+     "inicio": 6.012,
+     "fin": 6.192,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 6.192,
+   "fin": 6.672,
+   "texto": "cuarenta y ocho",
+   "palabras": [
+    {
+     "texto": "cuarenta",
+     "inicio": 6.192,
+     "fin": 6.352,
+     "clave": false
+    },
+    {
+     "texto": "y",
+     "inicio": 6.352,
+     "fin": 6.512,
+     "clave": false
+    },
+    {
+     "texto": "ocho",
+     "inicio": 6.512,
+     "fin": 6.672,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 6.672,
+   "fin": 8.523,
+   "texto": "asesinan a Gaitán,",
+   "palabras": [
+    {
+     "texto": "asesinan",
+     "inicio": 6.672,
+     "fin": 7.832,
+     "clave": false
+    },
+    {
+     "texto": "a",
+     "inicio": 7.832,
+     "fin": 7.952,
+     "clave": false
+    },
+    {
+     "texto": "Gaitán,",
+     "inicio": 7.952,
+     "fin": 8.523,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 8.842,
+   "fin": 9.659,
+   "texto": "y se desborda.",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 8.842,
+     "fin": 8.892,
+     "clave": false
+    },
+    {
+     "texto": "se",
+     "inicio": 8.892,
+     "fin": 9.052,
+     "clave": true
+    },
+    {
+     "texto": "desborda.",
+     "inicio": 9.052,
+     "fin": 9.659,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 9.989,
+   "fin": 11.363,
+   "texto": "Surgen guerrillas liberales",
+   "palabras": [
+    {
+     "texto": "Surgen",
+     "inicio": 9.989,
+     "fin": 10.343,
+     "clave": false
+    },
+    {
+     "texto": "guerrillas",
+     "inicio": 10.343,
+     "fin": 10.803,
+     "clave": true
+    },
+    {
+     "texto": "liberales",
+     "inicio": 10.803,
+     "fin": 11.363,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 11.363,
+   "fin": 13.099,
+   "texto": "y autodefensas campesinas.",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 11.363,
+     "fin": 11.543,
+     "clave": false
+    },
+    {
+     "texto": "autodefensas",
+     "inicio": 11.543,
+     "fin": 12.283,
+     "clave": true
+    },
+    {
+     "texto": "campesinas.",
+     "inicio": 12.283,
+     "fin": 13.099,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 13.429,
+   "fin": 14.491,
+   "texto": "El Frente Nacional:",
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 13.429,
+     "fin": 13.539,
+     "clave": false
+    },
+    {
+     "texto": "Frente",
+     "inicio": 13.539,
+     "fin": 13.799,
+     "clave": true
+    },
+    {
+     "texto": "Nacional:",
+     "inicio": 13.799,
+     "fin": 14.491,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 14.757,
+   "fin": 15.999,
+   "texto": "liberales y conservadores",
+   "palabras": [
+    {
+     "texto": "liberales",
+     "inicio": 14.757,
+     "fin": 15.199,
+     "clave": false
+    },
+    {
+     "texto": "y",
+     "inicio": 15.199,
+     "fin": 15.319,
+     "clave": false
+    },
+    {
+     "texto": "conservadores",
+     "inicio": 15.319,
+     "fin": 15.999,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 15.999,
+   "fin": 17.209,
+   "texto": "se turnan el poder,",
+   "palabras": [
+    {
+     "texto": "se",
+     "inicio": 15.999,
+     "fin": 16.259,
+     "clave": false
+    },
+    {
+     "texto": "turnan",
+     "inicio": 16.259,
+     "fin": 16.579,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 16.579,
+     "fin": 16.719,
+     "clave": false
+    },
+    {
+     "texto": "poder,",
+     "inicio": 16.719,
+     "fin": 17.209,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 17.485,
+   "fin": 18.21,
+   "texto": "y los demás,",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 17.485,
+     "fin": 17.539,
+     "clave": false
+    },
+    {
+     "texto": "los",
+     "inicio": 17.539,
+     "fin": 17.679,
+     "clave": false
+    },
+    {
+     "texto": "demás,",
+     "inicio": 17.679,
+     "fin": 18.21,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 18.351,
+   "fin": 18.871,
+   "texto": "por fuera.",
+   "palabras": [
+    {
+     "texto": "por",
+     "inicio": 18.351,
+     "fin": 18.459,
+     "clave": true
+    },
+    {
+     "texto": "fuera.",
+     "inicio": 18.459,
+     "fin": 18.871,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 19.208,
+   "fin": 19.679,
+   "texto": "Y llega el",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 19.208,
+     "fin": 19.259,
+     "clave": false
+    },
+    {
+     "texto": "llega",
+     "inicio": 19.259,
+     "fin": 19.499,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 19.499,
+     "fin": 19.679,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 19.679,
+   "fin": 20.634,
+   "texto": "ejemplo de Cuba.",
+   "palabras": [
+    {
+     "texto": "ejemplo",
+     "inicio": 19.679,
+     "fin": 20.019,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 20.019,
+     "fin": 20.199,
+     "clave": false
+    },
+    {
+     "texto": "Cuba.",
+     "inicio": 20.199,
+     "fin": 20.634,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 20.964,
+   "fin": 21.704,
+   "texto": "Los historiadores",
+   "palabras": [
+    {
+     "texto": "Los",
+     "inicio": 20.964,
+     "fin": 21.084,
+     "clave": false
+    },
+    {
+     "texto": "historiadores",
+     "inicio": 21.084,
+     "fin": 21.704,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 21.704,
+   "fin": 22.644,
+   "texto": "discuten el peso",
+   "palabras": [
+    {
+     "texto": "discuten",
+     "inicio": 21.704,
+     "fin": 22.144,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 22.144,
+     "fin": 22.344,
+     "clave": false
+    },
+    {
+     "texto": "peso",
+     "inicio": 22.344,
+     "fin": 22.644,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 22.644,
+   "fin": 23.58,
+   "texto": "de cada causa.",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 22.644,
+     "fin": 22.784,
+     "clave": false
+    },
+    {
+     "texto": "cada",
+     "inicio": 22.784,
+     "fin": 23.024,
+     "clave": false
+    },
+    {
+     "texto": "causa.",
+     "inicio": 23.024,
+     "fin": 23.58,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 23.884,
+   "fin": 25.475,
+   "texto": "Entender no es justificar.",
+   "palabras": [
+    {
+     "texto": "Entender",
+     "inicio": 23.884,
+     "fin": 24.324,
+     "clave": true
+    },
+    {
+     "texto": "no",
+     "inicio": 24.324,
+     "fin": 24.564,
+     "clave": true
+    },
+    {
+     "texto": "es",
+     "inicio": 24.564,
+     "fin": 24.744,
+     "clave": true
+    },
+    {
+     "texto": "justificar.",
+     "inicio": 24.744,
+     "fin": 25.475,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 26.025,
+   "fin": 27.253,
+   "texto": "Nacen cuatro guerrillas.",
+   "palabras": [
+    {
+     "texto": "Nacen",
+     "inicio": 26.025,
+     "fin": 26.276,
+     "clave": false
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 26.276,
+     "fin": 26.556,
+     "clave": true
+    },
+    {
+     "texto": "guerrillas.",
+     "inicio": 26.556,
+     "fin": 27.253,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 27.583,
+   "fin": 28.214,
+   "texto": "Las FARC,",
+   "palabras": [
+    {
+     "texto": "Las",
+     "inicio": 27.583,
+     "fin": 27.729,
+     "clave": false
+    },
+    {
+     "texto": "FARC,",
+     "inicio": 27.729,
+     "fin": 28.214,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 28.39,
+   "fin": 28.749,
+   "texto": "en el sur",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 28.39,
+     "fin": 28.469,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 28.469,
+     "fin": 28.569,
+     "clave": false
+    },
+    {
+     "texto": "sur",
+     "inicio": 28.569,
+     "fin": 28.749,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 28.749,
+   "fin": 29.465,
+   "texto": "del Tolima.",
+   "palabras": [
+    {
+     "texto": "del",
+     "inicio": 28.749,
+     "fin": 28.909,
+     "clave": false
+    },
+    {
+     "texto": "Tolima.",
+     "inicio": 28.909,
+     "fin": 29.465,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 29.719,
+   "fin": 31.613,
+   "texto": "El ELN,",
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 29.719,
+     "fin": 29.939,
+     "clave": false
+    },
+    {
+     "texto": "ELN,",
+     "inicio": 29.959,
+     "fin": 31.613,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 31.75,
+   "fin": 32.561,
+   "texto": "en Santander.",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 31.75,
+     "fin": 31.869,
+     "clave": false
+    },
+    {
+     "texto": "Santander.",
+     "inicio": 31.869,
+     "fin": 32.561,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 32.828,
+   "fin": 34.514,
+   "texto": "El EPL,",
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 32.828,
+     "fin": 33.019,
+     "clave": false
+    },
+    {
+     "texto": "EPL,",
+     "inicio": 33.059,
+     "fin": 34.514,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 34.637,
+   "fin": 35.328,
+   "texto": "en Córdoba.",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 34.637,
+     "fin": 34.749,
+     "clave": false
+    },
+    {
+     "texto": "Córdoba.",
+     "inicio": 34.749,
+     "fin": 35.328,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 35.658,
+   "fin": 36.763,
+   "texto": "Y el M-19,",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 35.658,
+     "fin": 35.724,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 35.724,
+     "fin": 35.844,
+     "clave": false
+    },
+    {
+     "texto": "M-19,",
+     "inicio": 35.844,
+     "fin": 36.763,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 37.056,
+   "fin": 37.884,
+   "texto": "tras unas elecciones",
+   "palabras": [
+    {
+     "texto": "tras",
+     "inicio": 37.056,
+     "fin": 37.184,
+     "clave": false
+    },
+    {
+     "texto": "unas",
+     "inicio": 37.184,
+     "fin": 37.384,
+     "clave": false
+    },
+    {
+     "texto": "elecciones",
+     "inicio": 37.384,
+     "fin": 37.884,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 37.884,
+   "fin": 38.784,
+   "texto": "que sus fundadores",
+   "palabras": [
+    {
+     "texto": "que",
+     "inicio": 37.884,
+     "fin": 38.084,
+     "clave": false
+    },
+    {
+     "texto": "sus",
+     "inicio": 38.084,
+     "fin": 38.284,
+     "clave": false
+    },
+    {
+     "texto": "fundadores",
+     "inicio": 38.284,
+     "fin": 38.784,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 38.784,
+   "fin": 39.959,
+   "texto": "llamaron fraude.",
+   "palabras": [
+    {
+     "texto": "llamaron",
+     "inicio": 38.784,
+     "fin": 39.284,
+     "clave": false
+    },
+    {
+     "texto": "fraude.",
+     "inicio": 39.284,
+     "fin": 39.959,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 40.289,
+   "fin": 40.644,
+   "texto": "Según la",
+   "palabras": [
+    {
+     "texto": "Según",
+     "inicio": 40.289,
+     "fin": 40.544,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 40.544,
+     "fin": 40.644,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 40.644,
+   "fin": 41.843,
+   "texto": "Comisión de la Verdad,",
+   "palabras": [
+    {
+     "texto": "Comisión",
+     "inicio": 40.644,
+     "fin": 41.004,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 41.004,
+     "fin": 41.144,
+     "clave": true
+    },
+    {
+     "texto": "la",
+     "inicio": 41.144,
+     "fin": 41.244,
+     "clave": true
+    },
+    {
+     "texto": "Verdad,",
+     "inicio": 41.244,
+     "fin": 41.843,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 42.087,
+   "fin": 42.524,
+   "texto": "hubo más de",
+   "palabras": [
+    {
+     "texto": "hubo",
+     "inicio": 42.087,
+     "fin": 42.244,
+     "clave": false
+    },
+    {
+     "texto": "más",
+     "inicio": 42.244,
+     "fin": 42.424,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 42.424,
+     "fin": 42.524,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 42.524,
+   "fin": 44.862,
+   "texto": "cuatrocientos cincuenta mil homicidios,",
+   "palabras": [
+    {
+     "texto": "cuatrocientos",
+     "inicio": 42.524,
+     "fin": 42.971,
+     "clave": true
+    },
+    {
+     "texto": "cincuenta",
+     "inicio": 42.971,
+     "fin": 43.417,
+     "clave": true
+    },
+    {
+     "texto": "mil",
+     "inicio": 43.417,
+     "fin": 43.864,
+     "clave": true
+    },
+    {
+     "texto": "homicidios,",
+     "inicio": 43.864,
+     "fin": 44.862,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 44.982,
+   "fin": 45.484,
+   "texto": "con víctimas",
+   "palabras": [
+    {
+     "texto": "con",
+     "inicio": 44.982,
+     "fin": 45.104,
+     "clave": false
+    },
+    {
+     "texto": "víctimas",
+     "inicio": 45.104,
+     "fin": 45.484,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 45.484,
+   "fin": 46.164,
+   "texto": "de guerrillas,",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 45.484,
+     "fin": 45.624,
+     "clave": false
+    },
+    {
+     "texto": "guerrillas,",
+     "inicio": 45.624,
+     "fin": 46.164,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 46.464,
+   "fin": 47.244,
+   "texto": "paramilitares",
+   "palabras": [
+    {
+     "texto": "paramilitares",
+     "inicio": 46.464,
+     "fin": 47.244,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 47.244,
+   "fin": 48.757,
+   "texto": "y agentes del Estado.",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 47.244,
+     "fin": 47.363,
+     "clave": false
+    },
+    {
+     "texto": "agentes",
+     "inicio": 47.588,
+     "fin": 48.064,
+     "clave": true
+    },
+    {
+     "texto": "del",
+     "inicio": 48.064,
+     "fin": 48.244,
+     "clave": true
+    },
+    {
+     "texto": "Estado.",
+     "inicio": 48.244,
+     "fin": 48.757,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 49.087,
+   "fin": 50.287,
+   "texto": "El M-19 firmó",
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 49.087,
+     "fin": 49.187,
+     "clave": false
+    },
+    {
+     "texto": "M-19",
+     "inicio": 49.187,
+     "fin": 49.707,
+     "clave": true
+    },
+    {
+     "texto": "firmó",
+     "inicio": 49.707,
+     "fin": 50.287,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 50.287,
+   "fin": 50.667,
+   "texto": "la paz",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 50.287,
+     "fin": 50.387,
+     "clave": false
+    },
+    {
+     "texto": "paz",
+     "inicio": 50.387,
+     "fin": 50.667,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 50.667,
+   "fin": 51.499,
+   "texto": "en el noventa.",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 50.667,
+     "fin": 50.807,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 50.807,
+     "fin": 50.907,
+     "clave": false
+    },
+    {
+     "texto": "noventa.",
+     "inicio": 50.907,
+     "fin": 51.499,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 51.829,
+   "fin": 52.525,
+   "texto": "Las FARC,",
+   "palabras": [
+    {
+     "texto": "Las",
+     "inicio": 51.829,
+     "fin": 51.978,
+     "clave": false
+    },
+    {
+     "texto": "FARC,",
+     "inicio": 51.978,
+     "fin": 52.525,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 52.642,
+   "fin": 53.512,
+   "texto": "en el dieciséis.",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 52.642,
+     "fin": 52.718,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 52.718,
+     "fin": 52.818,
+     "clave": false
+    },
+    {
+     "texto": "dieciséis.",
+     "inicio": 52.818,
+     "fin": 53.512,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 54.062,
+   "fin": 54.634,
+   "texto": "¿Te lo enseñaron",
+   "palabras": [
+    {
+     "texto": "¿Te",
+     "inicio": 54.062,
+     "fin": 54.102,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 54.102,
+     "fin": 54.194,
+     "clave": false
+    },
+    {
+     "texto": "enseñaron",
+     "inicio": 54.194,
+     "fin": 54.634,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 54.634,
+   "fin": 55.396,
+   "texto": "en el colegio?",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 54.634,
+     "fin": 54.754,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 54.754,
+     "fin": 54.874,
+     "clave": false
+    },
+    {
+     "texto": "colegio?",
+     "inicio": 54.874,
+     "fin": 55.396,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 55.689,
+   "fin": 56.793,
+   "texto": "Cuéntanos con respeto.",
+   "palabras": [
+    {
+     "texto": "Cuéntanos",
+     "inicio": 55.689,
+     "fin": 56.034,
+     "clave": false
+    },
+    {
+     "texto": "con",
+     "inicio": 56.034,
+     "fin": 56.194,
+     "clave": false
+    },
+    {
+     "texto": "respeto.",
+     "inicio": 56.194,
+     "fin": 56.793,
+     "clave": true
+    }
+   ]
+  }
+ ]
+}

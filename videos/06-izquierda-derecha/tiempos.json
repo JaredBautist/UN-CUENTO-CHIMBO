@@ -1,0 +1,738 @@
+{
+ "voz": "videos/06-izquierda-derecha/audio/voz-diego.wav",
+ "total": 55.3,
+ "recortes": 0,
+ "escenas": [
+  {
+   "escena": 1,
+   "inicio": 0,
+   "fin": 5.24,
+   "duracion": 5.24,
+   "texto": "Un fundador liberal y uno conservador estuvieron en la misma conspiración contra Bolívar.",
+   "palabras": [
+    {
+     "texto": "Un",
+     "inicio": 0.05,
+     "fin": 0.159
+    },
+    {
+     "texto": "fundador",
+     "inicio": 0.159,
+     "fin": 0.619
+    },
+    {
+     "texto": "liberal",
+     "inicio": 0.619,
+     "fin": 0.959
+    },
+    {
+     "texto": "y",
+     "inicio": 0.959,
+     "fin": 1.339
+    },
+    {
+     "texto": "uno",
+     "inicio": 1.339,
+     "fin": 1.519
+    },
+    {
+     "texto": "conservador",
+     "inicio": 1.519,
+     "fin": 2.199
+    },
+    {
+     "texto": "estuvieron",
+     "inicio": 2.199,
+     "fin": 2.979
+    },
+    {
+     "texto": "en",
+     "inicio": 2.979,
+     "fin": 3.099
+    },
+    {
+     "texto": "la",
+     "inicio": 3.099,
+     "fin": 3.199
+    },
+    {
+     "texto": "misma",
+     "inicio": 3.199,
+     "fin": 3.479
+    },
+    {
+     "texto": "conspiración",
+     "inicio": 3.479,
+     "fin": 4.199
+    },
+    {
+     "texto": "contra",
+     "inicio": 4.199,
+     "fin": 4.479
+    },
+    {
+     "texto": "Bolívar.",
+     "inicio": 4.479,
+     "fin": 5.079
+    }
+   ]
+  },
+  {
+   "escena": 2,
+   "inicio": 5.24,
+   "fin": 8.86,
+   "duracion": 3.62,
+   "texto": "Ezequiel Rojas y Mariano Ospina: mismo club.",
+   "palabras": [
+    {
+     "texto": "Ezequiel",
+     "inicio": 5.409,
+     "fin": 5.839
+    },
+    {
+     "texto": "Rojas",
+     "inicio": 5.839,
+     "fin": 6.299
+    },
+    {
+     "texto": "y",
+     "inicio": 6.299,
+     "fin": 6.539
+    },
+    {
+     "texto": "Mariano",
+     "inicio": 6.539,
+     "fin": 6.939
+    },
+    {
+     "texto": "Ospina:",
+     "inicio": 6.939,
+     "fin": 7.53
+    },
+    {
+     "texto": "mismo",
+     "inicio": 7.833,
+     "fin": 8.219
+    },
+    {
+     "texto": "club.",
+     "inicio": 8.219,
+     "fin": 8.695
+    }
+   ]
+  },
+  {
+   "escena": 3,
+   "inicio": 8.86,
+   "fin": 14.78,
+   "duracion": 5.92,
+   "texto": "Unos veinte años después, Rojas escribe el programa liberal; Ospina, el conservador.",
+   "palabras": [
+    {
+     "texto": "Unos",
+     "inicio": 9.025,
+     "fin": 9.263
+    },
+    {
+     "texto": "veinte",
+     "inicio": 9.263,
+     "fin": 9.503
+    },
+    {
+     "texto": "años",
+     "inicio": 9.503,
+     "fin": 9.803
+    },
+    {
+     "texto": "después,",
+     "inicio": 9.803,
+     "fin": 10.428
+    },
+    {
+     "texto": "Rojas",
+     "inicio": 10.697,
+     "fin": 11.103
+    },
+    {
+     "texto": "escribe",
+     "inicio": 11.103,
+     "fin": 11.443
+    },
+    {
+     "texto": "el",
+     "inicio": 11.443,
+     "fin": 11.583
+    },
+    {
+     "texto": "programa",
+     "inicio": 11.583,
+     "fin": 11.923
+    },
+    {
+     "texto": "liberal;",
+     "inicio": 11.923,
+     "fin": 12.515
+    },
+    {
+     "texto": "Ospina,",
+     "inicio": 12.845,
+     "fin": 13.492
+    },
+    {
+     "texto": "el",
+     "inicio": 13.769,
+     "fin": 13.865
+    },
+    {
+     "texto": "conservador.",
+     "inicio": 13.865,
+     "fin": 14.612
+    }
+   ]
+  },
+  {
+   "escena": 4,
+   "inicio": 14.78,
+   "fin": 19.23,
+   "duracion": 4.45,
+   "texto": "Pero ojo: liberal y conservador no equivalen a izquierda y derecha.",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 14.942,
+     "fin": 15.082
+    },
+    {
+     "texto": "ojo:",
+     "inicio": 15.082,
+     "fin": 15.493
+    },
+    {
+     "texto": "liberal",
+     "inicio": 15.823,
+     "fin": 16.147
+    },
+    {
+     "texto": "y",
+     "inicio": 16.147,
+     "fin": 16.327
+    },
+    {
+     "texto": "conservador",
+     "inicio": 16.327,
+     "fin": 17.103
+    },
+    {
+     "texto": "no",
+     "inicio": 17.325,
+     "fin": 17.487
+    },
+    {
+     "texto": "equivalen",
+     "inicio": 17.487,
+     "fin": 17.947
+    },
+    {
+     "texto": "a",
+     "inicio": 17.947,
+     "fin": 18.027
+    },
+    {
+     "texto": "izquierda",
+     "inicio": 18.027,
+     "fin": 18.447
+    },
+    {
+     "texto": "y",
+     "inicio": 18.447,
+     "fin": 18.527
+    },
+    {
+     "texto": "derecha.",
+     "inicio": 18.527,
+     "fin": 19.06
+    }
+   ]
+  },
+  {
+   "escena": 5,
+   "inicio": 19.23,
+   "fin": 28.79,
+   "duracion": 9.56,
+   "texto": "Esas palabras nacen en Francia, en mil setecientos ochenta y nueve: a la derecha se sentó quien quería dejar al rey tumbar leyes; a la izquierda, quien no.",
+   "palabras": [
+    {
+     "texto": "Esas",
+     "inicio": 19.39,
+     "fin": 19.616
+    },
+    {
+     "texto": "palabras",
+     "inicio": 19.616,
+     "fin": 20.016
+    },
+    {
+     "texto": "nacen",
+     "inicio": 20.016,
+     "fin": 20.516
+    },
+    {
+     "texto": "en",
+     "inicio": 20.516,
+     "fin": 20.676
+    },
+    {
+     "texto": "Francia,",
+     "inicio": 20.676,
+     "fin": 21.275
+    },
+    {
+     "texto": "en",
+     "inicio": 21.573,
+     "fin": 21.696
+    },
+    {
+     "texto": "mil",
+     "inicio": 21.696,
+     "fin": 21.972
+    },
+    {
+     "texto": "setecientos",
+     "inicio": 21.972,
+     "fin": 22.248
+    },
+    {
+     "texto": "ochenta",
+     "inicio": 22.248,
+     "fin": 22.524
+    },
+    {
+     "texto": "y",
+     "inicio": 22.524,
+     "fin": 22.8
+    },
+    {
+     "texto": "nueve:",
+     "inicio": 22.8,
+     "fin": 23.421
+    },
+    {
+     "texto": "a",
+     "inicio": 23.751,
+     "fin": 23.814
+    },
+    {
+     "texto": "la",
+     "inicio": 23.814,
+     "fin": 23.914
+    },
+    {
+     "texto": "derecha",
+     "inicio": 23.914,
+     "fin": 24.294
+    },
+    {
+     "texto": "se",
+     "inicio": 24.294,
+     "fin": 24.494
+    },
+    {
+     "texto": "sentó",
+     "inicio": 24.494,
+     "fin": 24.834
+    },
+    {
+     "texto": "quien",
+     "inicio": 24.834,
+     "fin": 25.034
+    },
+    {
+     "texto": "quería",
+     "inicio": 25.034,
+     "fin": 25.334
+    },
+    {
+     "texto": "dejar",
+     "inicio": 25.334,
+     "fin": 25.614
+    },
+    {
+     "texto": "al",
+     "inicio": 25.614,
+     "fin": 25.814
+    },
+    {
+     "texto": "rey",
+     "inicio": 25.814,
+     "fin": 26.034
+    },
+    {
+     "texto": "tumbar",
+     "inicio": 26.034,
+     "fin": 26.414
+    },
+    {
+     "texto": "leyes;",
+     "inicio": 26.414,
+     "fin": 26.975
+    },
+    {
+     "texto": "a",
+     "inicio": 27.231,
+     "fin": 27.294
+    },
+    {
+     "texto": "la",
+     "inicio": 27.294,
+     "fin": 27.374
+    },
+    {
+     "texto": "izquierda,",
+     "inicio": 27.374,
+     "fin": 28.039
+    },
+    {
+     "texto": "quien",
+     "inicio": 28.153,
+     "fin": 28.274
+    },
+    {
+     "texto": "no.",
+     "inicio": 28.274,
+     "fin": 28.628
+    }
+   ]
+  },
+  {
+   "escena": 6,
+   "inicio": 28.79,
+   "fin": 33.31,
+   "duracion": 4.52,
+   "texto": "Aquí agarran fuerza en los años veinte y treinta, hasta dentro del Partido Liberal.",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "inicio": 28.958,
+     "fin": 29.134
+    },
+    {
+     "texto": "agarran",
+     "inicio": 29.134,
+     "fin": 29.534
+    },
+    {
+     "texto": "fuerza",
+     "inicio": 29.534,
+     "fin": 29.854
+    },
+    {
+     "texto": "en",
+     "inicio": 29.854,
+     "fin": 29.974
+    },
+    {
+     "texto": "los",
+     "inicio": 29.974,
+     "fin": 30.094
+    },
+    {
+     "texto": "años",
+     "inicio": 30.094,
+     "fin": 30.334
+    },
+    {
+     "texto": "veinte",
+     "inicio": 30.334,
+     "fin": 30.674
+    },
+    {
+     "texto": "y",
+     "inicio": 30.674,
+     "fin": 30.894
+    },
+    {
+     "texto": "treinta,",
+     "inicio": 30.894,
+     "fin": 31.375
+    },
+    {
+     "texto": "hasta",
+     "inicio": 31.593,
+     "fin": 31.794
+    },
+    {
+     "texto": "dentro",
+     "inicio": 31.794,
+     "fin": 32.094
+    },
+    {
+     "texto": "del",
+     "inicio": 32.094,
+     "fin": 32.274
+    },
+    {
+     "texto": "Partido",
+     "inicio": 32.274,
+     "fin": 32.634
+    },
+    {
+     "texto": "Liberal.",
+     "inicio": 32.634,
+     "fin": 33.144
+    }
+   ]
+  },
+  {
+   "escena": 7,
+   "inicio": 33.31,
+   "fin": 40.47,
+   "duracion": 7.16,
+   "texto": "Hoy la izquierda suele priorizar igualdad y redistribución. La derecha suele priorizar orden y libertad económica.",
+   "palabras": [
+    {
+     "texto": "Hoy",
+     "inicio": 33.474,
+     "fin": 33.586
+    },
+    {
+     "texto": "la",
+     "inicio": 33.586,
+     "fin": 33.706
+    },
+    {
+     "texto": "izquierda",
+     "inicio": 33.706,
+     "fin": 34.166
+    },
+    {
+     "texto": "suele",
+     "inicio": 34.166,
+     "fin": 34.466
+    },
+    {
+     "texto": "priorizar",
+     "inicio": 34.466,
+     "fin": 34.946
+    },
+    {
+     "texto": "igualdad",
+     "inicio": 34.946,
+     "fin": 35.506
+    },
+    {
+     "texto": "y",
+     "inicio": 35.506,
+     "fin": 35.706
+    },
+    {
+     "texto": "redistribución.",
+     "inicio": 35.706,
+     "fin": 36.603
+    },
+    {
+     "texto": "La",
+     "inicio": 36.933,
+     "fin": 37.024
+    },
+    {
+     "texto": "derecha",
+     "inicio": 37.024,
+     "fin": 37.608
+    },
+    {
+     "texto": "suele",
+     "inicio": 37.744,
+     "fin": 37.984
+    },
+    {
+     "texto": "priorizar",
+     "inicio": 38.034,
+     "fin": 38.464
+    },
+    {
+     "texto": "orden",
+     "inicio": 38.464,
+     "fin": 38.904
+    },
+    {
+     "texto": "y",
+     "inicio": 38.904,
+     "fin": 39.164
+    },
+    {
+     "texto": "libertad",
+     "inicio": 39.164,
+     "fin": 39.604
+    },
+    {
+     "texto": "económica.",
+     "inicio": 39.604,
+     "fin": 40.3
+    }
+   ]
+  },
+  {
+   "escena": 8,
+   "inicio": 40.47,
+   "fin": 49.66,
+   "duracion": 9.19,
+   "texto": "En mayo, según Invamer, casi treinta y cinco de cada cien quedaron en el centro o sin afinidad.",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 40.63,
+     "fin": 40.749
+    },
+    {
+     "texto": "mayo,",
+     "inicio": 40.749,
+     "fin": 41.069
+    },
+    {
+     "texto": "según",
+     "inicio": 41.409,
+     "fin": 41.649
+    },
+    {
+     "texto": "Invamer,",
+     "inicio": 41.649,
+     "fin": 42.267
+    },
+    {
+     "texto": "casi",
+     "inicio": 42.581,
+     "fin": 42.769
+    },
+    {
+     "texto": "treinta",
+     "inicio": 42.769,
+     "fin": 42.996
+    },
+    {
+     "texto": "y",
+     "inicio": 42.996,
+     "fin": 43.222
+    },
+    {
+     "texto": "cinco",
+     "inicio": 43.222,
+     "fin": 43.449
+    },
+    {
+     "texto": "de",
+     "inicio": 43.449,
+     "fin": 43.829
+    },
+    {
+     "texto": "cada",
+     "inicio": 43.829,
+     "fin": 44.089
+    },
+    {
+     "texto": "cien",
+     "inicio": 44.089,
+     "fin": 44.409
+    },
+    {
+     "texto": "quedaron",
+     "inicio": 44.409,
+     "fin": 44.989
+    },
+    {
+     "texto": "en",
+     "inicio": 44.989,
+     "fin": 45.109
+    },
+    {
+     "texto": "el",
+     "inicio": 45.109,
+     "fin": 45.249
+    },
+    {
+     "texto": "centro",
+     "inicio": 45.249,
+     "fin": 45.669
+    },
+    {
+     "texto": "o",
+     "inicio": 45.669,
+     "fin": 45.909
+    },
+    {
+     "texto": "sin",
+     "inicio": 45.909,
+     "fin": 46.109
+    },
+    {
+     "texto": "afinidad.",
+     "inicio": 46.109,
+     "fin": 46.658
+    }
+   ]
+  },
+  {
+   "escena": 9,
+   "inicio": 49.66,
+   "fin": 55.3,
+   "duracion": 5.64,
+   "texto": "En su casa, ¿cabe la política o se enfría el sancocho?",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 49.808,
+     "fin": 49.886
+    },
+    {
+     "texto": "su",
+     "inicio": 49.886,
+     "fin": 50.046
+    },
+    {
+     "texto": "casa,",
+     "inicio": 50.046,
+     "fin": 50.547
+    },
+    {
+     "texto": "¿cabe",
+     "inicio": 50.877,
+     "fin": 51.057
+    },
+    {
+     "texto": "la",
+     "inicio": 51.057,
+     "fin": 51.177
+    },
+    {
+     "texto": "política",
+     "inicio": 51.177,
+     "fin": 51.597
+    },
+    {
+     "texto": "o",
+     "inicio": 51.597,
+     "fin": 51.937
+    },
+    {
+     "texto": "se",
+     "inicio": 51.937,
+     "fin": 52.077
+    },
+    {
+     "texto": "enfría",
+     "inicio": 52.077,
+     "fin": 52.377
+    },
+    {
+     "texto": "el",
+     "inicio": 52.377,
+     "fin": 52.497
+    },
+    {
+     "texto": "sancocho?",
+     "inicio": 52.497,
+     "fin": 53.126
+    }
+   ]
+  }
+ ]
+}

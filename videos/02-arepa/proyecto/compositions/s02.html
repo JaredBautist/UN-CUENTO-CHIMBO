@@ -1,0 +1,112 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #3a2618; }
+    #s02-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s02-cam .capa { position: absolute; left: -110px; top: 0; width: 1300px; height: 1920px; }
+    #s02-q { top: 380px; font-size: 92px; color: #ffe7b0; }
+    #s02-tit { top: 340px; left: 150px; width: 740px; font-size: 82px; color: #fff6dc; }
+    #s02-tit b { color: #ffc94a; }
+    #s02-sub { top: 570px; font-size: 46px; }
+    #s02-libro { position: absolute; left: 400px; top: 1040px; width: 560px; height: 330px; transform-origin: 50% 100%; }
+    .s02-pag { position: absolute; top: 0; width: 280px; height: 330px; padding: 24px 22px; font-family: 'EB Garamond', serif; color: #2b1d14; font-size: 17px; line-height: 1.22; background: #f4e6c4; overflow: hidden; }
+    .s02-pag.i { left: 0; border-radius: 8px 0 0 8px; box-shadow: inset -18px 0 24px -12px rgba(90,60,30,.45); }
+    .s02-pag.d { left: 280px; border-radius: 0 8px 8px 0; box-shadow: inset 18px 0 24px -12px rgba(90,60,30,.45); }
+    .s02-pag h4 { font-weight: 600; font-size: 19px; text-align: center; letter-spacing: .08em; margin-bottom: 8px; }
+    .s02-cap { float: left; font-size: 58px; line-height: .8; margin: 4px 6px 0 0; color: #8a2a1e; }
+    .s02-pag u { text-decoration: none; background: linear-gradient(transparent 62%, rgba(214,150,40,.55) 62%); }
+    .s02-pag .ent { font-size: 21px; margin-top: 8px; }
+    .s02-pag .ent b { font-size: 24px; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div id="s02-cam">
+      <div id="s02-muro" class="capa">
+        <svg width="1300" height="1920" viewBox="0 0 1300 1920">
+          <defs>
+            <linearGradient id="s02-gm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6e4a30"/><stop offset=".7" stop-color="#b07a4a"/><stop offset="1" stop-color="#8a5a36"/></linearGradient>
+            <linearGradient id="s02-gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6a65a"/><stop offset=".6" stop-color="#f7cf7a"/><stop offset="1" stop-color="#e98a4a"/></linearGradient>
+            <linearGradient id="s02-gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd890" stop-opacity=".55"/><stop offset="1" stop-color="#ffd890" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect width="1300" height="1920" fill="url(#s02-gm)"/>
+          <g fill="#000" opacity=".06"><rect x="0" y="300" width="1300" height="6"/><rect x="0" y="700" width="1300" height="6"/></g>
+          <path d="M850 820 L850 520 Q960 400 1070 520 L1070 820 Z" fill="#5a3a24"/>
+          <path d="M870 810 L870 530 Q960 425 1050 530 L1050 810 Z" fill="url(#s02-gv)"/>
+          <path d="M870 700 C920 680 980 690 1050 670 L1050 810 L870 810 Z" fill="#c9733e" opacity=".7"/>
+          <line x1="960" y1="440" x2="960" y2="810" stroke="#5a3a24" stroke-width="10"/><line x1="870" y1="640" x2="1050" y2="640" stroke="#5a3a24" stroke-width="10"/>
+          <path d="M870 530 L1050 810 L700 1500 L240 1500 Z" fill="url(#s02-gr)" opacity=".5"/>
+          <rect x="0" y="1560" width="1300" height="360" fill="#5c3b26"/>
+          <g fill="#4a2f1e"><rect x="0" y="1620" width="1300" height="5"/><rect x="0" y="1720" width="1300" height="5"/><rect x="0" y="1830" width="1300" height="5"/></g>
+          <path d="M130 600 L130 760 M100 640 L160 640" stroke="#3b2516" stroke-width="12" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div id="s02-gente" class="capa" style="left:0;width:1080px"></div>
+      <div id="s02-mueble" class="capa" style="left:0;width:1080px">
+        <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+          <path d="M440 1380 L1060 1380 L1080 1420 L420 1420 Z" fill="#6b3f22"/>
+          <rect x="460" y="1420" width="26" height="300" fill="#4e2e18"/><rect x="1010" y="1420" width="26" height="300" fill="#4e2e18"/>
+          <rect x="430" y="1415" width="640" height="14" fill="#55331c"/>
+          <rect x="520" y="1350" width="400" height="34" rx="4" fill="#5a2e1a"/>
+        </svg>
+        <div id="s02-libro" data-layout-ignore>
+          <div class="s02-pag i">
+            <h4>NOTICIA SEXTA</h4>
+            <span class="s02-cap">P</span>ero ſucedió (que pareció coſa de milagro) que ſe veían algunas pelotas que en algunos cauallos ſe quedauan <u>hechas arepas</u>, como ſi fueran de maſſa, pegadas á los pelos...
+          </div>
+          <div class="s02-pag d">
+            <h4>TABLA DE VOCABLOS</h4>
+            <div class="ent"><b><u>Arepa</u></b>, es el pan que ſe haze de la maſſa del maíz...</div>
+            <div class="ent" style="opacity:.55;font-size:17px">Buhío, es la caſa...<br/>Totuma, es la vaſija...</div>
+          </div>
+        </div>
+        <div id="s02-vela" style="position:absolute;left:940px;top:1210px;width:60px;height:150px">
+          <svg width="60" height="150" viewBox="0 0 60 150" style="overflow:visible">
+            <circle cx="30" cy="26" r="60" fill="#ffd27a" opacity=".22"/>
+            <rect x="18" y="50" width="24" height="86" rx="3" fill="#f3ead2"/><path d="M18 52 q6 10 10 0 q4 14 8 0" fill="#e6dcc0"/>
+            <rect x="6" y="132" width="48" height="10" rx="5" fill="#8a6a3a"/>
+            <path id="s02-llama" d="M30 16 C22 30 22 42 30 48 C38 42 38 30 30 16 Z" fill="#ffb43a"/><path d="M30 30 C27 36 27 42 30 46 C33 42 33 36 30 30Z" fill="#fff1b0"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div id="s02-q" class="ucc-sub">«cosa de milagro»</div>
+    <div id="s02-tit" class="ucc-tit">Comparó las balas con <b>arepas</b></div>
+    <div id="s02-sub" class="ucc-sub">Noticias historiales, 1627</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s02-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 4.22);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "cosa de milagro" 0.72–1.6 · "usó arepas" 2.87–3.4 (segundos dentro de la escena)
+      // fray Pedro Simón: hábito franciscano pardo, cordón de tres nudos, sandalias; escribe de pie en el atril
+      const fr = UCC.persona(document.getElementById('s02-gente'), { x: 230, y: 1700, alto: 780, z: 3, vista: 'perfil', mira: 'D', piel: 'clara',
+        pelo: { tipo: 'corto', color: '#6a5a4a' }, ropa: { tipo: 'liso', color: '#7a5f45', manga: 'larga' }, falda: { color: '#7a5f45', largo: 160 }, cordon: true, calzado: 'sandalia' });
+      // pluma en la mano de adelante
+      const pluma = UCC.h('div', '', fr.antes.D, 'left:2px;top:36px;width:60px;height:60px');
+      pluma.innerHTML = '<svg width="60" height="60" viewBox="0 0 60 60" style="overflow:visible"><path d="M8 56 L48 -4 C56 4 50 20 30 34 Z" fill="#f4f0e4"/><path d="M8 56 L44 2" stroke="#b8ad94" stroke-width="1.5"/></svg>';
+      A.pose(tl, fr, { hD: 58, cD: 52, hI: 20, cI: 70, gesto: 'neutral', mirar: [1, 2], cabeza: 8 });
+      A.respirar(tl, fr, 0, D);
+      // escribe: la mano raspa con trazos cortos e irregulares
+      const trazos = [0.0, 0.2, 0.36, 0.6, 0.78, 1.9, 2.1, 2.3, 2.5, 3.3, 3.5, 3.7];
+      trazos.forEach((t, i) => tl.to(fr.antes.D, { rotation: -(52 + (i % 2 ? 6 : -4)), duration: 0.16, ease: 'sine.inOut' }, t));
+      // "cosa de milagro": levanta las cejas y sonríe, pícaro
+      A.mirar(tl, fr, 0.75, 2, -1, 0.3, -2);
+      A.expresion(tl, fr, 0.8, 'sorpresa', 0.25);
+      A.expresion(tl, fr, 1.35, 'tranquilo', 0.35);
+      tl.to(fr.cejas.D, { y: -2.5, duration: 0.2 }, 1.5);
+      A.parpadear(tl, fr, [1.2, 3.0]);
+      A.mirar(tl, fr, 1.75, 1, 2, 0.3, 8); // vuelve al libro y sigue escribiendo
+      // vela que titila
+      for (let i = 0; i < Math.ceil(D / 0.25); i++) tl.to('#s02-llama', { scaleY: i % 2 ? 1.08 : 0.9, scaleX: i % 2 ? 0.94 : 1.05, transformOrigin: '30px 48px', duration: 0.25, ease: 'sine.inOut' }, i * 0.25);
+      // cámara: de la cara al libro
+      UCC.camara(tl, D, cam, { x: 150, y: 80, scale: 1.05, transformOrigin: '540px 1200px' }, { x: -60, y: -60, scale: 1.36 }, [['#s02-muro', 40, 0]], 'power1.inOut');
+      UCC.rotulo(tl, '#s02-q', 0.6, 2.42);
+      UCC.rotulo(tl, '#s02-tit', 2.66, null);
+      UCC.rotulo(tl, '#s02-sub', 2.8, null);
+      UCC.acabado(tl, root, D, 0.55);
+      window.__timelines['s02'] = tl;
+    })();
+  </script>
+</template>

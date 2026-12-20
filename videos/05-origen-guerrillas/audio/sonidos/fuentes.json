@@ -1,0 +1,344 @@
+{
+ "radio": {
+  "id": 151903,
+  "archivo": "sonidos/sfx/radio.mp3",
+  "titulo": "Radio static.aif",
+  "autor": "carroll27",
+  "pagina": "https://freesound.org/people/carroll27/sounds/151903/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "viento": {
+  "id": 165526,
+  "archivo": "sonidos/sfx/viento.mp3",
+  "titulo": "Wind singing in the mountain, some night cricket in background",
+  "autor": "felix.blume",
+  "pagina": "https://freesound.org/people/felix.blume/sounds/165526/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "alambre": {
+  "id": 160469,
+  "archivo": "sonidos/sfx/alambre.mp3",
+  "titulo": "Wind blowing in an antenna on the High Atlas mountain (Morocco).",
+  "autor": "felix.blume",
+  "pagina": "https://freesound.org/people/felix.blume/sounds/160469/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "lluvia": {
+  "id": 217236,
+  "archivo": "sonidos/sfx/lluvia.mp3",
+  "titulo": "steady rain in the city.wav",
+  "autor": "roofusj",
+  "pagina": "https://freesound.org/people/roofusj/sounds/217236/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "grillos": {
+  "id": 522299,
+  "archivo": "sonidos/sfx/grillos.mp3",
+  "titulo": "Crickets At Night - Raw sound",
+  "autor": "Defelozedd94",
+  "pagina": "https://freesound.org/people/Defelozedd94/sounds/522299/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "barro": {
+  "id": 488068,
+  "archivo": "sonidos/sfx/barro.mp3",
+  "titulo": "Footsteps_Mud_01.wav",
+  "autor": "BenDrain",
+  "pagina": "https://freesound.org/people/BenDrain/sounds/488068/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "puerta": {
+  "id": 583241,
+  "archivo": "sonidos/sfx/puerta.mp3",
+  "titulo": "FX SaSc Squeak 02 Medium Old Wood Door Wooden Close.wav",
+  "autor": "Profispiesser",
+  "pagina": "https://freesound.org/people/Profispiesser/sounds/583241/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "reloj": {
+  "id": 830193,
+  "archivo": "sonidos/sfx/reloj.mp3",
+  "titulo": "Wall Clock Ticking",
+  "autor": "Filmscore",
+  "pagina": "https://freesound.org/people/Filmscore/sounds/830193/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "papel": {
+  "id": 46631,
+  "archivo": "sonidos/sfx/papel.mp3",
+  "titulo": "sliding paper on table.wav",
+  "autor": "123jorre456",
+  "pagina": "https://freesound.org/people/123jorre456/sounds/46631/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "crujido": {
+  "id": 506665,
+  "archivo": "sonidos/sfx/crujido.mp3",
+  "titulo": "Wood Creak Single V10",
+  "autor": "Rudmer_Rotteveel",
+  "pagina": "https://freesound.org/people/Rudmer_Rotteveel/sounds/506665/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "tic": {
+  "id": 834340,
+  "archivo": "sonidos/sfx/tic.mp3",
+  "titulo": "Tapping and handling paper",
+  "autor": "IENBA",
+  "pagina": "https://freesound.org/people/IENBA/sounds/834340/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "tele": {
+  "id": 721495,
+  "archivo": "sonidos/sfx/tele.mp3",
+  "titulo": "Static TV Sound",
+  "autor": "synth2",
+  "pagina": "https://freesound.org/people/synth2/sounds/721495/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "pluma": {
+  "id": 540567,
+  "archivo": "sonidos/sfx/pluma.mp3",
+  "titulo": "Pen and Paper Writing",
+  "autor": "redsedona",
+  "pagina": "https://freesound.org/people/redsedona/sounds/540567/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "mirla": {
+  "id": 518605,
+  "archivo": "sonidos/sfx/mirla.mp3",
+  "titulo": "Amanecer Pueblo Viejo, Facatativá",
+  "autor": "Sergio_Collazos",
+  "pagina": "https://freesound.org/people/Sergio_Collazos/sounds/518605/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "apagar": {
+  "id": 369964,
+  "archivo": "sonidos/sfx/apagar.mp3",
+  "titulo": "Old radio switch.wav",
+  "autor": "eneibol",
+  "pagina": "https://freesound.org/people/eneibol/sounds/369964/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_1": {
+  "id": 374327,
+  "archivo": "sonidos/instrumentos/piano_1.mp3",
+  "titulo": "Upright Piano - E#2 (Player_dyn3_rr1_010.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374327/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_2": {
+  "id": 374328,
+  "archivo": "sonidos/instrumentos/piano_2.mp3",
+  "titulo": "Upright Piano - A2 (Player_dyn3_rr1_012.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374328/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_3": {
+  "id": 374329,
+  "archivo": "sonidos/instrumentos/piano_3.mp3",
+  "titulo": "Upright Piano - C#3 (Player_dyn3_rr1_014.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374329/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_4": {
+  "id": 374330,
+  "archivo": "sonidos/instrumentos/piano_4.mp3",
+  "titulo": "Upright Piano - E#3 (Player_dyn3_rr1_016.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374330/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_5": {
+  "id": 374331,
+  "archivo": "sonidos/instrumentos/piano_5.mp3",
+  "titulo": "Upright Piano - A3 (Player_dyn3_rr1_018.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374331/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_6": {
+  "id": 374332,
+  "archivo": "sonidos/instrumentos/piano_6.mp3",
+  "titulo": "Upright Piano - C#4 (Player_dyn3_rr1_020.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374332/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_7": {
+  "id": 374333,
+  "archivo": "sonidos/instrumentos/piano_7.mp3",
+  "titulo": "Upright Piano - E#4 (Player_dyn3_rr1_022.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374333/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_8": {
+  "id": 374334,
+  "archivo": "sonidos/instrumentos/piano_8.mp3",
+  "titulo": "Upright Piano - A4 (Player_dyn3_rr1_024.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374334/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_9": {
+  "id": 374335,
+  "archivo": "sonidos/instrumentos/piano_9.mp3",
+  "titulo": "Upright Piano - C#5 (Player_dyn3_rr1_026.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374335/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "piano_10": {
+  "id": 374336,
+  "archivo": "sonidos/instrumentos/piano_10.mp3",
+  "titulo": "Upright Piano - E#5 (Player_dyn3_rr1_028.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/374336/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_1": {
+  "id": 372831,
+  "archivo": "sonidos/instrumentos/chelo_1.mp3",
+  "titulo": "Cello Section - vibrato sustain - C2 (susvib_C1_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372831/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_2": {
+  "id": 372835,
+  "archivo": "sonidos/instrumentos/chelo_2.mp3",
+  "titulo": "Cello Section - vibrato sustain - E2 (susvib_E1_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372835/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_3": {
+  "id": 372839,
+  "archivo": "sonidos/instrumentos/chelo_3.mp3",
+  "titulo": "Cello Section - vibrato sustain - F#2 (susvib_G1_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372839/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_4": {
+  "id": 372829,
+  "archivo": "sonidos/instrumentos/chelo_4.mp3",
+  "titulo": "Cello Section - vibrato sustain - B2 (susvib_B1_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372829/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_5": {
+  "id": 372833,
+  "archivo": "sonidos/instrumentos/chelo_5.mp3",
+  "titulo": "Cello Section - vibrato sustain - D3 (susvib_D2_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372833/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_6": {
+  "id": 372837,
+  "archivo": "sonidos/instrumentos/chelo_6.mp3",
+  "titulo": "Cello Section - vibrato sustain - E#3 (susvib_F2_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372837/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_7": {
+  "id": 372832,
+  "archivo": "sonidos/instrumentos/chelo_7.mp3",
+  "titulo": "Cello Section - vibrato sustain - C4 (susvib_C3_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372832/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "chelo_8": {
+  "id": 372836,
+  "archivo": "sonidos/instrumentos/chelo_8.mp3",
+  "titulo": "Cello Section - vibrato sustain - E4 (susvib_E3_v3_1.wav)",
+  "autor": "sgossner",
+  "pagina": "https://freesound.org/people/sgossner/sounds/372836/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "corren": {
+  "id": 480674,
+  "archivo": "sonidos/sfx/corren.mp3",
+  "titulo": "R26-12-Many People Run then Walk on Hard Surface.wav",
+  "autor": "craigsmith",
+  "pagina": "https://freesound.org/people/craigsmith/sounds/480674/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "cascos": {
+  "id": 437104,
+  "archivo": "sonidos/sfx/cascos.mp3",
+  "titulo": "G38-09-Several Horses Galloping.wav",
+  "autor": "craigsmith",
+  "pagina": "https://freesound.org/people/craigsmith/sounds/437104/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "silla": {
+  "id": 188204,
+  "archivo": "sonidos/sfx/silla.mp3",
+  "titulo": "Wooden chair, slide scrape on wood floor.wav",
+  "autor": "SpliceSound",
+  "pagina": "https://freesound.org/people/SpliceSound/sounds/188204/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "tranvia": {
+  "id": 616611,
+  "archivo": "sonidos/sfx/tranvia.mp3",
+  "titulo": "120731 Streetcar pass, binaural, Toronto.wav",
+  "autor": "TRP",
+  "pagina": "https://freesound.org/people/TRP/sounds/616611/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ },
+ "acera": {
+  "id": 334457,
+  "archivo": "sonidos/sfx/acera.mp3",
+  "titulo": "Two people's footsteps walking on a wet cement sidewalk.mp3",
+  "autor": "evsecrets",
+  "pagina": "https://freesound.org/people/evsecrets/sounds/334457/",
+  "licencia": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "comprobada": "2026-12-18"
+ }
+}

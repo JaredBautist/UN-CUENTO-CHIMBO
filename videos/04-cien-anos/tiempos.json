@@ -1,0 +1,56 @@
+{
+ "voz": "videos/04-cien-anos/audio/voz-diego.wav",
+ "total": 56.11,
+ "escenas": [
+  {
+   "escena": 1,
+   "inicio": 0,
+   "duracion": 6.29
+  },
+  {
+   "escena": 2,
+   "inicio": 6.29,
+   "duracion": 2.26
+  },
+  {
+   "escena": 3,
+   "inicio": 8.55,
+   "duracion": 5.86
+  },
+  {
+   "escena": 4,
+   "inicio": 14.41,
+   "duracion": 4.69
+  },
+  {
+   "escena": 5,
+   "inicio": 19.1,
+   "duracion": 5.2
+  },
+  {
+   "escena": 6,
+   "inicio": 24.3,
+   "duracion": 6.87
+  },
+  {
+   "escena": 7,
+   "inicio": 31.17,
+   "duracion": 9.03
+  },
+  {
+   "escena": 8,
+   "inicio": 40.2,
+   "duracion": 5.13
+  },
+  {
+   "escena": 9,
+   "inicio": 45.33,
+   "duracion": 3.53
+  },
+  {
+   "escena": 10,
+   "inicio": 48.86,
+   "duracion": 7.25
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #d9c8a2; }
+    .s07-full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+    .s07-full .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    .s07-full .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .s07-vin { z-index: 20; }
+    .s07-tit { top: 330px; left: 60px; width: 960px; font-size: 104px; }
+    .s07-sub { top: 462px; left: 110px; width: 820px; font-size: 44px; line-height: 1.18; font-weight: 600; }
+    .s07-tag { position: absolute; z-index: 60; font-family: Oswald, sans-serif; font-weight: 700; font-size: 30px; line-height: 38px; letter-spacing: .03em; color: #fbf7ee; background: rgba(43,33,24,.86); padding: 0 12px; border-radius: 4px; white-space: nowrap; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div id="s07-mapa" class="s07-full" style="z-index:1">
+      <div id="s07-mcam" class="s07-full">
+        <div id="s07-papel" class="actores"></div>
+        <div id="s07-col" class="actores"></div>
+        <div id="s07-puntos" class="actores"></div>
+        <div class="s07-tag" data-layout-allow-overlap id="s07-g1">FARC · 1964-66</div>
+        <div class="s07-tag" data-layout-allow-overlap id="s07-g2">ELN · 1964-65</div>
+        <div class="s07-tag" data-layout-allow-overlap id="s07-g3">EPL · 1967</div>
+        <div class="s07-tag" data-layout-allow-overlap id="s07-g4">M-19 · 1970-74</div>
+      </div>
+    </div>
+    <!-- viñetas de paisaje (sin personas armadas, sin símbolos) -->
+    <div id="s07-va" class="s07-full s07-vin"><div id="s07-va-cam" class="s07-full"></div></div>
+    <div id="s07-vb" class="s07-full s07-vin"><div id="s07-vb-cam" class="s07-full"></div></div>
+    <div id="s07-vc" class="s07-full s07-vin"><div id="s07-vc-cam" class="s07-full"></div></div>
+    <div id="s07-vd" class="s07-full s07-vin"><div id="s07-vd-cam" class="s07-full"></div></div>
+    <div id="s07-t1" class="ucc-tit s07-tit">FARC · 1964-66</div>
+    <div id="s07-s1" class="ucc-sub s07-sub">Marquetalia, sur del Tolima · origen liberal, luego comunista · nombre en 1966</div>
+    <div id="s07-t2" class="ucc-tit s07-tit">ELN · 1964-65</div>
+    <div id="s07-s2" class="ucc-sub s07-sub">Simacota, Santander · modelo cubano</div>
+    <div id="s07-t3" class="ucc-tit s07-tit">EPL · 1967</div>
+    <div id="s07-s3" class="ucc-sub s07-sub">Alto Sinú y San Jorge, Córdoba · maoísta</div>
+    <div id="s07-t4" class="ucc-tit s07-tit">M-19 · 1970-74</div>
+    <div id="s07-s4" class="ucc-sub s07-sub">elecciones del 19 de abril de 1970; el fraude nunca se probó ni se descartó</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s07-' + s);
+      const root = $('mapa').parentElement, D = UCC.dur(root, 14.37), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): Nacen cuatro guerrillas .28–1.5 · Las FARC 1.83 · sur del Tolima 2.64–3.72 · El ELN 3.97–5.86 · en Santander 6.0–6.81
+      //   · El EPL 7.08–8.76 · en Córdoba 8.89–9.58 · Y el M-19 9.91–11.01 · tras unas elecciones … fraude 11.31–14.21
+      const P = UCC.proy({ lon0: -75.9, lat0: 8.0, x0: 330, y0: 705, k: 56 });
+      const LG = UCC.GEO.lugares;
+      // ---------- mapa de papel ----------
+      let g = ''; for (let lon = -80; lon <= -66; lon += 2) { const [x] = P(0, lon); g += `M${x} 0 V1920 `; } for (let lat = -6; lat <= 14; lat += 2) { const [, y] = P(lat, 0); g += `M0 ${y} H1080 `; }
+      $('papel').innerHTML = `<svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="s07-p" cx=".45" cy=".45" r=".75"><stop offset="0" stop-color="#ecdfbf"/><stop offset="1" stop-color="#bfa97e"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#s07-p)"/><path d="${g}" stroke="#8a7656" stroke-width="1.3" opacity=".3"/></svg>`;
+      $('col').innerHTML = UCC.mapaColombia({ P, tierra: '#cdb68a', tinta: '#5b4630', mar: '#6f7f7c' });
+      const pts = [['marquetalia', 'g1'], ['simacota', 'g2'], ['altoSinu', 'g3'], ['bogota', 'g4']].map(([k, tg]) => { const [x, y] = P(LG[k][0], LG[k][1]); return { x, y, tg }; });
+      $('puntos').innerHTML = `<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="overflow:visible"><defs><radialGradient id="s07-gl"><stop offset="0" stop-color="#fbf7ee" stop-opacity=".9"/><stop offset="1" stop-color="#fbf7ee" stop-opacity="0"/></radialGradient></defs>${pts.map((p, i) => `<g id="s07-p${i + 1}"><circle class="halo" cx="${p.x}" cy="${p.y}" r="34" fill="url(#s07-gl)" opacity="0"/><circle class="aro" cx="${p.x}" cy="${p.y}" r="11" fill="#e9dcbc" stroke="#3b2a1c" stroke-width="3.5"/><circle class="luz" cx="${p.x}" cy="${p.y}" r="7" fill="#fbf7ee" opacity="0"/></g>`).join('')}</svg>`;
+      pts.forEach((p) => { const e = $(p.tg); e.style.left = (p.x + 20) + 'px'; e.style.top = (p.y - 19) + 'px'; tl.set(e, { opacity: 0 }, 0); });
+      pts.forEach((p, i) => tl.fromTo(`#s07-p${i + 1}`, { scale: 0, svgOrigin: `${p.x} ${p.y}` }, { scale: 1, duration: 0.3, ease: 'back.out(2)' }, 0.35 + i * 0.12));
+      // ---------- viñetas ----------
+      const V = {};
+      { // (a) sur del Tolima: cordillera con neblina, ranchos de bahareque, guadua y palmas de cera
+        const c = $('va-cam'); c.innerHTML = `<div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s07-a1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8a86"/><stop offset=".5" stop-color="#c3c4b2"/></linearGradient><filter id="s07-bl" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="22"/></filter></defs>
+          <rect width="1280" height="1920" fill="url(#s07-a1)"/><path d="M-20 820 L180 650 L330 720 L520 560 L700 690 L880 600 L1060 700 L1300 640 L1300 1300 L-20 1300 Z" fill="#7f8f86"/>
+          <path d="M-20 900 L220 780 L420 840 L640 740 L860 830 L1100 770 L1300 820 L1300 1300 L-20 1300 Z" fill="#66786a"/><g filter="url(#s07-bl)" fill="#eeeee4" opacity=".6"><ellipse cx="380" cy="800" rx="340" ry="40"/><ellipse cx="980" cy="760" rx="340" ry="36"/></g>
+          <path d="M-20 1010 C200 960 500 930 760 950 C980 966 1150 930 1300 940 L1300 1920 L-20 1920 Z" fill="#4f6446"/><path d="M-20 1250 C300 1210 800 1240 1300 1200 L1300 1920 L-20 1920 Z" fill="#435739"/></svg></div><div class="actores" id="s07-va-esc"></div><div class="capa" id="s07-va-niebla"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><g filter="url(#s07-bl)" fill="#f2f1e8" opacity=".5"><ellipse cx="300" cy="960" rx="380" ry="40"/><ellipse cx="1000" cy="900" rx="300" ry="34"/></g></svg></div>`;
+        const e = $('va-esc');
+        [[560, 930, 0.62, 2], [700, 940, 0.5, 5], [190, 960, 0.55, 8]].forEach(([x, y, k, s]) => UCC.poner(e, UCC.palmaCera({ h: 620, seed: s, tronco: '#d6d0c0', hoja: '#5d7a56' }), x, y, k, 1));
+        UCC.poner(e, UCC.rancho({ w: 260 }), 330, 1000, 0.95, 3); UCC.poner(e, UCC.rancho({ w: 200, seed: 7, pared: '#cdbfa4' }), 640, 975, 0.7, 2);
+        UCC.poner(e, UCC.cercaGuadua({ w: 460, h: 70, n: 6 }), 300, 1090, 1, 4);
+        V.a = { el: $('va'), cam: c, anim: (t0, d) => { tl.fromTo('#s07-va-niebla', { x: -40 }, { x: 40, duration: d, ease: 'none' }, t0); } };
+      }
+      { // (b) Santander: plaza de pueblo con iglesia blanca al amanecer, casas de tapia pisada y teja
+        const c = $('vb-cam'); c.innerHTML = `<div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s07-b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d5868"/><stop offset=".33" stop-color="#9c8f92"/><stop offset=".48" stop-color="#d2bfae"/></linearGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s07-b1)"/><path d="M-20 860 L200 720 L420 800 L640 690 L880 790 L1100 720 L1300 780 L1300 1300 L-20 1300 Z" fill="#6f7466"/><path d="M-20 920 L300 830 L600 880 L900 820 L1300 870 L1300 1300 L-20 1300 Z" fill="#5d6656"/>
+          <path d="M-20 1000 H1300 V1920 H-20 Z" fill="#b6a68a"/><g stroke="#9a8a6e" stroke-width="3" opacity=".6"><path d="M-20 1080 H1300 M-20 1200 H1300 M-20 1360 H1300 M200 1000 L80 1920 M640 1000 L640 1920 M1080 1000 L1200 1920"/></g></svg></div><div class="actores" id="s07-vb-esc"></div>`;
+        const e = $('vb-esc');
+        UCC.poner(e, UCC.iglesia({ color: '#f2eee4', sombra: '#d3cbb9' }), 540, 1010, 0.95, 2);
+        UCC.poner(e, UCC.casa({ w: 260, h: 130, color: '#e9dcc4', techo: 'teja' }), 150, 1012, 1, 3); UCC.poner(e, UCC.casa({ w: 240, h: 120, color: '#e2d2b4', techo: 'teja', puerta: '#4a5a3a' }), 920, 1012, 1, 3);
+        UCC.poner(e, UCC.arbol({ w: 220, seed: 5, hoja: '#4f6a3c', luz: '#6a8650' }), 300, 1060, 1, 4);
+        V.b = { el: $('vb'), cam: c, anim: () => {} };
+      }
+      { // (c) Córdoba: río ancho, ceibas y potreros al calor
+        const c = $('vc-cam'); c.innerHTML = `<div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s07-c1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9b6a2"/><stop offset=".45" stop-color="#e2d8bc"/></linearGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s07-c1)"/><path d="M-20 860 C300 850 800 866 1300 852 L1300 1300 L-20 1300 Z" fill="#8e9a64"/>
+          <path d="M-20 930 C300 910 700 950 1300 920 L1300 1080 C800 1110 300 1060 -20 1090 Z" fill="#8f8763"/><g class="rio" stroke="#d8d2b6" stroke-width="4" opacity=".55" fill="none"><path d="M100 980 q40 -8 80 0 M400 1010 q50 -8 100 0 M760 970 q40 -8 80 0 M980 1040 q50 -8 100 0 M240 1060 q40 -8 80 0"/></g>
+          <path d="M-20 1080 C300 1060 800 1100 1300 1070 L1300 1920 L-20 1920 Z" fill="#9ba15e"/><path d="M-20 1300 C400 1280 800 1310 1300 1290 L1300 1920 L-20 1920 Z" fill="#879050"/></svg></div><div class="actores" id="s07-vc-esc"></div>`;
+        const e = $('vc-esc');
+        UCC.poner(e, UCC.ceiba({ tronco: '#8b8172', hoja: '#56743c', hoja2: '#6d8c48', luz: '#8aa55c' }), 260, 930, 0.75, 2); UCC.poner(e, UCC.ceiba({}), 880, 880, 0.4, 1);
+        UCC.poner(e, UCC.choza({ w: 200 }), 650, 900, 0.6, 1);
+        const vaca = (x, y, k) => UCC.poner(e, `<svg width="120" height="80" viewBox="0 0 120 80"><g fill="#efebe0"><path d="M18 26 C30 16 80 16 94 22 L100 12 L104 20 C114 24 118 34 112 40 C106 42 100 38 96 38 L92 50 L90 76 L84 76 L82 52 L36 52 L34 76 L28 76 L26 50 C18 46 14 36 18 26 Z"/><path d="M60 20 C64 10 74 12 76 20 Z" fill="#dcd6c6"/></g></svg>`, x, y, k, 3);
+        vaca(480, 1200, 0.9); vaca(640, 1230, 1); vaca(160, 1250, 0.95);
+        V.c = { el: $('vc'), cam: c, anim: (t0, d) => tl.fromTo(c.querySelector('.rio'), { x: -20 }, { x: 30, duration: d, ease: 'none' }, t0) };
+      }
+      { // (d) Bogotá de noche, 1970, en azul frío: calendario, urna de madera y televisor en blanco y negro
+        const c = $('vd-cam'); c.innerHTML = `<div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><rect width="1280" height="1920" fill="#253445"/><rect y="1000" width="1280" height="920" fill="#1b2633"/>
+          <rect x="190" y="590" width="400" height="330" fill="#101a28"/><path d="M190 860 L300 740 L360 770 L430 690 L520 760 L590 730 L590 920 L190 920 Z" fill="#0b121c"/>
+          <g fill="#c9d4dc" opacity=".8">${Array.from({ length: 26 }, (_, i) => `<circle cx="${200 + (i * 73) % 390}" cy="${880 + (i * 37) % 36}" r="2.4"/>`).join('')}</g><circle cx="455" cy="690" r="3" fill="#dfe6ea"/>
+          <rect x="182" y="582" width="416" height="346" fill="none" stroke="#3c4c5c" stroke-width="16"/><path d="M390 590 V920 M190 755 H590" stroke="#3c4c5c" stroke-width="10"/>
+          <rect x="100" y="1000" width="760" height="26" fill="#3a4654"/><rect x="100" y="1026" width="760" height="60" fill="#2c3744"/></svg></div><div class="actores" id="s07-vd-esc"></div>`;
+        const e = $('vd-esc');
+        const tv = UCC.poner(e, UCC.televisor({ mueble: '#4b4238' }), 590, 1230, 1.0, 3);
+        UCC.poner(e, UCC.urna({ madera: '#6e4c30' }), 300, 1004, 0.95, 3);
+        const cal = UCC.calendario(e, { x: 650, y: 680, w: 180, z: 2 });
+        V.d = { el: $('vd'), cam: c, tv, cal };
+      }
+      // ---------- secuencia: punto, viñeta, rótulo que queda chico en su punto ----------
+      const seq = [
+        { i: 1, v: 'a', luz: 1.83, tIn: 1.6, rev: 1.98, cierra: 3.55 },
+        { i: 2, v: 'b', luz: 3.97, tIn: 4.02, rev: 4.4, cierra: 6.6 },
+        { i: 3, v: 'c', luz: 7.08, tIn: 7.12, rev: 7.4, cierra: 9.4 },
+        { i: 4, v: 'd', luz: 9.91, tIn: 9.96, rev: 10.2, cierra: 13.4 },
+      ];
+      Object.values(V).forEach((v) => tl.set(v.el, { clipPath: 'circle(0px at 540px 960px)', opacity: 0 }, 0));
+      tl.set('#s07-mcam', { transformOrigin: '0px 0px', x: 0, y: 0, scale: 1 }, 0);
+      tl.fromTo('#s07-mcam', { scale: 1.06 }, { scale: 1, duration: 1.6, ease: 'sine.out' }, 0);
+      seq.forEach((s) => {
+        const p = pts[s.i - 1], v = V[s.v], gp = `#s07-p${s.i}`, Z = 2.6;
+        tl.to(`${gp} .luz`, { opacity: 1, duration: 0.15 }, s.luz); tl.to(`${gp} .halo`, { opacity: 1, duration: 0.25 }, s.luz);
+        tl.fromTo(`${gp} .halo`, { scale: 0.4, svgOrigin: `${p.x} ${p.y}` }, { scale: 1.3, duration: 0.5, ease: 'sine.out' }, s.luz);
+        UCC.rotulo(tl, `#s07-t${s.i}`, s.tIn, null, { din: 0.28 }); UCC.rotulo(tl, `#s07-s${s.i}`, s.tIn + 0.14, null, { din: 0.3 });
+        // zoom al punto y la viñeta se abre desde él
+        tl.to('#s07-mcam', { x: 540 - p.x * Z, y: 900 - p.y * Z, scale: Z, duration: 0.42, ease: 'power2.in' }, s.rev - 0.05);
+        tl.set(v.el, { opacity: 1, clipPath: `circle(0px at 540px 900px)` }, s.rev + 0.2);
+        tl.to(v.el, { clipPath: `circle(1300px at 540px 900px)`, duration: 0.45, ease: 'power2.out' }, s.rev + 0.2);
+        tl.fromTo(v.cam, { scale: 1.3, transformOrigin: '540px 760px' }, { scale: 1.17, duration: s.cierra - s.rev, ease: 'sine.out' }, s.rev + 0.2);
+        if (v.anim) v.anim(s.rev, s.cierra - s.rev + 0.4);
+        // vuelta al mapa
+        tl.to(v.el, { clipPath: `circle(0px at 540px 900px)`, duration: 0.36, ease: 'power2.in' }, s.cierra);
+        tl.set(v.el, { opacity: 0 }, s.cierra + 0.37);
+        tl.to('#s07-mcam', { x: 0, y: 0, scale: 1, duration: 0.42, ease: 'power2.out' }, s.cierra + 0.3);
+        // el rótulo grande baja a su punto y se queda chico
+        const tt = `#s07-t${s.i}`, fin = s.cierra + 0.04;
+        tl.to(tt, { x: p.x + 110 - 540, y: p.y - 385, scale: 0.3, opacity: 0, duration: 0.3, ease: 'power2.in' }, fin);
+        tl.to(`#s07-s${s.i}`, { opacity: 0, filter: 'blur(8px)', duration: 0.22, ease: 'power2.in' }, fin + 0.12);
+        tl.fromTo(`#s07-g${s.i}`, { opacity: 0, x: -8 }, { opacity: 1, x: 0, duration: 0.25, ease: 'power2.out' }, s.cierra + 0.55);
+      });
+      // (d): el calendario pasa hojas y se detiene en 19 ABRIL 1970; el televisor titila en blanco y negro
+      const d = V.d, cal = d.cal; cal.poner(tl, 0, '12', 'ABRIL', '1970');
+      ['13', '14', '15', '16', '17', '18', '19'].forEach((n, k) => {
+        const t = 10.6 + k * 0.13; const hoja = UCC.h('div', '', cal.el, 'position:absolute;left:8px;top:22px;width:204px;height:220px;background:#f3efe4;border-radius:4px;z-index:3;opacity:0');
+        tl.set(hoja, { opacity: 1 }, t); tl.to(hoja, { y: -60, rotation: -14, opacity: 0, duration: 0.2, ease: 'power1.in' }, t); cal.poner(tl, t, n, 'ABRIL', '1970');
+      });
+      tl.fromTo(cal.el, { rotation: 0 }, { keyframes: { rotation: [0, -1.5, 1, 0] }, duration: 0.3 }, 11.55);
+      const pan = d.tv.querySelector('.tv-pantalla'), lin = d.tv.querySelector('.tv-lineas'), rr = UCC.rng(70);
+      for (let t = 10.2; t < 13.8; t += 1 / 12) { tl.set(pan, { opacity: 0.75 + rr() * 0.25 }, t); tl.set(lin, { y: Math.round(rr() * 8) }, t); }
+      // al final se ven los cuatro juntos
+      tl.to('#s07-mcam', { scale: 1.03, x: -16, y: -28, duration: D - 13.95, ease: 'sine.out' }, 13.95);
+      UCC.velo(root, { desde: 200, hasta: 640, fuerza: 0.72 });
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s07'] = tl;
+    })();
+  </script>
+</template>

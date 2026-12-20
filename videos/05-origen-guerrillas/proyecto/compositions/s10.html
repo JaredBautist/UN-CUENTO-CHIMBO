@@ -1,0 +1,81 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #93aebd; }
+    #s10-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s10-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s10-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s10-tit, #s10-canal { top: 330px; left: 90px; width: 900px; font-size: 96px; line-height: 1.12; }
+    #s10-canal span { display: block; font-family: 'EB Garamond', serif; font-style: italic; text-transform: none; font-size: 60px; font-weight: 600; margin-top: 6px; }
+    #s10-nota { top: 578px; left: 110px; width: 820px; font-size: 38px; line-height: 1.2; font-weight: 600; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
+    <div id="s10-cam">
+      <div id="s10-cielo" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs>
+        <linearGradient id="s10-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93aebd"/><stop offset=".33" stop-color="#bccbcf"/><stop offset=".5" stop-color="#e2ddcc"/><stop offset=".56" stop-color="#ece5d2"/></linearGradient></defs>
+        <rect width="1280" height="1920" fill="url(#s10-g)"/></svg></div>
+      <div id="s10-lejos" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920">
+        <path d="M-40 860 L120 740 L260 790 L420 690 L560 760 L700 680 L860 770 L1000 720 L1150 790 L1320 740 L1320 1100 L-40 1100 Z" fill="#8fa3a2"/>
+        <path d="M-40 900 L160 820 L330 870 L520 800 L700 860 L900 810 L1100 870 L1320 830 L1320 1100 L-40 1100 Z" fill="#6f8a7e"/></svg></div>
+      <div id="s10-niebla1" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><filter id="s10-b" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="26"/></filter></defs>
+        <g filter="url(#s10-b)" fill="#d9d3c8" opacity=".25"><ellipse cx="300" cy="760" rx="300" ry="40"/><ellipse cx="900" cy="740" rx="340" ry="36"/><ellipse cx="620" cy="830" rx="420" ry="40"/></g></svg></div>
+      <div id="s10-medio" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920">
+        <path d="M-40 960 C120 900 260 870 420 880 C600 890 760 860 940 900 C1080 930 1200 900 1320 920 L1320 1200 L-40 1200 Z" fill="#58784f"/></svg></div>
+      <div id="s10-palmas" class="capa"></div>
+      <div id="s10-niebla2" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><g filter="url(#s10-b)" fill="#f2efe6" opacity=".2"><ellipse cx="200" cy="930" rx="360" ry="44"/><ellipse cx="1000" cy="910" rx="380" ry="40"/></g></svg></div>
+      <div id="s10-rancho" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><linearGradient id="s10-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5c38"/><stop offset="1" stop-color="#5e3d24"/></linearGradient></defs>
+        <path d="M-20 0 H1100 V210 C1000 236 900 222 800 240 C700 226 600 244 500 232 C400 246 300 228 200 244 C100 230 40 240 -20 232 Z" fill="#2a2420"/>
+        <g stroke="#3d342c" stroke-width="3" opacity=".8">
+          <path d="M40 180 L60 236 M120 176 L128 240 M220 180 L214 244 M320 172 L330 232 M420 178 L414 242 M520 172 L526 232 M620 176 L616 240 M720 170 L730 236 M820 178 L812 240 M920 172 L930 230 M1020 176 L1014 234"/></g>
+        <rect x="-10" y="226" width="1100" height="16" fill="#4a3a2c"/>
+        <path d="M40 240 L92 240 L96 1030 L36 1030 Z" fill="#5a4330"/><path d="M76 240 L92 240 L96 1030 L80 1030 Z" fill="#3e2d20"/>
+        <path d="M988 240 L1040 240 L1046 1030 L984 1030 Z" fill="#5a4330"/>
+        <path d="M-20 1010 H1100 V1920 H-20 Z" fill="#2b221c"/>
+        <path d="M-20 998 L1100 998 L1100 1036 L-20 1036 Z" fill="url(#s10-m)"/><path d="M-20 994 H1100 V1004 H-20 Z" fill="#a8784a"/>
+        <path d="M-20 1036 H1100 V1080 H-20 Z" fill="#4a3220"/>
+        <g stroke="#6b4a2e" stroke-width="2" opacity=".6"><path d="M-20 1016 C300 1012 700 1022 1100 1014"/></g>
+        <path d="M-20 1080 H1100 V1150 H-20 Z" fill="#3c2a1c"/><g stroke="#2a1d14" stroke-width="3"><path d="M-20 1112 H1100"/></g><path d="M60 1150 L70 1560 L98 1560 L92 1150 Z M980 1150 L984 1560 L1012 1560 L1008 1150 Z" fill="#3a2a1e"/><path d="M-20 1540 C300 1520 700 1550 1100 1530 V1920 H-20 Z" fill="#3a2d22"/><g fill="#463729" opacity=".7"><ellipse cx="200" cy="1640" rx="90" ry="10"/><ellipse cx="640" cy="1720" rx="140" ry="12"/><ellipse cx="420" cy="1820" rx="110" ry="9"/></g></svg></div>
+      <div id="s10-mesa" class="actores"></div>
+    </div>
+    <div id="s10-tit" class="ucc-tit">¿Te lo enseñaron<br>en el colegio?</div>
+    <div id="s10-canal" class="ucc-tit">Un Cuento Chimbo<span>síguenos</span></div>
+    <div id="s10-nota" class="ucc-sub">Fuentes: Guzmán, Fals Borda y Umaña (1962) · Comisión de la Verdad (2022) · CNMH</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s10-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 4.95);
+      const tl = gsap.timeline({ paused: true });
+      // voz: Antes .05 · guerrillas .55 · sesenta 1.25 · Colombia 2.16 · doscientos 3.23 · mil 3.61 · muertos 3.99–4.67
+      // palmas de cera en la loma de en medio (silueta al atardecer)
+      const pl = $('palmas');
+      [[170, 905, 0.62, 1], [300, 892, 0.5, 2], [520, 885, 0.7, 3], [690, 880, 0.46, 4], [880, 892, 0.58, 5], [1060, 905, 0.66, 6], [1180, 912, 0.42, 7]].forEach(([x, y, k, s]) =>
+        UCC.poner(pl, UCC.palmaCera({ h: 620, seed: s, tronco: '#d9d3c4', hoja: '#5b7d52' }), x, y, k, 1));
+      // mesa del rancho: radio de tubos, vela y sombrero colgado del horcón
+      const me = $('mesa');
+      const rad = UCC.poner(me, UCC.radio({}), 400, 1004, 0.98, 3);
+      const vel = UCC.poner(me, UCC.vela({ h: 60 }), 690, 1004, 1.25, 3);
+      const som = UCC.poner(me, UCC.sombreroColgado({}), 70, 836, 0.9, 4);
+      UCC.poner(me, UCC.taburete({ w: 170 }), 300, 1660, 1.25, 2);
+      UCC.poner(me, '<svg width="160" height="200" viewBox="0 0 160 200"><ellipse cx="80" cy="196" rx="64" ry="6" fill="rgba(0,0,0,.3)"/><path d="M58 10 H102 V30 C140 50 150 110 130 160 C118 186 100 196 80 196 C60 196 42 186 30 160 C10 110 20 50 58 30 Z" fill="#8a4e2e"/><path d="M100 30 C140 50 150 110 130 160 C118 186 100 196 80 196 C112 170 124 90 100 30 Z" fill="#6a3a22"/><rect x="54" y="4" width="52" height="10" rx="4" fill="#a0623a"/><path d="M40 90 C70 100 100 100 128 90" stroke="#c98a5a" stroke-width="4" fill="none" opacity=".6"/></svg>', 700, 1680, 1.1, 2);
+      // voz (relativa): ¿Te lo enseñaron en el colegio? .27–1.6 · Cuéntanos con respeto 1.9–3.0
+      // el radio se apaga despacio
+      const dial = rad.querySelector('.rd-dial'), halo = rad.querySelector('.rd-halo'), ag = rad.querySelector('.rd-aguja');
+      tl.set(dial, { opacity: 1 }, 0); tl.set(halo, { opacity: 0.5 }, 0);
+      tl.to(dial, { opacity: 0.12, duration: 1.6, ease: 'power2.inOut' }, 0.6); tl.to(halo, { opacity: 0, duration: 1.4, ease: 'power2.inOut' }, 0.6);
+      tl.fromTo(ag, { x: 10 }, { x: 4, duration: 1.2, ease: 'sine.inOut' }, 0.4);
+      tl.set(vel, { opacity: 0 }, 0); // de día no hay vela
+      tl.fromTo(som, { rotation: 1, transformOrigin: '80px 4px' }, { rotation: -1, duration: D, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#s10-niebla1', { x: -20 }, { x: 40, duration: D, ease: 'none' }, 0);
+      tl.fromTo('#s10-niebla2', { x: 30 }, { x: -40, duration: D, ease: 'none' }, 0);
+      // la cámara se aleja hacia la cordillera despejada
+      UCC.camara(tl, D, cam, { scale: 1.3, transformOrigin: '400px 880px' }, { scale: 1.0 }, [['#s10-lejos', -10, -6, 0], ['#s10-medio', -18, -8, 0], ['#s10-palmas', -26, -10, 0]], 'sine.out');
+      UCC.rotulo(tl, '#s10-tit', 0.18, 2.35, { din: 0.3 }); UCC.rotulo(tl, '#s10-nota', 0.3, null, { din: 0.4 }); UCC.rotulo(tl, '#s10-canal', 2.5, null, { din: 0.35 });
+      UCC.velo(root, { desde: 250, hasta: 780, fuerza: 0.88, color: '24,28,30' });
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s10'] = tl;
+    })();
+  </script>
+</template>

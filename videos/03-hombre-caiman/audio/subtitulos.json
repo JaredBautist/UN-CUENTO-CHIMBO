@@ -1,0 +1,1078 @@
+{
+ "fuente": "videos/03-hombre-caiman/audio/voz-diego.words.json",
+ "texto_revisado_contra": "02-guion.md",
+ "estilo": {
+  "color": "#fbf7ee",
+  "borde": "#000",
+  "clave": "#f0b46a",
+  "zona_y": [
+   1020,
+   1260
+  ]
+ },
+ "bloques": [
+  {
+   "inicio": 0.299,
+   "fin": 1.344,
+   "texto": "Cabeza de hombre,",
+   "palabras": [
+    {
+     "texto": "Cabeza",
+     "inicio": 0.299,
+     "fin": 0.64,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 0.725,
+     "fin": 0.853,
+     "clave": true
+    },
+    {
+     "texto": "hombre,",
+     "inicio": 0.896,
+     "fin": 1.344,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 1.536,
+   "fin": 2.603,
+   "texto": "cuerpo de caimán.",
+   "palabras": [
+    {
+     "texto": "cuerpo",
+     "inicio": 1.536,
+     "fin": 1.877,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 1.92,
+     "fin": 2.005,
+     "clave": false
+    },
+    {
+     "texto": "caimán.",
+     "inicio": 2.048,
+     "fin": 2.603,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 2.816,
+   "fin": 3.328,
+   "texto": "Y salió en",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 2.816,
+     "fin": 2.901,
+     "clave": false
+    },
+    {
+     "texto": "salió",
+     "inicio": 2.944,
+     "fin": 3.243,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 3.285,
+     "fin": 3.328,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 3.371,
+   "fin": 4.459,
+   "texto": "el periódico.",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 3.371,
+     "fin": 3.413,
+     "clave": false
+    },
+    {
+     "texto": "periódico.",
+     "inicio": 3.456,
+     "fin": 4.459,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 4.992,
+   "fin": 5.845,
+   "texto": "Cuenta la leyenda",
+   "palabras": [
+    {
+     "texto": "Cuenta",
+     "inicio": 4.992,
+     "fin": 5.291,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 5.333,
+     "fin": 5.461,
+     "clave": false
+    },
+    {
+     "texto": "leyenda",
+     "inicio": 5.504,
+     "fin": 5.845,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 5.888,
+   "fin": 6.613,
+   "texto": "que en Plato,",
+   "palabras": [
+    {
+     "texto": "que",
+     "inicio": 5.888,
+     "fin": 6.016,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 6.059,
+     "fin": 6.101,
+     "clave": false
+    },
+    {
+     "texto": "Plato,",
+     "inicio": 6.144,
+     "fin": 6.613,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 6.741,
+   "fin": 8.533,
+   "texto": "Magdalena, Saúl Montenegro,",
+   "palabras": [
+    {
+     "texto": "Magdalena,",
+     "inicio": 6.741,
+     "fin": 7.403,
+     "clave": false
+    },
+    {
+     "texto": "Saúl",
+     "inicio": 7.509,
+     "fin": 7.851,
+     "clave": false
+    },
+    {
+     "texto": "Montenegro,",
+     "inicio": 7.893,
+     "fin": 8.533,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 8.661,
+   "fin": 9.835,
+   "texto": "pescador chismoso,",
+   "palabras": [
+    {
+     "texto": "pescador",
+     "inicio": 8.661,
+     "fin": 9.088,
+     "clave": false
+    },
+    {
+     "texto": "chismoso,",
+     "inicio": 9.173,
+     "fin": 9.835,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 10.027,
+   "fin": 10.837,
+   "texto": "espiaba a las",
+   "palabras": [
+    {
+     "texto": "espiaba",
+     "inicio": 10.027,
+     "fin": 10.624,
+     "clave": false
+    },
+    {
+     "texto": "a",
+     "inicio": 10.667,
+     "fin": 10.709,
+     "clave": false
+    },
+    {
+     "texto": "las",
+     "inicio": 10.752,
+     "fin": 10.837,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 10.88,
+   "fin": 11.795,
+   "texto": "bañistas del río.",
+   "palabras": [
+    {
+     "texto": "bañistas",
+     "inicio": 10.88,
+     "fin": 11.264,
+     "clave": true
+    },
+    {
+     "texto": "del",
+     "inicio": 11.307,
+     "fin": 11.435,
+     "clave": false
+    },
+    {
+     "texto": "río.",
+     "inicio": 11.477,
+     "fin": 11.795,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 11.857,
+   "fin": 12.625,
+   "texto": "Un brujo de la",
+   "palabras": [
+    {
+     "texto": "Un",
+     "inicio": 11.857,
+     "fin": 12.07,
+     "clave": false
+    },
+    {
+     "texto": "brujo",
+     "inicio": 12.113,
+     "fin": 12.412,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 12.454,
+     "fin": 12.497,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 12.54,
+     "fin": 12.625,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 12.668,
+   "fin": 13.478,
+   "texto": "Alta Guajira le",
+   "palabras": [
+    {
+     "texto": "Alta",
+     "inicio": 12.668,
+     "fin": 12.838,
+     "clave": false
+    },
+    {
+     "texto": "Guajira",
+     "inicio": 12.924,
+     "fin": 13.307,
+     "clave": false
+    },
+    {
+     "texto": "le",
+     "inicio": 13.393,
+     "fin": 13.478,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 13.521,
+   "fin": 14.609,
+   "texto": "dio dos pócimas:",
+   "palabras": [
+    {
+     "texto": "dio",
+     "inicio": 13.521,
+     "fin": 13.649,
+     "clave": false
+    },
+    {
+     "texto": "dos",
+     "inicio": 13.691,
+     "fin": 13.905,
+     "clave": false
+    },
+    {
+     "texto": "pócimas:",
+     "inicio": 13.947,
+     "fin": 14.609,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 14.801,
+   "fin": 16.316,
+   "texto": "roja para ser caimán,",
+   "palabras": [
+    {
+     "texto": "roja",
+     "inicio": 14.801,
+     "fin": 15.313,
+     "clave": false
+    },
+    {
+     "texto": "para",
+     "inicio": 15.355,
+     "fin": 15.526,
+     "clave": false
+    },
+    {
+     "texto": "ser",
+     "inicio": 15.569,
+     "fin": 15.697,
+     "clave": false
+    },
+    {
+     "texto": "caimán,",
+     "inicio": 15.739,
+     "fin": 16.316,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 16.508,
+   "fin": 17.788,
+   "texto": "blanca para volver.",
+   "palabras": [
+    {
+     "texto": "blanca",
+     "inicio": 16.508,
+     "fin": 16.977,
+     "clave": true
+    },
+    {
+     "texto": "para",
+     "inicio": 17.02,
+     "fin": 17.19,
+     "clave": false
+    },
+    {
+     "texto": "volver.",
+     "inicio": 17.233,
+     "fin": 17.788,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 18.044,
+   "fin": 18.726,
+   "texto": "Un amigo nuevo",
+   "palabras": [
+    {
+     "texto": "Un",
+     "inicio": 18.044,
+     "fin": 18.172,
+     "clave": false
+    },
+    {
+     "texto": "amigo",
+     "inicio": 18.214,
+     "fin": 18.427,
+     "clave": false
+    },
+    {
+     "texto": "nuevo",
+     "inicio": 18.47,
+     "fin": 18.726,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 18.769,
+   "fin": 19.494,
+   "texto": "se asustó y",
+   "palabras": [
+    {
+     "texto": "se",
+     "inicio": 18.769,
+     "fin": 18.854,
+     "clave": false
+    },
+    {
+     "texto": "asustó",
+     "inicio": 18.897,
+     "fin": 19.281,
+     "clave": true
+    },
+    {
+     "texto": "y",
+     "inicio": 19.409,
+     "fin": 19.494,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 19.537,
+   "fin": 20.454,
+   "texto": "regó la blanca:",
+   "palabras": [
+    {
+     "texto": "regó",
+     "inicio": 19.537,
+     "fin": 19.75,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 19.793,
+     "fin": 19.835,
+     "clave": false
+    },
+    {
+     "texto": "blanca:",
+     "inicio": 19.878,
+     "fin": 20.454,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 20.732,
+   "fin": 21.585,
+   "texto": "solo le salpicó",
+   "palabras": [
+    {
+     "texto": "solo",
+     "inicio": 20.732,
+     "fin": 20.988,
+     "clave": false
+    },
+    {
+     "texto": "le",
+     "inicio": 21.073,
+     "fin": 21.158,
+     "clave": false
+    },
+    {
+     "texto": "salpicó",
+     "inicio": 21.201,
+     "fin": 21.585,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 21.628,
+   "fin": 22.289,
+   "texto": "la cabeza.",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 21.628,
+     "fin": 21.67,
+     "clave": false
+    },
+    {
+     "texto": "cabeza.",
+     "inicio": 21.713,
+     "fin": 22.289,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 22.566,
+   "fin": 23.249,
+   "texto": "Solo su madre",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "inicio": 22.566,
+     "fin": 22.779,
+     "clave": false
+    },
+    {
+     "texto": "su",
+     "inicio": 22.822,
+     "fin": 22.95,
+     "clave": false
+    },
+    {
+     "texto": "madre",
+     "inicio": 22.993,
+     "fin": 23.249,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 23.334,
+   "fin": 23.867,
+   "texto": "lo cuidó,",
+   "palabras": [
+    {
+     "texto": "lo",
+     "inicio": 23.334,
+     "fin": 23.419,
+     "clave": false
+    },
+    {
+     "texto": "cuidó,",
+     "inicio": 23.462,
+     "fin": 23.867,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 24.017,
+   "fin": 25.456,
+   "texto": "hasta morir de tristeza.",
+   "palabras": [
+    {
+     "texto": "hasta",
+     "inicio": 24.017,
+     "fin": 24.273,
+     "clave": false
+    },
+    {
+     "texto": "morir",
+     "inicio": 24.316,
+     "fin": 24.572,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 24.657,
+     "fin": 24.7,
+     "clave": false
+    },
+    {
+     "texto": "tristeza.",
+     "inicio": 24.742,
+     "fin": 25.456,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 25.744,
+   "fin": 26.256,
+   "texto": "Y se dejó",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 25.744,
+     "fin": 25.829,
+     "clave": false
+    },
+    {
+     "texto": "se",
+     "inicio": 25.872,
+     "fin": 26.0,
+     "clave": false
+    },
+    {
+     "texto": "dejó",
+     "inicio": 26.042,
+     "fin": 26.256,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 26.298,
+   "fin": 26.81,
+   "texto": "llevar hasta",
+   "palabras": [
+    {
+     "texto": "llevar",
+     "inicio": 26.298,
+     "fin": 26.512,
+     "clave": false
+    },
+    {
+     "texto": "hasta",
+     "inicio": 26.597,
+     "fin": 26.81,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 26.853,
+   "fin": 27.977,
+   "texto": "Bocas de Ceniza.",
+   "palabras": [
+    {
+     "texto": "Bocas",
+     "inicio": 26.853,
+     "fin": 27.066,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 27.109,
+     "fin": 27.194,
+     "clave": true
+    },
+    {
+     "texto": "Ceniza.",
+     "inicio": 27.237,
+     "fin": 27.977,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 28.375,
+   "fin": 29.882,
+   "texto": "¿Lo del periódico?",
+   "palabras": [
+    {
+     "texto": "¿Lo",
+     "inicio": 28.375,
+     "fin": 28.858,
+     "clave": false
+    },
+    {
+     "texto": "del",
+     "inicio": 28.901,
+     "fin": 28.986,
+     "clave": false
+    },
+    {
+     "texto": "periódico?",
+     "inicio": 29.029,
+     "fin": 29.882,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 30.224,
+   "fin": 31.248,
+   "texto": "Virgilio Di Filippo",
+   "palabras": [
+    {
+     "texto": "Virgilio",
+     "inicio": 30.224,
+     "fin": 30.736,
+     "clave": false
+    },
+    {
+     "texto": "Di",
+     "inicio": 30.778,
+     "fin": 30.864,
+     "clave": true
+    },
+    {
+     "texto": "Filippo",
+     "inicio": 30.906,
+     "fin": 31.248,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 31.504,
+   "fin": 32.144,
+   "texto": "la publicó en",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 31.504,
+     "fin": 31.589,
+     "clave": false
+    },
+    {
+     "texto": "publicó",
+     "inicio": 31.632,
+     "fin": 31.93,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 32.058,
+     "fin": 32.144,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 32.186,
+   "fin": 32.656,
+   "texto": "la prensa de",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 32.186,
+     "fin": 32.229,
+     "clave": false
+    },
+    {
+     "texto": "prensa",
+     "inicio": 32.272,
+     "fin": 32.528,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 32.57,
+     "fin": 32.656,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 32.698,
+   "fin": 33.68,
+   "texto": "Barranquilla y le",
+   "palabras": [
+    {
+     "texto": "Barranquilla",
+     "inicio": 32.698,
+     "fin": 33.253,
+     "clave": true
+    },
+    {
+     "texto": "y",
+     "inicio": 33.381,
+     "fin": 33.552,
+     "clave": false
+    },
+    {
+     "texto": "le",
+     "inicio": 33.594,
+     "fin": 33.68,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 33.722,
+   "fin": 34.661,
+   "texto": "puso nombre.",
+   "palabras": [
+    {
+     "texto": "puso",
+     "inicio": 33.722,
+     "fin": 33.936,
+     "clave": false
+    },
+    {
+     "texto": "nombre.",
+     "inicio": 33.978,
+     "fin": 34.661,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 35.045,
+   "fin": 36.567,
+   "texto": "Peñaranda la volvió cumbia,",
+   "palabras": [
+    {
+     "texto": "Peñaranda",
+     "inicio": 35.045,
+     "fin": 35.6,
+     "clave": true
+    },
+    {
+     "texto": "la",
+     "inicio": 35.642,
+     "fin": 35.77,
+     "clave": false
+    },
+    {
+     "texto": "volvió",
+     "inicio": 35.813,
+     "fin": 36.026,
+     "clave": false
+    },
+    {
+     "texto": "cumbia,",
+     "inicio": 36.069,
+     "fin": 36.567,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 36.723,
+   "fin": 37.975,
+   "texto": "\"Se va el caimán\",",
+   "palabras": [
+    {
+     "texto": "\"Se",
+     "inicio": 36.723,
+     "fin": 37.093,
+     "clave": false
+    },
+    {
+     "texto": "va",
+     "inicio": 37.136,
+     "fin": 37.264,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 37.306,
+     "fin": 37.349,
+     "clave": false
+    },
+    {
+     "texto": "caimán\",",
+     "inicio": 37.392,
+     "fin": 37.975,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 38.074,
+   "fin": 38.586,
+   "texto": "y dio la",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 38.074,
+     "fin": 38.33,
+     "clave": false
+    },
+    {
+     "texto": "dio",
+     "inicio": 38.373,
+     "fin": 38.501,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 38.544,
+     "fin": 38.586,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 38.629,
+   "fin": 39.531,
+   "texto": "vuelta al mundo.",
+   "palabras": [
+    {
+     "texto": "vuelta",
+     "inicio": 38.629,
+     "fin": 38.928,
+     "clave": true
+    },
+    {
+     "texto": "al",
+     "inicio": 38.97,
+     "fin": 39.013,
+     "clave": true
+    },
+    {
+     "texto": "mundo.",
+     "inicio": 39.056,
+     "fin": 39.531,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 39.75,
+   "fin": 40.39,
+   "texto": "Plato le hace",
+   "palabras": [
+    {
+     "texto": "Plato",
+     "inicio": 39.75,
+     "fin": 40.092,
+     "clave": true
+    },
+    {
+     "texto": "le",
+     "inicio": 40.134,
+     "fin": 40.22,
+     "clave": false
+    },
+    {
+     "texto": "hace",
+     "inicio": 40.262,
+     "fin": 40.39,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 40.476,
+   "fin": 41.99,
+   "texto": "festival en diciembre.",
+   "palabras": [
+    {
+     "texto": "festival",
+     "inicio": 40.476,
+     "fin": 40.902,
+     "clave": true
+    },
+    {
+     "texto": "en",
+     "inicio": 40.945,
+     "fin": 40.988,
+     "clave": false
+    },
+    {
+     "texto": "diciembre.",
+     "inicio": 41.03,
+     "fin": 41.99,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 42.481,
+   "fin": 43.676,
+   "texto": "Ojo: el caimán",
+   "palabras": [
+    {
+     "texto": "Ojo:",
+     "inicio": 42.481,
+     "fin": 42.972,
+     "clave": true
+    },
+    {
+     "texto": "el",
+     "inicio": 43.164,
+     "fin": 43.249,
+     "clave": false
+    },
+    {
+     "texto": "caimán",
+     "inicio": 43.334,
+     "fin": 43.676,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 43.718,
+   "fin": 44.87,
+   "texto": "del Magdalena está",
+   "palabras": [
+    {
+     "texto": "del",
+     "inicio": 43.718,
+     "fin": 43.804,
+     "clave": false
+    },
+    {
+     "texto": "Magdalena",
+     "inicio": 43.846,
+     "fin": 44.401,
+     "clave": false
+    },
+    {
+     "texto": "está",
+     "inicio": 44.486,
+     "fin": 44.87,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 44.913,
+   "fin": 45.539,
+   "texto": "En Peligro.",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 44.913,
+     "fin": 45.041,
+     "clave": true
+    },
+    {
+     "texto": "Peligro.",
+     "inicio": 45.084,
+     "fin": 45.539,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 45.653,
+   "fin": 46.534,
+   "texto": "¿Qué leyenda de",
+   "palabras": [
+    {
+     "texto": "¿Qué",
+     "inicio": 45.653,
+     "fin": 45.98,
+     "clave": false
+    },
+    {
+     "texto": "leyenda",
+     "inicio": 46.022,
+     "fin": 46.406,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 46.449,
+     "fin": 46.534,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 46.577,
+   "fin": 47.727,
+   "texto": "tu pueblo contamos?",
+   "palabras": [
+    {
+     "texto": "tu",
+     "inicio": 46.577,
+     "fin": 46.662,
+     "clave": false
+    },
+    {
+     "texto": "pueblo",
+     "inicio": 46.705,
+     "fin": 46.961,
+     "clave": true
+    },
+    {
+     "texto": "contamos?",
+     "inicio": 47.004,
+     "fin": 47.727,
+     "clave": false
+    }
+   ]
+  }
+ ]
+}

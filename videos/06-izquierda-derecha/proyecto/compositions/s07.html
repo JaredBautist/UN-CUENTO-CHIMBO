@@ -1,0 +1,44 @@
+<template>
+  <style>
+    /* común a las nueve escenas */ #root { position: absolute; inset: 0; overflow: hidden; }
+    .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; } .plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; } .plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; z-index: 95; -webkit-text-stroke-color: rgba(20,20,22,.75); } /* banda de lectura igual en todo el video */ .ucc-sub { font-family: 'EB Garamond', serif; font-weight: 600; color: #fbf7ee; line-height: 1.2; z-index: 95; left: 0 !important; right: 0; width: fit-content !important; max-width: 960px; margin: 0 auto; padding: 5px 22px 9px; background: rgba(18,20,22,.72); border-radius: 6px; -webkit-text-stroke: 0; }
+    #root { background: #cfe3df; }
+    .s07-l { position: absolute; top: 330px; width: 480px; height: 84px; border-radius: 8px 8px 0 0; z-index: 95; display: flex; align-items: center; justify-content: center; font-family: Oswald, sans-serif; font-weight: 700; font-size: 66px; line-height: 1; text-transform: uppercase; color: #fbf7ee; }
+    .s07-d { position: absolute; top: 414px; width: 480px; text-align: center; z-index: 95; font-family: 'EB Garamond', serif; font-style: italic; font-weight: 600; font-size: 43px; line-height: 1.1; white-space: nowrap; color: #fbf7ee; background: rgba(18,20,22,.78); border-radius: 0 0 8px 8px; padding: 8px 4px 12px; }
+    #s07-l1, #s07-d1 { left: 45px; } #s07-l2, #s07-d2 { left: 555px; }
+    #s07-s1 { top: 506px; font-size: 44px; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div id="s07-cam" class="plano"></div>
+    <div id="s07-l1" class="s07-l" style="background:#86612a">Izquierda:</div><div id="s07-l2" class="s07-l" style="background:#0b7878">Derecha:</div>
+    <div id="s07-d1" class="s07-d">igualdad · redistribución</div><div id="s07-d2" class="s07-d">orden · libertad económica</div>
+    <div id="s07-s1" class="ucc-sub">no todos piensan igual</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s07-cam'), root = cam.parentElement, D = UCC.dur(cam, 7.16), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): izquierda .4 · igualdad 1.64 · redistribución 2.4–3.29 · derecha 3.71 · orden 5.15 · libertad económica 5.85–7.0
+      const m = UCC.mesaDomingo(cam, tl, { dur: D });
+      const { tia, tio, loros } = m;
+      A.pose(tl, tia, { hI: 10, cI: 14 }); A.pose(tl, tio, { hD: 10, cD: 14 }); // la otra mano, debajo de la mesa
+      A.mano(tl, tia, 'D', 0, 345, 950, 0, { codo: -1 }); A.mano(tl, tio, 'I', 0, 735, 950, 0, { codo: 1 });
+      [[tia, 1], [tio, -1]].forEach(([p, s], i) => { A.mirar(tl, p, 0, 3.5 * s, 0, 0.01, 2 * s); A.expresion(tl, p, 0, 'tranquilo', 0.01); A.respirar(tl, p, i * 0.3, D - 0.4); });
+      // turnos idénticos en espejo: los mismos gestos con la cuchara y la misma duración
+      const turno = (p, l, s, t) => { const X = (x) => 540 - s * (540 - x);
+        A.hablar(tl, p, t, 2.9, 5); [[0, 385, 890], [0.6, 365, 905], [1.1, 400, 885], [1.65, 370, 905], [2.2, 395, 890], [2.75, 345, 950]].forEach(([dt, x, y]) => A.mano(tl, p, l, t + dt, X(x), y, 0.32, { codo: -s })); };
+      turno(tia, 'D', 1, 0.35); turno(tio, 'I', -1, 3.68);
+      A.parpadear(tl, tia, [1.5, 4.4, 5.9]); A.parpadear(tl, tio, [0.9, 2.6, 5.1]);
+      // los loros siguen la conversación como en partido de tenis
+      const ve = (t, s) => loros.forEach((l, i) => { tl.set(l.cab, { scaleX: s }, t + i * 0.12); tl.fromTo(l.cab, { rotation: -8 }, { rotation: 0, duration: 0.25, ease: 'back.out(2)', immediateRender: false }, t + i * 0.12); });
+      [[0, -1], [1.5, 1], [2.1, -1], [3.45, 1], [4.8, -1], [5.4, 1]].forEach(([t, s]) => ve(t, s));
+      // cámara centrada: los dos lados con el mismo tamaño todo el tiempo
+      tl.fromTo(cam, { scale: 1.07, transformOrigin: '540px 860px' }, { scale: 1.0, duration: 3.5, ease: 'sine.inOut' }, 0); tl.to(cam, { scale: 1.06, duration: D - 3.5, ease: 'sine.inOut' }, 3.5);
+      ['#s07-l1', '#s07-l2', '#s07-d1', '#s07-d2'].forEach((s) => UCC.rotulo(tl, s, 0.05, null, { din: 0.25 })); UCC.rotulo(tl, '#s07-s1', 0.6, null, { din: 0.3 });
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s07'] = tl;
+    })();
+  </script>
+</template>

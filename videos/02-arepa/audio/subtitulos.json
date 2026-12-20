@@ -1,0 +1,1197 @@
+{
+ "fuente": "videos/02-arepa/audio/voz-diego.words.json",
+ "texto_revisado_contra": "02-guion.md",
+ "estilo": {
+  "color": "#fbf7ee",
+  "borde": "#000",
+  "clave": "#f0b46a",
+  "zona_y": [
+   1020,
+   1260
+  ]
+ },
+ "bloques": [
+  {
+   "inicio": 0.285,
+   "fin": 1.28,
+   "texto": "Según un cronista,",
+   "palabras": [
+    {
+     "texto": "Según",
+     "inicio": 0.285,
+     "fin": 0.61,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 0.65,
+     "fin": 0.69,
+     "clave": false
+    },
+    {
+     "texto": "cronista,",
+     "inicio": 0.731,
+     "fin": 1.28,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 1.422,
+   "fin": 2.641,
+   "texto": "en plena batalla unas",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 1.422,
+     "fin": 1.544,
+     "clave": false
+    },
+    {
+     "texto": "plena",
+     "inicio": 1.585,
+     "fin": 1.788,
+     "clave": false
+    },
+    {
+     "texto": "batalla",
+     "inicio": 1.829,
+     "fin": 2.275,
+     "clave": false
+    },
+    {
+     "texto": "unas",
+     "inicio": 2.397,
+     "fin": 2.641,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 2.682,
+   "fin": 3.494,
+   "texto": "balas pegaron en",
+   "palabras": [
+    {
+     "texto": "balas",
+     "inicio": 2.682,
+     "fin": 2.966,
+     "clave": true
+    },
+    {
+     "texto": "pegaron",
+     "inicio": 3.048,
+     "fin": 3.413,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 3.454,
+     "fin": 3.494,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 3.535,
+   "fin": 4.389,
+   "texto": "los caballos y",
+   "palabras": [
+    {
+     "texto": "los",
+     "inicio": 3.535,
+     "fin": 3.616,
+     "clave": false
+    },
+    {
+     "texto": "caballos",
+     "inicio": 3.698,
+     "fin": 4.145,
+     "clave": false
+    },
+    {
+     "texto": "y",
+     "inicio": 4.267,
+     "fin": 4.389,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 4.43,
+   "fin": 5.953,
+   "texto": "quedaron hechas arepas.",
+   "palabras": [
+    {
+     "texto": "quedaron",
+     "inicio": 4.43,
+     "fin": 4.795,
+     "clave": false
+    },
+    {
+     "texto": "hechas",
+     "inicio": 4.835,
+     "fin": 5.079,
+     "clave": false
+    },
+    {
+     "texto": "arepas.",
+     "inicio": 5.12,
+     "fin": 5.953,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 6.502,
+   "fin": 7.273,
+   "texto": "Lo llamó cosa",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "inicio": 6.502,
+     "fin": 6.583,
+     "clave": false
+    },
+    {
+     "texto": "llamó",
+     "inicio": 6.624,
+     "fin": 6.908,
+     "clave": false
+    },
+    {
+     "texto": "cosa",
+     "inicio": 6.949,
+     "fin": 7.273,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 7.355,
+   "fin": 8.026,
+   "texto": "de milagro,",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 7.355,
+     "fin": 7.436,
+     "clave": false
+    },
+    {
+     "texto": "milagro,",
+     "inicio": 7.477,
+     "fin": 8.026,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 8.209,
+   "fin": 9.021,
+   "texto": "y para explicarlo",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 8.209,
+     "fin": 8.29,
+     "clave": false
+    },
+    {
+     "texto": "para",
+     "inicio": 8.33,
+     "fin": 8.492,
+     "clave": false
+    },
+    {
+     "texto": "explicarlo",
+     "inicio": 8.533,
+     "fin": 9.021,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 9.102,
+   "fin": 10.26,
+   "texto": "usó arepas.",
+   "palabras": [
+    {
+     "texto": "usó",
+     "inicio": 9.102,
+     "fin": 9.549,
+     "clave": false
+    },
+    {
+     "texto": "arepas.",
+     "inicio": 9.59,
+     "fin": 10.26,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 10.647,
+   "fin": 11.378,
+   "texto": "La arepa es",
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 10.647,
+     "fin": 10.768,
+     "clave": false
+    },
+    {
+     "texto": "arepa",
+     "inicio": 10.809,
+     "fin": 11.012,
+     "clave": false
+    },
+    {
+     "texto": "es",
+     "inicio": 11.215,
+     "fin": 11.378,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 11.459,
+   "fin": 12.637,
+   "texto": "más vieja que Colombia",
+   "palabras": [
+    {
+     "texto": "más",
+     "inicio": 11.459,
+     "fin": 11.662,
+     "clave": true
+    },
+    {
+     "texto": "vieja",
+     "inicio": 11.703,
+     "fin": 12.028,
+     "clave": true
+    },
+    {
+     "texto": "que",
+     "inicio": 12.069,
+     "fin": 12.19,
+     "clave": false
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 12.231,
+     "fin": 12.637,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 12.8,
+   "fin": 13.708,
+   "texto": "y que Venezuela.",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 12.8,
+     "fin": 12.963,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 13.003,
+     "fin": 13.125,
+     "clave": false
+    },
+    {
+     "texto": "Venezuela.",
+     "inicio": 13.125,
+     "fin": 13.708,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 13.843,
+   "fin": 14.411,
+   "texto": "Mucho antes de",
+   "palabras": [
+    {
+     "texto": "Mucho",
+     "inicio": 13.843,
+     "fin": 14.087,
+     "clave": false
+    },
+    {
+     "texto": "antes",
+     "inicio": 14.168,
+     "fin": 14.33,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 14.371,
+     "fin": 14.411,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 14.452,
+   "fin": 15.286,
+   "texto": "los españoles,",
+   "palabras": [
+    {
+     "texto": "los",
+     "inicio": 14.452,
+     "fin": 14.533,
+     "clave": false
+    },
+    {
+     "texto": "españoles,",
+     "inicio": 14.574,
+     "fin": 15.286,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 15.469,
+   "fin": 16.647,
+   "texto": "pueblos indígenas molían",
+   "palabras": [
+    {
+     "texto": "pueblos",
+     "inicio": 15.469,
+     "fin": 15.752,
+     "clave": false
+    },
+    {
+     "texto": "indígenas",
+     "inicio": 15.793,
+     "fin": 16.24,
+     "clave": false
+    },
+    {
+     "texto": "molían",
+     "inicio": 16.322,
+     "fin": 16.647,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 16.728,
+   "fin": 17.5,
+   "texto": "maíz en piedra",
+   "palabras": [
+    {
+     "texto": "maíz",
+     "inicio": 16.728,
+     "fin": 16.971,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 17.012,
+     "fin": 17.093,
+     "clave": false
+    },
+    {
+     "texto": "piedra",
+     "inicio": 17.134,
+     "fin": 17.5,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 17.622,
+   "fin": 18.231,
+   "texto": "y lo asaban",
+   "palabras": [
+    {
+     "texto": "y",
+     "inicio": 17.622,
+     "fin": 17.785,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 17.825,
+     "fin": 17.866,
+     "clave": false
+    },
+    {
+     "texto": "asaban",
+     "inicio": 17.907,
+     "fin": 18.231,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 18.272,
+   "fin": 19.268,
+   "texto": "en barro.",
+   "palabras": [
+    {
+     "texto": "en",
+     "inicio": 18.272,
+     "fin": 18.353,
+     "clave": false
+    },
+    {
+     "texto": "barro.",
+     "inicio": 18.394,
+     "fin": 19.268,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 19.857,
+   "fin": 20.324,
+   "texto": "En Momil,",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 19.857,
+     "fin": 19.938,
+     "clave": false
+    },
+    {
+     "texto": "Momil,",
+     "inicio": 20.019,
+     "fin": 20.324,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 20.385,
+   "fin": 21.523,
+   "texto": "Córdoba, el budare",
+   "palabras": [
+    {
+     "texto": "Córdoba,",
+     "inicio": 20.385,
+     "fin": 20.852,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 20.954,
+     "fin": 21.238,
+     "clave": false
+    },
+    {
+     "texto": "budare",
+     "inicio": 21.279,
+     "fin": 21.523,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 21.604,
+   "fin": 22.396,
+   "texto": "llegó primero,",
+   "palabras": [
+    {
+     "texto": "llegó",
+     "inicio": 21.604,
+     "fin": 21.848,
+     "clave": false
+    },
+    {
+     "texto": "primero,",
+     "inicio": 21.889,
+     "fin": 22.396,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 22.579,
+   "fin": 23.31,
+   "texto": "para la yuca;",
+   "palabras": [
+    {
+     "texto": "para",
+     "inicio": 22.579,
+     "fin": 22.742,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 22.783,
+     "fin": 22.823,
+     "clave": false
+    },
+    {
+     "texto": "yuca;",
+     "inicio": 22.864,
+     "fin": 23.31,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 23.432,
+   "fin": 25.045,
+   "texto": "el maíz, después.",
+   "palabras": [
+    {
+     "texto": "el",
+     "inicio": 23.432,
+     "fin": 23.676,
+     "clave": false
+    },
+    {
+     "texto": "maíz,",
+     "inicio": 23.758,
+     "fin": 24.225,
+     "clave": false
+    },
+    {
+     "texto": "después.",
+     "inicio": 24.408,
+     "fin": 25.045,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 25.234,
+   "fin": 26.511,
+   "texto": "¿Punto para Colombia?",
+   "palabras": [
+    {
+     "texto": "¿Punto",
+     "inicio": 25.234,
+     "fin": 25.708,
+     "clave": false
+    },
+    {
+     "texto": "para",
+     "inicio": 25.749,
+     "fin": 25.87,
+     "clave": false
+    },
+    {
+     "texto": "Colombia?",
+     "inicio": 25.911,
+     "fin": 26.511,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 26.745,
+   "fin": 29.305,
+   "texto": "Medio: en Venezuela, igualito.",
+   "palabras": [
+    {
+     "texto": "Medio:",
+     "inicio": 26.745,
+     "fin": 27.314,
+     "clave": true
+    },
+    {
+     "texto": "en",
+     "inicio": 27.517,
+     "fin": 27.68,
+     "clave": false
+    },
+    {
+     "texto": "Venezuela,",
+     "inicio": 27.72,
+     "fin": 28.39,
+     "clave": false
+    },
+    {
+     "texto": "igualito.",
+     "inicio": 28.614,
+     "fin": 29.305,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 29.509,
+   "fin": 30.402,
+   "texto": "¿Y el nombre?",
+   "palabras": [
+    {
+     "texto": "¿Y",
+     "inicio": 29.509,
+     "fin": 29.752,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 29.792,
+     "fin": 29.874,
+     "clave": false
+    },
+    {
+     "texto": "nombre?",
+     "inicio": 29.955,
+     "fin": 30.402,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 30.646,
+   "fin": 31.52,
+   "texto": "Lo más aceptado:",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "inicio": 30.646,
+     "fin": 30.768,
+     "clave": false
+    },
+    {
+     "texto": "más",
+     "inicio": 30.809,
+     "fin": 30.93,
+     "clave": false
+    },
+    {
+     "texto": "aceptado:",
+     "inicio": 30.971,
+     "fin": 31.52,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 31.621,
+   "fin": 32.976,
+   "texto": "viene de \"erepa\",",
+   "palabras": [
+    {
+     "texto": "viene",
+     "inicio": 31.621,
+     "fin": 31.865,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 31.987,
+     "fin": 32.109,
+     "clave": false
+    },
+    {
+     "texto": "\"erepa\",",
+     "inicio": 32.15,
+     "fin": 32.976,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 33.125,
+   "fin": 34.608,
+   "texto": "maíz en cumanagoto.",
+   "palabras": [
+    {
+     "texto": "maíz",
+     "inicio": 33.125,
+     "fin": 33.49,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 33.693,
+     "fin": 33.775,
+     "clave": false
+    },
+    {
+     "texto": "cumanagoto.",
+     "inicio": 33.815,
+     "fin": 34.608,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 34.912,
+   "fin": 36.497,
+   "texto": "Medio punto para Venezuela.",
+   "palabras": [
+    {
+     "texto": "Medio",
+     "inicio": 34.912,
+     "fin": 35.278,
+     "clave": true
+    },
+    {
+     "texto": "punto",
+     "inicio": 35.319,
+     "fin": 35.603,
+     "clave": false
+    },
+    {
+     "texto": "para",
+     "inicio": 35.644,
+     "fin": 35.807,
+     "clave": false
+    },
+    {
+     "texto": "Venezuela.",
+     "inicio": 35.848,
+     "fin": 36.497,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 36.701,
+   "fin": 37.899,
+   "texto": "Ningún país la inventó:",
+   "palabras": [
+    {
+     "texto": "Ningún",
+     "inicio": 36.701,
+     "fin": 37.026,
+     "clave": false
+    },
+    {
+     "texto": "país",
+     "inicio": 37.067,
+     "fin": 37.27,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 37.31,
+     "fin": 37.391,
+     "clave": false
+    },
+    {
+     "texto": "inventó:",
+     "inicio": 37.432,
+     "fin": 37.899,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 38.042,
+   "fin": 39.22,
+   "texto": "los dos la heredaron",
+   "palabras": [
+    {
+     "texto": "los",
+     "inicio": 38.042,
+     "fin": 38.285,
+     "clave": false
+    },
+    {
+     "texto": "dos",
+     "inicio": 38.326,
+     "fin": 38.57,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 38.732,
+     "fin": 38.854,
+     "clave": false
+    },
+    {
+     "texto": "heredaron",
+     "inicio": 38.895,
+     "fin": 39.22,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 39.261,
+   "fin": 40.032,
+   "texto": "de pueblos más",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 39.261,
+     "fin": 39.342,
+     "clave": false
+    },
+    {
+     "texto": "pueblos",
+     "inicio": 39.383,
+     "fin": 39.708,
+     "clave": false
+    },
+    {
+     "texto": "más",
+     "inicio": 39.789,
+     "fin": 40.032,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 40.114,
+   "fin": 41.174,
+   "texto": "viejos que ambos.",
+   "palabras": [
+    {
+     "texto": "viejos",
+     "inicio": 40.114,
+     "fin": 40.48,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 40.52,
+     "fin": 40.602,
+     "clave": false
+    },
+    {
+     "texto": "ambos.",
+     "inicio": 40.642,
+     "fin": 41.174,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 41.423,
+   "fin": 43.352,
+   "texto": "Empate… y con mantequilla.",
+   "palabras": [
+    {
+     "texto": "Empate…",
+     "inicio": 41.423,
+     "fin": 42.032,
+     "clave": true
+    },
+    {
+     "texto": "y",
+     "inicio": 42.276,
+     "fin": 42.316,
+     "clave": false
+    },
+    {
+     "texto": "con",
+     "inicio": 42.357,
+     "fin": 42.479,
+     "clave": false
+    },
+    {
+     "texto": "mantequilla.",
+     "inicio": 42.52,
+     "fin": 43.352,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 43.698,
+   "fin": 44.43,
+   "texto": "Cada región le",
+   "palabras": [
+    {
+     "texto": "Cada",
+     "inicio": 43.698,
+     "fin": 43.861,
+     "clave": false
+    },
+    {
+     "texto": "región",
+     "inicio": 43.983,
+     "fin": 44.308,
+     "clave": false
+    },
+    {
+     "texto": "le",
+     "inicio": 44.349,
+     "fin": 44.43,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 44.47,
+   "fin": 45.242,
+   "texto": "puso lo suyo:",
+   "palabras": [
+    {
+     "texto": "puso",
+     "inicio": 44.47,
+     "fin": 44.673,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 44.714,
+     "fin": 44.754,
+     "clave": false
+    },
+    {
+     "texto": "suyo:",
+     "inicio": 44.795,
+     "fin": 45.242,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 45.405,
+   "fin": 46.055,
+   "texto": "la paisa,",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 45.405,
+     "fin": 45.527,
+     "clave": false
+    },
+    {
+     "texto": "paisa,",
+     "inicio": 45.568,
+     "fin": 46.055,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 46.218,
+   "fin": 47.335,
+   "texto": "blanca y delgadita;",
+   "palabras": [
+    {
+     "texto": "blanca",
+     "inicio": 46.218,
+     "fin": 46.624,
+     "clave": false
+    },
+    {
+     "texto": "y",
+     "inicio": 46.665,
+     "fin": 46.705,
+     "clave": false
+    },
+    {
+     "texto": "delgadita;",
+     "inicio": 46.746,
+     "fin": 47.335,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 47.518,
+   "fin": 48.473,
+   "texto": "la boyacense,",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 47.518,
+     "fin": 47.802,
+     "clave": false
+    },
+    {
+     "texto": "boyacense,",
+     "inicio": 47.843,
+     "fin": 48.473,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 48.696,
+   "fin": 49.469,
+   "texto": "con cuajada;",
+   "palabras": [
+    {
+     "texto": "con",
+     "inicio": 48.696,
+     "fin": 48.778,
+     "clave": false
+    },
+    {
+     "texto": "cuajada;",
+     "inicio": 48.818,
+     "fin": 49.469,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 49.752,
+   "fin": 50.728,
+   "texto": "la santandereana,",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 49.752,
+     "fin": 49.874,
+     "clave": false
+    },
+    {
+     "texto": "santandereana,",
+     "inicio": 49.915,
+     "fin": 50.728,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 50.931,
+   "fin": 51.765,
+   "texto": "con chicharrón;",
+   "palabras": [
+    {
+     "texto": "con",
+     "inicio": 50.931,
+     "fin": 51.012,
+     "clave": false
+    },
+    {
+     "texto": "chicharrón;",
+     "inicio": 51.053,
+     "fin": 51.765,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 51.988,
+   "fin": 52.78,
+   "texto": "la costeña,",
+   "palabras": [
+    {
+     "texto": "la",
+     "inicio": 51.988,
+     "fin": 52.11,
+     "clave": false
+    },
+    {
+     "texto": "costeña,",
+     "inicio": 52.15,
+     "fin": 52.78,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 52.923,
+   "fin": 53.904,
+   "texto": "con huevo adentro.",
+   "palabras": [
+    {
+     "texto": "con",
+     "inicio": 52.923,
+     "fin": 53.044,
+     "clave": false
+    },
+    {
+     "texto": "huevo",
+     "inicio": 53.085,
+     "fin": 53.369,
+     "clave": false
+    },
+    {
+     "texto": "adentro.",
+     "inicio": 53.41,
+     "fin": 53.904,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 54.031,
+   "fin": 54.89,
+   "texto": "¿Y la mejor arepa",
+   "palabras": [
+    {
+     "texto": "¿Y",
+     "inicio": 54.031,
+     "fin": 54.281,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 54.322,
+     "fin": 54.362,
+     "clave": false
+    },
+    {
+     "texto": "mejor",
+     "inicio": 54.403,
+     "fin": 54.647,
+     "clave": true
+    },
+    {
+     "texto": "arepa",
+     "inicio": 54.688,
+     "fin": 54.89,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "inicio": 54.971,
+   "fin": 55.846,
+   "texto": "de tu región?",
+   "palabras": [
+    {
+     "texto": "de",
+     "inicio": 54.971,
+     "fin": 55.053,
+     "clave": false
+    },
+    {
+     "texto": "tu",
+     "inicio": 55.093,
+     "fin": 55.215,
+     "clave": false
+    },
+    {
+     "texto": "región?",
+     "inicio": 55.256,
+     "fin": 55.846,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "inicio": 56.15,
+   "fin": 57.653,
+   "texto": "Cuéntame en los comentarios.",
+   "palabras": [
+    {
+     "texto": "Cuéntame",
+     "inicio": 56.15,
+     "fin": 56.556,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 56.597,
+     "fin": 56.638,
+     "clave": false
+    },
+    {
+     "texto": "los",
+     "inicio": 56.678,
+     "fin": 56.76,
+     "clave": false
+    },
+    {
+     "texto": "comentarios.",
+     "inicio": 56.8,
+     "fin": 57.653,
+     "clave": true
+    }
+   ]
+  }
+ ]
+}

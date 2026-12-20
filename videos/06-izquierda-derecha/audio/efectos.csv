@@ -1,0 +1,34 @@
+escena,inicio,sonido,desde,dura,nivel,entrada,salida,repite,hasta,filtro,que
+1,0.00,viento,0.50,5.20,-35,0.05,0.4,,,,viento frío de la noche bogotana
+2,5.24,murmullo,5.00,3.60,-36,0.2,0.3,,,lowpass=f=2500,murmullo de la tertulia
+2,6.75,puerta,6.20,0.65,-33,0.05,0.2,,,,puerta que cruje (6.79-7.39)
+2,7.24,pasos,4.00,1.60,-35,0.1,0.3,,,lowpass=f=2500,pasos de las sombras con capa
+3,8.86,prensa,10.00,3.00,-35,0.05,0.8,,,,la silla gira y arranca la prensa
+3,9.76,silla,5.00,0.35,-33,0.02,0.15,,,,pata que raspa
+3,11.06,campana,0.00,2.00,-36,0.005,0.9,,,,campana de iglesia por la ventana
+3,11.76,silla,6.00,0.35,-33,0.02,0.15,,,,pata que raspa
+3,12.10,pluma,6.40,1.40,-34,0.05,0.3,,,,plumas sobre el papel
+3,12.96,silla,5.00,0.35,-33,0.02,0.15,,,,pata que raspa
+3,14.11,silla,6.00,0.35,-33,0.02,0.15,,,,pata que raspa
+4,14.78,freno,0.00,0.20,-26,0.002,0.05,,,,freno en seco y corte de música
+4,15.10,hojas,5.75,0.75,-33,0.05,0.2,,,,hojas que vuelan (14.90-15.95)
+4,16.78,madera,0.00,0.40,-28,0,0.1,,,pan=mono|c0=.5*c0+.5*c1,los dos carteles golpean a la vez: un solo golpe
+4,16.98,madera,0.00,0.30,-35,0,0.1,,,pan=mono|c0=.5*c0+.5*c1,rebote de los dos
+5,19.23,sala,7.00,9.50,-36,0.2,0.3,,,lowpass=f=3000,murmullo de los diputados
+5,19.65,madera,0.00,0.40,-30,0,0.1,,,,la silla golpea el piso
+5,20.42,silla,11.00,0.40,-35,0.05,0.2,0.84,22.2,pan=mono|c0=.5*c0+.5*c1,diputados que se sientan
+5,22.98,silla,11.00,0.40,-34,0.05,0.15,,,pan=mono|c0=.5*c0+.5*c1,se sienta el que llegó corriendo
+5,23.23,campanilla,0.20,0.80,-31,0.005,0.4,,,pan=mono|c0=.5*c0+.5*c1,campanilla del presidente: antes de nombrar los lados
+6,28.79,tren,2.00,2.35,-35,0.1,0.15,,,,tren de vapor (28.79-31.14)
+6,28.80,pito,0.25,0.90,-36,0.05,0.3,,,,pito del tren
+6,31.14,radio,0.00,1.85,-37,0.05,0.3,,,highpass=f=300,radio de madera: corte a la mesa
+6,31.24,silla,5.00,0.30,-33,0.02,0.12,0.70,32.70,pan=mono|c0=.5*c0+.5*c1,jalones de silla
+7,33.31,sancocho,10.00,7.10,-38,0.3,0.3,,,pan=mono|c0=.5*c0+.5*c1,sancocho hirviendo: parejo en toda la escena
+7,36.73,cubiertos,5.40,0.40,-34,0.01,0.1,,,pan=mono|c0=.5*c0+.5*c1,cuchara de la tía a la olla (igual que la del tío)
+7,40.06,cubiertos,5.40,0.40,-34,0.01,0.1,,,pan=mono|c0=.5*c0+.5*c1,cuchara del tío a la olla (igual que la de la tía)
+8,40.47,papel,0.25,0.45,-36,0.05,0.15,,,pan=mono|c0=.5*c0+.5*c1,mantel que se abre
+8,41.05,madera,0.00,0.40,-30,0,0.1,,,pan=mono|c0=.5*c0+.5*c1,caen todas las sillas: un solo golpe para los cuatro grupos
+9,49.66,sancocho,20.00,5.40,-38,0.3,0.6,,,,sancocho hirviendo
+9,49.66,pajaros,502.00,5.40,-39,0.3,0.6,,,,pájaros del patio
+9,51.16,madera,0.00,0.40,-31,0,0.1,,,,la silla toca el piso
+9,53.20,loro,8.60,0.40,-33,0.02,0.1,,,,el loro justo antes del remate

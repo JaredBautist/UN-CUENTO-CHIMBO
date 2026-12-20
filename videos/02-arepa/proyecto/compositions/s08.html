@@ -1,0 +1,243 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #9fd0ea; }
+    #s08-tira { position: absolute; left: 0; top: 0; width: 4320px; height: 1920px; }
+    .s08-pan { position: absolute; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+    .s08-esc { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    .s08-lbl { top: 360px; font-size: 128px; color: #fff6dc; }
+    #s08-sub { top: 505px; left: 190px; width: 700px; padding: 14px 26px 18px; border-radius: 22px; font-size: 48px; line-height: 1.12; color: #fffaf0; background: rgba(38,22,12,.62); text-shadow: 0 2px 6px rgba(0,0,0,.6); }
+    .s08-ar { position: absolute; --b: 0px; -webkit-mask-image: radial-gradient(circle at 92% 22%, transparent var(--b), #000 calc(var(--b) + 1px)); mask-image: radial-gradient(circle at 92% 22%, transparent var(--b), #000 calc(var(--b) + 1px)); }
+    .s08-vapor { position: absolute; width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.75); filter: blur(4px); }
+    .s08-niebla { position: absolute; border-radius: 50%; background: #f3f5f2; filter: blur(16px); }
+    .s08-burbuja { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #ffe58a; box-shadow: inset -2px -2px 0 rgba(160,100,20,.4); }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div id="s08-tira">
+      <!-- (a) Antioquia: mañana en montaña cafetera -->
+      <div id="s08-a" class="s08-pan" style="left:0">
+        <div class="s08-esc" id="s08-ea">
+          <svg width="1280" height="1920" viewBox="0 0 1280 1920" style="position:absolute;left:0;top:0">
+            <defs><linearGradient id="s08-ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb0e8"/><stop offset=".5" stop-color="#cdeef8"/></linearGradient></defs>
+            <rect width="1280" height="1920" fill="url(#s08-ga)"/>
+            <circle cx="1060" cy="760" r="80" fill="#fff4c4"/>
+            <path d="M0 1080 C120 860 260 820 380 940 C480 800 600 760 720 900 C840 760 980 740 1100 880 C1180 820 1240 840 1280 860 L1280 1300 L0 1300 Z" fill="#5f9a5a"/>
+            <path d="M0 1180 C160 1000 320 1020 460 1120 C620 980 820 990 980 1100 C1100 1020 1200 1040 1280 1060 L1280 1400 L0 1400 Z" fill="#4c8a46"/>
+            <g stroke="#3f7a3a" stroke-width="4" fill="none" opacity=".7"><path d="M60 1220 C300 1150 600 1180 1280 1140"/><path d="M0 1280 C300 1220 700 1250 1280 1210"/></g>
+            <path d="M0 1460 C300 1420 900 1430 1280 1450 L1280 1920 L0 1920 Z" fill="#b5874e"/>
+            <path d="M0 1460 C300 1420 900 1430 1280 1450 L1280 1476 C900 1456 300 1448 0 1490 Z" fill="#8fb05a"/>
+          </svg>
+          <div id="s08-fa"></div>
+        </div>
+      </div>
+      <!-- (b) Boyacá: tierra fría con niebla -->
+      <div id="s08-b" class="s08-pan" style="left:1080px">
+        <div class="s08-esc" id="s08-eb">
+          <svg width="1280" height="1920" viewBox="0 0 1280 1920" style="position:absolute;left:0;top:0">
+            <defs><linearGradient id="s08-gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb4c8"/><stop offset=".55" stop-color="#e4eaee"/></linearGradient></defs>
+            <rect width="1280" height="1920" fill="url(#s08-gb)"/>
+            <path d="M0 1060 C200 940 400 980 600 1000 C800 960 1000 940 1280 1010 L1280 1400 L0 1400 Z" fill="#8aa07a"/>
+            <path d="M0 1100 L400 1040 L700 1110 L1000 1050 L1280 1110 L1280 1300 L0 1300 Z" fill="#7a9a5a"/>
+            <g fill="none" stroke="#5f7a48" stroke-width="3"><path d="M0 1160 L1280 1140"/><path d="M300 1060 L360 1300"/><path d="M760 1100 L720 1300"/></g>
+            <path d="M0 1180 L500 1150 L1280 1170 L1280 1300 L0 1300 Z" fill="#a0b06a"/>
+            <path d="M0 1460 C300 1430 900 1440 1280 1460 L1280 1920 L0 1920 Z" fill="#6f5a42"/>
+            <path d="M0 1460 C300 1430 900 1440 1280 1460 L1280 1484 C900 1462 300 1456 0 1494 Z" fill="#7f9a5a"/>
+          </svg>
+          <div id="s08-fb"></div>
+        </div>
+      </div>
+      <!-- (c) Santander: cocina de bahareque encalada con fogón de leña -->
+      <div id="s08-c" class="s08-pan" style="left:2160px">
+        <div class="s08-esc" id="s08-ec">
+          <svg width="1280" height="1920" viewBox="0 0 1280 1920" style="position:absolute;left:0;top:0">
+            <defs><linearGradient id="s08-gcw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8cbb4"/><stop offset=".4" stop-color="#f4ede0"/></linearGradient>
+              <radialGradient id="s08-gfu" cx=".72" cy=".72" r=".5"><stop offset="0" stop-color="#ffb45a" stop-opacity=".5"/><stop offset="1" stop-color="#ffb45a" stop-opacity="0"/></radialGradient></defs>
+            <rect width="1280" height="1920" fill="url(#s08-gcw)"/>
+            <path d="M700 0 C760 300 820 500 900 1300 L1280 1300 L1280 0 Z" fill="#3a2a20" opacity=".10"/>
+            <g fill="#5a3a24"><rect x="0" y="120" width="1280" height="34"/><rect x="0" y="420" width="1280" height="28"/></g>
+            <path d="M120 620 L120 920 L440 920 L440 620 Z" fill="#5a3a24"/><path d="M136 636 L136 904 L424 904 L424 636 Z" fill="#8fd0ea"/>
+            <path d="M136 820 C200 760 300 780 424 740 L424 904 L136 904 Z" fill="#5f9a4a"/><line x1="280" y1="636" x2="280" y2="904" stroke="#5a3a24" stroke-width="10"/>
+            <rect x="80" y="1040" width="420" height="16" fill="#6b4a2e"/>
+            <g><path d="M120 1040 v-60 h70 v60z" fill="#e8eef2"/><path d="M120 980 h70 v8 h-70z" fill="#2a3a5a"/><path d="M230 1040 v-80 h90 v80z" fill="#4a7ab0"/><path d="M230 960 h90 v8 h-90z" fill="#1d2a40"/><ellipse cx="410" cy="1022" rx="44" ry="20" fill="#b8623a"/></g>
+            <rect width="1280" height="1920" fill="url(#s08-gfu)"/>
+            <path d="M0 1520 L1280 1520 L1280 1920 L0 1920 Z" fill="#a0583a"/>
+            <g stroke="#8a4a30" stroke-width="3"><path d="M0 1600 H1280"/><path d="M0 1700 H1280"/><path d="M0 1810 H1280"/><path d="M200 1520 V1600 M520 1600 V1700 M840 1520 V1600 M360 1700 V1810 M1000 1700 V1810"/></g>
+            <path d="M660 1160 L1180 1160 L1180 1540 L660 1540 Z" fill="#c9895a"/>
+            <path d="M640 1130 L1200 1130 L1200 1170 L640 1170 Z" fill="#b8764a"/>
+            <path d="M740 1330 Q820 1250 900 1330 L900 1540 L740 1540 Z" fill="#2a1a12"/>
+          </svg>
+          <div id="s08-fc"></div>
+        </div>
+      </div>
+      <!-- (d) Luruaco, Caribe: tarde caliente al borde de la vía -->
+      <div id="s08-d" class="s08-pan" style="left:3240px">
+        <div class="s08-esc" id="s08-ed">
+          <svg width="1280" height="1920" viewBox="0 0 1280 1920" style="position:absolute;left:0;top:0">
+            <defs><linearGradient id="s08-gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f9fe0"/><stop offset=".5" stop-color="#ffe6a0"/></linearGradient></defs>
+            <rect width="1280" height="1920" fill="url(#s08-gd)"/>
+            <circle cx="260" cy="700" r="110" fill="#fff2b0"/><circle cx="260" cy="700" r="200" fill="#fff2b0" opacity=".3"/>
+            <path d="M0 1120 C200 1090 500 1100 800 1090 C1000 1084 1200 1100 1280 1096 L1280 1220 L0 1220 Z" fill="#6aa04a"/>
+            <rect x="0" y="1200" width="1280" height="120" fill="#5a5a5e"/>
+            <g fill="#f2d04a"><rect x="40" y="1254" width="120" height="10"/><rect x="300" y="1254" width="120" height="10"/><rect x="560" y="1254" width="120" height="10"/><rect x="820" y="1254" width="120" height="10"/><rect x="1080" y="1254" width="120" height="10"/></g>
+            <path d="M0 1320 L1280 1320 L1280 1920 L0 1920 Z" fill="#d9b06a"/>
+            <path d="M0 1320 L1280 1320 L1280 1340 L0 1340 Z" fill="#c49a58"/>
+            <g fill="#6b4a2e"><rect x="120" y="760" width="22" height="600"/><rect x="1080" y="760" width="22" height="600"/></g>
+            <path d="M40 780 L620 640 L1180 780 L1160 820 L620 690 L60 820 Z" fill="#b89a52"/>
+            <g stroke="#8a7038" stroke-width="3" opacity=".7"><path d="M120 790 l40 -40 M240 760 l40 -40 M360 730 l40 -40 M480 700 l40 -40 M720 700 l40 -40 M840 730 l40 -40 M960 760 l40 -40"/></g>
+          </svg>
+          <div id="s08-fd"></div>
+        </div>
+      </div>
+    </div>
+    <div id="s08-l1" class="ucc-tit s08-lbl">Paisa</div>
+    <div id="s08-l2" class="ucc-tit s08-lbl">Boyacense</div>
+    <div id="s08-l3" class="ucc-tit s08-lbl" style="font-size:104px">Santandereana</div>
+    <div id="s08-l4" class="ucc-tit s08-lbl">De huevo</div>
+    <div id="s08-sub" class="ucc-sub">decenas de variedades,<br/>según quién cuente</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const tira = document.getElementById('s08-tira');
+      const root = tira.parentElement;
+      const D = UCC.dur(tira, 10.44);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "Cada región le puso lo suyo" 0.17–1.7 · "paisa" 2.04 · "boyacense" 4.31 · "cuajada" 5.29 · "santandereana" 6.39 · "chicharrón" 7.52 · "costeña" 8.62 · "huevo adentro" 9.55
+      const T = { b: 4.05, c: 6.15, d: 8.4 }; // barridos entre viñetas
+      // arepa en la mano: div con máscara de mordisco (--b) pegado al antebrazo
+      function enMano(p, tipo, w, opt) {
+        const d = UCC.h('div', 's08-ar', p.antes.D, `left:${-w / 2 + 7}px;top:${44 - w * 0.33}px;width:${w}px;height:${w * 0.66}px`);
+        d.innerHTML = UCC.arepa(tipo, w, opt || {});
+        return d;
+      }
+      // la arepa queda derecha aunque gire el brazo (tres cuartos: el brazo gira -(hombro+codo))
+      function sostener(p, els, t, hh, cc, d) { A.brazo(tl, p, 'D', t, hh, cc, d); tl.to(els, { rotation: hh + cc, duration: d, ease: 'power2.inOut' }, t + d * 0.1); }
+      function vapor(parent, x, y, t0, n, seed) {
+        const r = UCC.rng(seed);
+        for (let i = 0; i < n; i++) { const v = UCC.h('div', 's08-vapor', parent, `left:${x + r() * 40 - 20}px;top:${y}px;z-index:20`); tl.fromTo(v, { y: 0, scale: 0.5, opacity: 0.8 }, { y: -160 - r() * 60, x: r() * 40 - 20, scale: 2, opacity: 0, duration: 1.3, ease: 'sine.out' }, t0 + i * 0.3); }
+      }
+      // ---------------- (a) Antioquia ----------------
+      const fa = document.getElementById('s08-fa');
+      UCC.poner(fa, '<svg width="40" height="700" viewBox="0 0 40 700"><path d="M16 700 L18 40 L22 40 L24 700Z" fill="#b8b2a0"/><g stroke="#4f7a3a" stroke-width="7" fill="none" stroke-linecap="round"><path d="M20 40 q-50 -10 -80 30"/><path d="M20 40 q50 -10 80 30"/><path d="M20 40 q-30 -40 -60 -40"/><path d="M20 40 q30 -40 60 -40"/><path d="M20 40 q0 -40 4 -60"/></g></svg>', 1100, 1300, 1, 1);
+      UCC.poner(fa, '<svg width="40" height="600" viewBox="0 0 40 600"><path d="M16 600 L18 40 L22 40 L24 600Z" fill="#b8b2a0"/><g stroke="#4f7a3a" stroke-width="6" fill="none" stroke-linecap="round"><path d="M20 40 q-44 -8 -70 26"/><path d="M20 40 q44 -8 70 26"/><path d="M20 40 q-26 -36 -54 -36"/><path d="M20 40 q26 -36 54 -36"/></g></svg>', 160, 1250, 0.8, 1);
+      // cafetales con granos rojos y una mata de plátano
+      for (let i = 0; i < 9; i++) UCC.poner(fa, `<svg width="120" height="100" viewBox="0 0 120 100"><ellipse cx="60" cy="56" rx="58" ry="44" fill="${i % 2 ? '#2f6a32' : '#3a7a3a'}"/><g fill="#c8302a">${[20, 40, 70, 90, 54].map((x, k) => `<circle cx="${x}" cy="${40 + (k % 3) * 14}" r="5"/>`).join('')}</g></svg>`, 60 + i * 140, 1440 + (i % 2) * 14, 1, 2);
+      UCC.poner(fa, '<svg width="200" height="320" viewBox="0 0 200 320"><path d="M94 320 L98 120 L108 120 L110 320Z" fill="#7a8a4a"/><g fill="#5f9a3a"><path d="M100 120 C40 60 10 90 0 140 C40 110 70 110 100 130Z"/><path d="M104 120 C160 50 190 80 200 130 C160 106 130 110 104 132Z"/><path d="M100 120 C90 40 110 10 130 0 C120 50 116 90 106 124Z"/></g></svg>', 1180, 1470, 1, 2);
+      const ga = UCC.h('div', '', fa, 'position:absolute;left:0;top:0;width:1280px;height:1920px;z-index:5');
+      // mula cargada (mira a la izquierda) y arriero paisa: sombrero aguadeño, carriel, ruana, alpargatas
+      const mula = UCC.h('div', '', ga, 'position:absolute;left:560px;top:1180px;width:640px;height:560px;transform-origin:0 0');
+      mula.innerHTML = UCC.caballo({ mula: true, color: '#7a6250', oscuro: '#3a2e26', carga: true, silla: false });
+      tl.set(mula, { scaleX: -0.86, scaleY: 0.86, x: 550 }, 0);
+      const ar1 = UCC.persona(ga, { x: 420, y: 1700, alto: 620, z: 6, vista: 'tresq', mira: 'D', piel: 'media', bigote: true, pelo: { tipo: 'corto', color: 'negro' },
+        ropa: { tipo: 'liso', color: '#f4f1e8', manga: 'larga' }, pantalon: '#3d3a3a', calzado: 'alpargata', sombrero: 'aguadeño', carriel: true, ruana: { color: '#6e5a4a', color2: '#4e3e32', largo: 70 } });
+      const a1 = enMano(ar1, 'paisa', 92, { seed: 81 });
+      // entran caminando juntos
+      tl.fromTo(ga, { x: -420 }, { x: 0, duration: 1.7, ease: 'power1.out' }, 0);
+      A.caminar(tl, ar1, 0, 1.7, 0, { paso: 0.42, sinBrazos: true });
+      for (let i = 0; i < 4; i++) tl.to(mula, { y: i % 2 ? 0 : -6, duration: 0.21, ease: 'sine.inOut' }, i * 0.42);
+      tl.set(a1, { rotation: 90 }, 0);
+      A.pose(tl, ar1, { hD: 20, cD: 70, hI: 6, cI: 10, gesto: 'tranquilo', mirar: [1, 0] });
+      // se la lleva a la boca y la muerde: mordisco con marcas de parrilla
+      sostener(ar1, a1, 1.9, 40, 118, 0.45);
+      A.mirar(tl, ar1, 1.9, 1, 1, 0.3, 6);
+      tl.to(a1, { '--b': '18px', duration: 0.08, ease: 'none' }, 2.45);
+      A.hablar(tl, ar1, 2.6, 0.8, 7);
+      sostener(ar1, a1, 2.75, 30, 80, 0.4);
+      A.expresion(tl, ar1, 3.45, 'tranquilo', 0.3);
+      A.mirar(tl, ar1, 3.2, 2, 0, 0.3, -4);
+      A.parpadear(tl, ar1, [1.2, 3.5]);
+      tl.to(mula.querySelector('.cb-oreja'), { rotation: -12, svgOrigin: '536 60', duration: 0.2, yoyo: true, repeat: 1 }, 3.0);
+      // ---------------- (b) Boyacá ----------------
+      const fb = document.getElementById('s08-fb');
+      UCC.poner(fb, UCC.casa({ w: 260, h: 150, color: '#f4efe6' }), 1000, 1300, 1, 1);
+      [[150, 1300, 0.9], [300, 1290, 0.7]].forEach(([x, y, e], i) => UCC.poner(fb, UCC.arbol({ w: 220, tronco: '#7a6a5a', hoja: '#5f7a6a', luz: '#7a9a8a', seed: 20 + i }), x, y, e, 1));
+      [[0, 1160, 700, 70], [600, 1240, 800, 80], [200, 1360, 900, 60]].forEach(([x, y, w, hh], i) => { const n = UCC.h('div', 's08-niebla', fb, `left:${x}px;top:${y}px;width:${w}px;height:${hh}px;opacity:.7;z-index:3`); tl.fromTo(n, { x: 0 }, { x: i % 2 ? -100 : 100, duration: D, ease: 'none' }, 0); });
+      const gb = UCC.h('div', '', fb, 'position:absolute;left:0;top:0;width:1280px;height:1920px;z-index:5');
+      // budare de barro sobre la tulpa, a su lado
+      const bdb = UCC.poner(gb, UCC.budare({ w: 240 }), 820, 1760, 1, 3);
+      const ab = UCC.persona(gb, { x: 500, y: 1720, alto: 600, z: 6, vista: 'tresq', mira: 'D', piel: 'trigueña', pelo: { tipo: 'largo', color: 'negro' },
+        ropa: { tipo: 'liso', color: '#e9e1d2', manga: 'larga' }, falda: { color: '#2f3a5a', largo: 150 }, calzado: 'alpargata', sombrero: 'paja', sombreroColor: '#c8a65e', ruana: { color: '#5a4a52', color2: '#3e3238', largo: 86 } });
+      const bc = enMano(ab, 'boyacense', 96, { seed: 82 });
+      const bo = enMano(ab, 'boyacense', 96, { seed: 82, abierta: true });
+      tl.set(bo, { opacity: 0 }, 0);
+      tl.set([bc, bo], { rotation: 110 }, 0);
+      A.pose(tl, ab, { hD: 30, cD: 80, hI: 10, cI: 30, gesto: 'tranquilo', mirar: [1, 1] });
+      A.respirar(tl, ab, T.b, D - T.b);
+      A.brazo(tl, ab, 'I', T.b + 0.5, 50, 100, 0.4);
+      // "cuajada": la abre y sale el queso con vapor
+      tl.to(bc, { opacity: 0, duration: 0.15 }, 5.2);
+      tl.fromTo(bo, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1.35, duration: 0.3, ease: 'back.out(2)' }, 5.2);
+      vapor(gb, 640, 1210, 5.3, 4, 3);
+      A.expresion(tl, ab, 5.35, 'sorpresa', 0.2);
+      A.expresion(tl, ab, 5.75, 'tranquilo', 0.3);
+      A.parpadear(tl, ab, [4.7, 5.9]);
+      const llb = bdb.querySelector('.bd-llama');
+      for (let i = 0; i < 12; i++) tl.to(llb, { scaleY: i % 2 ? 1.12 : 0.88, transformOrigin: '50% 100%', duration: 0.2 }, T.b + i * 0.2);
+      // ---------------- (c) Santander ----------------
+      const fc = document.getElementById('s08-fc');
+      const gc = UCC.h('div', '', fc, 'position:absolute;left:0;top:0;width:1280px;height:1920px;z-index:5');
+      // fuego del fogón y budare de hierro con arepas
+      const fu = UCC.h('div', '', gc, 'position:absolute;left:760px;top:1380px;width:130px;height:150px;z-index:2');
+      fu.innerHTML = '<svg width="130" height="150" viewBox="0 0 130 150"><path d="M20 150 C10 100 40 90 46 60 C60 90 74 70 70 30 C100 70 120 100 110 150Z" fill="#f29a2e"/><path d="M40 150 C36 120 56 110 62 90 C72 110 86 110 84 150Z" fill="#ffd24a"/></svg>';
+      for (let i = 0; i < 12; i++) tl.to(fu, { scaleY: i % 2 ? 1.1 : 0.9, transformOrigin: '50% 100%', duration: 0.2 }, T.c - 0.3 + i * 0.2);
+      UCC.poner(gc, '<svg width="420" height="40" viewBox="0 0 420 40"><ellipse cx="210" cy="22" rx="206" ry="18" fill="#1f1f22"/><ellipse cx="210" cy="16" rx="196" ry="13" fill="#38383c"/></svg>', 900, 1150, 1, 3);
+      [[800, 1140], [960, 1144]].forEach(([x, y], k) => UCC.poner(gc, UCC.arepa('santandereana', 130, { seed: 90 + k }), x, y, 1, 4));
+      const cs = UCC.persona(gc, { x: 470, y: 1760, alto: 640, z: 6, vista: 'tresq', mira: 'D', piel: 'media', pelo: { tipo: 'cola', color: 'castaño' },
+        ropa: { tipo: 'liso', color: '#6a92c4', manga: 'corta' }, falda: { color: '#5a82b4', largo: 130 }, delantal: '#f6f2ea', calzado: 'zapato' });
+      const c1 = enMano(cs, 'santandereana', 84, { seed: 92 });
+      tl.set(c1, { opacity: 0 }, 0);
+      tl.set(c1, { rotation: 110 }, 0);
+      A.pose(tl, cs, { hD: 70, cD: 40, hI: 14, cI: 50, gesto: 'tranquilo', mirar: [2, 1] });
+      A.respirar(tl, cs, T.c, D - T.c);
+      // la saca del budare (la mano llega vacía y vuelve con la arepa) y la muestra a cámara
+      tl.set(c1, { opacity: 1 }, T.c + 0.55);
+      sostener(cs, c1, T.c + 0.6, 30, 84, 0.45);
+      tl.fromTo(c1, { scale: 1 }, { scale: 1.6, duration: 0.45, ease: 'back.out(1.7)' }, T.c + 0.6);
+      A.mirar(tl, cs, T.c + 0.7, 0, 0, 0.3, 0);
+      A.expresion(tl, cs, 7.4, 'tranquilo', 0.2);
+      tl.to(cs.cejas.D, { y: -2.5, duration: 0.2, yoyo: true, repeat: 1 }, 7.5);
+      vapor(gc, 620, 1220, 7.0, 3, 9);
+      A.parpadear(tl, cs, [6.6, 7.9]);
+      // ---------------- (d) Luruaco ----------------
+      const fd = document.getElementById('s08-fd');
+      const gd = UCC.h('div', '', fd, 'position:absolute;left:0;top:0;width:1280px;height:1920px;z-index:5');
+      // caldero de aceite sobre leña
+      UCC.poner(gd, '<svg width="300" height="240" viewBox="0 0 300 240"><path d="M60 240 L240 200 L244 210 L64 250Z" fill="#5a3a22"/><path d="M110 236 C100 200 130 190 136 170 C150 196 170 190 164 160 C190 190 200 210 190 236Z" fill="#f29a2e"/><path d="M30 60 C30 170 270 170 270 60 Z" fill="#1d1d20"/><ellipse cx="150" cy="60" rx="124" ry="26" fill="#2c2c30"/><ellipse cx="150" cy="62" rx="110" ry="20" fill="#c9922a"/><path d="M20 60 q-14 -20 4 -30 M280 60 q14 -20 -4 -30" stroke="#1d1d20" stroke-width="8" fill="none"/></svg>', 860, 1720, 1, 3);
+      const rb = UCC.rng(44);
+      for (let i = 0; i < 10; i++) { const b = UCC.h('div', 's08-burbuja', gd, `left:${770 + rb() * 180}px;top:${1540 + rb() * 24}px;z-index:4`); tl.fromTo(b, { scale: 0 }, { scale: 1, duration: 0.25, yoyo: true, repeat: 1, ease: 'sine.inOut' }, T.d - 0.3 + (i % 5) * 0.2 + (i > 4 ? 1.1 : 0)); }
+      const cm = UCC.persona(gd, { x: 470, y: 1760, alto: 640, z: 6, vista: 'tresq', mira: 'D', piel: 'oscura', pelo: { tipo: 'permanente', color: 'negro' },
+        ropa: { tipo: 'estampada', color: '#20a8a8', color2: '#ffd65a', manga: 'corta' }, falda: { color: '#e0507a', largo: 120 }, delantal: '#fbf8f0', calzado: 'zapato' });
+      const h1 = enMano(cm, 'huevo', 84, { seed: 95 });
+      const h2 = enMano(cm, 'huevo', 84, { seed: 95, mordida: true });
+      tl.set(h2, { opacity: 0 }, 0);
+      tl.set([h1, h2], { rotation: 130 }, 0);
+      A.pose(tl, cm, { hD: 40, cD: 90, hI: 16, cI: 60, gesto: 'tranquilo', mirar: [2, 1] });
+      A.respirar(tl, cm, T.d, D - T.d);
+      sostener(cm, [h1, h2], T.d + 0.3, 28, 78, 0.4);
+      tl.fromTo([h1, h2], { scale: 1 }, { scale: 1.35, duration: 0.4, ease: 'back.out(1.7)' }, T.d + 0.3);
+      // "huevo adentro": el mordisco deja ver la yema
+      tl.to(h1, { opacity: 0, duration: 0.1 }, 9.55);
+      tl.to(h2, { opacity: 1, duration: 0.1 }, 9.55);
+      tl.fromTo(h2.querySelector('.ar-yema'), { scale: 0.6, transformOrigin: '50% 50%' }, { scale: 1.1, duration: 0.4, ease: 'back.out(3)' }, 9.6);
+      vapor(gd, 620, 1240, 9.6, 3, 12);
+      A.expresion(tl, cm, 9.6, 'sorpresa', 0.2);
+      A.expresion(tl, cm, 10.0, 'tranquilo', 0.3);
+      A.hablar(tl, cm, 8.6, 0.6, 4);
+      A.parpadear(tl, cm, [8.9, 10.2]);
+      // ---------------- cámara: barridos entre viñetas y acercamiento lento dentro de cada una ----------------
+      [[0, T.b], [T.b, T.c], [T.c, T.d], [T.d, D]].forEach(([a, b], k) => tl.fromTo('#s08-e' + 'abcd'[k], { scale: 1.0, x: 0 }, { scale: 1.1, x: k % 2 ? 40 : -40, transformOrigin: '50% 75%', duration: b - a + 0.4, ease: 'sine.inOut' }, Math.max(0, a - 0.3)));
+      [T.b, T.c, T.d].forEach((t, k) => {
+        tl.to(tira, { x: -1080 * (k + 1), duration: 0.32, ease: 'power3.inOut' }, t - 0.16);
+        tl.to(tira, { keyframes: { filter: ['blur(0px)', 'blur(10px)', 'blur(0px)'] }, duration: 0.32, ease: 'none' }, t - 0.16);
+      });
+      // rótulos, uno por región; el último con la nota
+      UCC.rotulo(tl, '#s08-l1', 2.0, T.b - 0.2);
+      UCC.rotulo(tl, '#s08-l2', 4.27, T.c - 0.2);
+      UCC.rotulo(tl, '#s08-l3', 6.35, T.d - 0.2);
+      UCC.rotulo(tl, '#s08-l4', 8.58, null);
+      UCC.rotulo(tl, '#s08-sub', 8.1, null);
+      UCC.acabado(tl, root, D, 0.3);
+      window.__timelines['s08'] = tl;
+    })();
+  </script>
+</template>

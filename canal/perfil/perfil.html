@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Perfil — Un Cuento Chimbo</title>
+<style>html,body{margin:0;background:#111}svg{display:block}</style></head>
+<body>
+<svg id="perfil" xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<defs>
+  <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5FB4DD"/><stop offset=".55" stop-color="#BFE3EE"/><stop offset="1" stop-color="#FFE2A0"/>
+  </linearGradient>
+  <radialGradient id="sol"><stop offset="0" stop-color="#FFE27A"/><stop offset=".55" stop-color="#FFD23F"/><stop offset="1" stop-color="#FFD23F" stop-opacity="0"/></radialGradient>
+  <linearGradient id="loma" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5DA84E"/><stop offset="1" stop-color="#2F6E33"/></linearGradient>
+  <linearGradient id="paramo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C8F4A"/><stop offset="1" stop-color="#4C5A2C"/></linearGradient>
+  <linearGradient id="carro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E63946"/><stop offset="1" stop-color="#B3202D"/></linearGradient>
+  <g id="frailejon">
+    <path d="M-14 0 L-10 -120 Q0 -128 10 -120 L14 0 Z" fill="#8A7A5C"/>
+    <path d="M-16 -20 Q0 -30 16 -20 M-15 -50 Q0 -60 15 -50 M-13 -80 Q0 -90 13 -80" stroke="#6E6046" stroke-width="5" fill="none"/>
+    <g fill="#B9C79A" stroke="#8FA06C" stroke-width="2">
+      <ellipse cx="0" cy="-150" rx="10" ry="40"/>
+      <ellipse cx="0" cy="-150" rx="10" ry="40" transform="rotate(35 0 -125)"/>
+      <ellipse cx="0" cy="-150" rx="10" ry="40" transform="rotate(-35 0 -125)"/>
+      <ellipse cx="0" cy="-150" rx="10" ry="40" transform="rotate(70 0 -125)"/>
+      <ellipse cx="0" cy="-150" rx="10" ry="40" transform="rotate(-70 0 -125)"/>
+      <ellipse cx="0" cy="-130" rx="14" ry="10" fill="#D8E2BE"/>
+    </g>
+  </g>
+  <g id="palma">
+    <path d="M-6 0 L-4 -330 L4 -330 L6 0 Z" fill="#D9D2C0"/>
+    <g fill="#2E7D32">
+      <path d="M0 -330 Q-70 -360 -120 -320 Q-60 -340 0 -325Z"/>
+      <path d="M0 -330 Q70 -360 120 -320 Q60 -340 0 -325Z"/>
+      <path d="M0 -332 Q-40 -400 -90 -400 Q-40 -380 0 -328Z"/>
+      <path d="M0 -332 Q40 -400 90 -400 Q40 -380 0 -328Z"/>
+      <path d="M0 -332 Q-5 -400 0 -420 Q8 -390 2 -330Z"/>
+    </g>
+  </g>
+  <g id="bulto">
+    <rect x="-46" y="-34" width="92" height="68" rx="22" fill="#C9A46B" stroke="#8C6A3A" stroke-width="4"/>
+    <path d="M-30 -34 Q-20 -44 -8 -34 M8 -34 Q20 -44 30 -34" stroke="#8C6A3A" stroke-width="4" fill="none"/>
+    <text x="0" y="10" font-family="Oswald, 'Arial Black', sans-serif" font-weight="700" font-size="24" fill="#6B4A22" text-anchor="middle">CAFÉ</text>
+  </g>
+  <g id="rueda">
+    <circle r="48" fill="#222"/><circle r="26" fill="#E9C46A"/><circle r="9" fill="#555"/>
+  </g>
+  <clipPath id="circulo"><circle cx="540" cy="540" r="540"/></clipPath>
+</defs>
+
+<g>
+  <rect width="1080" height="1080" fill="url(#cielo)"/>
+  <circle cx="540" cy="360" r="190" fill="url(#sol)"/>
+  <circle cx="540" cy="360" r="88" fill="#FFD23F"/>
+
+  <!-- cordillera con nevado -->
+  <path d="M0 560 L170 420 L290 480 L450 330 L560 400 L700 250 L830 390 L960 330 L1080 400 L1080 720 L0 720Z" fill="#7F9DBA"/>
+  <path d="M652 300 L700 250 L752 304 L726 296 L706 316 L684 298Z" fill="#F7FBFF"/>
+  <path d="M415 362 L450 330 L486 364 L462 358 L448 372Z" fill="#F7FBFF"/>
+
+  <!-- palmas de cera -->
+  <use href="#palma" x="220" y="690"/>
+  <use href="#palma" x="880" y="700" transform="translate(880 700) scale(.85) translate(-880 -700)"/>
+
+  <!-- lomas cafeteras con surcos -->
+  <path d="M0 640 Q200 540 420 600 Q620 650 800 570 Q950 520 1080 580 L1080 820 L0 820Z" fill="url(#loma)"/>
+  <g stroke="#2B5E2C" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 26" fill="none" opacity=".8">
+    <path d="M0 680 Q200 590 420 650 Q620 700 800 620 Q950 570 1080 630"/>
+    <path d="M0 720 Q200 640 420 700 Q620 750 800 670 Q950 620 1080 680"/>
+    <path d="M0 760 Q200 690 420 750 Q620 800 800 720 Q950 670 1080 730"/>
+  </g>
+  <!-- granos rojos de café en las matas -->
+  <g fill="#C1121F"><circle cx="150" cy="674" r="6"/><circle cx="330" cy="690" r="6"/><circle cx="610" cy="716" r="6"/><circle cx="900" cy="640" r="6"/><circle cx="760" cy="690" r="6"/><circle cx="480" cy="760" r="6"/></g>
+
+  <!-- páramo en primer plano -->
+  <path d="M0 800 Q270 760 540 790 Q810 820 1080 780 L1080 1080 L0 1080Z" fill="url(#paramo)"/>
+
+  <!-- carretera destapada -->
+  <path d="M470 1080 Q500 900 540 830 Q590 800 700 790 L760 800 Q640 820 610 860 Q580 930 650 1080Z" fill="#C8A878" opacity=".9"/>
+
+  <!-- yipao (Willys) cargado de café -->
+  <g transform="translate(515 765)">
+    <ellipse cx="0" cy="58" rx="240" ry="18" fill="#000" opacity=".25"/>
+    <!-- carga -->
+    <use href="#bulto" x="-150" y="-110"/><use href="#bulto" x="-60" y="-110"/>
+    <use href="#bulto" x="-105" y="-170"/>
+    <!-- racimo de plátano -->
+    <g transform="translate(-10 -190) rotate(-15)">
+      <path d="M0 0 Q30 -10 50 10" stroke="#5B4A2A" stroke-width="6" fill="none"/>
+      <g fill="#F4D35E" stroke="#B58B1E" stroke-width="2">
+        <path d="M5 5 Q-5 40 20 55 Q10 30 15 5Z"/><path d="M18 5 Q12 45 38 55 Q25 30 28 5Z"/><path d="M30 8 Q30 45 55 50 Q40 30 40 8Z"/>
+      </g>
+    </g>
+    <!-- carrocería -->
+    <path d="M-210 -60 L60 -60 L80 -110 L120 -110 L120 -60 L200 -55 Q225 -52 225 -30 L225 20 L-215 20 Q-225 20 -225 5 L-225 -45 Q-225 -60 -210 -60Z" fill="url(#carro)"/>
+    <rect x="-225" y="-20" width="450" height="12" fill="#FFD23F"/>
+    <!-- parabrisas y timón -->
+    <path d="M60 -60 L80 -112 L124 -112" stroke="#333" stroke-width="8" fill="none" stroke-linejoin="round"/>
+    <circle cx="70" cy="-75" r="16" fill="none" stroke="#333" stroke-width="6"/>
+    <!-- capó, rejilla y farola -->
+    <rect x="205" y="-50" width="22" height="58" rx="4" fill="#333"/>
+    <g stroke="#888" stroke-width="3"><line x1="210" y1="-44" x2="210" y2="2"/><line x1="216" y1="-44" x2="216" y2="2"/><line x1="222" y1="-44" x2="222" y2="2"/></g>
+    <circle cx="214" cy="-58" r="12" fill="#FFF3B0" stroke="#333" stroke-width="4"/>
+    <!-- guardabarros y ruedas -->
+    <path d="M-185 20 A62 62 0 0 1 -61 20Z" fill="#7A1420"/>
+    <path d="M85 20 A62 62 0 0 1 209 20Z" fill="#7A1420"/>
+    <use href="#rueda" x="-123" y="28"/><use href="#rueda" x="147" y="28"/>
+    <!-- llanta de repuesto -->
+    <circle cx="-232" cy="-20" r="30" fill="#222"/><circle cx="-232" cy="-20" r="14" fill="#E9C46A"/>
+  </g>
+
+  <!-- frailejones -->
+  <use href="#frailejon" x="190" y="870"/>
+  <use href="#frailejon" x="105" y="800" transform="translate(105 800) scale(.75) translate(-240 -900)"/>
+  <use href="#frailejon" x="960" y="800" transform="translate(960 800) scale(.8) translate(-945 -905)"/>
+
+  <!-- tinto humeante -->
+  <g transform="translate(865 820) scale(.8)">
+    <path d="M-22 -110 q-18 -20 0 -40 q18 -20 0 -40" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".85"/>
+    <path d="M18 -105 q-18 -20 0 -40 q18 -20 0 -40" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/>
+    <ellipse cx="0" cy="8" rx="95" ry="20" fill="#E8E1D4" stroke="#B9AE98" stroke-width="4"/>
+    <path d="M-65 -70 L65 -70 Q60 0 0 4 Q-60 0 -65 -70Z" fill="#FFFFFF" stroke="#B9AE98" stroke-width="4"/>
+    <path d="M62 -55 q38 0 32 26 q-6 22 -40 18" stroke="#FFFFFF" stroke-width="12" fill="none"/>
+    <ellipse cx="0" cy="-70" rx="65" ry="14" fill="#5A3519"/>
+    <rect x="-65" y="-48" width="130" height="10" fill="#FFD23F"/><rect x="-62" y="-38" width="124" height="6" fill="#1D4E9E"/><rect x="-58" y="-32" width="116" height="6" fill="#C1121F"/>
+  </g>
+
+  <!-- cinta con el nombre del canal -->
+  <g transform="translate(540 905)">
+    <path d="M-320 -50 L320 -50 L292 0 L320 50 L-320 50 L-292 0Z" fill="#1D2B3A"/>
+    <rect x="-292" y="-58" width="584" height="18" fill="#FFD23F"/>
+    <rect x="-292" y="40" width="584" height="9" fill="#1D4E9E"/>
+    <rect x="-292" y="49" width="584" height="9" fill="#C1121F"/>
+    <text x="0" y="17" font-family="Oswald, 'Arial Black', Impact, sans-serif" font-weight="700" font-size="48" letter-spacing="2" fill="#FFF6E0" text-anchor="middle">UN CUENTO CHIMBO</text>
+  </g>
+</g>
+</svg>
+</body></html>

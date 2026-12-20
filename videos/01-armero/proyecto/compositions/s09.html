@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    #s09-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s09-tit { top: 340px; font-size: 120px; }
+    #s09-tit small { display: block; font-family: 'EB Garamond', serif; font-style: italic; text-transform: none; font-weight: 400; font-size: 44px; }
+    .s09-vela { position: absolute; width: 40px; height: 120px; }
+    .s09-cera { position: absolute; left: 8px; top: 40px; width: 24px; height: 80px; border-radius: 4px 4px 2px 2px; background: linear-gradient(90deg, #f6f1e6, #d9d2c4); }
+    .s09-mecha { position: absolute; left: 19px; top: 32px; width: 2px; height: 10px; background: #2a2420; }
+    .s09-llama { position: absolute; left: 12px; top: 6px; width: 16px; height: 30px; border-radius: 50% 50% 50% 50%/62% 62% 38% 38%; background: radial-gradient(ellipse at 50% 70%, #fffbe8 0 30%, #ffd27a 55%, #ff9c3a 100%); transform-origin: 50% 100%; }
+    .s09-halo { position: absolute; left: -80px; top: -70px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(255,200,120,.35), rgba(255,180,90,0) 65%); }
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div id="s09-cam"></div>
+    <div id="s09-tit" class="ucc-tit">Más de 23.000<small>personas murieron</small></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s09-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 4);
+      const tl = gsap.timeline({ paused: true });
+      const r = UCC.rng(23);
+      // velas blancas en filas; las del fondo más pequeñas (perspectiva)
+      const velas = [];
+      const filas = 9;
+      for (let f = 0; f < filas; f++) {
+        const k = f / (filas - 1); // 0 = fondo, 1 = frente
+        const y = 820 + Math.pow(k, 1.25) * 1050; const s = 0.45 + k * 0.9;
+        const n = Math.round(12 - k * 6);
+        for (let i = 0; i < n; i++) {
+          const x = (i + 0.5) / n * 1180 - 50 + (r() - 0.5) * 50 + (f % 2) * 30;
+          const v = UCC.h('div', 's09-vela', cam, `left:${x - 20}px;top:${y - 120}px;transform:scale(${s});z-index:${f}`);
+          UCC.h('div', 's09-halo', v); UCC.h('div', 's09-cera', v); UCC.h('div', 's09-mecha', v);
+          const ll = UCC.h('div', 's09-llama', v);
+          velas.push({ v, ll, halo: v.firstChild, o: r() });
+        }
+      }
+      // se encienden una a una, en orden disperso; luego titilan
+      velas.sort((a, b) => a.o - b.o);
+      const tEnc = D * 0.7;
+      velas.forEach((c, i) => {
+        const t = 0.1 + (i / velas.length) * tEnc;
+        tl.fromTo(c.ll, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: 'power2.out' }, t);
+        tl.fromTo(c.halo, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'sine.out' }, t);
+        let tt = t + 0.25;
+        while (tt < D) { const d = 0.12 + r() * 0.2; tl.to(c.ll, { scaleY: 0.85 + r() * 0.3, scaleX: 0.9 + r() * 0.15, rotation: (r() - 0.5) * 8, duration: d, ease: 'sine.inOut' }, tt); tt += d; }
+      });
+      tl.fromTo(cam, { scale: 1.35, y: 120, transformOrigin: '540px 1300px' }, { scale: 1.0, y: 0, duration: D, ease: 'sine.out' }, 0);
+      UCC.rotulo(tl, '#s09-tit', 0.5, null); // voz: "más de veintitrés mil" 0.55
+      UCC.acabado(tl, root, D, 0.6);
+      window.__timelines['s09'] = tl;
+    })();
+  </script>
+</template>

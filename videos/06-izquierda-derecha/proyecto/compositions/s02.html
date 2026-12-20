@@ -1,0 +1,68 @@
+<template>
+  <style>
+    /* común a las nueve escenas */ #root { position: absolute; inset: 0; overflow: hidden; }
+    .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; } .plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; } .plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; z-index: 95; -webkit-text-stroke-color: rgba(20,20,22,.75); } /* banda de lectura igual en todo el video */ .ucc-sub { font-family: 'EB Garamond', serif; font-weight: 600; color: #fbf7ee; line-height: 1.2; z-index: 95; left: 0 !important; right: 0; width: fit-content !important; max-width: 960px; margin: 0 auto; padding: 5px 22px 9px; background: rgba(18,20,22,.72); border-radius: 6px; -webkit-text-stroke: 0; }
+    #root { background: #2a211c; }
+    .s02-nom { top: 330px; font-size: 92px; line-height: 1.1; width: 480px !important; } #s02-n1 { left: 50px; } #s02-n2 { left: 550px; }
+    #s02-s1 { top: 556px; font-size: 46px; } #s02-s2 { top: 628px; font-size: 46px; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div id="s02-cam" class="plano">
+      <div id="s02-muro" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s02-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b221e"/><stop offset=".55" stop-color="#87705d"/><stop offset="1" stop-color="#5a4639"/></linearGradient></defs>
+        <rect width="1280" height="1130" fill="url(#s02-g)"/><g fill="#231a16"><rect x="0" y="60" width="1280" height="40"/><rect x="0" y="196" width="1280" height="34"/></g><g fill="#2e231d"><rect x="150" y="0" width="54" height="250"/><rect x="613" y="0" width="54" height="250"/><rect x="1076" y="0" width="54" height="250"/></g>
+        <rect y="1126" width="1280" height="794" fill="#6a4f3c"/><rect y="1108" width="1280" height="22" fill="#33241b"/><g stroke="#553e2f" stroke-width="4"><path d="M0 1200 H1280 M0 1300 H1280 M0 1430 H1280 M0 1600 H1280 M0 1800 H1280"/></g></svg></div>
+      <div id="s02-calle" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><rect x="430" y="690" width="220" height="440" fill="#1a2436"/><path d="M430 900 C490 850 590 850 650 900 V1130 H430 Z" fill="#101724"/><path d="M430 1060 H650 V1130 H430 Z" fill="#2a2c33"/></svg></div>
+      <div id="s02-sombras" class="actores" style="clip-path:inset(690px 430px 790px 430px)"></div>
+      <div id="s02-puerta" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M410 1130 V672 H670 V1130 H650 V692 H430 V1130 Z" fill="#33241b"/></svg>
+        <div id="s02-hoja" style="position:absolute;left:430px;top:692px;width:220px;height:438px;background:#4c3524;box-shadow:inset 0 0 0 12px #3c291c,inset 0 0 0 46px #4c3524,inset 0 0 0 50px #3c291c"></div></div>
+      <div id="s02-deco" class="actores"></div>
+      <div id="s02-gente" class="actores"></div>
+      <div id="s02-luz" class="actores" style="background:radial-gradient(ellipse 620px 620px at 540px 900px,rgba(240,200,140,.34),rgba(30,18,12,0) 70%)"></div>
+    </div>
+    <div id="s02-n1" class="ucc-tit s02-nom">Ezequiel<br>Rojas</div><div id="s02-n2" class="ucc-tit s02-nom">Mariano<br>Ospina</div>
+    <div id="s02-s1" class="ucc-sub">mismo club: la Sociedad Filológica</div>
+    <div id="s02-s2" class="ucc-sub">cada uno tuvo un papel distinto esa noche</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s02-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 3.62), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): Ezequiel .17 · Rojas .6 · Mariano 1.3 · Ospina 1.7 · mismo 2.59 · club 2.98–3.46
+      const de = $('deco'), libros = (n, s) => { const r = UCC.rng(s); let x = 0, out = ''; const C = ['#7a5a3a', '#5a4a52', '#6b6a4a', '#8a7a5a', '#4a4038', '#93764e']; for (let i = 0; i < n; i++) { const w = 16 + r() * 12, hh = 70 + r() * 30; out += `<rect x="${x}" y="${104 - hh}" width="${w}" height="${hh}" fill="${C[Math.floor(r() * 6)]}"/><rect x="${x + 3}" y="${116 - hh}" width="${w - 6}" height="4" fill="#d8c08a" opacity=".7"/>`; x += w + 1; } return out; };
+      const estante = (x) => UCC.poner(de, `<svg width="260" height="400" viewBox="0 0 260 400"><rect width="260" height="400" fill="#33241b"/>${[14, 142, 270].map((y, i) => `<rect x="12" y="${y}" width="236" height="114" fill="#1f1612"/><svg x="16" y="${y + 10}" width="228" height="104" viewBox="0 0 228 104">${libros(10, x + i)}</svg>`).join('')}</svg>`, x, 1000, 1, 1);
+      estante(130); estante(950);
+      // capas y sombreros de copa colgados
+      [[330, 0], [752, 1]].forEach(([x]) => UCC.poner(de, '<svg width="90" height="250" viewBox="0 0 90 250"><path d="M45 34 C20 50 12 130 8 240 Q45 252 82 240 C78 130 70 50 45 34 Z" fill="#25232a"/><path d="M45 34 C40 100 38 180 40 246 M60 60 C62 120 64 180 66 244" stroke="#17161b" stroke-width="4" fill="none"/><rect x="26" y="0" width="38" height="34" rx="3" fill="#1b1a1f"/><rect x="14" y="30" width="62" height="8" rx="4" fill="#1b1a1f"/><rect x="26" y="22" width="38" height="6" fill="#4a4650"/></svg>', x, 960, 0.94, 1));
+      // Rojas y Ospina de cuerpo entero, idénticos de ropa
+      const g = $('gente'), K = { y: 1395, alto: 650, z: 4 };
+      const r = UCC.decimononico(g, Object.assign({ x: 262, piel: 'clara', pelo: { tipo: 'corto', color: '#4a2f1f' } }, K));
+      const o = UCC.decimononico(g, Object.assign({ x: 818, mira: 'I', piel: 'media', pelo: { tipo: 'corto', color: 'negro' } }, K));
+      A.pose(tl, r, { hI: 8, cI: 8, hD: 8, cD: 8, gesto: 'tranquilo' }); A.pose(tl, o, { hI: 8, cI: 8, hD: 8, cD: 8, gesto: 'tranquilo' });
+      A.respirar(tl, r, 0, D); A.respirar(tl, o, 0.3, D - 0.3);
+      A.mirar(tl, r, 0.15, 4.5, 0, 0.3, 3); A.mirar(tl, o, 0.55, -4.5, 0, 0.3, -3);
+      // se acomodan el corbatín con la misma mano espejo, casi a la vez
+      const s = 650 / 300, cy = 1395 - 650 + 54 * s;
+      A.mano(tl, r, 'D', 0.5, 262 + 10 * s, cy + 12, 0.35); A.mano(tl, o, 'I', 0.78, 818 - 10 * s, cy + 12, 0.35);
+      [1.0, 1.25].forEach((t) => { tl.to(r.lazo, { rotation: 10, duration: 0.12, yoyo: true, repeat: 1 }, t); tl.to(o.lazo, { rotation: -10, duration: 0.12, yoyo: true, repeat: 1 }, t + 0.25); });
+      // miran hacia abajo la ropa del otro y caen en cuenta
+      A.mirar(tl, r, 1.45, 4.5, 2.5, 0.25, 5); A.mirar(tl, o, 1.6, -4.5, 2.5, 0.25, -5);
+      A.expresion(tl, r, 1.95, 'sorpresa', 0.2); A.expresion(tl, o, 2.1, 'sorpresa', 0.2); A.mirar(tl, r, 1.95, 4.5, -0.5, 0.2, 0); A.mirar(tl, o, 2.1, -4.5, -0.5, 0.2, 0);
+      A.brazo(tl, r, 'D', 2.25, 8, 8, 0.35); A.brazo(tl, o, 'I', 2.4, 8, 8, 0.35);
+      // la silla del video, al lado de la puerta, y mesita con vela y libros
+      UCC.poner(g, UCC.silla({ w: 200 }), 540, 1330, 0.86, 3);
+      // sombras con capa y sombrero de copa que pasan por la calle (otras personas, sin armas a la vista)
+      const so = $('sombras');
+      [0, 1, 2].forEach((i) => { const e = UCC.poner(so, '<svg width="130" height="380" viewBox="0 0 130 380"><g fill="#05070c"><rect x="42" y="0" width="46" height="46" rx="4"/><rect x="28" y="42" width="74" height="10" rx="5"/><ellipse cx="65" cy="72" rx="24" ry="28"/><path d="M65 90 C26 100 14 200 6 350 Q65 372 124 350 C116 200 104 100 65 90 Z"/></g></svg>', 360, 1130 - i * 4, 1 - i * 0.06, 2); tl.fromTo(e, { x: 0 }, { x: 420, duration: 1.35, ease: 'none' }, 2.0 + i * 0.42); tl.fromTo(e.firstElementChild, { y: 0 }, { keyframes: { y: [0, -6, 0, -6, 0, -6, 0] }, duration: 1.35, ease: 'none' }, 2.0 + i * 0.42); });
+      tl.set('#s02-hoja', { scaleX: 0.94, transformOrigin: '0% 50%' }, 0); tl.to('#s02-hoja', { scaleX: 0.3, duration: 0.6, ease: 'power2.inOut' }, 1.55);
+      tl.fromTo(cam, { scale: 1.1, y: 10, transformOrigin: '540px 900px' }, { scale: 1.0, y: 0, duration: 1.6, ease: 'power2.out' }, 0); tl.to(cam, { scale: 1.05, duration: D - 1.8, ease: 'sine.inOut' }, 1.8);
+      UCC.rotulo(tl, '#s02-n1', 0.1, null, { din: 0.2 }); UCC.rotulo(tl, '#s02-n2', 1.2, null, { din: 0.2 });
+      UCC.rotulo(tl, '#s02-s1', 0.2, null, { din: 0.25 }); UCC.rotulo(tl, '#s02-s2', 0.75, null, { din: 0.25 });
+      UCC.velo(root, { desde: 560, hasta: 760, fuerza: 0.4, color: '20,15,12' });
+      UCC.acabado(tl, root, D, 0.45);
+      window.__timelines['s02'] = tl;
+    })();
+  </script>
+</template>

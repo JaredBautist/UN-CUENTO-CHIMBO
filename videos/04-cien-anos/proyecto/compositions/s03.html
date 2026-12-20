@@ -1,0 +1,100 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0f1838; }
+    #s03-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s03-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s03-cam .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s03-tit { top: 424px; font-size: 104px; left: 80px; width: 850px; }
+    #s03-dia { position: absolute; inset: 0; } #s03-dia .capa2 { position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s03-barrido { position: absolute; left: 0; top: -100px; width: 420px; height: 2120px; background: linear-gradient(90deg, rgba(255,240,190,0), #fff3c8 55%, rgba(255,240,190,0)); z-index: 20; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <div id="s03-cam">
+      <div id="s03-noche" class="actores">
+        <div id="s03-cielo" class="capa"></div>
+        <div id="s03-sierra" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920" style="overflow:visible"><path d="M-100 900 L140 660 L260 740 L470 560 L600 690 L800 540 L960 690 L1120 610 L1500 860 L1900 640 L2200 900 V1300 H-100 Z" fill="#2a3a6c"/><path d="M470 560 L530 622 L494 634 L466 612 L436 640 L418 606 Z M800 540 L866 602 L826 616 L796 592 L760 620 L744 590 Z" fill="#9db0dc"/></svg></div>
+        <div id="s03-lomas" class="capa"><svg width="2600" height="1920" viewBox="0 0 2600 1920" style="overflow:visible"><path d="M-100 930 C100 800 300 880 500 830 C700 780 900 890 1120 840 C1400 780 1600 890 1900 830 C2200 780 2400 880 2700 840 V1400 H-100 Z" fill="#1f3054"/></svg></div>
+        <div id="s03-suelo" class="capa"><svg width="3200" height="1920" viewBox="0 0 3200 1920" style="overflow:visible"><path d="M-100 1060 C300 1036 700 1066 1100 1046 C1600 1030 2100 1066 2600 1046 L3300 1050 V2000 H-100 Z" fill="#2c4a50"/><path d="M-100 1096 C400 1080 900 1110 1400 1090 C2000 1076 2600 1110 3300 1092 L3300 1190 C2600 1210 2000 1176 1400 1194 C900 1210 400 1180 -100 1200 Z" fill="#6a6680"/><path d="M-100 1200 C400 1180 900 1210 1400 1194 C2000 1176 2600 1210 3300 1190 V2000 H-100 Z" fill="#22403f"/><g fill="#8a86a0"><ellipse cx="60" cy="1112" rx="12" ry="6"/><ellipse cx="227" cy="1165" rx="19" ry="6"/><ellipse cx="324" cy="1148" rx="12" ry="6"/><ellipse cx="491" cy="1131" rx="19" ry="6"/><ellipse cx="588" cy="1114" rx="12" ry="6"/><ellipse cx="755" cy="1167" rx="19" ry="6"/><ellipse cx="852" cy="1150" rx="12" ry="6"/><ellipse cx="1019" cy="1133" rx="19" ry="6"/><ellipse cx="1116" cy="1116" rx="12" ry="6"/><ellipse cx="1283" cy="1169" rx="19" ry="6"/><ellipse cx="1380" cy="1152" rx="12" ry="6"/><ellipse cx="1547" cy="1135" rx="19" ry="6"/><ellipse cx="1644" cy="1118" rx="12" ry="6"/><ellipse cx="1811" cy="1171" rx="19" ry="6"/><ellipse cx="1908" cy="1154" rx="12" ry="6"/><ellipse cx="2075" cy="1137" rx="19" ry="6"/><ellipse cx="2172" cy="1120" rx="12" ry="6"/><ellipse cx="2339" cy="1173" rx="19" ry="6"/><ellipse cx="2436" cy="1156" rx="12" ry="6"/><ellipse cx="2533" cy="1139" rx="19" ry="6"/><ellipse cx="2700" cy="1122" rx="12" ry="6"/><ellipse cx="2797" cy="1175" rx="19" ry="6"/><ellipse cx="2964" cy="1158" rx="12" ry="6"/><ellipse cx="3061" cy="1141" rx="19" ry="6"/></g></svg></div>
+        <div id="s03-gente" class="actores"></div>
+        <div id="s03-frente" class="capa"></div>
+      </div>
+      <div id="s03-dia"><div id="s03-mac" class="capa2"></div><div id="s03-gente2" class="actores"></div></div>
+      <div id="s03-barrido"></div>
+    </div>
+    <div id="s03-tit" class="ucc-tit">Fundan Macondo</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s03-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 5.86), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz: novela .35 · José 1.01 · Úrsula 2.59 · huyen 3.44 · fantasma 3.91 · fundan 4.75 · Macondo 5.09
+      const TN = 4.36, gente = $('gente'), r = UCC.rng(3);
+      // ---- noche en la sierra
+      const ci = UCC.h('div', '', $('cielo'), 'position:absolute;inset:0'); const cs = UCC.pueblo(ci, 'noche'); [cs.lejos, cs.suelo, cs.rio].forEach((e) => e.remove());
+      const suelo = $('suelo'), fr = $('frente');
+      for (let i = 0; i < 12; i++) UCC.poner(suelo, i % 3 ? UCC.matorral({ w: 220, h: 80, seed: 30 + i, color: '#24434a', luz: '#315a5c' }) : UCC.arbol({ w: 230, tronco: '#23304a', hoja: '#23435a', luz: '#35607a', seed: i + 2 }), 60 + i * 230, 1066, 1, 1);
+      for (let i = 0; i < 12; i++) UCC.poner(fr, UCC.juncos({ w: 260, h: 260 + r() * 160, seed: 60 + i, n: 20, color: '#1b3436', oscuro: '#12262a', flor: '#33405a' }), i * 330, 1960, 1.3, 1);
+      const F = 1150;
+      // mula cargada, guiada por José Arcadio
+      const mu = UCC.poner(gente, UCC.caballo({ mula: true, carga: true, color: '#8d7a78', oscuro: '#3a3342' }), 262, F + 6, 0.62, 3);
+      const ja = UCC.joseArcadio(gente, { x: 545, y: F, alto: 440, z: 6, vista: 'perfil', mira: 'D' });
+      const ur = UCC.ursula(gente, { x: 715, y: F, alto: 415, z: 5, vista: 'perfil', mira: 'D' });
+      const atado = UCC.h('div', '', ur.pj, 'left:22px;top:38px;width:34px;height:42px;border-radius:46% 50% 50% 46%;background:#7f9a5a;box-shadow:inset -6px -5px 0 rgba(0,0,0,.18)'); // atado a la espalda
+      ur.pj.insertBefore(atado, ur.pj.children[1]); UCC.h('div', '', ur.torso, 'left:-4px;top:2px;width:44px;height:5px;transform:rotate(34deg);background:#5f7a40');
+      A.trotar(tl, mu, 0, TN + 0.1, 0.4);
+      A.caminar(tl, ur, 0, 3.2, 0, { paso: 0.4, amp: 0.5 }); A.caminar(tl, ja, 0, 3.2, 0, { paso: 0.42, sinBrazos: true });
+      A.caminar(tl, ur, 3.2, 1.3, 0, { paso: 0.24, amp: 0.62 }); A.caminar(tl, ja, 3.2, 1.3, 0, { paso: 0.25, amp: 1.15, sinBrazos: true });
+      // la mano de atrás lleva el lazo de la mula; la otra se balancea
+      A.mano(tl, ja, 'I', 0, 512, 948, 0);
+      for (let i = 0; i < 10; i++) { A.brazo(tl, ja, 'D', i * 0.42, i % 2 ? -14 : 22, i % 2 ? 10 : 28, 0.4, 'sine.inOut'); }
+      const lazo = UCC.h('div', '', gente, 'position:absolute;left:0;top:0;z-index:4'); lazo.innerHTML = '<svg width="1080" height="10" viewBox="0 0 1080 10" style="overflow:visible"><path id="s03-lz" d="M446 921 Q482 980 512 948" stroke="#d9b87a" stroke-width="5" fill="none" stroke-linecap="round"/></svg>';
+      for (let i = 0; i < 8; i++) tl.to('#s03-lz', { attr: { d: i % 2 ? 'M446 921 Q482 980 512 948' : 'M442 928 Q484 966 512 948' }, duration: 0.5, ease: 'sine.inOut' }, i * 0.5);
+      A.parpadear(tl, ur, [0.7, 2.4]); A.parpadear(tl, ja, [1.5, 2.9]);
+      // el fantasma: saltitos detrás, cada vez más cerca
+      const fa = UCC.h('div', '', gente, 'position:absolute;left:0;top:0;z-index:7'); fa.innerHTML = UCC.fantasma(176);
+      tl.set(fa, { x: -190, y: 690, opacity: 0.95 }, 0);
+      tl.to(fa, { x: -40, duration: 1.4, ease: 'power1.out' }, 0.25); tl.to(fa, { x: 18, duration: 1.6, ease: 'sine.inOut' }, 2.2); tl.to(fa, { x: 70, duration: 0.6, ease: 'power2.out' }, 3.7);
+      for (let i = 0; i < 11; i++) tl.to(fa, { keyframes: { y: [690, 628, 690], rotation: [0, i % 2 ? 5 : -3, 0] }, duration: 0.39, ease: 'sine.inOut' }, 0.05 + i * 0.4);
+      const fb = fa.querySelector('.ft-brazo'); tl.set(fb, { svgOrigin: '150 170' }, 0); for (let i = 0; i < 10; i++) tl.to(fb, { rotation: i % 2 ? 10 : -22, duration: 0.2, ease: 'sine.inOut' }, 2.4 + i * 0.2);
+      const fc = fa.querySelector('.ft-cuerpo'), d0 = fc.getAttribute('d'), d1 = 'M58 150 C60 122 88 116 110 116 C134 116 160 122 164 152 L170 334 C156 320 148 350 132 330 C120 318 110 352 96 330 C84 318 74 350 60 330 C50 322 40 346 36 330 Z'; for (let i = 0; i < 12; i++) tl.to(fc, { attr: { d: i % 2 ? d0 : d1 }, duration: 0.36, ease: 'sine.inOut' }, i * 0.36);
+      // "huyen": él voltea, se asusta y aprietan el paso; la mula también lo pilla
+      tl.set(ja.cabeza, { scaleX: -1 }, 2.82); A.expresion(tl, ja, 2.86, 'sorpresa', 0.15); tl.set(ja.cabeza, { scaleX: 1 }, 3.57);
+      A.expresion(tl, ur, 3.35, 'preocupacion', 0.2); tl.to(mu.querySelector('.cb-pupila'), { x: -6, duration: 0.15 }, 3.3);
+      tl.to([ja.pos, ur.pos, mu, lazo], { x: 30, duration: 0.9, ease: 'power2.in' }, 3.45);
+      const vel = (sel, v) => { tl.fromTo(sel, { x: 0 }, { x: -v * 3.4, duration: 3.4, ease: 'none' }, 0); tl.to(sel, { x: -v * 3.4 - v * 1.7 * (TN + 0.2 - 3.4), duration: TN + 0.2 - 3.4, ease: 'none' }, 3.4); };
+      vel('#s03-sierra', 18); vel('#s03-lomas', 60); vel('#s03-suelo', 270); vel('#s03-frente', 400); tl.fromTo(ci, { x: 0 }, { x: -26, duration: TN, ease: 'none' }, 0);
+      tl.fromTo('#s03-noche', { scale: 1.1, x: 46, transformOrigin: '480px 1000px' }, { scale: 1, x: 0, duration: 3.2, ease: 'sine.inOut' }, 0);
+
+      for (let i = 0; i < 18; i++) { // luciérnagas
+        const l = UCC.h('div', '', gente, `position:absolute;left:${r() * 1080}px;top:${1230 + r() * 560}px;width:9px;height:9px;border-radius:50%;background:#f6f08a;box-shadow:0 0 16px 5px rgba(246,240,138,.55)`);
+        tl.fromTo(l, { x: 0, y: 0, opacity: 0.15 }, { keyframes: { x: [0, -60 - r() * 60, -140 - r() * 160], y: [0, -30 + r() * 60, -60 * r()], opacity: [0.15, 1, 0.3] }, duration: TN + 0.3, ease: 'none' }, 0);
+      }
+      // ---- barrido al amanecer
+      tl.set('#s03-dia', { clipPath: 'inset(0px 0px 0px 1080px)' }, 0); tl.to('#s03-dia', { clipPath: 'inset(0px 0px 0px 0px)', duration: 0.3, ease: 'power2.inOut' }, TN); tl.set('#s03-barrido', { x: 1100 }, 0); tl.to('#s03-barrido', { x: -450, duration: 0.34, ease: 'power2.inOut' }, TN - 0.02); tl.set('#s03-noche', { opacity: 0 }, TN + 0.36);
+      const mc = UCC.pueblo($('mac'), 'amanecer'), g2 = $('gente2');
+      mc.casas.forEach((c, i) => { // casas que saltan del suelo, una tras otra, con su polvo
+        const k = [0.62, 0.66, 0.78, 0.95, 0.9][i], t = TN + 0.2 + i * 0.13;
+        tl.set(c, { transformOrigin: '50% 100%', scale: 0 }, 0); // poner() usa origen 0 0: se compensa con x/y
+        const w = parseFloat(c.style.width), h = parseFloat(c.style.height); tl.set(c, { x: -(w - w * k) / 2, y: -(h - h * k) }, 0);
+        tl.to(c, { scaleX: k * 0.86, scaleY: k * 1.2, duration: 0.14, ease: 'power3.out' }, t); tl.to(c, { scaleX: k, scaleY: k, duration: 0.3, ease: 'back.out(3)' }, t + 0.14);
+        const px = parseFloat(c.style.left) + w * k / 2, py = parseFloat(c.style.top) + h * k, po = UCC.poner(mc.suelo, UCC.humo(170 * k), px, py + 16, 1, 3);
+        tl.set(po, { opacity: 0, transformOrigin: '50% 100%' }, 0); tl.set(po, { opacity: 0.9, scale: 0.5 }, t); tl.to(po, { opacity: 0, scale: 1.9, duration: 0.42, ease: 'power2.out' }, t + 0.01);
+      });
+      const ja2 = UCC.joseArcadio(g2, { x: 300, y: 1012, alto: 262, z: 6, vista: 'frente' }), ur2 = UCC.ursula(g2, { x: 420, y: 1016, alto: 246, z: 6, vista: 'frente' });
+      A.pose(tl, ja2, { gesto: 'tranquilo' }); A.pose(tl, ur2, { hI: 12, cI: 40, gesto: 'tranquilo' });
+      A.mano(tl, ja2, 'I', 0, 240, 790, 0); A.mano(tl, ja2, 'D', 0, 338, 900, 0);
+      [0, 1, 2, 3].forEach((i) => { A.mano(tl, ja2, 'I', TN + 0.3 + i * 0.26, i % 2 ? 236 : 222, i % 2 ? 782 : 806, 0.24); A.mano(tl, ur2, 'D', TN + 0.42 + i * 0.27, i % 2 ? 478 : 494, i % 2 ? 800 : 826, 0.25); tl.to(ja2.mov, { keyframes: { y: [0, -14, 0] }, duration: 0.25 }, TN + 0.3 + i * 0.28); tl.to(ur2.mov, { keyframes: { y: [0, -11, 0] }, duration: 0.25 }, TN + 0.42 + i * 0.28); });
+      // otras familias que llegan por el cerro, con ropa clara
+      [[905, 1012, 190], [985, 1016, 176], [1045, 1014, 120]].forEach(([x, y, a], i) => { const f = UCC.persona(g2, { x: x + 30, y, alto: a, z: 1, vista: 'perfil', mira: 'I', piel: ['trigueña', 'media', 'trigueña'][i], pelo: { tipo: i === 1 ? 'cola' : 'corto', color: i === 1 ? 'castaño' : 'negro' }, ropa: { tipo: 'liso', color: ['#fbf3df', '#f6dcc0', '#dbeaf0'][i], manga: i ? 'corta' : 'larga' }, pantalon: ['#d8c79c', '#d8c79c', '#b9a27a'][i], falda: i === 1 ? { color: '#e8a36a', largo: 100 } : null, calzado: 'sandalia', sombrero: i ? null : 'paja', nino: i === 2 }); A.caminar(tl, f, TN, 1.5, -80, { paso: 0.3 }); });
+      tl.fromTo(mc.brillo, { x: -16 }, { x: 20, duration: 1.5, ease: 'sine.inOut' }, TN); tl.fromTo(mc.nubes, { x: 0 }, { x: 40, duration: 1.5, ease: 'none' }, TN);
+      tl.fromTo('#s03-dia', { scale: 1.12, transformOrigin: '430px 900px' }, { scale: 1.02, duration: D - TN, ease: 'power2.out' }, TN);
+      UCC.etiqueta(root, 'EN LA NOVELA', 'novela');
+      UCC.rotulo(tl, '#s03-tit', 4.68, null, { din: 0.2 });
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s03'] = tl;
+    })();
+  </script>
+</template>

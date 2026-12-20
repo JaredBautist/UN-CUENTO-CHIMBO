@@ -1,0 +1,124 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; } .ucc-tit, .ucc-sub { z-index: 95; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #4f534d; }
+    .s04-plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+    .s04-mundo { position: absolute; left: -600px; top: 0; width: 2280px; height: 1920px; }
+    .s04-mundo .capa { isolation: isolate; position: absolute; left: 0; top: 0; width: 2280px; height: 1920px; }
+    .s04-plano .capa2 { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s04-t1 { top: 330px; left: 60px; width: 960px; font-size: 92px; line-height: 1.1; }
+    #s04-s1 { top: 548px; left: 110px; width: 820px; font-size: 44px; line-height: 1.18; font-weight: 600; }
+    #s04-t2 { top: 340px; font-size: 120px; }
+    #s04-s2 { top: 488px; font-size: 56px; font-weight: 600; }
+    /* banda de lectura igual en todo el video */ .ucc-sub { left: 0 !important; right: 0; width: fit-content !important; max-width: 780px; margin: 0 auto; padding: 6px 22px 9px; background: rgba(18,20,22,.62); border-radius: 6px; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <!-- PLANO A: la mesa del Frente Nacional (maqueta) -->
+    <div id="s04-a" class="s04-plano">
+      <div id="s04-mundo" class="s04-mundo">
+        <div class="capa"><svg width="2280" height="1920" viewBox="0 0 2280 1920"><defs><linearGradient id="s04-pa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f433e"/><stop offset=".5" stop-color="#5d625a"/></linearGradient>
+          <linearGradient id="s04-ca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d9391"/><stop offset="1" stop-color="#5f6566"/></linearGradient></defs>
+          <rect width="2280" height="1920" fill="url(#s04-pa)"/>
+          <rect x="0" y="1000" width="2280" height="920" fill="#3a2c22"/><g stroke="#2c2119" stroke-width="3"><path d="M0 1100 H2280 M0 1260 H2280 M0 1460 H2280 M0 1700 H2280"/></g>
+          <rect x="0" y="780" width="2280" height="220" fill="#4a4c45"/><rect x="0" y="776" width="2280" height="10" fill="#6d6f66"/><g stroke="#3b3d37" stroke-width="3"><path d="M120 790 V990 M420 790 V990 M1020 790 V990 M1320 790 V990 M1620 790 V990 M1920 790 V990 M2220 790 V990"/></g>
+          <!-- puerta a la calle (mundo x 200–420) -->
+          <rect x="190" y="620" width="250" height="390" fill="#2b241e"/><rect x="206" y="636" width="218" height="374" fill="url(#s04-ca)"/>
+          <path d="M206 900 H424 V1010 H206 Z" fill="#6c6f6e"/><path d="M206 860 L424 860 L424 900 L206 900 Z" fill="#a39581"/>
+          <g fill="#4c4f4f"><rect x="226" y="700" width="40" height="160"/><rect x="360" y="680" width="50" height="180"/></g></svg></div>
+        <div id="s04-fuera" class="capa"></div>
+        <div id="s04-puerta" class="capa"><div id="s04-hoja" style="position:absolute;left:206px;top:636px;width:218px;height:374px;background:#5a3f2a;box-shadow:inset 0 0 0 10px #4a3322, inset 0 0 0 40px #5a3f2a, inset 0 0 0 44px #4a3322"></div></div>
+        <div id="s04-reloj" class="capa"></div>
+        <div id="s04-pol" class="capa"></div>
+        <div id="s04-mesa" class="capa"><svg width="2280" height="1920" viewBox="0 0 2280 1920">
+          <path d="M760 880 L1380 880 L1410 960 L730 960 Z" fill="#7a5a40"/><path d="M1070 880 L1070 960" stroke="#5a412e" stroke-width="3"/>
+          <path d="M730 960 H1410 V1000 H730 Z" fill="#5a412e"/><path d="M748 1000 L760 1240 L782 1240 L776 1000 Z M1392 1000 L1380 1240 L1358 1240 L1364 1000 Z M900 1000 L904 1180 L920 1180 L918 1000 Z M1240 1000 L1236 1180 L1220 1180 L1222 1000 Z" fill="#4a3424"/></svg></div>
+        <div id="s04-silla" class="capa"></div>
+      </div>
+    </div>
+    <!-- PLANO B: la tierra -->
+    <div id="s04-b" class="s04-plano" style="opacity:0">
+      <div id="s04-b-cam" class="s04-plano">
+        <div class="capa2"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><linearGradient id="s04-cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7270"/><stop offset=".48" stop-color="#b3ad9c"/></linearGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s04-cb)"/>
+          <path d="M-20 900 C200 820 400 860 640 800 C860 750 1080 820 1300 790 L1300 1920 L-20 1920 Z" fill="#7d8a6a"/>
+          <path d="M-20 990 C300 960 700 990 1300 950 L1300 1920 L-20 1920 Z" fill="#8c9a6e"/>
+          <path d="M-20 1120 C200 1100 300 1140 520 1130 C560 1300 520 1600 480 1920 L-20 1920 Z" fill="#6f6446"/>
+          <g stroke="#5a5036" stroke-width="6" opacity=".7"><path d="M-20 1180 C150 1170 300 1190 500 1180 M-20 1260 C150 1250 300 1270 505 1262 M-20 1360 C150 1350 300 1370 500 1360 M-20 1480 C150 1470 300 1490 494 1480"/></g></svg></div>
+        <div id="s04-b-esc" class="capa2"></div>
+        <div id="s04-b-gente" class="capa2"></div>
+      </div>
+    </div>
+    <div id="s04-t1" class="ucc-tit">Frente Nacional<br>1958-1974</div>
+    <div id="s04-s1" class="ucc-sub">los dos partidos se alternan la presidencia y se reparten el Estado</div>
+    <div id="s04-t2" class="ucc-tit">La tierra</div>
+    <div id="s04-s2" class="ucc-sub">sin resolver</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s04-' + s);
+      const root = $('a').parentElement, D = UCC.dur(root, 5.78), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): El Frente Nacional .17–1.23 · liberales y conservadores 1.5–2.74 · se turnan el poder 2.74–3.95 · y los demás, por fuera 4.22–5.61
+      const T = 4.66; // corte a la tierra
+      const mundo = $('mundo'), OX = 600; // mundo x = pantalla x + 600 al empezar
+      // dos políticos sin rostro, el mismo gris, uno a cada lado de la mesa
+      const K = 1.1, FY = 1240;
+      const mk = (x, espejo) => { const d = UCC.poner($('pol'), UCC.politico({}), x + OX, FY + 4, K, 2); if (espejo) d.firstElementChild.style.transform = 'scaleX(-1)'; return d; };
+      const pL = mk(300, false), pR = mk(620, true);
+      // brazo de dos huesos hacia un punto de pantalla (en px del svg de 220×560)
+      const ik = (d, espejo, X, Y) => {
+        const left = parseFloat(d.style.left) - OX, top = parseFloat(d.style.top);
+        let lx = (X - left) / K, ly = (Y - top) / K; if (espejo) lx = 220 - lx;
+        const sx = 104, sy = 160, L1 = 88, L2 = 96, dx = lx - sx, dy = ly - sy, dd = Math.min(L1 + L2 - 1, Math.hypot(dx, dy));
+        const al = Math.atan2(dx, dy), b = Math.acos((L1 * L1 + dd * dd - L2 * L2) / (2 * L1 * dd)), a1 = al - b;
+        const ex = sx + L1 * Math.sin(a1), ey = sy + L1 * Math.cos(a1), a2 = Math.atan2(lx - ex, ly - ey);
+        return [-a1 * 57.2958, -(a2 - a1) * 57.2958];
+      };
+      const brazo = (d, espejo, t, X, Y, dur) => { const [h, c] = ik(d, espejo, X, Y), b = d.querySelector('.po-brazo'), a = d.querySelector('.po-ante');
+        tl.set(b, { svgOrigin: '104 160' }, 0); tl.set(a, { svgOrigin: '104 248' }, 0);
+        if (dur) { tl.to(b, { rotation: h, duration: dur, ease: 'power2.inOut' }, t); tl.to(a, { rotation: c, duration: dur, ease: 'power2.inOut' }, t); } else { tl.set(b, { rotation: h }, t); tl.set(a, { rotation: c }, t); } };
+      brazo(pL, false, 0, 296, 1010, 0); brazo(pR, true, 0, 624, 1010, 0);
+      brazo(pL, false, 0.5, 454, 832, 0.55); brazo(pR, true, 0.58, 462, 828, 0.55);
+      [1.2, 1.45].forEach((t, i) => { brazo(pL, false, t, 454, 822 + i * 10, 0.22); brazo(pR, true, t, 462, 818 + i * 10, 0.22); }); // apretón: sube y baja
+      [[pL, 0.2], [pR, 0.5]].forEach(([d, o]) => { const c = d.querySelector('.po-cab'); tl.set(c, { svgOrigin: '108 128' }, 0); tl.to(c, { rotation: 3, duration: 0.8, ease: 'sine.inOut' }, o + 1.0); tl.to(c, { rotation: -1, duration: 1.2, ease: 'sine.inOut' }, o + 2.2); });
+      // la silla presidencial (sola) pasa de una mitad de la mesa a la otra, dos veces
+      const si = UCC.poner($('silla'), UCC.sillaPresidencial({}), 300 + OX, 944, 0.46, 3);
+      tl.to(si, { x: 320, duration: 0.6, ease: 'power2.inOut' }, 1.95); tl.to(si, { keyframes: { y: [0, -14, 0] }, duration: 0.6, ease: 'sine.inOut' }, 1.95);
+      tl.to(si, { x: 0, duration: 0.6, ease: 'power2.inOut' }, 3.05); tl.to(si, { keyframes: { y: [0, -14, 0] }, duration: 0.6, ease: 'sine.inOut' }, 3.05);
+      // reloj de pared
+      const rj = UCC.poner($('reloj'), `<svg width="110" height="250" viewBox="0 0 110 250"><rect x="10" y="0" width="90" height="250" rx="12" fill="#4a3424"/><circle cx="55" cy="55" r="36" fill="#e9e1cc"/><path d="M55 55 L55 30 M55 55 L72 62" stroke="#2a2522" stroke-width="4"/><rect x="26" y="104" width="58" height="130" rx="6" fill="#2b221b"/><g class="rj-pen"><line x1="55" y1="104" x2="55" y2="200" stroke="#b39b62" stroke-width="3"/><circle cx="55" cy="206" r="13" fill="#b39b62"/></g></svg>`, 965 + OX, 990, 0.9, 1);
+      const pen = rj.querySelector('.rj-pen'); tl.set(pen, { svgOrigin: '55 104', rotation: -10 }, 0);
+      for (let i = 0; i < 6; i++) tl.to(pen, { rotation: i % 2 ? -10 : 10, duration: 0.8, ease: 'sine.inOut' }, i * 0.8);
+      // afuera, en la calle: gente pequeña que mira (de mundo x 206–424)
+      const fu = $('fuera');
+      [[250, 1004, 150, '#5a5550'], [320, 1010, 170, '#4a4642'], [390, 1000, 140, '#6a5e52']].forEach(([x, y, al, c], i) => {
+        const p = UCC.persona(fu, { x, y, alto: al, z: 2, vista: 'frente', piel: ['media', 'trigueña', 'morena'][i], ojosVivos: true, ropa: { tipo: 'liso', color: c, manga: 'larga' }, pantalon: '#3a3836', sombrero: i === 1 ? 'fieltro' : 'aguadeño', ruana: i === 2 ? { color: '#6b5a48' } : null });
+        A.pose(tl, p, { hI: 8, cI: 6, hD: 8, cD: 6, gesto: 'neutral' }); A.mirar(tl, p, 0.5 + i * 0.3, i === 0 ? 2 : -2, 0, 0.4);
+      });
+      tl.set('#s04-hoja', { scaleX: 0.08, transformOrigin: '0% 50%' }, 0);
+      tl.to('#s04-hoja', { scaleX: 1, duration: 0.32, ease: 'power2.in' }, 4.34);
+      // cámara: se acerca a la mesa y al final mira hacia la puerta
+      tl.fromTo(mundo, { x: 0, scale: 1.14, transformOrigin: '1060px 860px' }, { x: -20, scale: 1.2, duration: 4.0, ease: 'sine.inOut' }, 0);
+      tl.to(mundo, { x: 470, scale: 1.12, duration: 0.5, ease: 'power2.inOut' }, 4.0);
+      UCC.rotulo(tl, '#s04-t1', 0.12, 4.05); UCC.rotulo(tl, '#s04-s1', 0.3, 4.05);
+      tl.set('#s04-a', { opacity: 0 }, T); tl.set('#s04-b', { opacity: 1 }, T);
+      // ---- B: la tierra: una cerca divide la hacienda grande de la parcela pequeña ----
+      const es = $('b-esc');
+      UCC.poner(es, UCC.casa({ w: 300, h: 120, color: '#ece6d6', techo: 'teja' }), 820, 820, 0.5, 1);
+      const vaca = (x, y, k, f) => UCC.poner(es, `<svg width="120" height="80" viewBox="0 0 120 80"><g fill="#e6e1d4"><path d="M18 26 C30 16 80 16 94 22 L100 12 L104 20 C114 24 118 34 112 40 C106 42 100 38 96 38 L92 50 L90 76 L84 76 L82 52 L36 52 L34 76 L28 76 L26 50 C18 46 14 36 18 26 Z"/><path d="M60 20 C64 10 74 12 76 20 Z" fill="#d6d0c0"/></g><path d="M18 30 C10 40 8 52 10 58" stroke="#d6d0c0" stroke-width="3" fill="none"/></svg>`, x, y, k, 2, f ? 'transform-origin:0 0' : '');
+      vaca(700, 930, 0.55); vaca(900, 960, 0.6); vaca(1040, 905, 0.45);
+      UCC.poner(es, UCC.maiz({ h: 260, seed: 4 }), 90, 1140, 0.9, 3); UCC.poner(es, UCC.maiz({ h: 260, seed: 7 }), 200, 1130, 0.8, 3);
+      UCC.poner(es, UCC.rancho({ w: 200, pared: '#cfc3aa', paja: '#7d6a4a' }), 130, 1010, 0.75, 2);
+      const ce = UCC.poner(es, UCC.cercaAlambre({ w: 700, h: 120, n: 6 }), 830, 1130, 1, 4);
+      tl.fromTo(ce.querySelector('.ca-hilos'), { y: 0 }, { keyframes: { y: [0, 1.5, -1, 1, 0] }, duration: D - T, ease: 'none' }, T);
+      const c = UCC.persona($('b-gente'), { x: 330, y: 1300, alto: 430, z: 5, espalda: true, piel: 'trigueña', ropa: { tipo: 'liso', color: '#ece6d6', manga: 'larga' }, pantalon: '#6c6656', calzado: 'alpargata', ruana: { color: '#5a4334', largo: 86 }, sombrero: 'aguadeño' });
+      A.pose(tl, c, { hI: 6, cI: 6, hD: 6, cD: 6 }); A.respirar(tl, c, T, D - T);
+      tl.fromTo(c.cabeza, { rotation: 0 }, { rotation: 7, duration: 0.8, ease: 'sine.inOut' }, T + 0.15);
+      tl.fromTo('#s04-b-cam', { scale: 1.08, x: -20, transformOrigin: '540px 1000px' }, { scale: 1.02, x: 20, duration: D - T, ease: 'sine.out' }, T);
+      UCC.rotulo(tl, '#s04-t2', T + 0.06, null, { din: 0.25 }); UCC.rotulo(tl, '#s04-s2', T + 0.16, null, { din: 0.25 });
+      UCC.acabado(tl, root, D, 0.45);
+      window.__timelines['s04'] = tl;
+    })();
+  </script>
+</template>

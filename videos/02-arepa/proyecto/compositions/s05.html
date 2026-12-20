@@ -1,0 +1,126 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #7cc8ef; }
+    #s05-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s05-cam .capa { position: absolute; left: -160px; top: 0; width: 1400px; height: 1920px; }
+    #s05-tit { top: 360px; font-size: 104px; color: #fff6dc; }
+    #s05-linea { top: 370px; left: 90px; width: 900px; font-size: 76px; color: #fff6dc; }
+    #s05-linea b { color: #ffc94a; }
+    #s05-linea .s2 { display: inline-block; }
+    #s05-ven { position: absolute; left: 640px; top: 660px; width: 340px; height: 170px; z-index: 55; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+    <div id="s05-cam">
+      <div id="s05-cielo" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920">
+          <defs><linearGradient id="s05-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa6e6"/><stop offset=".55" stop-color="#bfe8f6"/></linearGradient></defs>
+          <rect width="1400" height="1920" fill="url(#s05-gc)"/>
+          <g fill="#fff"><ellipse cx="300" cy="820" rx="200" ry="44"/><ellipse cx="380" cy="790" rx="120" ry="50"/><ellipse cx="1100" cy="900" rx="220" ry="40"/><ellipse cx="1040" cy="870" rx="110" ry="46"/></g>
+        </svg>
+      </div>
+      <div id="s05-cienaga" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920" style="position:absolute;left:0;top:0">
+          <path d="M0 1080 C200 1060 400 1074 700 1066 C1000 1058 1200 1070 1400 1064 L1400 1110 L0 1110 Z" fill="#5f9a4a"/>
+          <rect x="0" y="1100" width="1400" height="300" fill="#5fb0b8"/>
+          <g stroke="#cfeef0" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M100 1150 h120"/><path d="M500 1190 h160"/><path d="M900 1140 h110"/><path d="M1100 1230 h140"/><path d="M300 1260 h130"/></g>
+          <g fill="#4f8a3a"><path d="M0 1100 q30 -40 60 0z"/><path d="M1300 1100 q40 -50 80 0z"/></g>
+        </svg>
+        <div id="s05-fauna"></div>
+      </div>
+      <div id="s05-loma" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920" style="position:absolute;left:0;top:0">
+          <path d="M-20 1420 C80 1320 240 1290 420 1300 C620 1290 900 1300 1080 1320 C1240 1330 1340 1370 1420 1420 L1420 1920 L-20 1920 Z" fill="#c99a5a"/>
+          <path d="M-20 1420 C80 1320 240 1290 420 1300 C620 1290 900 1300 1080 1320 C1240 1330 1340 1370 1420 1420 L1420 1440 C1200 1380 900 1350 600 1350 C300 1350 100 1390 -20 1450 Z" fill="#7aa64a"/>
+          <g fill="#b8894e" opacity=".6"><ellipse cx="400" cy="1700" rx="260" ry="24"/><ellipse cx="1100" cy="1820" rx="300" ry="26"/></g>
+        </svg>
+        <div id="s05-aldea"></div>
+      </div>
+      <div id="s05-gente" class="capa"></div>
+    </div>
+    <div id="s05-tit" class="ucc-tit">Momil, Córdoba</div>
+    <div id="s05-linea" class="ucc-tit">1.° <b>yuca</b> <span class="s2">→ 2.° <b>maíz</b></span></div>
+    <div id="s05-marc"></div>
+    <div id="s05-ven"></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s05-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 9.85);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "Momil, Córdoba" 0.46 · "budare" 1.72 · "yuca" 3.3 · "maíz" 4.2 · "¿Punto para Colombia?" 5.67 · "Medio" 7.18 · "en Venezuela, igualito" 8.0–9.05
+      // bajo Sinú, junto a la Ciénaga Grande de Lorica: garzas y una babilla asomada
+      const fa = document.getElementById('s05-fauna');
+      const gz = [[260, 1200, 1], [380, 1230, 0.85], [1040, 1180, 0.9]].map(([x, y, e]) => UCC.poner(fa, UCC.garza({}), x, y, e, 2));
+      gz.forEach((g, i) => { const c = g.querySelector('.gz-cuello'); tl.to(c, { keyframes: { y: [0, 6, 0] }, duration: 0.8, ease: 'sine.inOut' }, 1 + i * 2.2); });
+      tl.to(gz[1], { x: 90, duration: D, ease: 'none' }, 0);
+      const bab = UCC.poner(fa, UCC.babilla({}), 760, 1268, 1.2, 2);
+      tl.fromTo(bab, { x: 0, y: 6 }, { x: -140, y: 0, duration: D, ease: 'sine.inOut' }, 0);
+      // aldea sobre la loma: casas de palma y caña, ceiba grande y palmas
+      const al = document.getElementById('s05-aldea');
+      UCC.poner(al, UCC.ceiba({}), 200, 1340, 1.05, 1);
+      UCC.poner(al, UCC.choza({ w: 300 }), 1000, 1340, 1, 2);
+      UCC.poner(al, UCC.choza({ w: 220, cana: '#bfa46e' }), 1270, 1360, 1, 2);
+      UCC.poner(al, UCC.palma({ h: 420 }), 760, 1320, 1, 1);
+      UCC.poner(al, UCC.palma({ h: 360 }), 1160, 1330, 1, 1);
+      const g = document.getElementById('s05-gente');
+      // budare con tortas de casabe (yuca) y raíces de yuca al lado
+      const bud = UCC.poner(g, UCC.budare({ w: 260 }), 760, 1700, 1, 4);
+      const llama = bud.querySelector('.bd-llama');
+      for (let i = 0; i < Math.ceil(D / 0.2); i++) tl.to(llama, { scaleY: i % 2 ? 1.12 : 0.88, transformOrigin: '50% 100%', duration: 0.2, ease: 'sine.inOut' }, i * 0.2);
+      const cas = [[700, 1620, 0], [810, 1624, 1]].map(([x, y, k]) => UCC.poner(g, UCC.arepa('casabe', 100, { seed: 50 + k }), x, y, 1, 5));
+      UCC.poner(g, '<svg width="200" height="70" viewBox="0 0 200 70"><g fill="#8a5a32"><path d="M10 50 C30 20 90 18 120 40 C90 60 40 66 10 50Z"/><path d="M70 60 C100 34 160 36 190 52 C160 70 100 72 70 60Z" fill="#7a4a28"/><path d="M40 40 C70 10 120 12 140 28 C110 40 70 48 40 40Z" fill="#9a6a3e"/></g><g fill="#f4ecd8"><ellipse cx="122" cy="40" rx="6" ry="9"/><ellipse cx="190" cy="52" rx="5" ry="8"/></g></svg>', 1000, 1790, 1, 5);
+      // habitante antigua del Sinú: paño de algodón, collar de semillas, sin oro; arrodillada junto al budare
+      const mu = UCC.persona(g, { x: 500, y: 1730, alto: 580, z: 6, vista: 'perfil', mira: 'D', piel: '#8a5634', pelo: { tipo: 'largo', color: 'negro' },
+        ropa: { tipo: 'liso', color: '#efe3c6', manga: 'corta' }, falda: { color: '#c9824a', largo: 100 }, collar: '#7a3a22', calzado: 'descalzo' });
+      A.arrodillar(tl, mu, 6);
+      A.pose(tl, mu, { hD: 70, cD: 40, hI: 30, cI: 50, gesto: 'tranquilo', mirar: [1, 2], cabeza: 8 });
+      A.respirar(tl, mu, 0, D);
+      // la torta de casabe que pone con "budare"
+      const nueva = UCC.poner(g, UCC.arepa('casabe', 100, { seed: 57 }), 760, 1600, 1, 5);
+      tl.set(nueva, { x: -150, y: -60, rotation: -24, scale: 0.85 }, 0);
+      A.brazo(tl, mu, 'D', 1.55, 92, 20, 0.45);
+      tl.to(nueva, { x: 0, y: 0, rotation: 0, scale: 1, duration: 0.5, ease: 'power2.inOut' }, 1.6);
+      tl.to(nueva, { keyframes: { scaleY: [1, 0.85, 1] }, duration: 0.2 }, 2.1);
+      A.brazo(tl, mu, 'D', 2.3, 70, 40, 0.4);
+      A.parpadear(tl, mu, [1.0, 3.8, 6.5]);
+      // con "maíz": aparece la piedra de moler con mazorcas (Momil II)
+      const pm = UCC.h('div', '', g, 'position:absolute;left:0;top:0;z-index:7');
+      UCC.poner(pm, UCC.metate({}), 300, 1820, 1.2, 1);
+      [[230, 1770, 'amarillo', -70], [280, 1776, 'blanco', -76], [340, 1766, 'rojo', -64]].forEach(([x, y, c, r]) => { const m = UCC.poner(pm, UCC.mazorca(c, 30), x, y, 1, 2); tl.set(m, { rotation: r }, 0); });
+      tl.fromTo(pm, { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: 'back.out(1.6)' }, 4.15);
+      A.mirar(tl, mu, 4.4, -3, 0, 0.35, -4);
+      A.expresion(tl, mu, 4.45, 'sorpresa', 0.2);
+      A.expresion(tl, mu, 5.0, 'tranquilo', 0.3);
+      A.mirar(tl, mu, 5.4, 1, 2, 0.35, 8);
+      // rótulos (nunca más de dos a la vez): título → línea de tiempo → marcador
+      UCC.rotulo(tl, '#s05-tit', 0.4, 3.1);
+      UCC.rotulo(tl, '#s05-linea', 3.2, 5.45);
+      tl.fromTo('#s05-linea .s2', { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: 'power3.out' }, 4.15);
+      const m = UCC.marcador(document.getElementById('s05-marc'), { x: 230, y: 470, a: { sigla: 'COL', bandera: 'col', pts: '0' }, b: { sigla: 'VEN', bandera: 'ven', pts: '0' } });
+      tl.fromTo(m.el, { y: -60, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(1.7)' }, 5.6);
+      // "Medio": COL ½ se enciende
+      tl.set(m.a, { textContent: '½' }, 7.2);
+      tl.fromTo(m.a, { scale: 1.8, color: '#ffffff' }, { scale: 1, color: '#ffc94a', duration: 0.4, ease: 'back.out(2.5)' }, 7.2);
+      tl.fromTo(m.ladoA, { backgroundColor: 'rgba(255,201,74,0)' }, { backgroundColor: 'rgba(255,201,74,.22)', borderRadius: '16px', duration: 0.3 }, 7.2);
+      // "en Venezuela, igualito": mapita de Venezuela con el mismo budare y la misma piedra (NO suma)
+      const vn = document.getElementById('s05-ven');
+      vn.innerHTML = `<svg width="340" height="170" viewBox="0 0 340 170" style="overflow:visible">
+        <rect x="0" y="0" width="340" height="170" rx="20" fill="#fff6dc" opacity=".92"/>
+        <path d="M30 60 C60 40 90 50 120 44 C170 36 220 46 260 40 C290 38 310 60 318 80 C300 110 250 140 190 150 C140 156 80 140 50 120 C30 104 20 80 30 60Z" fill="#e9d29a" stroke="#c9a45e" stroke-width="3"/>
+        <path d="M300 70 C250 90 200 100 150 130" stroke="#4f9fc6" stroke-width="5" fill="none"/>
+        <rect x="26" y="18" width="42" height="28" fill="url(#s05-vf)"/><defs><linearGradient id="s05-vf" x1="0" y1="0" x2="0" y2="1"><stop offset=".333" stop-color="#ffcc00"/><stop offset=".333" stop-color="#00247d"/><stop offset=".666" stop-color="#00247d"/><stop offset=".666" stop-color="#cf142b"/></linearGradient></defs>
+        </svg>`;
+      UCC.poner(vn, UCC.budare({ w: 110, fuego: false }), 140, 128, 1, 2);
+      UCC.poner(vn, UCC.metate({}), 240, 120, 0.5, 2);
+      tl.fromTo(vn, { scale: 0, opacity: 0, transformOrigin: '50% 0%' }, { scale: 1, opacity: 1, duration: 0.35, ease: 'back.out(1.8)' }, 8.05);
+      tl.to(vn, { keyframes: { rotation: [0, -3, 3, 0] }, duration: 0.5 }, 9.0);
+      // cámara: paneo suave de derecha a izquierda con acercamiento
+      UCC.camara(tl, D, cam, { x: -50, scale: 1.0, transformOrigin: '540px 1500px' }, { x: 50, scale: 1.1 }, [['#s05-cielo', 20, 0], ['#s05-cienaga', 40, 0], ['#s05-loma', 70, 0], ['#s05-gente', 100, 0]]);
+      UCC.acabado(tl, root, D, 0.3);
+      window.__timelines['s05'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,131 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f3a65e; }
+    #s09-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s09-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s09-tit { top: 340px; left: 100px; width: 840px; font-size: 96px; }
+    #s09-tit b { display: block; color: #ffd08a; font-size: 120px; -webkit-text-stroke: 4px rgba(60,30,10,.85); }
+    #s09-sub { top: 600px; font-size: 56px; }
+    #s09-hc { position: absolute; left: 0; top: 0; width: 900px; height: 420px; }
+    #s09-diario { position: absolute; left: 0; top: 0; width: 190px; height: 150px; }
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div id="s09-cam">
+      <div id="s09-cielo" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs><linearGradient id="s09-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6fa8"/><stop offset=".22" stop-color="#c7869a"/><stop offset=".4" stop-color="#f3a65e"/><stop offset=".47" stop-color="#ffd58a"/></linearGradient>
+            <radialGradient id="s09-sol"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#ffd27a" stop-opacity=".7"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></radialGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s09-gc)"/>
+          <circle cx="920" cy="840" r="260" fill="url(#s09-sol)"/><circle cx="920" cy="850" r="62" fill="#fff0bd"/>
+          <g fill="#f6c08e" opacity=".75"><ellipse cx="300" cy="250" rx="220" ry="34"/><ellipse cx="420" cy="225" rx="130" ry="40"/><ellipse cx="1040" cy="160" rx="200" ry="30"/><ellipse cx="760" cy="720" rx="190" ry="18"/></g>
+        </svg>
+      </div>
+      <div id="s09-lejos" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <path d="M0 880 C80 850 140 862 200 846 C260 828 330 852 400 842 C470 830 520 858 600 850 L1280 862 L1280 900 L0 900 Z" fill="#6a5a5e"/>
+          <path d="M0 892 C200 880 500 884 800 880 C1000 878 1150 884 1280 882 L1280 904 L0 904 Z" fill="#8a6e5e"/>
+        </svg>
+      </div>
+      <div id="s09-rio" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs><linearGradient id="s09-ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98a52"/><stop offset=".25" stop-color="#a8693c"/><stop offset="1" stop-color="#6e4428"/></linearGradient></defs>
+          <rect y="898" width="1280" height="1022" fill="url(#s09-ga)"/>
+          <g id="s09-brillo" fill="#ffe0a0" opacity=".8"><rect x="880" y="920" width="90" height="5" rx="2"/><rect x="860" y="960" width="130" height="6" rx="3"/><rect x="890" y="1010" width="80" height="5" rx="2"/><rect x="840" y="1080" width="170" height="7" rx="3"/><rect x="870" y="1180" width="120" height="6" rx="3"/><rect x="820" y="1320" width="200" height="8" rx="4"/></g>
+          <g stroke="#d9a272" stroke-width="3" opacity=".5" fill="none"><path d="M60 1000 q40 -8 80 0"/><path d="M300 960 q30 -6 60 0"/><path d="M120 1500 q60 -10 120 0"/><path d="M640 1700 q70 -12 140 0"/></g>
+        </svg>
+      </div>
+      <div id="s09-medio" class="capa"></div>
+      <div id="s09-prota" class="capa" style="left:0;width:1080px">
+        <div id="s09-hc"></div>
+      </div>
+      <div id="s09-agua" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <path d="M0 1092 C200 1080 400 1100 600 1088 C800 1078 1000 1096 1280 1086 L1280 1920 L0 1920 Z" fill="#8a5631" opacity=".93"/>
+          <g id="s09-ondas" stroke="#e2ae78" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"><path d="M250 1100 q90 -16 180 0"/><path d="M520 1096 q120 -14 240 0"/><path d="M820 1104 q100 -12 200 0"/></g>
+          <g fill="#ffd590" opacity=".55"><rect x="860" y="1140" width="150" height="6" rx="3"/><rect x="830" y="1240" width="210" height="7" rx="3"/><rect x="880" y="1420" width="140" height="6" rx="3"/></g>
+        </svg>
+      </div>
+      <div id="s09-frente" class="capa"></div>
+    </div>
+    <div id="s09-tit" class="ucc-tit">¿Qué leyenda <b>contamos?</b></div>
+    <div id="s09-sub" class="ucc-sub">Un Cuento Chimbo</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s09-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 4.11);
+      const tl = gsap.timeline({ paused: true });
+      // voz: "¿Qué" 0.06 · "leyenda" 0.43 · "pueblo" 1.11 · "contamos" 1.41 (segundos dentro de la escena)
+      const lejos = document.getElementById('s09-lejos'), medio = document.getElementById('s09-medio');
+      // orilla de enfrente: matorral, árboles y una ceiba a contraluz; garza blanca en el bajo
+      const sil = '#5a4a50';
+      UCC.poner(lejos, UCC.matorral({ w: 420, h: 70, color: sil, luz: '#66545a', seed: 3 }), 230, 880, 1, 2);
+      UCC.poner(lejos, UCC.arbol({ w: 200, tronco: sil, hoja: sil, luz: '#66545a', seed: 4 }), 130, 870, 0.9, 2);
+      UCC.poner(lejos, UCC.matorral({ w: 500, h: 60, color: sil, luz: '#66545a', seed: 8 }), 1180, 884, 1, 2);
+      const gz = UCC.poner(medio, UCC.garza({}), 1000, 1010, 0.75, 3);
+      UCC.poner(medio, UCC.juncos({ w: 260, h: 150, seed: 2, color: '#4f5a30', oscuro: '#3a4224' }), 160, 1030, 1, 2);
+      // buchones flotando y juncos de primer plano (abajo, lejos de la cara)
+      const fr = document.getElementById('s09-frente');
+      const b1 = UCC.poner(fr, UCC.buchon({}), 160, 1420, 1.4, 1), b2 = UCC.poner(fr, UCC.buchon({ flor: '#c9a8e0' }), 620, 1660, 1.8, 1), b3 = UCC.poner(medio, UCC.buchon({}), 980, 1000, 0.7, 2);
+      tl.fromTo([b1, b2], { x: 0 }, { x: -70, duration: D, ease: 'none' }, 0);
+      tl.fromTo(b3, { x: 0 }, { x: -30, duration: D, ease: 'none' }, 0);
+      UCC.poner(fr, UCC.juncos({ w: 380, h: 520, seed: 9, n: 30 }), 120, 1960, 1, 2);
+      UCC.poner(fr, UCC.juncos({ w: 300, h: 380, seed: 4, n: 22 }), 1040, 1960, 1, 2);
+      // el Hombre Caimán, mirando a la izquierda: cara en y≈760–920, por encima de la franja de subtítulos
+      const hc = document.getElementById('s09-hc');
+      hc.innerHTML = UCC.hombreCaiman({ boca: 'apenado' });
+      tl.set(hc, { x: 188, y: 660, scaleX: -1.15, scaleY: 1.15, transformOrigin: '0 0' }, 0);
+      tl.set(hc, { x: 188 + 900 * 1.15 }, 0);
+      const q = (s) => hc.querySelector(s), qa = (s) => hc.querySelectorAll(s);
+      const cab = q('.hc-cab'), ojos = q('.hc-ojos'), pup = q('.hc-pupila'), cI = q('.hc-cejaI'), cD = q('.hc-cejaD'), boca = q('.hc-boca'), som = q('.hc-sombrero'), cola = q('.cm-cola');
+      tl.set(cab, { svgOrigin: '716 60', rotation: 4 }, 0);
+      tl.set(cI, { svgOrigin: '696 -20', rotation: -12, y: -2 }, 0);
+      tl.set(cD, { svgOrigin: '736 -20', rotation: 12, y: -2 }, 0);
+      tl.set(pup, { x: 2, y: 1 }, 0);
+      tl.set(cola, { svgOrigin: '392 170' }, 0);
+      tl.set(som, { svgOrigin: '716 -40' }, 0);
+      // flota: sube y baja en el agua, la cola se mece
+      for (let i = 0; i < Math.ceil(D / 1.2); i++) tl.to(hc, { y: i % 2 ? 660 : 668, duration: 0.6, ease: 'sine.inOut' }, i * 0.6);
+      [0.2, 1.6, 3.0].forEach((t, i) => tl.to(cola, { keyframes: { rotation: [0, i % 2 ? -4 : 4, 0] }, duration: 1.3, ease: 'sine.inOut' }, t));
+      // se quita el sombrero y saluda a cámara con una pata
+      const pata = q('.hc-pataD');
+      tl.set(pata, { svgOrigin: '676 196' }, 0);
+      tl.to(boca, { attr: { d: UCC.BOCA_HC.sonrisa }, duration: 0.3 }, 0.2);
+      tl.to([cI, cD], { rotation: 0, y: -4, duration: 0.3 }, 0.2);
+      // el sombrero se queda puesto; saluda con una pata que sale del agua junto a la cara
+      q('.hc-cab').insertAdjacentHTML('beforebegin', `<g class="s09-brazo"><path d="M686 150 Q646 110 630 30" stroke="#6c7646" stroke-width="28" fill="none" stroke-linecap="round"/>
+        <ellipse cx="628" cy="14" rx="19" ry="17" fill="#6c7646"/><path d="M614 4 l-6 -16 M626 -2 l0 -18 M640 2 l6 -16" stroke="#6c7646" stroke-width="7" stroke-linecap="round"/>
+        <path d="M612 4 l-4 -10 M626 -4 l0 -10 M641 0 l4 -10" stroke="#f1ead2" stroke-width="2.5" stroke-linecap="round"/></g>`);
+      const brazo = q('.s09-brazo');
+      tl.fromTo(brazo, { y: 160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'back.out(1.6)', immediateRender: false }, 0.4);
+      tl.set(brazo, { opacity: 0 }, 0);
+      for (let k = 0; k < 7; k++) tl.to(brazo, { rotation: k % 2 ? -10 : 12, svgOrigin: '686 150', duration: 0.24, ease: 'sine.inOut' }, 0.75 + k * 0.24);
+      tl.to(brazo, { rotation: 0, y: 160, duration: 0.35, ease: 'power2.in' }, 2.5);
+      tl.set(brazo, { opacity: 0 }, 2.85);
+      UCC.anim.parpadear(tl, { ojos: [ojos] }, [1.6, 3.3]);
+      // el caimán real asoma los ojos del agua y lo mira
+      const ojo = UCC.h('div', '', document.getElementById('s09-frente'), 'position:absolute;left:0;top:0;width:200px;height:60px');
+      ojo.innerHTML = '<svg width="200" height="60" viewBox="0 0 200 60"><ellipse cx="100" cy="44" rx="96" ry="9" fill="none" stroke="#e2ae78" stroke-width="3" opacity=".7"/><path d="M20 44 C30 34 60 32 70 40 L150 40 C160 34 176 36 182 44 Z" fill="#5e6a46"/><ellipse cx="60" cy="34" rx="15" ry="11" fill="#6c7646"/><ellipse cx="96" cy="34" rx="15" ry="11" fill="#6c7646"/><ellipse cx="176" cy="40" rx="8" ry="6" fill="#6c7646"/><g class="s09-pup"><ellipse cx="62" cy="31" rx="7" ry="6" fill="#b9c7a2"/><ellipse cx="98" cy="31" rx="7" ry="6" fill="#b9c7a2"/><rect x="62" y="26" width="2.4" height="10" fill="#141410"/><rect x="98" y="26" width="2.4" height="10" fill="#141410"/></g><path d="M0 46 L200 46 L200 60 L0 60 Z" fill="#8a5631"/></svg>';
+      tl.set(ojo, { x: 280, y: 1290, scale: 1.6, transformOrigin: '0 0' }, 0);
+      tl.fromTo(ojo.querySelector('svg'), { y: 18 }, { y: 0, duration: 0.5, ease: 'power2.out' }, 1.0);
+      tl.fromTo(ojo.querySelector('.s09-pup'), { x: 0, y: 2 }, { x: 5, y: -3, duration: 0.4, ease: 'power2.inOut' }, 1.8);
+      tl.to(pup, { x: -6, y: 8, duration: 0.3 }, 2.5);
+      tl.to(cab, { rotation: -8, duration: 0.4, ease: 'sine.inOut' }, 2.5);
+      tl.to(pup, { x: 0, y: 0, duration: 0.3 }, 3.3);
+      tl.to(cab, { rotation: 2, duration: 0.4, ease: 'sine.inOut' }, 3.3);
+      // agua: ondas que se abren y garza que estira el cuello
+      tl.fromTo('#s09-ondas', { scaleX: 0.9, svgOrigin: '600 1100' }, { scaleX: 1.12, duration: D, ease: 'sine.out' }, 0);
+      for (let i = 0; i < Math.ceil(D / 0.5); i++) tl.to('#s09-brillo', { opacity: i % 2 ? 0.85 : 0.55, duration: 0.5, ease: 'sine.inOut' }, i * 0.5);
+      tl.to(gz.querySelector('.gz-cuello'), { attr: { d: 'M56 72 C70 50 58 36 66 20 C70 12 78 10 82 16' }, duration: 0.8, ease: 'sine.inOut' }, 1.2);
+      // cámara: zoom lento a la cara
+      UCC.camara(tl, D, cam, { scale: 1.16, transformOrigin: '400px 850px' }, { scale: 1.0 }, [['#s09-cielo', 30, 0], ['#s09-lejos', 18, 0], ['#s09-agua', -40, 6], ['#s09-frente', -70, 20]]);
+      UCC.rotulo(tl, '#s09-tit', 0.06, null);
+      UCC.rotulo(tl, '#s09-sub', 2.0, null);
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s09'] = tl;
+    })();
+  </script>
+</template>

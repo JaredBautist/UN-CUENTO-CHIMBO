@@ -1,0 +1,51 @@
+<template>
+  <style>
+    /* común a las nueve escenas */ #root { position: absolute; inset: 0; overflow: hidden; }
+    .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; } .plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; } .plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; z-index: 95; -webkit-text-stroke-color: rgba(20,20,22,.75); } /* banda de lectura igual en todo el video */ .ucc-sub { font-family: 'EB Garamond', serif; font-weight: 600; color: #fbf7ee; line-height: 1.2; z-index: 95; left: 0 !important; right: 0; width: fit-content !important; max-width: 960px; margin: 0 auto; padding: 5px 22px 9px; background: rgba(18,20,22,.72); border-radius: 6px; -webkit-text-stroke: 0; }
+    #root { background: #5b5e60; }
+    #s04-t1 { top: 322px; left: 40px; width: 1000px; font-size: 92px; } #s04-s1 { top: 440px; font-size: 44px; } #s04-ne { position: absolute; top: 518px; left: 475px; width: 130px; height: 112px; z-index: 95; } #s04-ba { top: 664px; left: 500px; width: 80px; font-size: 92px; line-height: 1; }
+    .s04-c { position: absolute; top: 650px; width: 420px; height: 130px; z-index: 94; } .s04-c b { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: Oswald, sans-serif; font-weight: 700; font-size: 80px; line-height: 1; color: #fbf7ee; text-transform: uppercase; }
+    #s04-c1 { left: 76px; } #s04-c2 { left: 584px; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div id="s04-cam" class="plano">
+      <div class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs><radialGradient id="s04-g" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#8d9192"/><stop offset="1" stop-color="#4c4f52"/></radialGradient></defs><rect width="1280" height="1920" fill="url(#s04-g)"/><path d="M0 1090 H1280 V1920 H0 Z" fill="#3f4245" opacity=".6"/><ellipse cx="640" cy="1160" rx="430" ry="60" fill="#a4a8a8" opacity=".25"/></svg></div>
+      <div id="s04-silla" class="actores"></div>
+    </div>
+    <div id="s04-vuelo" class="plano" style="z-index:96"></div>
+    <div id="s04-t1" class="ucc-tit">Liberal / conservador</div><div id="s04-s1" class="ucc-sub">siglo XIX: partidos, no estas etiquetas</div>
+    <svg id="s04-ne" role="img" aria-label="no equivale a" width="130" height="112" viewBox="0 0 130 112"><g stroke="#1b1c1e" stroke-width="28" stroke-linecap="round"><path d="M18 38 H112 M18 76 H112 M88 10 L42 102"/></g><g stroke="#fbf7ee" stroke-width="18" stroke-linecap="round"><path d="M18 38 H112 M18 76 H112 M88 10 L42 102"/></g></svg>
+    <div id="s04-c1" class="s04-c"><b>Izquierda</b></div><div id="s04-ba" class="ucc-tit">/</div><div id="s04-c2" class="s04-c"><b>Derecha</b></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s04-' + s);
+      const root = $('cam').parentElement, D = UCC.dur(root, 4.45), A = UCC.anim, L = UCC.LADOS;
+      const tl = gsap.timeline({ paused: true });
+      // voz (relativa): Pero ojo .16–.71 · liberal 1.04 · conservador 1.55–2.32 · no 2.55 · equivalen 2.7 · izquierda 3.25 · derecha 3.75–4.28
+      const si = UCC.poner($('silla'), UCC.silla({ w: 200 }), 540, 1160, 1.1, 3).firstElementChild;
+      tl.set(si, { transformPerspective: 900, transformOrigin: '100px 312px' }, 0);
+      tl.fromTo(si, { x: 24 }, { keyframes: { x: [24, -14, 7, 0] }, duration: 0.45, ease: 'power1.out' }, 0); // freno en seco
+      // no sabe para dónde coger: mira a la izquierda y a la derecha, igual ángulo e igual tiempo
+      const mira = (t, s, d = 0.3) => tl.to(si, { rotationY: s * 42, rotation: s * 3, duration: d, ease: 'power2.inOut' }, t);
+      mira(0.75, -1); mira(1.25, 1, 0.4); mira(1.85, 0); mira(2.95, -1); mira(3.55, 1, 0.4); mira(4.1, 0);
+      tl.to(si, { keyframes: { y: [0, -16, 0] }, duration: 0.26 }, 2.06);
+      // las hojas roja y azul salen volando, una por cada borde
+      const hoja = (c, seed) => { const e = UCC.poner($('vuelo'), `<svg width="200" height="260" viewBox="0 0 200 260"><rect width="200" height="260" fill="#f7f1e2"/><rect x="8" y="8" width="184" height="244" fill="none" stroke="${c}" stroke-width="16"/><path d="M42 58 H158" stroke="#3a322a" stroke-width="14"/>${[92, 118, 144, 170, 196].map((y) => `<path d="M42 ${y} H${y === 196 ? 110 : 158}" stroke="#8a7f6e" stroke-width="7"/>`).join('')}</svg>`, seed ? 730 : 350, 1010, 1, 2); return e; };
+      [[hoja('#b23a35', 0), -1], [hoja('#3a62ad', 1), 1]].forEach(([e, s]) => { tl.set(e, { transformPerspective: 900, transformOrigin: '100px 130px', rotation: s * 6 }, 0); tl.to(e, { x: s * 60, y: -70, rotation: s * 24, rotationX: 30, duration: 0.3, ease: 'power2.out' }, 0.12); tl.to(e, { x: s * 780, y: -420, rotation: s * 150, rotationX: 200, duration: 0.75, ease: 'power2.in' }, 0.42); });
+      // carteles iguales de madera: caen a la vez
+      const tabla = (c, f) => `<svg width="420" height="130" viewBox="0 0 420 130" style="overflow:visible;position:absolute;left:0;top:0"><path d="M110 -900 V14 M310 -900 V14" stroke="#2f2c2a" stroke-width="5"/><rect x="0" y="6" width="420" height="124" rx="8" fill="rgba(0,0,0,.3)"/><rect width="420" height="124" rx="8" fill="${c}"/><g stroke="${f}" stroke-width="3" opacity=".7" fill="none"><path d="M8 40 C120 34 260 46 412 38 M8 84 C150 90 300 78 412 88"/></g><circle cx="110" cy="14" r="7" fill="#2f2c2a"/><circle cx="310" cy="14" r="7" fill="#2f2c2a"/></svg>`;
+      const T = 2.0;
+      [['c1', L.izqPlaca, -1], ['c2', L.derPlaca, 1]].forEach(([id, c, s]) => { const e = $(id); e.insertAdjacentHTML('afterbegin', tabla(c, UCC.shade(c, .8)));
+        tl.fromTo(e, { y: -900 }, { y: 0, duration: 0.32, ease: 'power2.in' }, T - 0.32); tl.to(e, { keyframes: { y: [0, -22, 0, -6, 0] }, duration: 0.4, ease: 'sine.inOut' }, T);
+        tl.set(e, { transformOrigin: '50% -700px' }, 0); tl.to(e, { keyframes: { rotation: [0, s * 1.2, -s * 0.8, s * 0.4, 0] }, duration: 1.6, ease: 'sine.inOut' }, T + 0.05); });
+      tl.fromTo('#s04-cam', { scale: 1.12, transformOrigin: '540px 1000px' }, { scale: 1.0, duration: 0.5, ease: 'power3.out' }, 0); tl.to('#s04-cam', { scale: 1.06, duration: D - 0.6, ease: 'sine.inOut' }, 0.6);
+      UCC.rotulo(tl, '#s04-t1', 0.5, null, { din: 0.25 }); UCC.rotulo(tl, '#s04-s1', 0.62, null, { din: 0.25 }); UCC.rotulo(tl, '#s04-ba', T, null, { din: 0.15 });
+      tl.fromTo('#s04-ne', { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.22, ease: 'power3.out' }, 2.5);
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s04'] = tl;
+    })();
+  </script>
+</template>

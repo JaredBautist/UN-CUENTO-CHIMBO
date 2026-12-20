@@ -1,0 +1,131 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f3c9a0; }
+    #s04-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s04-cam .capa { position: absolute; left: -160px; top: 0; width: 1400px; height: 1920px; }
+    #s04-tit { top: 360px; font-size: 92px; color: #fff6dc; }
+    .s04-niebla { position: absolute; border-radius: 50%; background: #fff8ee; }
+    .s04-humo { position: absolute; width: 40px; height: 40px; border-radius: 50%; background: #efe9e0; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div id="s04-cam">
+      <div id="s04-cielo" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920">
+          <defs><linearGradient id="s04-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb8e0"/><stop offset=".3" stop-color="#d9c4d8"/><stop offset=".5" stop-color="#f7c48e"/><stop offset=".6" stop-color="#ffe0a8"/></linearGradient></defs>
+          <rect width="1400" height="1920" fill="url(#s04-gc)"/>
+          <circle cx="1050" cy="1010" r="80" fill="#fff0b8"/><circle cx="1050" cy="1010" r="160" fill="#fff0b8" opacity=".3"/>
+        </svg>
+      </div>
+      <div id="s04-paramo" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920" style="position:absolute;left:0;top:0">
+          <path d="M0 1010 C140 930 260 960 380 900 C520 840 640 930 780 900 C920 870 1060 950 1200 910 C1300 890 1360 920 1400 930 L1400 1300 L0 1300 Z" fill="#9a90a6"/>
+        </svg>
+        <div id="s04-frailes"></div>
+      </div>
+      <div id="s04-lomas" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920" style="position:absolute;left:0;top:0">
+          <path d="M0 1120 C200 1060 360 1090 520 1060 C700 1030 860 1100 1040 1070 C1200 1050 1320 1080 1400 1090 L1400 1500 L0 1500 Z" fill="#8aa06a"/>
+          <g stroke="#6f8a52" stroke-width="5" fill="none" opacity=".8"><path d="M0 1170 C300 1130 600 1160 1400 1140"/><path d="M0 1230 C300 1190 700 1220 1400 1200"/><path d="M0 1290 C400 1250 800 1280 1400 1260"/></g>
+        </svg>
+        <div id="s04-maizal"></div>
+      </div>
+      <div id="s04-nieblas" class="capa"></div>
+      <div id="s04-patio" class="capa">
+        <svg width="1400" height="1920" viewBox="0 0 1400 1920" style="position:absolute;left:0;top:0">
+          <path d="M0 1380 C300 1350 700 1370 1400 1350 L1400 1920 L0 1920 Z" fill="#a8845a"/>
+          <path d="M0 1400 C300 1372 700 1390 1400 1372 L1400 1392 C700 1410 300 1392 0 1420 Z" fill="#8f6e48"/>
+          <g fill="#957450" opacity=".6"><ellipse cx="300" cy="1700" rx="200" ry="20"/><ellipse cx="1000" cy="1800" rx="260" ry="22"/></g>
+        </svg>
+        <div id="s04-casa"></div>
+      </div>
+      <div id="s04-gente" class="capa"></div>
+    </div>
+    <div id="s04-tit" class="ucc-tit">Mucho antes de los españoles</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s04-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 5.78);
+      const tl = gsap.timeline({ paused: true });
+      const A = UCC.anim;
+      // voz: "Mucho antes" 0.06 · "molían maíz en piedra" 2.54 · "lo asaban en barro" 4.13 (segundos dentro de la escena)
+      // frailejones SOLO en la cresta lejana del páramo
+      const fr = document.getElementById('s04-frailes');
+      [[120, 990], [190, 975], [420, 905], [470, 915], [760, 905], [820, 900], [1180, 915], [1250, 920], [1300, 928]].forEach(([x, y], i) => UCC.poner(fr, UCC.frailejon({ h: 150, seed: i + 3 }), x, y + 30, 0.32, 1));
+      // maizal criollo en la ladera: mazorcas blancas, amarillas, rojas y moradas
+      const mz = document.getElementById('s04-maizal');
+      const colores = [['blanco'], ['amarillo', 'rojo'], ['morado'], ['pintado'], ['amarillo'], ['blanco', 'morado'], ['rojo']];
+      for (let i = 0; i < 16; i++) UCC.poner(mz, UCC.maiz({ h: 300, seed: i + 1, mazorcas: colores[i % 7] }), 40 + i * 62 + (i % 2) * 20, 1190 + (i % 3) * 18, 0.62 + (i % 3) * 0.06, 2);
+      for (let i = 0; i < 12; i++) UCC.poner(mz, UCC.maiz({ h: 300, seed: i + 30, hoja: '#56803a', mazorcas: colores[(i + 3) % 7] }), 70 + i * 92, 1320 + (i % 2) * 14, 0.85, 3);
+      // bohío circular de bahareque con techo cónico de paja y humo saliendo por el techo
+      const casa = document.getElementById('s04-casa');
+      UCC.poner(casa, UCC.bohio({ w: 300 }), 1150, 1400, 1, 2);
+      for (let i = 0; i < 6; i++) {
+        const hm = UCC.h('div', 's04-humo', casa, 'left:1130px;top:1060px;z-index:1');
+        tl.fromTo(hm, { y: 0, x: 0, scale: 0.6, opacity: 0.8 }, { y: -320, x: 60 + i * 6, scale: 2.6, opacity: 0, duration: 2.6, ease: 'none' }, i * 0.55);
+      }
+      // niebla baja que se corre
+      const nb = document.getElementById('s04-nieblas');
+      [[100, 1110, 520, 60, .55], [700, 1180, 640, 70, .5], [300, 1260, 700, 60, .35], [900, 1040, 500, 50, .5]].forEach(([x, y, w, hh, o], i) => {
+        const n = UCC.h('div', 's04-niebla', nb, `left:${x}px;top:${y}px;width:${w}px;height:${hh}px;opacity:${o};filter:blur(14px)`);
+        tl.fromTo(n, { x: 0 }, { x: i % 2 ? -120 : 140, duration: D, ease: 'none' }, 0);
+      });
+      const g = document.getElementById('s04-gente');
+      // piedra de moler sin patas sobre una laja baja; la mano (rodillo) va aparte
+      UCC.poner(g, '<svg width="300" height="60" viewBox="0 0 300 60"><path d="M10 60 C20 10 280 10 290 60 Z" fill="#8a7a62"/></svg>', 420, 1548, 1, 3);
+      UCC.poner(g, UCC.metate({}), 430, 1510, 1.3, 7);
+      const mano = UCC.poner(g, UCC.manoMoler({}), 360, 1452, 1.1, 8);
+      // mujer muisca: manta de algodón crudo con prendedor (tupo), cabello largo negro, descalza; muele arrodillada
+      const mu = UCC.persona(g, { x: 360, y: 1590, alto: 560, z: 6, vista: 'perfil', mira: 'D', piel: '#a8704a', pelo: { tipo: 'largo', color: 'negro' },
+        ropa: { tipo: 'rayas', color: '#eee2c6', color2: 'rgba(150,110,70,.35)', manga: 'corta' }, falda: { color: '#e6d8b8', largo: 112 }, prendedor: '#c8b48a', calzado: 'descalzo' });
+      A.arrodillar(tl, mu, 6);
+      A.pose(tl, mu, { hD: 40, cD: 12, hI: 34, cI: 14, gesto: 'tranquilo', mirar: [1, 3], cabeza: 14 });
+      // muele: empuja hacia adelante y vuelve, con ritmo irregular (brazos desfasados)
+      const ciclo = 0.62; const n = Math.floor(D / ciclo);
+      for (let i = 0; i < n; i++) {
+        const t = i * ciclo + (i % 3) * 0.03;
+        tl.to(mu.brazos.D, { rotation: -52, duration: ciclo / 2, ease: 'sine.inOut' }, t);
+        tl.to(mu.brazos.D, { rotation: -36, duration: ciclo / 2, ease: 'sine.inOut' }, t + ciclo / 2);
+        tl.to(mu.brazos.I, { rotation: -46, duration: ciclo / 2, ease: 'sine.inOut' }, t + 0.04);
+        tl.to(mu.brazos.I, { rotation: -30, duration: ciclo / 2, ease: 'sine.inOut' }, t + 0.04 + ciclo / 2);
+        tl.to(mano, { x: 70, duration: ciclo / 2, ease: 'sine.inOut' }, t);
+        tl.to(mano, { x: 0, duration: ciclo / 2, ease: 'sine.inOut' }, t + ciclo / 2);
+        tl.to(mu.pj, { rotation: 10, duration: ciclo / 2, ease: 'sine.inOut' }, t);
+        tl.to(mu.pj, { rotation: 5, duration: ciclo / 2, ease: 'sine.inOut' }, t + ciclo / 2);
+      }
+      A.parpadear(tl, mu, [1.3, 3.6]);
+      // budare de barro sobre tres piedras con leña
+      const bud = UCC.poner(g, UCC.budare({ w: 260 }), 760, 1640, 1, 4);
+      const llama = bud.querySelector('.bd-llama');
+      for (let i = 0; i < Math.ceil(D / 0.2); i++) tl.to(llama, { scaleY: i % 2 ? 1.12 : 0.88, scaleX: i % 2 ? 0.94 : 1.06, transformOrigin: '50% 100%', duration: 0.2, ease: 'sine.inOut' }, i * 0.2);
+      // dos tortas ya en el budare y una que el hombre pone con "asaban"
+      const tortas = [[700, 1558, 0], [800, 1562, 1], [752, 1546, 2]].map(([x, y, k]) => UCC.poner(g, UCC.arepa('oro', 74, { seed: 40 + k }), x, y, 1, 5));
+      // hombre muisca: túnica de algodón hasta la rodilla y manta anudada al hombro, arrodillado junto al fogón
+      const ho = UCC.persona(g, { x: 930, y: 1600, alto: 590, z: 6, vista: 'perfil', mira: 'I', piel: '#9a6440', pelo: { tipo: 'largo', color: 'negro' },
+        ropa: { tipo: 'rayas', color: '#e8dcbc', color2: 'rgba(120,80,50,.3)', manga: 'corta' }, falda: { color: '#e2d4b2', largo: 70 }, banda: '#5a3a2a', calzado: 'descalzo' });
+      A.arrodillar(tl, ho, 10);
+      A.pose(tl, ho, { hD: 40, cD: 60, hI: 20, cI: 40, gesto: 'tranquilo', mirar: [1, 2], cabeza: 8 });
+      A.respirar(tl, ho, 0, D);
+      // la tercera torta: en la mano, luego al budare
+      tl.set(tortas[2], { x: 120, y: -90, rotation: -20, scale: 0.9 }, 0);
+      A.brazo(tl, ho, 'D', 3.75, 75, 20, 0.45);
+      tl.to(tortas[2], { x: 0, y: 0, rotation: 0, scale: 1, duration: 0.45, ease: 'power2.inOut' }, 3.8);
+      tl.to(tortas[2], { keyframes: { scaleY: [1, 0.85, 1] }, duration: 0.2 }, 4.25);
+      A.brazo(tl, ho, 'D', 4.4, 40, 60, 0.45);
+      A.mirar(tl, ho, 4.5, 2, 1, 0.3, 4);
+      A.parpadear(tl, ho, [2.2, 4.9]);
+      // curí que cruza por el piso
+      const cu = UCC.poner(g, UCC.curi({}), 1200, 1760, 1.3, 9);
+      tl.set(cu, { scaleX: -1.3 }, 0);
+      tl.fromTo(cu, { x: 0 }, { x: -760, duration: D, ease: 'none' }, 0);
+      for (let i = 0; i < Math.ceil(D / 0.18); i++) tl.to(cu, { y: i % 2 ? 0 : -6, duration: 0.09, ease: 'sine.out' }, i * 0.18);
+      // travelling lateral con parallax
+      UCC.camara(tl, D, cam, { x: 40, scale: 1.08, transformOrigin: '540px 1400px' }, { x: -40, scale: 1.0 }, [['#s04-cielo', 30, 0], ['#s04-paramo', 10, 0], ['#s04-lomas', -30, 0], ['#s04-nieblas', -50, 0], ['#s04-patio', -90, 0], ['#s04-gente', -110, 0]], 'none');
+      UCC.rotulo(tl, '#s04-tit', 0.05, null);
+      UCC.acabado(tl, root, D, 0.35);
+      window.__timelines['s04'] = tl;
+    })();
+  </script>
+</template>

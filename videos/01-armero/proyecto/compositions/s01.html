@@ -1,0 +1,112 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2a2420; }
+    #s01-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s01-cam .capa { position: absolute; left: 0; top: 0; width: 1080px; height: 2300px; }
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #s01-titulo { top: 330px; font-size: 76px; }
+    #s01-titulo em { font-style: normal; color: #f0b46a; font-size: 104px; line-height: 1; }
+    #s01-etq { position: absolute; left: 560px; top: 880px; font-family: Oswald, sans-serif; font-weight: 700; font-size: 74px; color: #f6efe2; letter-spacing: .04em; text-shadow: 0 3px 12px rgba(0,0,0,.6); }
+    #s01-etq small { display: block; font-family: 'EB Garamond', serif; font-style: italic; font-weight: 400; font-size: 34px; letter-spacing: 0; margin-top: -6px; color: #e9dccb; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div id="s01-cam">
+      <div id="s01-cielo" class="capa">
+        <svg width="1080" height="2300" viewBox="0 0 1080 2300">
+          <defs>
+            <linearGradient id="s01-gc" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1c2238"/><stop offset=".4" stop-color="#2f3554"/><stop offset=".56" stop-color="#6e5470"/><stop offset=".68" stop-color="#d68e6c"/><stop offset=".8" stop-color="#f4c48a"/><stop offset="1" stop-color="#f7d29a"/>
+            </linearGradient>
+            <radialGradient id="s01-sol" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3d6"/><stop offset=".25" stop-color="#ffd9a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1080" height="900" fill="url(#s01-gc)"/>
+          <circle cx="300" cy="700" r="260" fill="url(#s01-sol)"/>
+        </svg>
+      </div>
+      <div id="s01-montes" class="capa">
+        <svg width="1080" height="900" viewBox="0 0 1080 900">
+          <path d="M0 760 L120 700 L260 690 L380 640 L520 610 L600 560 L650 548 L700 560 L780 610 L900 650 L1080 640 L1080 820 L0 820Z" fill="#8c84a0"/>
+          <path d="M600 560 L650 548 L700 560 L720 575 L690 572 L668 580 L640 570 L612 578Z" fill="#f4f1ee"/>
+          <path d="M0 790 L200 750 L420 760 L640 730 L860 760 L1080 740 L1080 820 L0 820Z" fill="#a1866f" opacity=".9"/>
+        </svg>
+      </div>
+      <div id="s01-pueblo" class="capa"></div>
+      <div id="s01-suelo" class="capa">
+        <svg width="1080" height="2300" viewBox="0 0 1080 2300">
+          <defs>
+            <pattern id="s01-piedras" width="160" height="150" patternUnits="userSpaceOnUse">
+              <ellipse cx="30" cy="40" rx="16" ry="10" fill="#5d544b"/><ellipse cx="110" cy="96" rx="22" ry="12" fill="#6a6056"/>
+              <ellipse cx="70" cy="128" rx="9" ry="6" fill="#544b42"/><rect x="88" y="26" width="46" height="8" rx="4" fill="#5a4a3a" transform="rotate(-12 110 30)"/>
+              <circle cx="140" cy="140" r="5" fill="#4e463f"/><circle cx="10" cy="110" r="6" fill="#5f564d"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="800" width="1080" height="1500" fill="#3b2f27"/>
+          <path d="M0 800 h1080 v40 h-1080z" fill="#5b4a32"/>
+          <path d="M0 800 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 q20 -10 40 0 h0" fill="#6f8a3e"/>
+          <path d="M0 846 C200 836 400 856 620 846 C820 838 960 852 1080 844 L1080 1010 C900 1020 700 1000 500 1012 C300 1022 150 1004 0 1014Z" fill="#7a6e63"/>
+          <path d="M0 846 C200 836 400 856 620 846 C820 838 960 852 1080 844 L1080 1010 C900 1020 700 1000 500 1012 C300 1022 150 1004 0 1014Z" fill="url(#s01-piedras)" opacity=".75"/>
+          <path id="s01-brillo" d="M0 846 C200 836 400 856 620 846 C820 838 960 852 1080 844 L1080 1010 C900 1020 700 1000 500 1012 C300 1022 150 1004 0 1014Z" fill="#c9a77e" opacity="0"/>
+          <path d="M0 1014 C150 1004 300 1022 500 1012 C700 1000 900 1020 1080 1010 L1080 1180 C800 1170 500 1190 0 1176Z" fill="#9a7b55"/>
+          <path d="M0 1176 C500 1190 800 1170 1080 1180 L1080 1420 C700 1400 400 1430 0 1410Z" fill="#6b5641"/>
+          <path d="M0 1410 C400 1430 700 1400 1080 1420 L1080 2300 L0 2300Z" fill="#3e332b"/>
+          <g fill="#2f2721" opacity=".6"><ellipse cx="180" cy="1300" rx="40" ry="14"/><ellipse cx="760" cy="1340" rx="60" ry="16"/></g>
+          <!-- capas más viejas: otro lodo antiguo con piedras, arena, agua subterránea y roca -->
+          <path d="M0 1470 C300 1450 650 1490 1080 1460 L1080 1640 C700 1660 350 1630 0 1650Z" fill="#6d6257"/>
+          <path d="M0 1470 C300 1450 650 1490 1080 1460 L1080 1640 C700 1660 350 1630 0 1650Z" fill="url(#s01-piedras)" opacity=".55"/>
+          <path d="M0 1650 C350 1630 700 1660 1080 1640 L1080 1760 C700 1780 300 1750 0 1770Z" fill="#8c7653"/>
+          <g fill="#a48c66" opacity=".7"><circle cx="0" cy="1665" r="2"/><circle cx="97" cy="1702" r="3"/><circle cx="194" cy="1739" r="4"/><circle cx="291" cy="1686" r="2"/><circle cx="388" cy="1723" r="3"/><circle cx="485" cy="1670" r="4"/><circle cx="582" cy="1707" r="2"/><circle cx="679" cy="1744" r="3"/><circle cx="776" cy="1691" r="4"/><circle cx="873" cy="1728" r="2"/><circle cx="970" cy="1675" r="3"/><circle cx="1067" cy="1712" r="4"/><circle cx="84" cy="1749" r="2"/><circle cx="181" cy="1696" r="3"/><circle cx="278" cy="1733" r="4"/><circle cx="375" cy="1680" r="2"/><circle cx="472" cy="1717" r="3"/><circle cx="569" cy="1754" r="4"/><circle cx="666" cy="1701" r="2"/><circle cx="763" cy="1738" r="3"/><circle cx="860" cy="1685" r="4"/><circle cx="957" cy="1722" r="2"/><circle cx="1054" cy="1669" r="3"/><circle cx="71" cy="1706" r="4"/><circle cx="168" cy="1743" r="2"/><circle cx="265" cy="1690" r="3"/><circle cx="362" cy="1727" r="4"/><circle cx="459" cy="1674" r="2"/><circle cx="556" cy="1711" r="3"/><circle cx="653" cy="1748" r="4"/><circle cx="750" cy="1695" r="2"/><circle cx="847" cy="1732" r="3"/><circle cx="944" cy="1679" r="4"/><circle cx="1041" cy="1716" r="2"/><circle cx="58" cy="1753" r="3"/><circle cx="155" cy="1700" r="4"/><circle cx="252" cy="1737" r="2"/><circle cx="349" cy="1684" r="3"/><circle cx="446" cy="1721" r="4"/><circle cx="543" cy="1668" r="2"/></g>
+          <path id="s01-agua" d="M0 1790 C200 1780 420 1800 640 1786 C820 1776 960 1796 1080 1788 L1080 1830 C900 1840 600 1820 300 1836 C180 1842 80 1830 0 1834Z" fill="#4f6b78" opacity=".75"/>
+          <path id="s01-agua-b" d="M-200 1800 C0 1790 200 1808 400 1798" stroke="#9fc0cc" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+          <path d="M0 1834 C300 1842 600 1820 1080 1830 L1080 2300 L0 2300Z" fill="#2f2924"/>
+          <g fill="#3d3530"><path d="M60 1900 l50 -26 l50 26 l-25 13z"/><path d="M300 1950 l70 -30 l70 30 l-35 15z"/><path d="M560 1890 l40 -20 l40 20 l-20 10z"/><path d="M780 1960 l60 -28 l60 28 l-30 14z"/><path d="M960 1910 l44 -22 l44 22 l-22 11z"/></g>
+          <!-- raíces de la ceiba y las palmas que bajan buscando agua -->
+          <g id="s01-raices" stroke="#5a4330" fill="none" stroke-linecap="round" opacity=".85">
+            <path pathLength="1" d="M860 830 C850 900 880 980 860 1060 C840 1140 890 1220 870 1300" stroke-width="9"/>
+            <path pathLength="1" d="M860 870 C820 930 760 960 740 1040 C720 1100 680 1150 690 1230" stroke-width="6"/>
+            <path pathLength="1" d="M870 880 C920 940 980 960 1000 1050 C1010 1110 1050 1160 1040 1240" stroke-width="6"/>
+            <path pathLength="1" d="M70 830 C80 900 60 960 76 1040 C90 1110 70 1160 80 1210" stroke-width="5"/>
+            <path pathLength="1" d="M1030 830 C1020 880 1040 930 1026 990" stroke-width="4"/>
+          </g>
+          <!-- grietas finas en la capa vieja -->
+          <g id="s01-grietas" stroke="#3a312a" stroke-width="3" fill="none" stroke-linecap="round">
+            <path pathLength="1" d="M180 1480 l20 40 l-14 36 l22 50 l-8 40"/><path pathLength="1" d="M620 1476 l-18 44 l20 30 l-12 52 l16 44"/><path pathLength="1" d="M930 1470 l16 34 l-20 46 l10 60"/>
+          </g>
+        </svg>
+        <div id="s01-etq">1845<small>lodo del Ruiz</small></div>
+      </div>
+    </div>
+    <div id="s01-titulo" class="ucc-tit">Construido sobre<br><em>otra tragedia</em></div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s01-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 3);
+      const tl = gsap.timeline({ paused: true });
+      const pueblo = document.getElementById('s01-pueblo');
+      // pueblo: casas blancas y pastel con teja de barro, iglesia, ceiba y palmas
+      UCC.poner(pueblo, UCC.palma({ h: 300 }), 70, 812, 1, 1);
+      UCC.poner(pueblo, UCC.ceiba({}), 860, 806, 0.62, 1);
+      const casas = [[120, '#f4f0e6', 200], [330, '#cfe3d3', 170], [740, '#f4f0e6', 180], [960, '#f2e2a8', 190]];
+      casas.forEach(([x, c, w], i) => UCC.poner(pueblo, UCC.casa({ w, h: 110 + (i % 2) * 18, color: c }), x, 806, 1, 3));
+      UCC.poner(pueblo, UCC.iglesia({}), 545, 806, 0.78, 2);
+      UCC.poner(pueblo, UCC.palma({ h: 260 }), 1030, 812, 1, 4);
+
+      // la cámara baja lentamente del pueblo a la capa de lodo
+      UCC.camara(tl, D, cam, { scale: 1.0, y: 0, x: 0 }, { scale: 1.1, y: -70, x: -20 }, [
+        ['#s01-cielo', 0, 40], ['#s01-montes', -20, 30], ['#s01-pueblo', -10, 6], ['#s01-suelo', 0, -26],
+      ]);
+      gsap.set(cam, { transformOrigin: '540px 300px' }); // el zoom no empuja el pueblo contra el título
+      // la capa de 1845 se ilumina mientras la cámara llega
+      tl.fromTo('#s01-brillo', { opacity: 0 }, { opacity: 0.22, duration: D * 0.5, ease: 'sine.inOut' }, D * 0.35);
+      // detalle geológico vivo: raíces que crecen, grietas, agua que brilla
+      tl.fromTo('#s01-raices path', { strokeDasharray: '1 1.2', strokeDashoffset: 1.1 }, { strokeDashoffset: 0, duration: D * 0.8, stagger: 0.12, ease: 'sine.out' }, 0);
+      tl.fromTo('#s01-grietas path', { strokeDasharray: '1 1.2', strokeDashoffset: 1.1 }, { strokeDashoffset: 0, duration: 0.8, stagger: 0.25, ease: 'power2.out' }, D * 0.3);
+      tl.fromTo('#s01-agua-b', { x: 0 }, { x: 1300, duration: D, ease: 'none' }, 0);
+      tl.fromTo('#s01-agua', { opacity: 0.6 }, { opacity: 0.85, duration: D / 2, yoyo: true, repeat: 1, ease: 'sine.inOut' }, 0);
+      UCC.acabado(tl, root, D, 0.55);
+      window.__timelines['s01'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,125 @@
+<template>
+  <style>
+    .ucc-tit { font-family: Oswald, sans-serif; } .ucc-sub { font-family: 'EB Garamond', serif; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f3a65e; }
+    #s01-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s01-cam .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; }
+    #s01-tit { top: 350px; font-size: 86px; line-height: 1.18; }
+    #s01-tit b { display: block; color: #f0b46a; font-size: 86px; }
+    #s01-sub { top: 598px; font-size: 50px; }
+    #s01-hc { position: absolute; left: 0; top: 0; width: 900px; height: 420px; }
+    #s01-diario { position: absolute; left: 0; top: 0; width: 190px; height: 150px; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div id="s01-cam">
+      <div id="s01-cielo" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs><linearGradient id="s01-gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6fa8"/><stop offset=".22" stop-color="#c7869a"/><stop offset=".4" stop-color="#f3a65e"/><stop offset=".47" stop-color="#ffd58a"/></linearGradient>
+            <radialGradient id="s01-sol"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#ffd27a" stop-opacity=".7"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></radialGradient></defs>
+          <rect width="1280" height="1920" fill="url(#s01-gc)"/>
+          <circle cx="920" cy="840" r="260" fill="url(#s01-sol)"/><circle cx="920" cy="850" r="62" fill="#fff0bd"/>
+          <g fill="#f6c08e" opacity=".75"><ellipse cx="300" cy="250" rx="220" ry="34"/><ellipse cx="420" cy="225" rx="130" ry="40"/><ellipse cx="1040" cy="160" rx="200" ry="30"/><ellipse cx="760" cy="720" rx="190" ry="18"/></g>
+        </svg>
+      </div>
+      <div id="s01-lejos" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <path d="M0 880 C80 850 140 862 200 846 C260 828 330 852 400 842 C470 830 520 858 600 850 L1280 862 L1280 900 L0 900 Z" fill="#6a5a5e"/>
+          <path d="M0 892 C200 880 500 884 800 880 C1000 878 1150 884 1280 882 L1280 904 L0 904 Z" fill="#8a6e5e"/>
+        </svg>
+      </div>
+      <div id="s01-rio" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <defs><linearGradient id="s01-ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98a52"/><stop offset=".25" stop-color="#a8693c"/><stop offset="1" stop-color="#6e4428"/></linearGradient></defs>
+          <rect y="898" width="1280" height="1022" fill="url(#s01-ga)"/>
+          <g id="s01-brillo" fill="#ffe0a0" opacity=".8"><rect x="880" y="920" width="90" height="5" rx="2"/><rect x="860" y="960" width="130" height="6" rx="3"/><rect x="890" y="1010" width="80" height="5" rx="2"/><rect x="840" y="1080" width="170" height="7" rx="3"/><rect x="870" y="1180" width="120" height="6" rx="3"/><rect x="820" y="1320" width="200" height="8" rx="4"/></g>
+          <g stroke="#d9a272" stroke-width="3" opacity=".5" fill="none"><path d="M60 1000 q40 -8 80 0"/><path d="M300 960 q30 -6 60 0"/><path d="M120 1500 q60 -10 120 0"/><path d="M640 1700 q70 -12 140 0"/></g>
+        </svg>
+      </div>
+      <div id="s01-medio" class="capa"></div>
+      <div id="s01-prota" class="capa" style="left:0;width:1080px">
+        <div id="s01-hc"></div>
+        <div id="s01-diario"></div>
+      </div>
+      <div id="s01-agua" class="capa">
+        <svg width="1280" height="1920" viewBox="0 0 1280 1920">
+          <path d="M0 1092 C200 1080 400 1100 600 1088 C800 1078 1000 1096 1280 1086 L1280 1920 L0 1920 Z" fill="#8a5631" opacity=".93"/>
+          <g id="s01-ondas" stroke="#e2ae78" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"><path d="M250 1100 q90 -16 180 0"/><path d="M520 1096 q120 -14 240 0"/><path d="M820 1104 q100 -12 200 0"/></g>
+          <g fill="#ffd590" opacity=".55"><rect x="860" y="1140" width="150" height="6" rx="3"/><rect x="830" y="1240" width="210" height="7" rx="3"/><rect x="880" y="1420" width="140" height="6" rx="3"/></g>
+        </svg>
+      </div>
+      <div id="s01-frente" class="capa"></div>
+    </div>
+    <div id="s01-tit" class="ucc-tit">Cabeza de hombre, <b>cuerpo de caimán</b></div>
+    <div id="s01-sub" class="ucc-sub">leyenda de Plato, Magdalena</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const cam = document.getElementById('s01-cam');
+      const root = cam.parentElement;
+      const D = UCC.dur(cam, 4.72);
+      const tl = gsap.timeline({ paused: true });
+      // voz: "Cabeza" 0.30 · "caimán" 2.05 · "periódico" 3.46 (segundos dentro de la escena)
+      const lejos = document.getElementById('s01-lejos'), medio = document.getElementById('s01-medio');
+      // orilla de enfrente: matorral, árboles y una ceiba a contraluz; garza blanca en el bajo
+      const sil = '#5a4a50';
+      UCC.poner(lejos, UCC.matorral({ w: 420, h: 70, color: sil, luz: '#66545a', seed: 3 }), 230, 880, 1, 2);
+      UCC.poner(lejos, UCC.arbol({ w: 200, tronco: sil, hoja: sil, luz: '#66545a', seed: 4 }), 130, 870, 0.9, 2);
+      UCC.poner(lejos, UCC.matorral({ w: 500, h: 60, color: sil, luz: '#66545a', seed: 8 }), 1180, 884, 1, 2);
+      const gz = UCC.poner(medio, UCC.garza({}), 150, 1018, 0.75, 3);
+      UCC.poner(medio, UCC.juncos({ w: 260, h: 150, seed: 2, color: '#4f5a30', oscuro: '#3a4224' }), 160, 1030, 1, 2);
+      // buchones flotando y juncos de primer plano (abajo, lejos de la cara)
+      const fr = document.getElementById('s01-frente');
+      const b1 = UCC.poner(fr, UCC.buchon({}), 160, 1420, 1.4, 1), b2 = UCC.poner(fr, UCC.buchon({ flor: '#c9a8e0' }), 620, 1660, 1.8, 1), b3 = UCC.poner(medio, UCC.buchon({}), 980, 1000, 0.7, 2);
+      tl.fromTo([b1, b2], { x: 0 }, { x: -70, duration: D, ease: 'none' }, 0);
+      tl.fromTo(b3, { x: 0 }, { x: -30, duration: D, ease: 'none' }, 0);
+      UCC.poner(fr, UCC.juncos({ w: 380, h: 520, seed: 9, n: 30 }), 120, 1960, 1, 2);
+      UCC.poner(fr, UCC.juncos({ w: 300, h: 380, seed: 4, n: 22 }), 1040, 1960, 1, 2);
+      // el Hombre Caimán, mirando a la izquierda: cara en y≈760–920, por encima de la franja de subtítulos
+      const hc = document.getElementById('s01-hc');
+      hc.innerHTML = UCC.hombreCaiman({ boca: 'apenado' });
+      tl.set(hc, { x: 188, y: 660, scaleX: -1.15, scaleY: 1.15, transformOrigin: '0 0' }, 0);
+      tl.set(hc, { x: 188 + 900 * 1.15 }, 0);
+      const q = (s) => hc.querySelector(s), qa = (s) => hc.querySelectorAll(s);
+      const cab = q('.hc-cab'), ojos = q('.hc-ojos'), pup = q('.hc-pupila'), cI = q('.hc-cejaI'), cD = q('.hc-cejaD'), boca = q('.hc-boca'), som = q('.hc-sombrero'), cola = q('.cm-cola');
+      tl.set(cab, { svgOrigin: '716 60', rotation: 4 }, 0);
+      tl.set(cI, { svgOrigin: '696 -20', rotation: -12, y: -2 }, 0);
+      tl.set(cD, { svgOrigin: '736 -20', rotation: 12, y: -2 }, 0);
+      tl.set(pup, { x: 2, y: 1 }, 0);
+      tl.set(cola, { svgOrigin: '392 170' }, 0);
+      tl.set(som, { svgOrigin: '716 -40' }, 0);
+      // flota: sube y baja en el agua, la cola se mece
+      for (let i = 0; i < Math.ceil(D / 1.2); i++) tl.to(hc, { y: i % 2 ? 660 : 668, duration: 0.6, ease: 'sine.inOut' }, i * 0.6);
+      [0.2, 1.6, 3.0].forEach((t, i) => tl.to(cola, { keyframes: { rotation: [0, i % 2 ? -4 : 4, 0] }, duration: 1.3, ease: 'sine.inOut' }, t));
+      // mira a cámara, apenado; parpadea y ladea la cabeza
+      UCC.anim.parpadear(tl, { ojos: [ojos] }, [0.9, 2.6]);
+      tl.to(cab, { rotation: -3, duration: 0.8, ease: 'sine.inOut' }, 0.5);
+      tl.to(pup, { x: -2, y: 2, duration: 0.3 }, 1.3);
+      tl.to(som, { rotation: -6, y: -4, duration: 0.25, ease: 'power2.out' }, 1.95);
+      tl.to(som, { rotation: 0, y: 0, duration: 0.4, ease: 'back.out(2)' }, 2.25);
+      tl.to(cab, { rotation: 3, duration: 0.6, ease: 'sine.inOut' }, 2.2);
+      // "periódico": una hoja vieja cae y se le pega en el sombrero; él la mira de reojo
+      const dia = document.getElementById('s01-diario');
+      dia.innerHTML = `<svg width="190" height="150" viewBox="0 0 190 150"><path d="M4 6 L184 2 L188 144 L2 148 Z" fill="#efe2bb"/><path d="M4 6 L184 2 L188 144 L2 148 Z" fill="none" stroke="#c9b27c" stroke-width="2"/>
+        <rect x="16" y="14" width="156" height="18" fill="#3b342a" opacity=".75"/><path d="M16 38 H172" stroke="#3b342a" stroke-width="2" opacity=".6"/>
+        <rect x="16" y="46" width="62" height="44" fill="#a9966a"/>${[46, 54, 62, 70, 78, 86].map((y) => `<rect x="86" y="${y}" width="86" height="3.5" fill="#7a6e58"/>`).join('')}
+        ${[98, 106, 114, 122, 130].map((y) => `<rect x="16" y="${y}" width="70" height="3.5" fill="#7a6e58"/><rect x="100" y="${y}" width="72" height="3.5" fill="#7a6e58"/>`).join('')}</svg>`;
+      tl.set(dia, { x: 360, y: -260, rotation: -30, transformOrigin: '50% 50%' }, 0);
+      tl.to(dia, { keyframes: { x: [360, 250, 330, 306], y: [-260, 260, 520, 612], rotation: [-30, 18, -14, -8] }, duration: 0.42, ease: 'none' }, 3.38);
+      tl.to(dia, { keyframes: { scaleY: [1, 0.86, 1] }, duration: 0.18 }, 3.8);
+      tl.to(som, { y: 8, duration: 0.08 }, 3.8); tl.to(som, { y: 0, duration: 0.2, ease: 'back.out(3)' }, 3.88);
+      tl.to(pup, { x: 3, y: -6, duration: 0.18, ease: 'power2.out' }, 3.95);
+      tl.to([cI, cD], { y: -7, duration: 0.2, ease: 'back.out(3)' }, 3.95);
+      tl.to(boca, { attr: { d: UCC.BOCA_HC.o }, duration: 0.2 }, 4.0);
+      tl.to(cab, { rotation: -5, duration: 0.4, ease: 'power2.out' }, 4.05);
+      // agua: ondas que se abren y garza que estira el cuello
+      tl.fromTo('#s01-ondas', { scaleX: 0.9, svgOrigin: '600 1100' }, { scaleX: 1.12, duration: D, ease: 'sine.out' }, 0);
+      for (let i = 0; i < Math.ceil(D / 0.5); i++) tl.to('#s01-brillo', { opacity: i % 2 ? 0.85 : 0.55, duration: 0.5, ease: 'sine.inOut' }, i * 0.5);
+      tl.to(gz.querySelector('.gz-cuello'), { attr: { d: 'M56 72 C70 50 58 36 66 20 C70 12 78 10 82 16' }, duration: 0.8, ease: 'sine.inOut' }, 1.2);
+      // cámara: zoom lento a la cara
+      UCC.camara(tl, D, cam, { scale: 1.0, transformOrigin: '400px 850px' }, { scale: 1.12 }, [['#s01-cielo', 30, 0], ['#s01-lejos', 18, 0], ['#s01-agua', -40, 6], ['#s01-frente', -70, 20]]);
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s01'] = tl;
+    })();
+  </script>
+</template>

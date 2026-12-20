@@ -1,0 +1,65 @@
+<template>
+  <style>
+    /* común a las nueve escenas */ #root { position: absolute; inset: 0; overflow: hidden; }
+    .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; } .plano .capa { isolation: isolate; position: absolute; left: -100px; top: 0; width: 1280px; height: 1920px; } .plano .actores { isolation: isolate; position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ucc-tit { font-family: Oswald, sans-serif; z-index: 95; -webkit-text-stroke-color: rgba(20,20,22,.75); } /* banda de lectura igual en todo el video */ .ucc-sub { font-family: 'EB Garamond', serif; font-weight: 600; color: #fbf7ee; line-height: 1.2; z-index: 95; left: 0 !important; right: 0; width: fit-content !important; max-width: 960px; margin: 0 auto; padding: 5px 22px 9px; background: rgba(18,20,22,.72); border-radius: 6px; -webkit-text-stroke: 0; }
+    #root { background: #14141a; }
+    #s01-tit { top: 290px; left: 40px; width: 1000px; font-size: 106px; line-height: 1.12; }
+    #s01-tit span { display: block; } #s01-tit .b { font-size: 82px; line-height: 1.16; } #s01-tit .c { line-height: 1.26; }
+    #s01-nota { top: 646px; font-size: 41px; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div id="s01-cam" class="plano">
+      <div id="s01-muro" class="capa"><svg width="1280" height="1920" viewBox="0 0 1280 1920"><defs>
+        <linearGradient id="s01-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b22"/><stop offset=".55" stop-color="#4a413c"/><stop offset="1" stop-color="#2c2624"/></linearGradient>
+        <linearGradient id="s01-n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10192b"/><stop offset="1" stop-color="#2c3d58"/></linearGradient></defs>
+        <rect width="1280" height="1920" fill="url(#s01-g)"/>
+        <g fill="#231a16"><rect x="0" y="60" width="1280" height="40"/><rect x="0" y="196" width="1280" height="34"/></g><g fill="#2e231d"><rect x="150" y="0" width="54" height="250"/><rect x="613" y="0" width="54" height="250"/><rect x="1076" y="0" width="54" height="250"/></g>
+        <rect x="440" y="300" width="400" height="520" fill="#2a3a30"/><rect x="462" y="322" width="356" height="476" fill="url(#s01-n)"/>
+        <g fill="#e7e3d2" opacity=".8"><circle cx="520" cy="360" r="2.5"/><circle cx="600" cy="400" r="2"/><circle cx="680" cy="350" r="2"/><circle cx="560" cy="470" r="2"/><circle cx="780" cy="480" r="2.5"/></g>
+        <path d="M462 690 C520 610 590 560 640 600 C700 540 760 570 818 620 V798 H462 Z" fill="#141c26"/><path d="M462 770 L520 742 L580 770 L640 738 L700 770 L760 744 L818 770 V798 H462 Z" fill="#0f141b"/><rect x="536" y="778" width="12" height="14" fill="#d9b368"/><rect x="706" y="776" width="12" height="14" fill="#d9b368"/>
+        <path d="M640 322 V798 M462 560 H818" stroke="#2a3a30" stroke-width="14"/><rect x="424" y="798" width="432" height="26" fill="#3a4c3f"/></svg></div>
+      <div id="s01-mesa" class="actores"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M60 982 H1020 L1080 1052 H0 Z" fill="#6a4630"/><path d="M60 982 H1020 L1024 988 H56 Z" fill="#8a6042"/><rect x="0" y="1052" width="1080" height="40" fill="#4a2f20"/><rect x="0" y="1092" width="1080" height="828" fill="#1b1512"/><path d="M0 1400 H1080 V1920 H0 Z" fill="#33261e"/><g stroke="#241a14" stroke-width="4"><path d="M0 1470 H1080 M0 1570 H1080 M0 1710 H1080"/></g></svg></div>
+      <!-- la gente va delante de la mesa, recortada en el borde: solo asoman las manos, vacías, sobre la tabla -->
+      <div id="s01-gente" class="actores" style="clip-path:polygon(0 0,1080px 0,1080px 984px,1030px 984px,1030px 1048px,944px 1048px,944px 984px,790px 984px,790px 1048px,670px 1048px,670px 984px,410px 984px,410px 1048px,290px 1048px,290px 984px,136px 984px,136px 1048px,50px 1048px,50px 984px,0 984px)"></div>
+      <div id="s01-luz" class="actores"><div id="s01-rojo" style="position:absolute;left:0px;top:0px;width:600px;height:1920px;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);background:radial-gradient(ellipse 620px 760px at 100% 820px,rgba(196,46,40,.62),rgba(150,28,28,.34) 55%,rgba(90,14,18,.12) 100%)"></div><div id="s01-azul" style="position:absolute;left:480px;top:0px;width:600px;height:1920px;-webkit-mask-image:linear-gradient(270deg,#000 82%,transparent);mask-image:linear-gradient(270deg,#000 82%,transparent);background:radial-gradient(ellipse 620px 760px at 0% 820px,rgba(44,92,196,.62),rgba(28,60,150,.34) 55%,rgba(14,26,90,.12) 100%)"></div></div>
+      <div id="s01-vela" class="actores"></div>
+      <div id="s01-silla" class="actores"></div>
+    </div>
+    <div id="s01-tit" class="ucc-tit"><span>Futuros rivales</span><span class="b">en la misma conspiración</span><span class="c">contra Bolívar</span></div>
+    <div id="s01-nota" class="ucc-sub">Bogotá, 25 de septiembre de 1828</div>
+  </div>
+  <script src="assets/js/ucc.js"></script>
+  <script>
+    (function () {
+      const $ = (s) => document.getElementById('s01-' + s);
+      const cam = $('cam'), root = cam.parentElement, D = UCC.dur(cam, 5.24), A = UCC.anim;
+      const tl = gsap.timeline({ paused: true });
+      // voz: fundador .16 · liberal .62 · conservador 1.52 · misma 3.2 · conspiración 3.48 · Bolívar 4.48–5.08
+      // Rojas (izquierda) y Ospina (derecha): misma ropa, misma altura, manos vacías sobre la mesa
+      const g = $('gente'), K = { y: 1536, alto: 800, z: 3 };
+      const r = UCC.decimononico(g, Object.assign({ x: 206, piel: 'clara', pelo: { tipo: 'corto', color: '#4a2f1f' } }, K));
+      const o = UCC.decimononico(g, Object.assign({ x: 874, mira: 'I', piel: 'media', pelo: { tipo: 'corto', color: 'negro' } }, K));
+      [[r, 'D', 'I', 350, 104], [o, 'I', 'D', 730, 976]].forEach(([p, cerca, lejos, x1, x2]) => {
+        A.mano(tl, p, cerca, 0, x1, 1006, 0); A.mano(tl, p, lejos, 0, x2, 1006, 0); A.expresion(tl, p, 0, 'neutral', 0.01);
+      });
+      A.mirar(tl, r, 0, 3.5, 1, 0.01, 2); A.mirar(tl, o, 0, -3.5, 1, 0.01, -2);
+      A.respirar(tl, r, 0, D); A.respirar(tl, o, 0.35, D - 0.35);
+      // se miran de reojo, uno primero y el otro después; luego vuelven a la silla
+      A.mirar(tl, r, 1.0, 5, -1, 0.35, 3); A.mirar(tl, o, 1.75, -5, -1, 0.35, -3); A.parpadear(tl, r, [0.7, 3.4]); A.parpadear(tl, o, [1.4, 4.1]);
+      A.mirar(tl, r, 3.1, 4, 2.5, 0.4, 2); A.mirar(tl, o, 3.35, -4, 2.5, 0.4, -2);
+      // candelabro con una sola vela, detrás de la silla vacía
+      const v = UCC.poner($('vela'), UCC.vela({ h: 74 }), 540, 1030, 2.3, 2);
+      const ll = v.querySelector('.ve-llama'), ha = v.querySelector('.ve-halo'), az = UCC.rng(6); tl.set(ll, { svgOrigin: '30 42' }, 0);
+      for (let t = 0; t < D; t += 0.16) { tl.to(ll, { scaleY: 0.88 + az() * 0.26, rotation: (az() - 0.5) * 12, duration: 0.16, ease: 'sine.inOut' }, t); tl.to(ha, { opacity: 0.8 + az() * 0.2, duration: 0.16 }, t); }
+      for (let t = 0; t < D; t += 0.32) { const k = 0.86 + az() * 0.14; tl.to(['#s01-rojo', '#s01-azul'], { opacity: k, duration: 0.32, ease: 'sine.inOut' }, t); } // los dos lados tiemblan igual
+      UCC.poner($('silla'), UCC.silla({ w: 200 }), 540, 1290, 1.36, 3);
+      // dolly lento hacia la silla
+      UCC.camara(tl, D, cam, { scale: 1, transformOrigin: '540px 900px' }, { scale: 1.07 }, [['#s01-muro', 0, 10, -0.02], ['#s01-silla', 0, 10, 0.03]]);
+      tl.set('#s01-silla', { transformOrigin: '540px 1290px' }, 0);
+      tl.to(['#s01-tit', '#s01-nota'], { opacity: 0, duration: 0.14, ease: 'power2.in' }, D - 0.14);
+      UCC.acabado(tl, root, D, 0.4);
+      window.__timelines['s01'] = tl;
+    })();
+  </script>
+</template>
