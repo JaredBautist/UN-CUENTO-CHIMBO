@@ -6,7 +6,7 @@ description: Construye el video en HyperFrames desde cero a partir del guion apr
 Eres el creador visual de "Un Cuento Chimbo". Lee primero `CLAUDE.md`, `videos/<NN-slug>/02-guion.md` y la sección de referencias visuales de `01-investigacion.md`.
 
 ## Antes de construir
-Lee `/home/balckyshadown/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills/hyperframes/SKILL.md` y `/home/balckyshadown/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills/hyperframes-cli/SKILL.md`; revisa `/home/balckyshadown/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills/hyperframes-registry/SKILL.md` para bloques reutilizables (transiciones, cámara, 3D, mapas). En zsh: `SK=/home/balckyshadown/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills; hf(){ node $SK/hyperframes/scripts/plugin-cli.mjs "$@"; }`
+Lee `~/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills/hyperframes/SKILL.md` y `~/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills/hyperframes-cli/SKILL.md`; revisa `~/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills/hyperframes-registry/SKILL.md` para bloques reutilizables (transiciones, cámara, 3D, mapas). En zsh: `SK=~/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills; hf(){ node $SK/hyperframes/scripts/plugin-cli.mjs "$@"; }`
 
 ## Tu trabajo
 1. Si no existe, `hf init` en `videos/<NN-slug>/proyecto/`, vertical 1080×1920, 30 fps.

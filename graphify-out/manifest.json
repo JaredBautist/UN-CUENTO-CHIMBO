@@ -1,0 +1,3248 @@
+{
+  "canal/lib/ucc.js": {
+    "mtime": 1797719186.582369,
+    "seen": 1797791329.170345,
+    "ast_hash": "5ec1b57118182c8ab4f3f66c339bbbf5",
+    "semantic_hash": "5ec1b57118182c8ab4f3f66c339bbbf5"
+  },
+  "canal/voces/alegre-diego.words.json": {
+    "mtime": 1797097582.2876227,
+    "seen": 1797791329.1703508,
+    "ast_hash": "f4b44d26f0b64338a292e2baa7742188",
+    "semantic_hash": "f4b44d26f0b64338a292e2baa7742188"
+  },
+  "canal/voces/alegre-fernando.words.json": {
+    "mtime": 1797097583.2035952,
+    "seen": 1797791329.170354,
+    "ast_hash": "e09aa4113c1ae18745809a1f06368ff9",
+    "semantic_hash": "e09aa4113c1ae18745809a1f06368ff9"
+  },
+  "canal/voces/alegre-hugo.words.json": {
+    "mtime": 1797097581.3936493,
+    "seen": 1797791329.1703556,
+    "ast_hash": "03500a20cb6a892f3083e6c72e5ae9c6",
+    "semantic_hash": "03500a20cb6a892f3083e6c72e5ae9c6"
+  },
+  "canal/voces/alegre-santiago.words.json": {
+    "mtime": 1797097583.588311,
+    "seen": 1797791329.1703568,
+    "ast_hash": "d95e522f6d921350b923d8d53ca48b2b",
+    "semantic_hash": "d95e522f6d921350b923d8d53ca48b2b"
+  },
+  "canal/voces/completa-ignacio-narrador.words.json": {
+    "mtime": 1796955651.8490906,
+    "seen": 1797791329.1703582,
+    "ast_hash": "f228ca5115128e28987c2dce5c53f0ed",
+    "semantic_hash": "f228ca5115128e28987c2dce5c53f0ed"
+  },
+  "canal/voces/muestra-facundo.words.json": {
+    "mtime": 1796955610.1096177,
+    "seen": 1797791329.1703598,
+    "ast_hash": "3451b4df252e7dcd79b884482c48e619",
+    "semantic_hash": "3451b4df252e7dcd79b884482c48e619"
+  },
+  "canal/voces/muestra-hernando.words.json": {
+    "mtime": 1796955602.1488223,
+    "seen": 1797791329.170361,
+    "ast_hash": "55ec61928b64d2c56319e7241cd6c1f2",
+    "semantic_hash": "55ec61928b64d2c56319e7241cd6c1f2"
+  },
+  "canal/voces/muestra-ignacio-narrador.words.json": {
+    "mtime": 1796955594.4417531,
+    "seen": 1797791329.1703625,
+    "ast_hash": "fd8cf6f18940860b62938930154d1f8b",
+    "semantic_hash": "fd8cf6f18940860b62938930154d1f8b"
+  },
+  "canal/voces/muestra-patricio.words.json": {
+    "mtime": 1796955616.1305563,
+    "seen": 1797791329.170364,
+    "ast_hash": "ef10f389af85497f282bd5b6577ff311",
+    "semantic_hash": "ef10f389af85497f282bd5b6577ff311"
+  },
+  "videos/01-armero/audio/mezcla.py": {
+    "mtime": 1796957674.9751577,
+    "seen": 1797791329.170365,
+    "ast_hash": "54fbf47f469b5d445cf39c9dfddfd3c6",
+    "semantic_hash": "54fbf47f469b5d445cf39c9dfddfd3c6"
+  },
+  "videos/01-armero/audio/subtitulos.json": {
+    "mtime": 1796958656.5381536,
+    "seen": 1797791329.1703675,
+    "ast_hash": "4f13473ee106ac91658819e79521a8a5",
+    "semantic_hash": "4f13473ee106ac91658819e79521a8a5"
+  },
+  "videos/01-armero/audio/subtitulos.py": {
+    "mtime": 1796958656.5069125,
+    "seen": 1797791329.1703687,
+    "ast_hash": "d826d690af0279233d02a97597bc9bf3",
+    "semantic_hash": "d826d690af0279233d02a97597bc9bf3"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/checks/2df9c055-3bd2-4aa5-8a39-7c08703fc95e.json": {
+    "mtime": 1796958676.8714406,
+    "seen": 1797791329.1703703,
+    "ast_hash": "6ae25938599136fbc062e61a98758490",
+    "semantic_hash": "6ae25938599136fbc062e61a98758490"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/checks/3820cc3b-8c51-4062-9867-d3f89fd7b41e.json": {
+    "mtime": 1796959181.319395,
+    "seen": 1797791329.1703722,
+    "ast_hash": "05dd5171ef2dbcfa4b75bc24be3bbff4",
+    "semantic_hash": "05dd5171ef2dbcfa4b75bc24be3bbff4"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/051ced26-51a1-4b07-b046-fa846fe648d9/.capture-owner.json": {
+    "mtime": 1796957999.4124575,
+    "seen": 1797791329.1703737,
+    "ast_hash": "b04da93fda827c0736d722da5c32522e",
+    "semantic_hash": "b04da93fda827c0736d722da5c32522e"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/0db9cf40-4dcd-4bed-90bc-192cd457ad3d/.capture-owner.json": {
+    "mtime": 1796958213.6377592,
+    "seen": 1797791329.170375,
+    "ast_hash": "b57ef7a77dadd6deb26316dadce9d363",
+    "semantic_hash": "b57ef7a77dadd6deb26316dadce9d363"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/1ed082ea-5a54-441f-b0e7-de83b4e6e4cf/.capture-owner.json": {
+    "mtime": 1796958019.015428,
+    "seen": 1797791329.1703768,
+    "ast_hash": "6c32fa05d72ab95d084fafe9834bbd83",
+    "semantic_hash": "6c32fa05d72ab95d084fafe9834bbd83"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/231966d7-2105-4114-ad3e-fe13e167062b/.capture-owner.json": {
+    "mtime": 1796957774.3335707,
+    "seen": 1797791329.1703782,
+    "ast_hash": "e698571c9f21603d18f2e6bfdf47deb1",
+    "semantic_hash": "e698571c9f21603d18f2e6bfdf47deb1"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/23ff81f7-01b4-439b-8036-919ffe975cc2/.capture-owner.json": {
+    "mtime": 1796958028.3439026,
+    "seen": 1797791329.17038,
+    "ast_hash": "e23cc4f3900941c4124b584a00cdaf5b",
+    "semantic_hash": "e23cc4f3900941c4124b584a00cdaf5b"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/24470ca5-3582-401c-8804-55800e250a49/.capture-owner.json": {
+    "mtime": 1796957936.2272644,
+    "seen": 1797791329.1703815,
+    "ast_hash": "5704a800397c49276984d1c3e1f0a5da",
+    "semantic_hash": "5704a800397c49276984d1c3e1f0a5da"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/2a222811-5924-43af-a4b0-2c5cee0c4e81/.capture-owner.json": {
+    "mtime": 1796957751.3789563,
+    "seen": 1797791329.1703825,
+    "ast_hash": "dc834d9e89d41ae9be7ccdb0e15fdb0d",
+    "semantic_hash": "dc834d9e89d41ae9be7ccdb0e15fdb0d"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/2cce07b2-12a8-4770-94e8-d737132a0a16/.capture-owner.json": {
+    "mtime": 1796958360.1638722,
+    "seen": 1797791329.1703844,
+    "ast_hash": "dd5c0db65f598b32ee27c9f41faf63c4",
+    "semantic_hash": "dd5c0db65f598b32ee27c9f41faf63c4"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/2e9d1065-87db-44d0-8a87-65e243fbaa90/.capture-owner.json": {
+    "mtime": 1796957561.077242,
+    "seen": 1797791329.1703858,
+    "ast_hash": "6d8ff628d4e194c03c23f0fcc73a38e5",
+    "semantic_hash": "6d8ff628d4e194c03c23f0fcc73a38e5"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/3aedd243-d7db-44f8-9f78-07cf73f495ac/.capture-owner.json": {
+    "mtime": 1796958284.6597433,
+    "seen": 1797791329.1703873,
+    "ast_hash": "de8980cf88af668703cc1f5138d183cd",
+    "semantic_hash": "de8980cf88af668703cc1f5138d183cd"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/3f00b72a-6799-4e67-b7c0-bac5d5989383/.capture-owner.json": {
+    "mtime": 1796957543.8528752,
+    "seen": 1797791329.1703887,
+    "ast_hash": "99d8bb2b1ac3e86572d05dacb946f1b8",
+    "semantic_hash": "99d8bb2b1ac3e86572d05dacb946f1b8"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/4392795d-ac5d-4fd2-90c8-9f7e597a66bf/.capture-owner.json": {
+    "mtime": 1796957569.3304718,
+    "seen": 1797791329.1703901,
+    "ast_hash": "a485aefd9ddce16ae2760b79ac899c65",
+    "semantic_hash": "a485aefd9ddce16ae2760b79ac899c65"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/4e302e8c-fb5b-4e11-8ad2-3c9d5f1dfcdf/.capture-owner.json": {
+    "mtime": 1796957863.6731403,
+    "seen": 1797791329.1703916,
+    "ast_hash": "3c6bb806020c045b58b1a4d8843d7022",
+    "semantic_hash": "3c6bb806020c045b58b1a4d8843d7022"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/5cbcf3b1-611a-4930-9134-b5a7aa31861b/.capture-owner.json": {
+    "mtime": 1796957058.2819076,
+    "seen": 1797791329.1703928,
+    "ast_hash": "bd40230604cc68d34ae63eeb08e84af1",
+    "semantic_hash": "bd40230604cc68d34ae63eeb08e84af1"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/6013a54f-d6f4-4531-bcda-047ab60ad42b/.capture-owner.json": {
+    "mtime": 1796958274.1865852,
+    "seen": 1797791329.1703942,
+    "ast_hash": "c9c55e99605cd686448b5547a7b40c17",
+    "semantic_hash": "c9c55e99605cd686448b5547a7b40c17"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/613faf3f-d0f1-4227-9ee2-53aa86dd0f81/.capture-owner.json": {
+    "mtime": 1796957649.50002,
+    "seen": 1797791329.1703954,
+    "ast_hash": "ede2e5f85f7a3807c9f3fc9dc3740532",
+    "semantic_hash": "ede2e5f85f7a3807c9f3fc9dc3740532"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/7ac69d77-4667-4e6d-bed3-402bae344c1e/.capture-owner.json": {
+    "mtime": 1796958203.7918804,
+    "seen": 1797791329.170397,
+    "ast_hash": "65243955438a9b885c33194ee19cf774",
+    "semantic_hash": "65243955438a9b885c33194ee19cf774"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/950270d5-99e1-4464-8d14-d4e2bee02cca/.capture-owner.json": {
+    "mtime": 1796957985.093057,
+    "seen": 1797791329.1703982,
+    "ast_hash": "3a20882b0da921f757905fe701146d65",
+    "semantic_hash": "3a20882b0da921f757905fe701146d65"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/981eafbe-f662-40bb-8a07-a1ed505b40b7/.capture-owner.json": {
+    "mtime": 1796958251.7333705,
+    "seen": 1797791329.1703994,
+    "ast_hash": "344cb8ceb43ed0ffc42af7b88bc3247f",
+    "semantic_hash": "344cb8ceb43ed0ffc42af7b88bc3247f"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/a3422b4f-935e-4418-b361-e702b90924b5/.capture-owner.json": {
+    "mtime": 1796958009.2702267,
+    "seen": 1797791329.1704006,
+    "ast_hash": "4061864e316944622da87565dc4d3977",
+    "semantic_hash": "4061864e316944622da87565dc4d3977"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/a58370bf-b2bd-407f-9876-e06ba4d5006b/.capture-owner.json": {
+    "mtime": 1796959192.7383215,
+    "seen": 1797791329.170402,
+    "ast_hash": "6f1130955e2919e1251a31b1b3686cb5",
+    "semantic_hash": "6f1130955e2919e1251a31b1b3686cb5"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/bd36e14e-e882-4288-88ba-f05565a03665/.capture-owner.json": {
+    "mtime": 1796959157.0644932,
+    "seen": 1797791329.1704035,
+    "ast_hash": "d470ad82c14ccf250f567e738b777fa7",
+    "semantic_hash": "d470ad82c14ccf250f567e738b777fa7"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/bead4acf-7128-4651-a0c7-ae8a9066442c/.capture-owner.json": {
+    "mtime": 1796957810.7730348,
+    "seen": 1797791329.170405,
+    "ast_hash": "70c8c910cfb7b7bf37d028d554f3c0ef",
+    "semantic_hash": "70c8c910cfb7b7bf37d028d554f3c0ef"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/d21b77dd-e739-4ab3-85a8-872385637e5c/.capture-owner.json": {
+    "mtime": 1796957680.1493826,
+    "seen": 1797791329.170406,
+    "ast_hash": "917ae96b77f81d05078187a4f0d81cec",
+    "semantic_hash": "917ae96b77f81d05078187a4f0d81cec"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/e631746c-f03f-42c7-b611-e5ce057b51bb/.capture-owner.json": {
+    "mtime": 1796958300.4259806,
+    "seen": 1797791329.1704075,
+    "ast_hash": "a67934188a5da56090398dd99318430f",
+    "semantic_hash": "a67934188a5da56090398dd99318430f"
+  },
+  "videos/01-armero/proyecto/.hyperframes/artifacts/snapshots/f46ae196-64d0-4e70-97d2-3b16fbcac0a5/.capture-owner.json": {
+    "mtime": 1796959136.4271238,
+    "seen": 1797791329.1704087,
+    "ast_hash": "967edb9f042b40af91e6d6052d5dd2ef",
+    "semantic_hash": "967edb9f042b40af91e6d6052d5dd2ef"
+  },
+  "videos/01-armero/proyecto/.hyperframes/cache/check.json": {
+    "mtime": 1796959181.385396,
+    "seen": 1797791329.17041,
+    "ast_hash": "d64eec1ca4693f46d4b8725595d50344",
+    "semantic_hash": "d64eec1ca4693f46d4b8725595d50344"
+  },
+  "videos/01-armero/proyecto/.hyperframes/render-outputs.json": {
+    "mtime": 1796959198.0542703,
+    "seen": 1797791329.1704113,
+    "ast_hash": "d221ae07e66ab5f56fe7de76f7b1ab02",
+    "semantic_hash": "d221ae07e66ab5f56fe7de76f7b1ab02"
+  },
+  "videos/01-armero/proyecto/.hyperframes/video-state.json": {
+    "mtime": 1796959327.2772338,
+    "seen": 1797791329.1704135,
+    "ast_hash": "e632575d5dc5fb35e1d6cd46a110a290",
+    "semantic_hash": "e632575d5dc5fb35e1d6cd46a110a290"
+  },
+  "videos/01-armero/proyecto/.waveform-cache/peaks-v2_assets_audio_mezcla.wav_16704102-1796958450661.json": {
+    "mtime": 1796958727.5007918,
+    "seen": 1797791329.1704147,
+    "ast_hash": "4ef7ba6d3d435bfc3a555fda5ae93189",
+    "semantic_hash": "4ef7ba6d3d435bfc3a555fda5ae93189"
+  },
+  "videos/01-armero/proyecto/.waveform-cache/v2_assets_audio_mezcla.wav_16704102-1796958450661.json": {
+    "mtime": 1796958727.4438875,
+    "seen": 1797791329.170416,
+    "ast_hash": "137fa1e56804d97ad9cda7e37b0bf7dd",
+    "semantic_hash": "137fa1e56804d97ad9cda7e37b0bf7dd"
+  },
+  "videos/01-armero/proyecto/assets/js/gsap.min.js": {
+    "mtime": 1796957440.764618,
+    "seen": 1797791329.1704173,
+    "ast_hash": "bf3fd8ec2a5d9f4531b4c310222361f8",
+    "semantic_hash": "bf3fd8ec2a5d9f4531b4c310222361f8"
+  },
+  "videos/01-armero/proyecto/assets/js/ucc.js": {
+    "mtime": 1796957427.8694632,
+    "seen": 1797791329.1704192,
+    "ast_hash": "ce892bc98c500fac44994748299d26f5",
+    "semantic_hash": "ce892bc98c500fac44994748299d26f5"
+  },
+  "videos/01-armero/proyecto/hyperframes.json": {
+    "mtime": 1796955591.5311837,
+    "seen": 1797791329.1704202,
+    "ast_hash": "7b33c6cb9ecfe380a4657c509ff8af33",
+    "semantic_hash": "7b33c6cb9ecfe380a4657c509ff8af33"
+  },
+  "videos/01-armero/proyecto/meta.json": {
+    "mtime": 1796955591.5281835,
+    "seen": 1797791329.1704216,
+    "ast_hash": "0f6564c502fb7fbbd3c4b6a899048aef",
+    "semantic_hash": "0f6564c502fb7fbbd3c4b6a899048aef"
+  },
+  "videos/01-armero/proyecto/package.json": {
+    "mtime": 1796955591.5311837,
+    "seen": 1797791329.1704228,
+    "ast_hash": "f8267f599ea3bdf0ea9ec5649b950602",
+    "semantic_hash": "f8267f599ea3bdf0ea9ec5649b950602"
+  },
+  "videos/01-armero/tiempos.json": {
+    "mtime": 1796957215.978119,
+    "seen": 1797791329.170424,
+    "ast_hash": "df413bdf024a00f567ab7f732ec12bf9",
+    "semantic_hash": "df413bdf024a00f567ab7f732ec12bf9"
+  },
+  "videos/02-arepa/audio/mezcla.py": {
+    "mtime": 1797098899.9875486,
+    "seen": 1797791329.1704254,
+    "ast_hash": "ff9023484436ea8c38648f5377ac6f3b",
+    "semantic_hash": "ff9023484436ea8c38648f5377ac6f3b"
+  },
+  "videos/02-arepa/audio/subtitulos.json": {
+    "mtime": 1797100960.0094073,
+    "seen": 1797791329.170427,
+    "ast_hash": "44d8dca1262b6f977d077cf3f4c08ea0",
+    "semantic_hash": "44d8dca1262b6f977d077cf3f4c08ea0"
+  },
+  "videos/02-arepa/audio/subtitulos.py": {
+    "mtime": 1797100959.9831588,
+    "seen": 1797791329.1704285,
+    "ast_hash": "a1c31d51b94e0c11e91b48adb7ef17ea",
+    "semantic_hash": "a1c31d51b94e0c11e91b48adb7ef17ea"
+  },
+  "videos/02-arepa/audio/voz-diego.words.json": {
+    "mtime": 1797098668.887932,
+    "seen": 1797791329.1704297,
+    "ast_hash": "89dc47c34245945bd6963cb570559d08",
+    "semantic_hash": "89dc47c34245945bd6963cb570559d08"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/checks/2f01e491-3a92-4c49-89ed-bbf2d1e6fca7.json": {
+    "mtime": 1797100125.6306236,
+    "seen": 1797791329.170431,
+    "ast_hash": "bd11a03b0f8edbb9df5597348d8925a7",
+    "semantic_hash": "bd11a03b0f8edbb9df5597348d8925a7"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/checks/4be6db94-2ace-48b4-b114-8d308366190a.json": {
+    "mtime": 1797100992.5772073,
+    "seen": 1797791329.1704323,
+    "ast_hash": "a96ee4dad776093a69fdc9f8fd989c6a",
+    "semantic_hash": "a96ee4dad776093a69fdc9f8fd989c6a"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/checks/56ebbed2-c56b-448b-8272-a8260fa8071e.json": {
+    "mtime": 1797099999.567032,
+    "seen": 1797791329.1704335,
+    "ast_hash": "6ab5796122b2f5cbf1b5d6f66443d652",
+    "semantic_hash": "6ab5796122b2f5cbf1b5d6f66443d652"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/checks/71c2d3db-800e-4f8a-9df8-ff7693a252c2.json": {
+    "mtime": 1797100401.1807766,
+    "seen": 1797791329.1704347,
+    "ast_hash": "a96ee4dad776093a69fdc9f8fd989c6a",
+    "semantic_hash": "a96ee4dad776093a69fdc9f8fd989c6a"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/checks/9c24c038-d888-410e-aac0-372451814bbb.json": {
+    "mtime": 1797100077.1794436,
+    "seen": 1797791329.1704361,
+    "ast_hash": "7a9cf052fbd1d52fb024b1e37229d76b",
+    "semantic_hash": "7a9cf052fbd1d52fb024b1e37229d76b"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/0a77380b-0bc1-4159-9bd3-4c55281f2256/.capture-owner.json": {
+    "mtime": 1797100027.2965972,
+    "seen": 1797791329.170438,
+    "ast_hash": "f1fde8679fa5446a5a533046c430bfcf",
+    "semantic_hash": "f1fde8679fa5446a5a533046c430bfcf"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/0e8343f9-a311-49b7-b723-add5e818918d/.capture-owner.json": {
+    "mtime": 1797100081.2818253,
+    "seen": 1797791329.17044,
+    "ast_hash": "b310dfee446d11a12389cba0de52690d",
+    "semantic_hash": "b310dfee446d11a12389cba0de52690d"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/64528f1f-c0c0-4e84-8c55-8eb437b6c724/.capture-owner.json": {
+    "mtime": 1797100976.2123084,
+    "seen": 1797791329.1704423,
+    "ast_hash": "067479094421ad8030fb234f822711ec",
+    "semantic_hash": "067479094421ad8030fb234f822711ec"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/6befd444-e90b-4aaf-99e6-b6658dda59f2/.capture-owner.json": {
+    "mtime": 1797100121.3269494,
+    "seen": 1797791329.1704447,
+    "ast_hash": "33d056fd76f45475a5952de3d0d84570",
+    "semantic_hash": "33d056fd76f45475a5952de3d0d84570"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/736d4a48-01d4-4cfc-b695-345b5997f559/.capture-owner.json": {
+    "mtime": 1797100228.7101464,
+    "seen": 1797791329.1704469,
+    "ast_hash": "a1259b18cb1c180a8023d60dfaf3ffb6",
+    "semantic_hash": "a1259b18cb1c180a8023d60dfaf3ffb6"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/b9123bf1-162e-4dca-a52d-94b55ba6f889/.capture-owner.json": {
+    "mtime": 1797101059.260788,
+    "seen": 1797791329.1704488,
+    "ast_hash": "35c77523337ad48d98f3477644ec5259",
+    "semantic_hash": "35c77523337ad48d98f3477644ec5259"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/c5f6b58c-f835-4914-959c-b5314af50451/.capture-owner.json": {
+    "mtime": 1797101004.7264445,
+    "seen": 1797791329.1704514,
+    "ast_hash": "30757849b79c1062e208292b37d3f7fc",
+    "semantic_hash": "30757849b79c1062e208292b37d3f7fc"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/artifacts/snapshots/dee22b24-a5a6-4411-9283-6fc8dccfa3a0/.capture-owner.json": {
+    "mtime": 1797100149.0603735,
+    "seen": 1797791329.1704535,
+    "ast_hash": "bdcb1389896fe159cee08b9b2684c9b7",
+    "semantic_hash": "bdcb1389896fe159cee08b9b2684c9b7"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/cache/check.json": {
+    "mtime": 1797100992.6662068,
+    "seen": 1797791329.1704557,
+    "ast_hash": "fc87d09eacdd50bcd25041e71d59b475",
+    "semantic_hash": "fc87d09eacdd50bcd25041e71d59b475"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/render-outputs.json": {
+    "mtime": 1797101086.6416066,
+    "seen": 1797791329.1704578,
+    "ast_hash": "3cc1da280ff2f97c9957852e4b0dc80b",
+    "semantic_hash": "3cc1da280ff2f97c9957852e4b0dc80b"
+  },
+  "videos/02-arepa/proyecto/.hyperframes/video-state.json": {
+    "mtime": 1797101363.411681,
+    "seen": 1797791329.1704602,
+    "ast_hash": "220e784c3e9c7d807c70a9e01227b941",
+    "semantic_hash": "220e784c3e9c7d807c70a9e01227b941"
+  },
+  "videos/02-arepa/proyecto/.impeccable/config.json": {
+    "mtime": 1797099970.7228363,
+    "seen": 1797791329.170462,
+    "ast_hash": "f39f71135d6739be6cc3bf3e7b98ba38",
+    "semantic_hash": "f39f71135d6739be6cc3bf3e7b98ba38"
+  },
+  "videos/02-arepa/proyecto/.waveform-cache/peaks-v2_assets_audio_mezcla.wav_17193702-1797099972424.json": {
+    "mtime": 1797100510.487054,
+    "seen": 1797791329.170464,
+    "ast_hash": "c7a2b68d1c473ae096be7e9e4c961249",
+    "semantic_hash": "c7a2b68d1c473ae096be7e9e4c961249"
+  },
+  "videos/02-arepa/proyecto/.waveform-cache/v2_assets_audio_mezcla.wav_17193702-1797099972424.json": {
+    "mtime": 1797100510.4199798,
+    "seen": 1797791329.1704652,
+    "ast_hash": "f2558876fe03aeb9743daa2f00bd5878",
+    "semantic_hash": "f2558876fe03aeb9743daa2f00bd5878"
+  },
+  "videos/02-arepa/proyecto/assets/js/gsap.min.js": {
+    "mtime": 1797098648.1351106,
+    "seen": 1797791329.1704667,
+    "ast_hash": "bf3fd8ec2a5d9f4531b4c310222361f8",
+    "semantic_hash": "bf3fd8ec2a5d9f4531b4c310222361f8"
+  },
+  "videos/02-arepa/proyecto/assets/js/ucc.js": {
+    "mtime": 1797100345.4223704,
+    "seen": 1797791329.170468,
+    "ast_hash": "f8131f3ee5b903f0ec774a3275e3509c",
+    "semantic_hash": "f8131f3ee5b903f0ec774a3275e3509c"
+  },
+  "videos/02-arepa/proyecto/hyperframes.json": {
+    "mtime": 1797098545.7382796,
+    "seen": 1797791329.1704693,
+    "ast_hash": "7b33c6cb9ecfe380a4657c509ff8af33",
+    "semantic_hash": "7b33c6cb9ecfe380a4657c509ff8af33"
+  },
+  "videos/02-arepa/proyecto/meta.json": {
+    "mtime": 1797098545.7312796,
+    "seen": 1797791329.170471,
+    "ast_hash": "150ad0a8115210daf8d829b4ecce57d5",
+    "semantic_hash": "150ad0a8115210daf8d829b4ecce57d5"
+  },
+  "videos/02-arepa/proyecto/package.json": {
+    "mtime": 1797098545.73872,
+    "seen": 1797791329.1704721,
+    "ast_hash": "f8267f599ea3bdf0ea9ec5649b950602",
+    "semantic_hash": "f8267f599ea3bdf0ea9ec5649b950602"
+  },
+  "videos/02-arepa/tiempos.json": {
+    "mtime": 1797098668.9098434,
+    "seen": 1797791329.170474,
+    "ast_hash": "860e090cfa62b2cd5b19a940ffdf6d64",
+    "semantic_hash": "860e090cfa62b2cd5b19a940ffdf6d64"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/voces/ahi-esta.json": {
+    "mtime": 1797270866.9706855,
+    "seen": 1797791329.1704755,
+    "ast_hash": "eacbccc0402bfd344fb97cf77915f9d5",
+    "semantic_hash": "eacbccc0402bfd344fb97cf77915f9d5"
+  },
+  "videos/03-hombre-caiman/audio/escena6-alt.words.json": {
+    "mtime": 1797270214.5482607,
+    "seen": 1797791329.1704764,
+    "ast_hash": "15289613ba94fff177194695d9a4622d",
+    "semantic_hash": "15289613ba94fff177194695d9a4622d"
+  },
+  "videos/03-hombre-caiman/audio/mezcla.py": {
+    "mtime": 1797271553.1753392,
+    "seen": 1797791329.1704779,
+    "ast_hash": "48476e6d1768a878a426531992bc7cf9",
+    "semantic_hash": "48476e6d1768a878a426531992bc7cf9"
+  },
+  "videos/03-hombre-caiman/audio/subtitulos.json": {
+    "mtime": 1797278007.5675676,
+    "seen": 1797791329.170479,
+    "ast_hash": "fa250e326fbad123a1299b3fa14967c7",
+    "semantic_hash": "fa250e326fbad123a1299b3fa14967c7"
+  },
+  "videos/03-hombre-caiman/audio/subtitulos.py": {
+    "mtime": 1797278007.5459468,
+    "seen": 1797791329.1704805,
+    "ast_hash": "df9692871684a9bcbc86046a7a1e7178",
+    "semantic_hash": "df9692871684a9bcbc86046a7a1e7178"
+  },
+  "videos/03-hombre-caiman/audio/voz-diego.words.json": {
+    "mtime": 1797270076.69458,
+    "seen": 1797791329.1704924,
+    "ast_hash": "23783b701be4bb62a8605004896cc981",
+    "semantic_hash": "23783b701be4bb62a8605004896cc981"
+  },
+  "videos/03-hombre-caiman/proyecto/.hyperframes/artifacts/checks/0d301475-447d-4472-b1d8-d267f20f484c.json": {
+    "mtime": 1797297525.5691288,
+    "seen": 1797791329.1704948,
+    "ast_hash": "4b355b79ba89c6e573d7110584c7d90a",
+    "semantic_hash": "4b355b79ba89c6e573d7110584c7d90a"
+  },
+  "videos/03-hombre-caiman/proyecto/.hyperframes/artifacts/checks/991de4ee-4d82-4ae1-bef2-1c8129bd6123.json": {
+    "mtime": 1797272493.7460744,
+    "seen": 1797791329.1704972,
+    "ast_hash": "4b355b79ba89c6e573d7110584c7d90a",
+    "semantic_hash": "4b355b79ba89c6e573d7110584c7d90a"
+  },
+  "videos/03-hombre-caiman/proyecto/.hyperframes/cache/check.json": {
+    "mtime": 1797297525.6241293,
+    "seen": 1797791329.170499,
+    "ast_hash": "640d58ad02bbbe7cc7042c8f6f5d0df0",
+    "semantic_hash": "640d58ad02bbbe7cc7042c8f6f5d0df0"
+  },
+  "videos/03-hombre-caiman/proyecto/.hyperframes/render-outputs.json": {
+    "mtime": 1797297579.5171869,
+    "seen": 1797791329.1705062,
+    "ast_hash": "7ad210eccb0c1a6904a9bbab41be1c11",
+    "semantic_hash": "7ad210eccb0c1a6904a9bbab41be1c11"
+  },
+  "videos/03-hombre-caiman/proyecto/.hyperframes/video-state.json": {
+    "mtime": 1797297987.9649198,
+    "seen": 1797791329.1705084,
+    "ast_hash": "44da1f542dd5eea17132970a248c7fb6",
+    "semantic_hash": "44da1f542dd5eea17132970a248c7fb6"
+  },
+  "videos/03-hombre-caiman/proyecto/assets/js/gsap.min.js": {
+    "mtime": 1797270333.843404,
+    "seen": 1797791329.1705098,
+    "ast_hash": "bf3fd8ec2a5d9f4531b4c310222361f8",
+    "semantic_hash": "bf3fd8ec2a5d9f4531b4c310222361f8"
+  },
+  "videos/03-hombre-caiman/proyecto/assets/js/ucc.js": {
+    "mtime": 1797271995.2080784,
+    "seen": 1797791329.170512,
+    "ast_hash": "7924676efaf0d5d604578b3cc14c0d9a",
+    "semantic_hash": "7924676efaf0d5d604578b3cc14c0d9a"
+  },
+  "videos/03-hombre-caiman/proyecto/hyperframes.json": {
+    "mtime": 1797270325.4300673,
+    "seen": 1797791329.1705136,
+    "ast_hash": "7b33c6cb9ecfe380a4657c509ff8af33",
+    "semantic_hash": "7b33c6cb9ecfe380a4657c509ff8af33"
+  },
+  "videos/03-hombre-caiman/proyecto/meta.json": {
+    "mtime": 1797270325.42699,
+    "seen": 1797791329.1705158,
+    "ast_hash": "bc03005ba03c5c0ebf44c851366a932c",
+    "semantic_hash": "bc03005ba03c5c0ebf44c851366a932c"
+  },
+  "videos/03-hombre-caiman/proyecto/package.json": {
+    "mtime": 1797270325.4300673,
+    "seen": 1797791329.170518,
+    "ast_hash": "f8267f599ea3bdf0ea9ec5649b950602",
+    "semantic_hash": "f8267f599ea3bdf0ea9ec5649b950602"
+  },
+  "videos/03-hombre-caiman/tiempos.json": {
+    "mtime": 1797270081.8739214,
+    "seen": 1797791329.17052,
+    "ast_hash": "d57755c0c3e35f2e6dd70153540566da",
+    "semantic_hash": "d57755c0c3e35f2e6dd70153540566da"
+  },
+  "videos/04-cien-anos/audio/bajar.py": {
+    "mtime": 1797447719.7828994,
+    "seen": 1797791329.1705222,
+    "ast_hash": "e55d6090bede3e3332cba7cb8bc12b48",
+    "semantic_hash": "e55d6090bede3e3332cba7cb8bc12b48"
+  },
+  "videos/04-cien-anos/audio/editar.py": {
+    "mtime": 1797444906.2645514,
+    "seen": 1797791329.1705241,
+    "ast_hash": "717d85173c161cf4fc10079413c98409",
+    "semantic_hash": "717d85173c161cf4fc10079413c98409"
+  },
+  "videos/04-cien-anos/audio/integrar.py": {
+    "mtime": 1797447911.9200866,
+    "seen": 1797791329.1705263,
+    "ast_hash": "f4dff3fd5d6d722530c53bf96fa1c898",
+    "semantic_hash": "f4dff3fd5d6d722530c53bf96fa1c898"
+  },
+  "videos/04-cien-anos/audio/mezcla.py": {
+    "mtime": 1797448041.5375848,
+    "seen": 1797791329.170528,
+    "ast_hash": "bd7b9936e036672a6a5243631f0aa418",
+    "semantic_hash": "bd7b9936e036672a6a5243631f0aa418"
+  },
+  "videos/04-cien-anos/audio/musica.py": {
+    "mtime": 1797448005.7322333,
+    "seen": 1797791329.17053,
+    "ast_hash": "43b8a429a07c9ba56d5871bad7f24519",
+    "semantic_hash": "43b8a429a07c9ba56d5871bad7f24519"
+  },
+  "videos/04-cien-anos/audio/sonidos/fuentes.json": {
+    "mtime": 1797447724.1399019,
+    "seen": 1797791329.170532,
+    "ast_hash": "b7c3eb53c4750140d14278a0a951250e",
+    "semantic_hash": "b7c3eb53c4750140d14278a0a951250e"
+  },
+  "videos/04-cien-anos/audio/subtitulos.json": {
+    "mtime": 1797447766.8469362,
+    "seen": 1797791329.1705341,
+    "ast_hash": "f32f2ccae67082edcf6e91cc033e98a3",
+    "semantic_hash": "f32f2ccae67082edcf6e91cc033e98a3"
+  },
+  "videos/04-cien-anos/audio/subtitulos.py": {
+    "mtime": 1797447761.9410188,
+    "seen": 1797791329.1705363,
+    "ast_hash": "69c0e48331cc3d9d78e1ee3212146427",
+    "semantic_hash": "69c0e48331cc3d9d78e1ee3212146427"
+  },
+  "videos/04-cien-anos/audio/toma-1/ajustes.json": {
+    "mtime": 1797444906.2391694,
+    "seen": 1797791329.170538,
+    "ast_hash": "ec42323540a78b05b1eeb6c92e591887",
+    "semantic_hash": "ec42323540a78b05b1eeb6c92e591887"
+  },
+  "videos/04-cien-anos/audio/toma-1/voz-diego.words.json": {
+    "mtime": 1797444751.4868493,
+    "seen": 1797791329.1705399,
+    "ast_hash": "3ed544d00d2d3c519d918c156945f643",
+    "semantic_hash": "3ed544d00d2d3c519d918c156945f643"
+  },
+  "videos/04-cien-anos/audio/toma-1/whisper.json": {
+    "mtime": 1797444875.0019565,
+    "seen": 1797791329.1705418,
+    "ast_hash": "84e9f0117b3c17aecee09d1781db8440",
+    "semantic_hash": "84e9f0117b3c17aecee09d1781db8440"
+  },
+  "videos/04-cien-anos/audio/voz-diego.words.json": {
+    "mtime": 1797444906.5521717,
+    "seen": 1797791329.1705437,
+    "ast_hash": "fe5b7ac4da762c245811d10f6847ecf9",
+    "semantic_hash": "fe5b7ac4da762c245811d10f6847ecf9"
+  },
+  "videos/04-cien-anos/audio/voz.py": {
+    "mtime": 1797444870.9242399,
+    "seen": 1797791329.1705458,
+    "ast_hash": "a0dc943b7586a5c9f8ffd616d4433761",
+    "semantic_hash": "a0dc943b7586a5c9f8ffd616d4433761"
+  },
+  "videos/04-cien-anos/proyecto/.hyperframes/artifacts/checks/64cf97e7-6ced-4f19-9c7b-33cec1ad3719.json": {
+    "mtime": 1797453782.4113927,
+    "seen": 1797791329.170548,
+    "ast_hash": "dcb0544c4268d3e73f7786329ab65d94",
+    "semantic_hash": "dcb0544c4268d3e73f7786329ab65d94"
+  },
+  "videos/04-cien-anos/proyecto/.hyperframes/artifacts/checks/d948b02f-01bf-48f3-b68a-baf1eb48e41e.json": {
+    "mtime": 1797448288.084797,
+    "seen": 1797791329.1705506,
+    "ast_hash": "dcb0544c4268d3e73f7786329ab65d94",
+    "semantic_hash": "dcb0544c4268d3e73f7786329ab65d94"
+  },
+  "videos/04-cien-anos/proyecto/.hyperframes/artifacts/checks/f59b8369-fb98-4403-abcf-9bd411f4ed6e.json": {
+    "mtime": 1797447174.2835958,
+    "seen": 1797791329.1705525,
+    "ast_hash": "997ed9d6e131156809a1ad7cfa349b67",
+    "semantic_hash": "997ed9d6e131156809a1ad7cfa349b67"
+  },
+  "videos/04-cien-anos/proyecto/.hyperframes/cache/check.json": {
+    "mtime": 1797453782.486394,
+    "seen": 1797791329.1705549,
+    "ast_hash": "1f3ce01f863581747fbfe400a3212ae5",
+    "semantic_hash": "1f3ce01f863581747fbfe400a3212ae5"
+  },
+  "videos/04-cien-anos/proyecto/.hyperframes/render-outputs.json": {
+    "mtime": 1797453800.0736375,
+    "seen": 1797791329.1705573,
+    "ast_hash": "e041e8295b05018d31aa8af25b4f734f",
+    "semantic_hash": "e041e8295b05018d31aa8af25b4f734f"
+  },
+  "videos/04-cien-anos/proyecto/.hyperframes/video-state.json": {
+    "mtime": 1797454072.2264009,
+    "seen": 1797791329.1705592,
+    "ast_hash": "8456274abbf2fcbabd7cd571ce0cbc3c",
+    "semantic_hash": "8456274abbf2fcbabd7cd571ce0cbc3c"
+  },
+  "videos/04-cien-anos/proyecto/.waveform-cache/peaks-v2_assets_audio_mezcla.wav_16159782-1797448044966.json": {
+    "mtime": 1797453183.517,
+    "seen": 1797791329.170561,
+    "ast_hash": "97b1b817b818b46cc7ec6ec4b5b20f85",
+    "semantic_hash": "97b1b817b818b46cc7ec6ec4b5b20f85"
+  },
+  "videos/04-cien-anos/proyecto/.waveform-cache/v2_assets_audio_mezcla.wav_16159782-1797448044966.json": {
+    "mtime": 1797453184.053303,
+    "seen": 1797791329.1705675,
+    "ast_hash": "e67c1b9723c221244bedd29ab2c642eb",
+    "semantic_hash": "e67c1b9723c221244bedd29ab2c642eb"
+  },
+  "videos/04-cien-anos/proyecto/assets/js/gsap.min.js": {
+    "mtime": 1797445132.1402836,
+    "seen": 1797791329.1705697,
+    "ast_hash": "bf3fd8ec2a5d9f4531b4c310222361f8",
+    "semantic_hash": "bf3fd8ec2a5d9f4531b4c310222361f8"
+  },
+  "videos/04-cien-anos/proyecto/assets/js/ucc.js": {
+    "mtime": 1797448019.9469354,
+    "seen": 1797791329.1705718,
+    "ast_hash": "64c6b03f8f18cf18317fc5bf84c9aa1a",
+    "semantic_hash": "64c6b03f8f18cf18317fc5bf84c9aa1a"
+  },
+  "videos/04-cien-anos/proyecto/hyperframes.json": {
+    "mtime": 1797445132.0816672,
+    "seen": 1797791329.1705744,
+    "ast_hash": "7b33c6cb9ecfe380a4657c509ff8af33",
+    "semantic_hash": "7b33c6cb9ecfe380a4657c509ff8af33"
+  },
+  "videos/04-cien-anos/proyecto/meta.json": {
+    "mtime": 1797445132.076667,
+    "seen": 1797791329.170577,
+    "ast_hash": "c1d13a18b937551f569605aa194cd52a",
+    "semantic_hash": "c1d13a18b937551f569605aa194cd52a"
+  },
+  "videos/04-cien-anos/proyecto/package.json": {
+    "mtime": 1797445132.0816672,
+    "seen": 1797791329.1705792,
+    "ast_hash": "f8267f599ea3bdf0ea9ec5649b950602",
+    "semantic_hash": "f8267f599ea3bdf0ea9ec5649b950602"
+  },
+  "videos/04-cien-anos/tiempos.json": {
+    "mtime": 1797444906.724302,
+    "seen": 1797791329.170581,
+    "ast_hash": "3cd8a457e6904c245ed57c4bfdacccbb",
+    "semantic_hash": "3cd8a457e6904c245ed57c4bfdacccbb"
+  },
+  "videos/05-origen-guerrillas/audio/bajar.py": {
+    "mtime": 1797573113.843629,
+    "seen": 1797791329.1705823,
+    "ast_hash": "e29d79d7f9f294af4ddae19a824e4301",
+    "semantic_hash": "e29d79d7f9f294af4ddae19a824e4301"
+  },
+  "videos/05-origen-guerrillas/audio/editar.py": {
+    "mtime": 1797570743.6994412,
+    "seen": 1797791329.1705835,
+    "ast_hash": "a2e33bda81a57857c8e1e7e148bf2349",
+    "semantic_hash": "a2e33bda81a57857c8e1e7e148bf2349"
+  },
+  "videos/05-origen-guerrillas/audio/integrar.py": {
+    "mtime": 1797572932.5552826,
+    "seen": 1797791329.170585,
+    "ast_hash": "2d6db342df5cc38b90da74af67c936de",
+    "semantic_hash": "2d6db342df5cc38b90da74af67c936de"
+  },
+  "videos/05-origen-guerrillas/audio/mezcla.py": {
+    "mtime": 1797572885.9552245,
+    "seen": 1797791329.170586,
+    "ast_hash": "78e46b184b5fb8513590c7ec247fe5f7",
+    "semantic_hash": "78e46b184b5fb8513590c7ec247fe5f7"
+  },
+  "videos/05-origen-guerrillas/audio/musica.py": {
+    "mtime": 1797572885.9553368,
+    "seen": 1797791329.1705873,
+    "ast_hash": "9ae41a157bda36ab512c1623bb44b8ba",
+    "semantic_hash": "9ae41a157bda36ab512c1623bb44b8ba"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/fuentes.json": {
+    "mtime": 1797573136.8140578,
+    "seen": 1797791329.170589,
+    "ast_hash": "7cd69748e198ba586f595f3acef6df89",
+    "semantic_hash": "7cd69748e198ba586f595f3acef6df89"
+  },
+  "videos/05-origen-guerrillas/audio/subtitulos.json": {
+    "mtime": 1797572922.564051,
+    "seen": 1797791329.1705902,
+    "ast_hash": "a1eac2efa1bf139ec2ebe4ebafd0aea8",
+    "semantic_hash": "a1eac2efa1bf139ec2ebe4ebafd0aea8"
+  },
+  "videos/05-origen-guerrillas/audio/subtitulos.py": {
+    "mtime": 1797572922.5370507,
+    "seen": 1797791329.1705916,
+    "ast_hash": "99aa31423f2dccab21518b99211b0612",
+    "semantic_hash": "99aa31423f2dccab21518b99211b0612"
+  },
+  "videos/05-origen-guerrillas/audio/toma-1/voz-ignacio.words.json": {
+    "mtime": 1797569679.8558364,
+    "seen": 1797791329.1705928,
+    "ast_hash": "a38b6c9056825509ee27b569736f30bb",
+    "semantic_hash": "a38b6c9056825509ee27b569736f30bb"
+  },
+  "videos/05-origen-guerrillas/audio/toma-1/whisper-crudo.json": {
+    "mtime": 1797570480.8940856,
+    "seen": 1797791329.170594,
+    "ast_hash": "41f954a73a1f8f3fd8b4b3e90a4aea23",
+    "semantic_hash": "41f954a73a1f8f3fd8b4b3e90a4aea23"
+  },
+  "videos/05-origen-guerrillas/audio/toma-1/whisper.json": {
+    "mtime": 1797570480.8950856,
+    "seen": 1797791329.1705954,
+    "ast_hash": "21d0bf0989870e565d960837731f2e19",
+    "semantic_hash": "21d0bf0989870e565d960837731f2e19"
+  },
+  "videos/05-origen-guerrillas/audio/toma-2/ajustes.json": {
+    "mtime": 1797570579.2214806,
+    "seen": 1797791329.1705966,
+    "ast_hash": "3320f95c2ebb42c052a3643421b15c04",
+    "semantic_hash": "3320f95c2ebb42c052a3643421b15c04"
+  },
+  "videos/05-origen-guerrillas/audio/toma-2/voz-ignacio.words.json": {
+    "mtime": 1797570525.5477087,
+    "seen": 1797791329.170598,
+    "ast_hash": "dce7091fac38372c880c5df828f4959d",
+    "semantic_hash": "dce7091fac38372c880c5df828f4959d"
+  },
+  "videos/05-origen-guerrillas/audio/toma-2/whisper-crudo.json": {
+    "mtime": 1797570554.1315598,
+    "seen": 1797791329.1705997,
+    "ast_hash": "b83249c7de762c16f33b33ed1301680c",
+    "semantic_hash": "b83249c7de762c16f33b33ed1301680c"
+  },
+  "videos/05-origen-guerrillas/audio/toma-2/whisper.json": {
+    "mtime": 1797570554.132706,
+    "seen": 1797791329.1706011,
+    "ast_hash": "759dae60a2dc56b87ec537079bf4ef4c",
+    "semantic_hash": "759dae60a2dc56b87ec537079bf4ef4c"
+  },
+  "videos/05-origen-guerrillas/audio/toma-3/ajustes.json": {
+    "mtime": 1797570721.9425743,
+    "seen": 1797791329.1706023,
+    "ast_hash": "8740e075815d70ac03ec2e0263c4aca0",
+    "semantic_hash": "8740e075815d70ac03ec2e0263c4aca0"
+  },
+  "videos/05-origen-guerrillas/audio/toma-3/voz-ignacio.words.json": {
+    "mtime": 1797570668.3517017,
+    "seen": 1797791329.1706035,
+    "ast_hash": "c41911747a4f34602f1522ed9a248482",
+    "semantic_hash": "c41911747a4f34602f1522ed9a248482"
+  },
+  "videos/05-origen-guerrillas/audio/toma-3/whisper-crudo.json": {
+    "mtime": 1797570691.3210223,
+    "seen": 1797791329.1706047,
+    "ast_hash": "15a31c52fbaa9dcc8f033ee4abbb2c6a",
+    "semantic_hash": "15a31c52fbaa9dcc8f033ee4abbb2c6a"
+  },
+  "videos/05-origen-guerrillas/audio/toma-3/whisper.json": {
+    "mtime": 1797570691.3236928,
+    "seen": 1797791329.170606,
+    "ast_hash": "3035f163c7b7896900d9c31927660d0f",
+    "semantic_hash": "3035f163c7b7896900d9c31927660d0f"
+  },
+  "videos/05-origen-guerrillas/audio/voz-ignacio.words.json": {
+    "mtime": 1797570743.8187547,
+    "seen": 1797791329.170607,
+    "ast_hash": "dddfea9b68accd7315bb85945edf1a12",
+    "semantic_hash": "dddfea9b68accd7315bb85945edf1a12"
+  },
+  "videos/05-origen-guerrillas/audio/voz.py": {
+    "mtime": 1797570643.1806958,
+    "seen": 1797791329.1706083,
+    "ast_hash": "e1422f3b8be61f7129be34a065418e34",
+    "semantic_hash": "e1422f3b8be61f7129be34a065418e34"
+  },
+  "videos/05-origen-guerrillas/audio/whisper.py": {
+    "mtime": 1797570457.8915434,
+    "seen": 1797791329.1706097,
+    "ast_hash": "a5d5b7e7dad557e385a1e0d668a31d69",
+    "semantic_hash": "a5d5b7e7dad557e385a1e0d668a31d69"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/checks/a72a175a-0d4b-4bb3-8882-81b76cb82eff.json": {
+    "mtime": 1797573212.2659206,
+    "seen": 1797791329.170611,
+    "ast_hash": "88f8f38645837bdcade2b5080bc388f8",
+    "semantic_hash": "88f8f38645837bdcade2b5080bc388f8"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/049e78b3-100f-4e03-be3b-417d9439561d/.capture-owner.json": {
+    "mtime": 1797572589.8501463,
+    "seen": 1797791329.1706126,
+    "ast_hash": "d6dddd0c6e5957b124037961db972a23",
+    "semantic_hash": "d6dddd0c6e5957b124037961db972a23"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/071b92bf-a55b-41c1-8211-f41ceb697870/.capture-owner.json": {
+    "mtime": 1797572119.8607376,
+    "seen": 1797791329.1706138,
+    "ast_hash": "9cd6be01446dec5b8438b1aec5691b23",
+    "semantic_hash": "9cd6be01446dec5b8438b1aec5691b23"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/082ec2c0-7190-43e2-abfa-a541b3819b1c/.capture-owner.json": {
+    "mtime": 1797571673.5504174,
+    "seen": 1797791329.170615,
+    "ast_hash": "260eed7779f1ec25c23d4748b3145397",
+    "semantic_hash": "260eed7779f1ec25c23d4748b3145397"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/0c2dfc4e-0f95-4677-9ab9-b0e79b385553/.capture-owner.json": {
+    "mtime": 1797572624.9004211,
+    "seen": 1797791329.1706161,
+    "ast_hash": "f750a6da31b3f0a378e6ba6a2bd085cf",
+    "semantic_hash": "f750a6da31b3f0a378e6ba6a2bd085cf"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/16d930dd-49f1-4d23-be06-7bdd32d80a0d/.capture-owner.json": {
+    "mtime": 1797572639.29961,
+    "seen": 1797791329.1706176,
+    "ast_hash": "3ec73ea25352f90fd52ba40d1cd3d221",
+    "semantic_hash": "3ec73ea25352f90fd52ba40d1cd3d221"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/16ffaa7c-8cdd-4cf9-a59e-b723851e22fa/.capture-owner.json": {
+    "mtime": 1797572400.5737233,
+    "seen": 1797791329.1706188,
+    "ast_hash": "a5f30ee07ad2c290c4dfe1478a7de366",
+    "semantic_hash": "a5f30ee07ad2c290c4dfe1478a7de366"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/28f409c4-3a72-4038-a411-31550acb343e/.capture-owner.json": {
+    "mtime": 1797573027.705265,
+    "seen": 1797791329.1706202,
+    "ast_hash": "128c0ce47bb559a9bf0180fc935dd10c",
+    "semantic_hash": "128c0ce47bb559a9bf0180fc935dd10c"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/2ef02d98-4217-4e04-a451-9d53c3c353e9/.capture-owner.json": {
+    "mtime": 1797573056.6442702,
+    "seen": 1797791329.1706214,
+    "ast_hash": "b64c76059a49f8d0c48495a894d51f2b",
+    "semantic_hash": "b64c76059a49f8d0c48495a894d51f2b"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/39307c27-bb03-40d7-9a0d-8a6fae203011/.capture-owner.json": {
+    "mtime": 1797572912.2466424,
+    "seen": 1797791329.1706228,
+    "ast_hash": "7494fc7e68dcac65e510d217546638dd",
+    "semantic_hash": "7494fc7e68dcac65e510d217546638dd"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/4ca3c319-a429-45bf-a3a7-97bf63bdfb6f/.capture-owner.json": {
+    "mtime": 1797571556.052255,
+    "seen": 1797791329.170624,
+    "ast_hash": "a7f634adbef8a9822efd0f836eb045d8",
+    "semantic_hash": "a7f634adbef8a9822efd0f836eb045d8"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/4e325569-4e6f-4040-a00f-6f8f6811eef8/.capture-owner.json": {
+    "mtime": 1797572610.2214103,
+    "seen": 1797791329.1706252,
+    "ast_hash": "587d454cdd406081cfd8af0d0e20ebc9",
+    "semantic_hash": "587d454cdd406081cfd8af0d0e20ebc9"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/50f4f1c9-a63c-4193-9836-c3041adb9a43/.capture-owner.json": {
+    "mtime": 1797572970.2826862,
+    "seen": 1797791329.1706266,
+    "ast_hash": "134c7003be7cc0df48a8ff1e17f5e046",
+    "semantic_hash": "134c7003be7cc0df48a8ff1e17f5e046"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/52478571-f50a-4acc-ace0-c978fe2cd4eb/.capture-owner.json": {
+    "mtime": 1797572495.7824204,
+    "seen": 1797791329.170628,
+    "ast_hash": "dc12c01eb7cc3b812795de6690d92e6e",
+    "semantic_hash": "dc12c01eb7cc3b812795de6690d92e6e"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/532d5fd2-eae1-4e9d-bccc-f1761a673033/.capture-owner.json": {
+    "mtime": 1797572352.7839203,
+    "seen": 1797791329.1706293,
+    "ast_hash": "7c72d395c4943a7ba06da22418badc51",
+    "semantic_hash": "7c72d395c4943a7ba06da22418badc51"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/6f69edec-85f0-4c0a-9f4e-c4584b445777/.capture-owner.json": {
+    "mtime": 1797571988.361037,
+    "seen": 1797791329.1706307,
+    "ast_hash": "152c2789fcff38639c846abda2286366",
+    "semantic_hash": "152c2789fcff38639c846abda2286366"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/844ea5c3-33a3-4727-82e8-0af3d5c2258c/.capture-owner.json": {
+    "mtime": 1797572432.8738706,
+    "seen": 1797791329.170632,
+    "ast_hash": "dfa1ce028efdca91246b5e4e08bf4dd1",
+    "semantic_hash": "dfa1ce028efdca91246b5e4e08bf4dd1"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/86ba5c15-73d1-4ee8-8c63-9106c73c9a0e/.capture-owner.json": {
+    "mtime": 1797572258.3237123,
+    "seen": 1797791329.170633,
+    "ast_hash": "9952df40e6cc012596074ec6d4f73a79",
+    "semantic_hash": "9952df40e6cc012596074ec6d4f73a79"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/95973e13-e970-40f8-a595-87f2f7a11277/.capture-owner.json": {
+    "mtime": 1797572461.4259298,
+    "seen": 1797791329.1706345,
+    "ast_hash": "1fa7d7c82590ee7b405e5b0a7a0691cf",
+    "semantic_hash": "1fa7d7c82590ee7b405e5b0a7a0691cf"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/9a375fd8-6481-4aca-89b7-bb47a8af19b4/.capture-owner.json": {
+    "mtime": 1797572386.7844396,
+    "seen": 1797791329.1706357,
+    "ast_hash": "392881391fcca48742cc1f16a45b00e3",
+    "semantic_hash": "392881391fcca48742cc1f16a45b00e3"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/a4279a53-64cb-4034-8620-e708443a36f7/.capture-owner.json": {
+    "mtime": 1797572227.6885226,
+    "seen": 1797791329.1706374,
+    "ast_hash": "9d983361379e90e7f4fa2f4dbbd40351",
+    "semantic_hash": "9d983361379e90e7f4fa2f4dbbd40351"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/ae6e980e-d4fe-481c-a836-56d3e52f5830/.capture-owner.json": {
+    "mtime": 1797572340.0734763,
+    "seen": 1797791329.1706386,
+    "ast_hash": "4c173bd1ba81180c9d1b3316a4c96931",
+    "semantic_hash": "4c173bd1ba81180c9d1b3316a4c96931"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/b210dcf8-6225-4c17-886c-76386d73d910/.capture-owner.json": {
+    "mtime": 1797571927.9249363,
+    "seen": 1797791329.1706398,
+    "ast_hash": "5e7d28588ed850560ac46599d376978e",
+    "semantic_hash": "5e7d28588ed850560ac46599d376978e"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/b34d1cf7-62bd-461a-a5af-17061258e19e/.capture-owner.json": {
+    "mtime": 1797572984.5421824,
+    "seen": 1797791329.1706412,
+    "ast_hash": "f7b561a90f996509d190de74636cd220",
+    "semantic_hash": "f7b561a90f996509d190de74636cd220"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/de17de99-43e3-4884-93a7-d2ca20e6214c/.capture-owner.json": {
+    "mtime": 1797572955.8247862,
+    "seen": 1797791329.1706443,
+    "ast_hash": "4184265dee3ce59a5d32cc2815d5dc43",
+    "semantic_hash": "4184265dee3ce59a5d32cc2815d5dc43"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/ebea6d3d-ffba-4458-a87b-6112abbe5b0d/.capture-owner.json": {
+    "mtime": 1797573042.14922,
+    "seen": 1797791329.1706452,
+    "ast_hash": "2676125e04e8c9cc6e2720fba868184b",
+    "semantic_hash": "2676125e04e8c9cc6e2720fba868184b"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/ef51651f-b270-4b02-acb0-084cfb238252/.capture-owner.json": {
+    "mtime": 1797572888.348628,
+    "seen": 1797791329.1706464,
+    "ast_hash": "1fd6fdb27d13d2dfb8e2ce8e0663dac6",
+    "semantic_hash": "1fd6fdb27d13d2dfb8e2ce8e0663dac6"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/f008564e-a193-42af-8582-3a345856b342/.capture-owner.json": {
+    "mtime": 1797572857.2367494,
+    "seen": 1797791329.170648,
+    "ast_hash": "114da8d6706e78e19092c91ada008f4a",
+    "semantic_hash": "114da8d6706e78e19092c91ada008f4a"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/f1bdb430-3aa3-4208-96f4-dae1ead954d9/.capture-owner.json": {
+    "mtime": 1797571871.445688,
+    "seen": 1797791329.1706495,
+    "ast_hash": "95f67751a5bd9ab98ff1b11917ebcafa",
+    "semantic_hash": "95f67751a5bd9ab98ff1b11917ebcafa"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/f4e50759-36c5-4c02-9f82-325ea9e0f672/.capture-owner.json": {
+    "mtime": 1797571738.4748075,
+    "seen": 1797791329.170651,
+    "ast_hash": "447da07e6ba35fc9e8fa6e9d99c76a16",
+    "semantic_hash": "447da07e6ba35fc9e8fa6e9d99c76a16"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/artifacts/snapshots/fc246bd5-b07a-44be-a811-b04d39b80703/.capture-owner.json": {
+    "mtime": 1797571859.0832684,
+    "seen": 1797791329.1706522,
+    "ast_hash": "48b3c912dea9f1303a713a7e08cf0d1a",
+    "semantic_hash": "48b3c912dea9f1303a713a7e08cf0d1a"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/cache/check.json": {
+    "mtime": 1797573212.3249214,
+    "seen": 1797791329.1706533,
+    "ast_hash": "07cbccf89cf65b04c942f4eb51568839",
+    "semantic_hash": "07cbccf89cf65b04c942f4eb51568839"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/render-outputs.json": {
+    "mtime": 1797574904.327688,
+    "seen": 1797791329.170655,
+    "ast_hash": "12b0efda94fa7741ac93f5cc5f72e8d8",
+    "semantic_hash": "12b0efda94fa7741ac93f5cc5f72e8d8"
+  },
+  "videos/05-origen-guerrillas/proyecto/.hyperframes/video-state.json": {
+    "mtime": 1797575100.222898,
+    "seen": 1797791329.1706562,
+    "ast_hash": "d40f4b3ec899584ca0dc857e3bc65dcb",
+    "semantic_hash": "d40f4b3ec899584ca0dc857e3bc65dcb"
+  },
+  "videos/05-origen-guerrillas/proyecto/.waveform-cache/peaks-v2_assets_audio_mezcla.wav_16825062-1797573182352.json": {
+    "mtime": 1797573289.0364866,
+    "seen": 1797791329.1706576,
+    "ast_hash": "c254ebefe2720f75d5a07b806a49980d",
+    "semantic_hash": "c254ebefe2720f75d5a07b806a49980d"
+  },
+  "videos/05-origen-guerrillas/proyecto/.waveform-cache/v2_assets_audio_mezcla.wav_16825062-1797573182352.json": {
+    "mtime": 1797574872.9565227,
+    "seen": 1797791329.170659,
+    "ast_hash": "e0e576e15e508ab8200e6aabc4fe3fed",
+    "semantic_hash": "e0e576e15e508ab8200e6aabc4fe3fed"
+  },
+  "videos/05-origen-guerrillas/proyecto/assets/js/gsap.min.js": {
+    "mtime": 1797571273.65962,
+    "seen": 1797791329.1706603,
+    "ast_hash": "bf3fd8ec2a5d9f4531b4c310222361f8",
+    "semantic_hash": "bf3fd8ec2a5d9f4531b4c310222361f8"
+  },
+  "videos/05-origen-guerrillas/proyecto/assets/js/ucc.js": {
+    "mtime": 1797572657.0973682,
+    "seen": 1797791329.170662,
+    "ast_hash": "f25d93b8ffd72d683b965992536c5754",
+    "semantic_hash": "f25d93b8ffd72d683b965992536c5754"
+  },
+  "videos/05-origen-guerrillas/proyecto/hyperframes.json": {
+    "mtime": 1797570823.6348681,
+    "seen": 1797791329.170663,
+    "ast_hash": "7b33c6cb9ecfe380a4657c509ff8af33",
+    "semantic_hash": "7b33c6cb9ecfe380a4657c509ff8af33"
+  },
+  "videos/05-origen-guerrillas/proyecto/meta.json": {
+    "mtime": 1797570823.6318536,
+    "seen": 1797791329.1706645,
+    "ast_hash": "3c5760f506f14f5b65a2ef9e4d5fd5c0",
+    "semantic_hash": "3c5760f506f14f5b65a2ef9e4d5fd5c0"
+  },
+  "videos/05-origen-guerrillas/proyecto/package.json": {
+    "mtime": 1797570823.6348681,
+    "seen": 1797791329.1706657,
+    "ast_hash": "f8267f599ea3bdf0ea9ec5649b950602",
+    "semantic_hash": "f8267f599ea3bdf0ea9ec5649b950602"
+  },
+  "videos/05-origen-guerrillas/tiempos.json": {
+    "mtime": 1797570743.8917155,
+    "seen": 1797791329.170667,
+    "ast_hash": "4f2a6b1a4d6bf0bd772b31b1f0e0fa98",
+    "semantic_hash": "4f2a6b1a4d6bf0bd772b31b1f0e0fa98"
+  },
+  "videos/06-izquierda-derecha/audio/bajar.py": {
+    "mtime": 1797719435.9874408,
+    "seen": 1797791329.1706684,
+    "ast_hash": "04f3b1257257b0f8007b9bb313cfd362",
+    "semantic_hash": "04f3b1257257b0f8007b9bb313cfd362"
+  },
+  "videos/06-izquierda-derecha/audio/editar.py": {
+    "mtime": 1797718003.1237261,
+    "seen": 1797791329.1706696,
+    "ast_hash": "7a604544685dd094490a51caa1705dd1",
+    "semantic_hash": "7a604544685dd094490a51caa1705dd1"
+  },
+  "videos/06-izquierda-derecha/audio/integrar.py": {
+    "mtime": 1797719314.1821914,
+    "seen": 1797791329.1706707,
+    "ast_hash": "46e62759bccdea8b0a77dfa20ddca3ff",
+    "semantic_hash": "46e62759bccdea8b0a77dfa20ddca3ff"
+  },
+  "videos/06-izquierda-derecha/audio/mezcla.py": {
+    "mtime": 1797719306.7936225,
+    "seen": 1797791329.170672,
+    "ast_hash": "ac37419e0bed2ef33add17350aeb33c9",
+    "semantic_hash": "ac37419e0bed2ef33add17350aeb33c9"
+  },
+  "videos/06-izquierda-derecha/audio/musica.py": {
+    "mtime": 1797719272.0509577,
+    "seen": 1797791329.1706731,
+    "ast_hash": "fa9fa9c90e310017a513c26cecf7a080",
+    "semantic_hash": "fa9fa9c90e310017a513c26cecf7a080"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/fuentes.json": {
+    "mtime": 1797719436.0422926,
+    "seen": 1797791329.1706743,
+    "ast_hash": "9bafe78d7bfa9b30ff48f8a226321521",
+    "semantic_hash": "9bafe78d7bfa9b30ff48f8a226321521"
+  },
+  "videos/06-izquierda-derecha/audio/subtitulos.json": {
+    "mtime": 1797719354.7440293,
+    "seen": 1797791329.1706758,
+    "ast_hash": "63170ba24902bc117fe41d9a217ef049",
+    "semantic_hash": "63170ba24902bc117fe41d9a217ef049"
+  },
+  "videos/06-izquierda-derecha/audio/subtitulos.py": {
+    "mtime": 1797719354.7149684,
+    "seen": 1797791329.1706772,
+    "ast_hash": "36a9f70e62ee7b02149c510fbfb8bcef",
+    "semantic_hash": "36a9f70e62ee7b02149c510fbfb8bcef"
+  },
+  "videos/06-izquierda-derecha/audio/toma-1/ajustes.json": {
+    "mtime": 1797718091.4098644,
+    "seen": 1797791329.1706786,
+    "ast_hash": "31b2e1dacf53c7222ba13911eedb9184",
+    "semantic_hash": "31b2e1dacf53c7222ba13911eedb9184"
+  },
+  "videos/06-izquierda-derecha/audio/toma-1/voz-diego.words.json": {
+    "mtime": 1797717965.5859637,
+    "seen": 1797791329.1706798,
+    "ast_hash": "51d58fe549e40813bf82f8cf33d2a2c3",
+    "semantic_hash": "51d58fe549e40813bf82f8cf33d2a2c3"
+  },
+  "videos/06-izquierda-derecha/audio/toma-1/whisper-crudo.json": {
+    "mtime": 1797717988.8415148,
+    "seen": 1797791329.170681,
+    "ast_hash": "7badae92ec42bc0af3f3c89a32837fe0",
+    "semantic_hash": "7badae92ec42bc0af3f3c89a32837fe0"
+  },
+  "videos/06-izquierda-derecha/audio/toma-1/whisper.json": {
+    "mtime": 1797717988.842497,
+    "seen": 1797791329.1706824,
+    "ast_hash": "2b86f6755fdd1ce7809656cdd6d12ef0",
+    "semantic_hash": "2b86f6755fdd1ce7809656cdd6d12ef0"
+  },
+  "videos/06-izquierda-derecha/audio/voz-diego.words.json": {
+    "mtime": 1797718091.558508,
+    "seen": 1797791329.1706836,
+    "ast_hash": "7e65cf2490388660277a4b022de775c4",
+    "semantic_hash": "7e65cf2490388660277a4b022de775c4"
+  },
+  "videos/06-izquierda-derecha/audio/voz.py": {
+    "mtime": 1797717941.9854474,
+    "seen": 1797791329.1706853,
+    "ast_hash": "4577e19eab3892d4378eab69be681ae2",
+    "semantic_hash": "4577e19eab3892d4378eab69be681ae2"
+  },
+  "videos/06-izquierda-derecha/audio/whisper.py": {
+    "mtime": 1797717939.5192423,
+    "seen": 1797791329.1706862,
+    "ast_hash": "f52c6699f6786f059c9a34ed38896932",
+    "semantic_hash": "f52c6699f6786f059c9a34ed38896932"
+  },
+  "videos/06-izquierda-derecha/proyecto/.hyperframes/artifacts/checks/03a90f05-a567-48c7-9851-51f32791177b.json": {
+    "mtime": 1797719526.6452699,
+    "seen": 1797791329.1706874,
+    "ast_hash": "0100ac5c7329bb8b1f869b9b644a7c31",
+    "semantic_hash": "0100ac5c7329bb8b1f869b9b644a7c31"
+  },
+  "videos/06-izquierda-derecha/proyecto/.hyperframes/cache/check.json": {
+    "mtime": 1797719526.7192695,
+    "seen": 1797791329.1706889,
+    "ast_hash": "e099c54b8450750c71f7fb372613fca1",
+    "semantic_hash": "e099c54b8450750c71f7fb372613fca1"
+  },
+  "videos/06-izquierda-derecha/proyecto/.hyperframes/render-outputs.json": {
+    "mtime": 1797720463.0240684,
+    "seen": 1797791329.17069,
+    "ast_hash": "fd4bcace428168240069df1581fcc91b",
+    "semantic_hash": "fd4bcace428168240069df1581fcc91b"
+  },
+  "videos/06-izquierda-derecha/proyecto/.hyperframes/video-state.json": {
+    "mtime": 1797720814.9579148,
+    "seen": 1797791329.1706913,
+    "ast_hash": "75de4bb18416e2ff1c46bdc93b157607",
+    "semantic_hash": "75de4bb18416e2ff1c46bdc93b157607"
+  },
+  "videos/06-izquierda-derecha/proyecto/.waveform-cache/peaks-v2_assets_audio_mezcla.wav_15926502-1797719313465.json": {
+    "mtime": 1797719433.9335036,
+    "seen": 1797791329.1706927,
+    "ast_hash": "00e20503e1a8a42ba9f2e5514da799d4",
+    "semantic_hash": "00e20503e1a8a42ba9f2e5514da799d4"
+  },
+  "videos/06-izquierda-derecha/proyecto/.waveform-cache/v2_assets_audio_mezcla.wav_15926502-1797719313465.json": {
+    "mtime": 1797719433.877264,
+    "seen": 1797791329.1706939,
+    "ast_hash": "ef0fa13ee06b7ec11130a8116b35aa2a",
+    "semantic_hash": "ef0fa13ee06b7ec11130a8116b35aa2a"
+  },
+  "videos/06-izquierda-derecha/proyecto/assets/js/gsap.min.js": {
+    "mtime": 1797718295.0020578,
+    "seen": 1797791329.170695,
+    "ast_hash": "bf3fd8ec2a5d9f4531b4c310222361f8",
+    "semantic_hash": "bf3fd8ec2a5d9f4531b4c310222361f8"
+  },
+  "videos/06-izquierda-derecha/proyecto/assets/js/ucc.js": {
+    "mtime": 1797718921.5621903,
+    "seen": 1797791329.1706965,
+    "ast_hash": "5ec1b57118182c8ab4f3f66c339bbbf5",
+    "semantic_hash": "5ec1b57118182c8ab4f3f66c339bbbf5"
+  },
+  "videos/06-izquierda-derecha/proyecto/hyperframes.json": {
+    "mtime": 1797718294.9649262,
+    "seen": 1797791329.1706977,
+    "ast_hash": "7b33c6cb9ecfe380a4657c509ff8af33",
+    "semantic_hash": "7b33c6cb9ecfe380a4657c509ff8af33"
+  },
+  "videos/06-izquierda-derecha/proyecto/meta.json": {
+    "mtime": 1797718294.9624193,
+    "seen": 1797791329.1706991,
+    "ast_hash": "82fb4923d5eef36f24319a34924d6b38",
+    "semantic_hash": "82fb4923d5eef36f24319a34924d6b38"
+  },
+  "videos/06-izquierda-derecha/proyecto/package.json": {
+    "mtime": 1797718294.965884,
+    "seen": 1797791329.1707006,
+    "ast_hash": "f8267f599ea3bdf0ea9ec5649b950602",
+    "semantic_hash": "f8267f599ea3bdf0ea9ec5649b950602"
+  },
+  "videos/06-izquierda-derecha/tiempos.json": {
+    "mtime": 1797718091.637869,
+    "seen": 1797791329.1707022,
+    "ast_hash": "29d23863cf5af86ef58ccd7b7e3b9544",
+    "semantic_hash": "29d23863cf5af86ef58ccd7b7e3b9544"
+  },
+  "canal/voces/alegre-diego.wav": {
+    "mtime": 1797097582.2856228,
+    "seen": 1797791329.1707036,
+    "ast_hash": "3270ef8f8521661d35aa405204c420bf",
+    "semantic_hash": "3270ef8f8521661d35aa405204c420bf"
+  },
+  "canal/voces/alegre-fernando.wav": {
+    "mtime": 1797097583.2015953,
+    "seen": 1797791329.1707048,
+    "ast_hash": "873a614b75d51fa9a3fd51b9157dbdb5",
+    "semantic_hash": "873a614b75d51fa9a3fd51b9157dbdb5"
+  },
+  "canal/voces/alegre-hugo.wav": {
+    "mtime": 1797097581.3916495,
+    "seen": 1797791329.1707063,
+    "ast_hash": "d2a6439a026b6dc3e61d0f99b92f3e71",
+    "semantic_hash": "d2a6439a026b6dc3e61d0f99b92f3e71"
+  },
+  "canal/voces/alegre-santiago.wav": {
+    "mtime": 1797097583.5855837,
+    "seen": 1797791329.1707072,
+    "ast_hash": "1164310244fc0374fd6e98f8771a8ca0",
+    "semantic_hash": "1164310244fc0374fd6e98f8771a8ca0"
+  },
+  "canal/voces/completa-ignacio-narrador.wav": {
+    "mtime": 1796955651.8460906,
+    "seen": 1797791329.1707087,
+    "ast_hash": "6fbccbb6d128946cb2e3c573e9785d70",
+    "semantic_hash": "6fbccbb6d128946cb2e3c573e9785d70"
+  },
+  "canal/voces/muestra-facundo.wav": {
+    "mtime": 1796955610.1074653,
+    "seen": 1797791329.17071,
+    "ast_hash": "dde01e16648bed54ac73bae592eda99b",
+    "semantic_hash": "dde01e16648bed54ac73bae592eda99b"
+  },
+  "canal/voces/muestra-hernando.wav": {
+    "mtime": 1796955602.146345,
+    "seen": 1797791329.170711,
+    "ast_hash": "3e96e6ff7055c548cbac1de5f86fdbaa",
+    "semantic_hash": "3e96e6ff7055c548cbac1de5f86fdbaa"
+  },
+  "canal/voces/muestra-ignacio-narrador.wav": {
+    "mtime": 1796955594.4392278,
+    "seen": 1797791329.1707122,
+    "ast_hash": "1b2bc2c2eae6d67fe3ab42c368040c07",
+    "semantic_hash": "1b2bc2c2eae6d67fe3ab42c368040c07"
+  },
+  "canal/voces/muestra-patricio.wav": {
+    "mtime": 1796955616.1255562,
+    "seen": 1797791329.1707137,
+    "ast_hash": "309ea413f3a71c2585f0361fbc0a0944",
+    "semantic_hash": "309ea413f3a71c2585f0361fbc0a0944"
+  },
+  "listos-para-subir/01-armero/01-armero.mp4": {
+    "mtime": 1796959425.9207256,
+    "seen": 1797791329.1707149,
+    "ast_hash": "2a72299e65b56f575299dd8879a28c38",
+    "semantic_hash": "2a72299e65b56f575299dd8879a28c38"
+  },
+  "listos-para-subir/02-arepa/02-arepa.mp4": {
+    "mtime": 1797101453.2250185,
+    "seen": 1797791329.170716,
+    "ast_hash": "39fd5554df83c8bf0b74d10cc392b0f6",
+    "semantic_hash": "39fd5554df83c8bf0b74d10cc392b0f6"
+  },
+  "listos-para-subir/03-hombre-caiman/03-hombre-caiman.mp4": {
+    "mtime": 1797297986.38844,
+    "seen": 1797791329.1707175,
+    "ast_hash": "17bf702a1ef38091a1baa4d5fc76254a",
+    "semantic_hash": "17bf702a1ef38091a1baa4d5fc76254a"
+  },
+  "listos-para-subir/04-cien-anos/04-cien-anos.mp4": {
+    "mtime": 1797462688.782717,
+    "seen": 1797791329.170719,
+    "ast_hash": "b3d397a936d1ad43c5cfc0010ef6c6c5",
+    "semantic_hash": "b3d397a936d1ad43c5cfc0010ef6c6c5"
+  },
+  "listos-para-subir/05-origen-guerrillas/05-origen-guerrillas.mp4": {
+    "mtime": 1797575444.6299436,
+    "seen": 1797791329.1707203,
+    "ast_hash": "2a61483c6c993386e5c833cfd84704a2",
+    "semantic_hash": "2a61483c6c993386e5c833cfd84704a2"
+  },
+  "listos-para-subir/06-izquierda-derecha/06-izquierda-derecha.mp4": {
+    "mtime": 1797721134.8909352,
+    "seen": 1797791329.1707215,
+    "ast_hash": "a146e899115c3f719b6efa027b4bd6f9",
+    "semantic_hash": "a146e899115c3f719b6efa027b4bd6f9"
+  },
+  "videos/01-armero/audio/.media/audio/bgm/bgm_001.wav": {
+    "mtime": 1796957259.3836403,
+    "seen": 1797791329.1707227,
+    "ast_hash": "1656ffe6c82a9ddf1c4908cfb1bddc4e",
+    "semantic_hash": "1656ffe6c82a9ddf1c4908cfb1bddc4e"
+  },
+  "videos/01-armero/audio/.media/audio/bgm/bgm_002.wav": {
+    "mtime": 1796957268.6377513,
+    "seen": 1797791329.1707244,
+    "ast_hash": "ed4028f463487f8fe19a3d62a5f32190",
+    "semantic_hash": "ed4028f463487f8fe19a3d62a5f32190"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_001.mp3": {
+    "mtime": 1796957299.4831216,
+    "seen": 1797791329.1707256,
+    "ast_hash": "0c2a0146ab1e9add5b31f4c1840e7fb9",
+    "semantic_hash": "0c2a0146ab1e9add5b31f4c1840e7fb9"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_002.mp3": {
+    "mtime": 1796957305.519194,
+    "seen": 1797791329.170727,
+    "ast_hash": "795d5d060af1d7e601b7e5dc6abe9672",
+    "semantic_hash": "795d5d060af1d7e601b7e5dc6abe9672"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_003.mp3": {
+    "mtime": 1796957311.5562663,
+    "seen": 1797791329.170728,
+    "ast_hash": "0b22bb630710725d3d68b658c2e8498f",
+    "semantic_hash": "0b22bb630710725d3d68b658c2e8498f"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_004.mp3": {
+    "mtime": 1796957318.7203522,
+    "seen": 1797791329.1707294,
+    "ast_hash": "1e10514a2b52ba70b6d5c19688e0f4f1",
+    "semantic_hash": "1e10514a2b52ba70b6d5c19688e0f4f1"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_005.mp3": {
+    "mtime": 1796957325.8964384,
+    "seen": 1797791329.1707306,
+    "ast_hash": "83416ee54077a712ca4643efe536d7b5",
+    "semantic_hash": "83416ee54077a712ca4643efe536d7b5"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_006.mp3": {
+    "mtime": 1796957331.9815114,
+    "seen": 1797791329.1707318,
+    "ast_hash": "2f581f8069c6c9918ea63f239fb0335c",
+    "semantic_hash": "2f581f8069c6c9918ea63f239fb0335c"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_007.mp3": {
+    "mtime": 1796957337.6535792,
+    "seen": 1797791329.170733,
+    "ast_hash": "408ee5895edee8fdf7b1d7dae80ba988",
+    "semantic_hash": "408ee5895edee8fdf7b1d7dae80ba988"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_008.mp3": {
+    "mtime": 1796957343.6926515,
+    "seen": 1797791329.1707346,
+    "ast_hash": "9932004eccfc18085e7991ad512578aa",
+    "semantic_hash": "9932004eccfc18085e7991ad512578aa"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_009.mp3": {
+    "mtime": 1796957350.1807294,
+    "seen": 1797791329.1707358,
+    "ast_hash": "21208b897d681d21642417bd89433d06",
+    "semantic_hash": "21208b897d681d21642417bd89433d06"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_010.mp3": {
+    "mtime": 1796957355.8917978,
+    "seen": 1797791329.1707373,
+    "ast_hash": "5250ecaf5ae6fc4162c9fb0dd0e1164a",
+    "semantic_hash": "5250ecaf5ae6fc4162c9fb0dd0e1164a"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_011.mp3": {
+    "mtime": 1796957362.8278809,
+    "seen": 1797791329.1707385,
+    "ast_hash": "94097229cc77b7c9f9fa0fef689bda37",
+    "semantic_hash": "94097229cc77b7c9f9fa0fef689bda37"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_012.mp3": {
+    "mtime": 1796957368.4649484,
+    "seen": 1797791329.1707401,
+    "ast_hash": "db1ca8e2bdae211cd787e0e438020c15",
+    "semantic_hash": "db1ca8e2bdae211cd787e0e438020c15"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_013.mp3": {
+    "mtime": 1796957374.8270721,
+    "seen": 1797791329.1707416,
+    "ast_hash": "b7ebc0beed4d5a1facf16504c93ee0ab",
+    "semantic_hash": "b7ebc0beed4d5a1facf16504c93ee0ab"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_014.mp3": {
+    "mtime": 1796957381.4892323,
+    "seen": 1797791329.1707428,
+    "ast_hash": "76023633803d0202762ce03304f3546c",
+    "semantic_hash": "76023633803d0202762ce03304f3546c"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_015.mp3": {
+    "mtime": 1796957388.6014023,
+    "seen": 1797791329.1707442,
+    "ast_hash": "4adf88926b9efc83b846fbff811c6071",
+    "semantic_hash": "4adf88926b9efc83b846fbff811c6071"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_016.mp3": {
+    "mtime": 1796957395.702571,
+    "seen": 1797791329.1707454,
+    "ast_hash": "b2ee7b6aba39d93514a8214e7ae5644a",
+    "semantic_hash": "b2ee7b6aba39d93514a8214e7ae5644a"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_017.mp3": {
+    "mtime": 1796957402.8037386,
+    "seen": 1797791329.1707463,
+    "ast_hash": "f5d1f1792fb45db1558e8145bd7fcda2",
+    "semantic_hash": "f5d1f1792fb45db1558e8145bd7fcda2"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_018.mp3": {
+    "mtime": 1796957409.3548923,
+    "seen": 1797791329.1707482,
+    "ast_hash": "bd47806ccf639efeb8ebf4eb0dcf27a8",
+    "semantic_hash": "bd47806ccf639efeb8ebf4eb0dcf27a8"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_019.mp3": {
+    "mtime": 1796957415.6020381,
+    "seen": 1797791329.1707494,
+    "ast_hash": "654ff2dc5f99c6209a5d7aba35eb2b2d",
+    "semantic_hash": "654ff2dc5f99c6209a5d7aba35eb2b2d"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_020.mp3": {
+    "mtime": 1796957422.102189,
+    "seen": 1797791329.1707506,
+    "ast_hash": "ec7ca647029e4b05b19e111378776927",
+    "semantic_hash": "ec7ca647029e4b05b19e111378776927"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_021.mp3": {
+    "mtime": 1796957427.079304,
+    "seen": 1797791329.170752,
+    "ast_hash": "86d8b52a392e806e9869269374e49335",
+    "semantic_hash": "86d8b52a392e806e9869269374e49335"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_022.mp3": {
+    "mtime": 1796957430.81939,
+    "seen": 1797791329.1707532,
+    "ast_hash": "ec7ca647029e4b05b19e111378776927",
+    "semantic_hash": "ec7ca647029e4b05b19e111378776927"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_023.mp3": {
+    "mtime": 1796957439.8066037,
+    "seen": 1797791329.170755,
+    "ast_hash": "e466b99ab7e28be6035a7755c45986c0",
+    "semantic_hash": "e466b99ab7e28be6035a7755c45986c0"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_024.mp3": {
+    "mtime": 1796957444.3146987,
+    "seen": 1797791329.170756,
+    "ast_hash": "3f442c588972c1872439415fff2b66be",
+    "semantic_hash": "3f442c588972c1872439415fff2b66be"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_025.mp3": {
+    "mtime": 1796957449.3578131,
+    "seen": 1797791329.1707573,
+    "ast_hash": "795d5d060af1d7e601b7e5dc6abe9672",
+    "semantic_hash": "795d5d060af1d7e601b7e5dc6abe9672"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_026.mp3": {
+    "mtime": 1796957453.685911,
+    "seen": 1797791329.1707587,
+    "ast_hash": "795d5d060af1d7e601b7e5dc6abe9672",
+    "semantic_hash": "795d5d060af1d7e601b7e5dc6abe9672"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_027.mp3": {
+    "mtime": 1796957457.2969923,
+    "seen": 1797791329.17076,
+    "ast_hash": "654ff2dc5f99c6209a5d7aba35eb2b2d",
+    "semantic_hash": "654ff2dc5f99c6209a5d7aba35eb2b2d"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_028.mp3": {
+    "mtime": 1796957461.9470966,
+    "seen": 1797791329.1707609,
+    "ast_hash": "72cc5ec61c1fefdd16326aea0c375faf",
+    "semantic_hash": "72cc5ec61c1fefdd16326aea0c375faf"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_029.mp3": {
+    "mtime": 1796957466.3551953,
+    "seen": 1797791329.1707623,
+    "ast_hash": "ec7ca647029e4b05b19e111378776927",
+    "semantic_hash": "ec7ca647029e4b05b19e111378776927"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_030.mp3": {
+    "mtime": 1796957471.2533045,
+    "seen": 1797791329.1707635,
+    "ast_hash": "83416ee54077a712ca4643efe536d7b5",
+    "semantic_hash": "83416ee54077a712ca4643efe536d7b5"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_031.mp3": {
+    "mtime": 1796957475.0373886,
+    "seen": 1797791329.1707647,
+    "ast_hash": "28b9aab16d9c71a95547cb2495d8a4b8",
+    "semantic_hash": "28b9aab16d9c71a95547cb2495d8a4b8"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_032.mp3": {
+    "mtime": 1796957478.2434595,
+    "seen": 1797791329.1707659,
+    "ast_hash": "21208b897d681d21642417bd89433d06",
+    "semantic_hash": "21208b897d681d21642417bd89433d06"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_033.mp3": {
+    "mtime": 1796957490.2887247,
+    "seen": 1797791329.170767,
+    "ast_hash": "8511ca6a1f2a2dab947b7f8971828747",
+    "semantic_hash": "8511ca6a1f2a2dab947b7f8971828747"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_034.mp3": {
+    "mtime": 1796957496.6468637,
+    "seen": 1797791329.1707685,
+    "ast_hash": "f27285ee1ccf733604b85d143fcc3696",
+    "semantic_hash": "f27285ee1ccf733604b85d143fcc3696"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_035.mp3": {
+    "mtime": 1796957504.1320267,
+    "seen": 1797791329.1707695,
+    "ast_hash": "5bac26005ae09e4c4a2218ecbafff857",
+    "semantic_hash": "5bac26005ae09e4c4a2218ecbafff857"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_036.mp3": {
+    "mtime": 1796957508.6411242,
+    "seen": 1797791329.1707706,
+    "ast_hash": "254af5402e19ce798b18fc9ad82ccbbc",
+    "semantic_hash": "254af5402e19ce798b18fc9ad82ccbbc"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_037.mp3": {
+    "mtime": 1796957516.7722993,
+    "seen": 1797791329.1707716,
+    "ast_hash": "bb5cfd31beac434a4cca5d207cf9ce86",
+    "semantic_hash": "bb5cfd31beac434a4cca5d207cf9ce86"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_038.mp3": {
+    "mtime": 1796957520.5583806,
+    "seen": 1797791329.170773,
+    "ast_hash": "c404411002e057e221d679368084593e",
+    "semantic_hash": "c404411002e057e221d679368084593e"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_039.mp3": {
+    "mtime": 1796957531.215608,
+    "seen": 1797791329.170774,
+    "ast_hash": "39712d8a376401f611db76ab54a48bb6",
+    "semantic_hash": "39712d8a376401f611db76ab54a48bb6"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_040.mp3": {
+    "mtime": 1796957537.0457315,
+    "seen": 1797791329.1707754,
+    "ast_hash": "5c5efeba5fefb3d9aea5621b27742290",
+    "semantic_hash": "5c5efeba5fefb3d9aea5621b27742290"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_041.mp3": {
+    "mtime": 1796957541.4878254,
+    "seen": 1797791329.1707766,
+    "ast_hash": "ab1b89ae25a5d9430d29d6bde868c28b",
+    "semantic_hash": "ab1b89ae25a5d9430d29d6bde868c28b"
+  },
+  "videos/01-armero/audio/.media/audio/sfx/sfx_042.mp3": {
+    "mtime": 1796957546.3919287,
+    "seen": 1797791329.1707776,
+    "ast_hash": "c53221814b31af7c60fcd1ad3158e65c",
+    "semantic_hash": "c53221814b31af7c60fcd1ad3158e65c"
+  },
+  "videos/01-armero/audio/.tmp/cama.wav": {
+    "mtime": 1796957678.6035852,
+    "seen": 1797791329.170779,
+    "ast_hash": "8c1b3c680c62efd8091c1dc7c49e0c74",
+    "semantic_hash": "8c1b3c680c62efd8091c1dc7c49e0c74"
+  },
+  "videos/01-armero/audio/.tmp/pre.wav": {
+    "mtime": 1796957675.4615247,
+    "seen": 1797791329.1707802,
+    "ast_hash": "25242d4a09368a80e792c2196e987324",
+    "semantic_hash": "25242d4a09368a80e792c2196e987324"
+  },
+  "videos/01-armero/audio/.tmp/voz.wav": {
+    "mtime": 1796957678.2375782,
+    "seen": 1797791329.1707814,
+    "ast_hash": "84902417161c64273c5cddfeafad14e0",
+    "semantic_hash": "84902417161c64273c5cddfeafad14e0"
+  },
+  "videos/01-armero/audio/mezcla-prueba.wav": {
+    "mtime": 1796957677.8905716,
+    "seen": 1797791329.170783,
+    "ast_hash": "05ce9774451b0ec524653fba9b5b0c22",
+    "semantic_hash": "05ce9774451b0ec524653fba9b5b0c22"
+  },
+  "videos/01-armero/proyecto/assets/audio/mezcla.wav": {
+    "mtime": 1796958450.6612022,
+    "seen": 1797791329.1707842,
+    "ast_hash": "05ce9774451b0ec524653fba9b5b0c22",
+    "semantic_hash": "05ce9774451b0ec524653fba9b5b0c22"
+  },
+  "videos/01-armero/proyecto/renders/proyecto_2026-12-10_22-13-04.mp4": {
+    "mtime": 1796958864.9260654,
+    "seen": 1797791329.1707854,
+    "ast_hash": "24ec0a361018dfb2381bae521d91241a",
+    "semantic_hash": "24ec0a361018dfb2381bae521d91241a"
+  },
+  "videos/01-armero/proyecto/renders/proyecto_2026-12-10_22-19-56.mp4": {
+    "mtime": 1796959327.078366,
+    "seen": 1797791329.1707869,
+    "ast_hash": "2a72299e65b56f575299dd8879a28c38",
+    "semantic_hash": "2a72299e65b56f575299dd8879a28c38"
+  },
+  "videos/02-arepa/audio/.media/audio/bgm/bgm_001.mp3": {
+    "mtime": 1797098799.2266555,
+    "seen": 1797791329.170788,
+    "ast_hash": "f1af1d1827017c052708374f0b7b0158",
+    "semantic_hash": "f1af1d1827017c052708374f0b7b0158"
+  },
+  "videos/02-arepa/audio/.media/audio/bgm/bgm_002.mp3": {
+    "mtime": 1797098826.5473416,
+    "seen": 1797791329.1707895,
+    "ast_hash": "760c71e4eb85acd5bec10b6a03a967da",
+    "semantic_hash": "760c71e4eb85acd5bec10b6a03a967da"
+  },
+  "videos/02-arepa/audio/.media/audio/bgm/bgm_003.mp3": {
+    "mtime": 1797098787.1317885,
+    "seen": 1797791329.1707907,
+    "ast_hash": "4d254174a0a932598ba3cd8b43f16581",
+    "semantic_hash": "4d254174a0a932598ba3cd8b43f16581"
+  },
+  "videos/02-arepa/audio/.media/audio/bgm/bgm_004.mp3": {
+    "mtime": 1797098781.116853,
+    "seen": 1797791329.1707919,
+    "ast_hash": "8f5631423a94ffc670b517be4ca71613",
+    "semantic_hash": "8f5631423a94ffc670b517be4ca71613"
+  },
+  "videos/02-arepa/audio/.media/audio/bgm/bgm_005.mp3": {
+    "mtime": 1797098785.3148081,
+    "seen": 1797791329.1707933,
+    "ast_hash": "e30dda5228143cd214b89b8a88b58151",
+    "semantic_hash": "e30dda5228143cd214b89b8a88b58151"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_001.mp3": {
+    "mtime": 1797098778.5298805,
+    "seen": 1797791329.1707945,
+    "ast_hash": "07e5b8d2e03bfef46bc5ca0ba5e72bc3",
+    "semantic_hash": "07e5b8d2e03bfef46bc5ca0ba5e72bc3"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_002.mp3": {
+    "mtime": 1797098778.3038828,
+    "seen": 1797791329.1707957,
+    "ast_hash": "9673f7bc12bbfc6d619cb9b18c569f7d",
+    "semantic_hash": "9673f7bc12bbfc6d619cb9b18c569f7d"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_003.mp3": {
+    "mtime": 1797098778.384882,
+    "seen": 1797791329.170797,
+    "ast_hash": "75624be93f21118b47b9f18f09c1a3ae",
+    "semantic_hash": "75624be93f21118b47b9f18f09c1a3ae"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_004.mp3": {
+    "mtime": 1797098778.290883,
+    "seen": 1797791329.170798,
+    "ast_hash": "95a56acd2977a25a8f08c22718907dc9",
+    "semantic_hash": "95a56acd2977a25a8f08c22718907dc9"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_005.mp3": {
+    "mtime": 1797098807.3225644,
+    "seen": 1797791329.1707993,
+    "ast_hash": "e5fcbe75ceeed7a25ce2abf2dd01575e",
+    "semantic_hash": "e5fcbe75ceeed7a25ce2abf2dd01575e"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_006.mp3": {
+    "mtime": 1797098778.5348804,
+    "seen": 1797791329.1708007,
+    "ast_hash": "2e085a9ccc95bcc74f2b0adb08f035b3",
+    "semantic_hash": "2e085a9ccc95bcc74f2b0adb08f035b3"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_007.mp3": {
+    "mtime": 1797098778.2698834,
+    "seen": 1797791329.1708019,
+    "ast_hash": "38dfa2f7f6774be59b14a5583fa23e49",
+    "semantic_hash": "38dfa2f7f6774be59b14a5583fa23e49"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_008.mp3": {
+    "mtime": 1797098777.986348,
+    "seen": 1797791329.1708033,
+    "ast_hash": "5321d7397c623a5562d4d605a3d19a05",
+    "semantic_hash": "5321d7397c623a5562d4d605a3d19a05"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_009.mp3": {
+    "mtime": 1797098783.6718256,
+    "seen": 1797791329.1708045,
+    "ast_hash": "ca0f1a5656f03c91641c4e39f59d87dd",
+    "semantic_hash": "ca0f1a5656f03c91641c4e39f59d87dd"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_010.mp3": {
+    "mtime": 1797098781.319851,
+    "seen": 1797791329.1708057,
+    "ast_hash": "913a1de0010bd50aef0d6f88c41776d3",
+    "semantic_hash": "913a1de0010bd50aef0d6f88c41776d3"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_011.mp3": {
+    "mtime": 1797098779.9758651,
+    "seen": 1797791329.170807,
+    "ast_hash": "a50708a33428fa98e94efe7fcb5a0e25",
+    "semantic_hash": "a50708a33428fa98e94efe7fcb5a0e25"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_012.mp3": {
+    "mtime": 1797098788.367775,
+    "seen": 1797791329.170808,
+    "ast_hash": "464d534f268a2ab1e29944e3e65797e2",
+    "semantic_hash": "464d534f268a2ab1e29944e3e65797e2"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_013.mp3": {
+    "mtime": 1797098800.4606419,
+    "seen": 1797791329.1708093,
+    "ast_hash": "9f7bf24038f6a3377e96a981b4b85c0b",
+    "semantic_hash": "9f7bf24038f6a3377e96a981b4b85c0b"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_014.mp3": {
+    "mtime": 1797098829.1223109,
+    "seen": 1797791329.1708107,
+    "ast_hash": "1db12c1cddaf6ce8e92d6124b26b43c2",
+    "semantic_hash": "1db12c1cddaf6ce8e92d6124b26b43c2"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_015.mp3": {
+    "mtime": 1797098778.408882,
+    "seen": 1797791329.170812,
+    "ast_hash": "c5c9044c237f29c8cc80ef03e5718fb7",
+    "semantic_hash": "c5c9044c237f29c8cc80ef03e5718fb7"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_016.mp3": {
+    "mtime": 1797098778.299883,
+    "seen": 1797791329.170813,
+    "ast_hash": "88833fd70621c6287b4152d57e5fec70",
+    "semantic_hash": "88833fd70621c6287b4152d57e5fec70"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_017.mp3": {
+    "mtime": 1797098779.2108734,
+    "seen": 1797791329.1708145,
+    "ast_hash": "cf92485eb2de18f6ffa5a94ae38aa678",
+    "semantic_hash": "cf92485eb2de18f6ffa5a94ae38aa678"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_018.mp3": {
+    "mtime": 1797098783.2478302,
+    "seen": 1797791329.1708155,
+    "ast_hash": "5b8886c3387a47bff754c71ebe3d54f2",
+    "semantic_hash": "5b8886c3387a47bff754c71ebe3d54f2"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_019.mp3": {
+    "mtime": 1797098783.1098318,
+    "seen": 1797791329.1708171,
+    "ast_hash": "b66aa66b868d3765ad777ca75286ee4c",
+    "semantic_hash": "b66aa66b868d3765ad777ca75286ee4c"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_020.mp3": {
+    "mtime": 1797098778.384882,
+    "seen": 1797791329.170818,
+    "ast_hash": "cd0eb6d4243672eae6db66ff4d832c5a",
+    "semantic_hash": "cd0eb6d4243672eae6db66ff4d832c5a"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_021.mp3": {
+    "mtime": 1797098783.186831,
+    "seen": 1797791329.1708195,
+    "ast_hash": "28b545ff54ceb6e04320005c4c948f89",
+    "semantic_hash": "28b545ff54ceb6e04320005c4c948f89"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_022.mp3": {
+    "mtime": 1797098782.4188392,
+    "seen": 1797791329.170821,
+    "ast_hash": "0d284e2ba0a405df047d7dfb365edbaf",
+    "semantic_hash": "0d284e2ba0a405df047d7dfb365edbaf"
+  },
+  "videos/02-arepa/audio/.media/audio/sfx/sfx_023.mp3": {
+    "mtime": 1797098778.3458824,
+    "seen": 1797791329.1708221,
+    "ast_hash": "ed371d0c256dfc4279cbba83fc3ecce0",
+    "semantic_hash": "ed371d0c256dfc4279cbba83fc3ecce0"
+  },
+  "videos/02-arepa/audio/.tmp/cama.wav": {
+    "mtime": 1797098902.5243814,
+    "seen": 1797791329.1708236,
+    "ast_hash": "f19a40deb1f5b85eb808d38637a81601",
+    "semantic_hash": "f19a40deb1f5b85eb808d38637a81601"
+  },
+  "videos/02-arepa/audio/.tmp/pre.wav": {
+    "mtime": 1797098900.2714117,
+    "seen": 1797791329.170825,
+    "ast_hash": "4acf5be834807a192c6cc3e2574830ad",
+    "semantic_hash": "4acf5be834807a192c6cc3e2574830ad"
+  },
+  "videos/02-arepa/audio/.tmp/voz.wav": {
+    "mtime": 1797098902.3243842,
+    "seen": 1797791329.1708262,
+    "ast_hash": "9f91ff66fef35be2d15792915008c237",
+    "semantic_hash": "9f91ff66fef35be2d15792915008c237"
+  },
+  "videos/02-arepa/audio/mezcla.wav": {
+    "mtime": 1797098902.0193882,
+    "seen": 1797791329.1708276,
+    "ast_hash": "30c822e5adc3ab4a0b936021637e61b0",
+    "semantic_hash": "30c822e5adc3ab4a0b936021637e61b0"
+  },
+  "videos/02-arepa/audio/voz-diego.wav": {
+    "mtime": 1797098668.8778439,
+    "seen": 1797791329.1708288,
+    "ast_hash": "251018383ed07a5e49099368a59b3ddb",
+    "semantic_hash": "251018383ed07a5e49099368a59b3ddb"
+  },
+  "videos/02-arepa/proyecto/assets/audio/mezcla.wav": {
+    "mtime": 1797099972.4238486,
+    "seen": 1797791329.17083,
+    "ast_hash": "30c822e5adc3ab4a0b936021637e61b0",
+    "semantic_hash": "30c822e5adc3ab4a0b936021637e61b0"
+  },
+  "videos/02-arepa/proyecto/renders/proyecto_2026-12-12_13-36-27.mp4": {
+    "mtime": 1797100685.6658726,
+    "seen": 1797791329.1708314,
+    "ast_hash": "d19da23ee2f4751e39f9cf0fe80dbd02",
+    "semantic_hash": "d19da23ee2f4751e39f9cf0fe80dbd02"
+  },
+  "videos/02-arepa/proyecto/renders/proyecto_2026-12-12_13-44-44.mp4": {
+    "mtime": 1797101363.282682,
+    "seen": 1797791329.1708326,
+    "ast_hash": "39fd5554df83c8bf0b74d10cc392b0f6",
+    "semantic_hash": "39fd5554df83c8bf0b74d10cc392b0f6"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/bgm/bgm_001.mp3": {
+    "mtime": 1797270404.3812866,
+    "seen": 1797791329.1708338,
+    "ast_hash": "67203d807c0485242aa7f130fd4bc641",
+    "semantic_hash": "67203d807c0485242aa7f130fd4bc641"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/bgm/bgm_002.mp3": {
+    "mtime": 1797270419.6405168,
+    "seen": 1797791329.170835,
+    "ast_hash": "6b236bd3c2ced81093496fa1f06c6982",
+    "semantic_hash": "6b236bd3c2ced81093496fa1f06c6982"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/bgm/bgm_003.mp3": {
+    "mtime": 1797270451.511992,
+    "seen": 1797791329.1708364,
+    "ast_hash": "8f13c15164fde8c3f2e0934dd72a0636",
+    "semantic_hash": "8f13c15164fde8c3f2e0934dd72a0636"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/bgm/bgm_004.mp3": {
+    "mtime": 1797270510.5528545,
+    "seen": 1797791329.1708374,
+    "ast_hash": "c3dcb4870b2d82e11a2a26c7e04b9760",
+    "semantic_hash": "c3dcb4870b2d82e11a2a26c7e04b9760"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/bgm/bgm_005.mp3": {
+    "mtime": 1797270535.3412101,
+    "seen": 1797791329.1708388,
+    "ast_hash": "9dac16b14a5120565c07f30d0b81ba72",
+    "semantic_hash": "9dac16b14a5120565c07f30d0b81ba72"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_001.mp3": {
+    "mtime": 1797270241.5487118,
+    "seen": 1797791329.17084,
+    "ast_hash": "fe22ee912ea42dffeb7c37e3bfdc30c3",
+    "semantic_hash": "fe22ee912ea42dffeb7c37e3bfdc30c3"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_002.mp3": {
+    "mtime": 1797270561.948588,
+    "seen": 1797791329.1708415,
+    "ast_hash": "dd913eb9bd1f072c44bfbf061b69c478",
+    "semantic_hash": "dd913eb9bd1f072c44bfbf061b69c478"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_003.mp3": {
+    "mtime": 1797270592.3820152,
+    "seen": 1797791329.1708424,
+    "ast_hash": "0d46a2ba08cefccd153b0ff41dd029e8",
+    "semantic_hash": "0d46a2ba08cefccd153b0ff41dd029e8"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_004.mp3": {
+    "mtime": 1797270602.2101524,
+    "seen": 1797791329.1708436,
+    "ast_hash": "d7f4d0ae96b6f81f987feea1b602638b",
+    "semantic_hash": "d7f4d0ae96b6f81f987feea1b602638b"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_005.mp3": {
+    "mtime": 1797270612.7562988,
+    "seen": 1797791329.170845,
+    "ast_hash": "84309125c68945f807baccf14ffaf50a",
+    "semantic_hash": "84309125c68945f807baccf14ffaf50a"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_006.mp3": {
+    "mtime": 1797270623.9844542,
+    "seen": 1797791329.1708462,
+    "ast_hash": "a76a298791552ddc925240fd97c58364",
+    "semantic_hash": "a76a298791552ddc925240fd97c58364"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_007.mp3": {
+    "mtime": 1797270633.8185897,
+    "seen": 1797791329.1708474,
+    "ast_hash": "8ed8f0a83e1edeb8df3ce8b9e845a648",
+    "semantic_hash": "8ed8f0a83e1edeb8df3ce8b9e845a648"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_008.mp3": {
+    "mtime": 1797270640.331679,
+    "seen": 1797791329.1708488,
+    "ast_hash": "d7a12feac10731d225b3d4c7e2d9cda7",
+    "semantic_hash": "d7a12feac10731d225b3d4c7e2d9cda7"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_009.mp3": {
+    "mtime": 1797270643.7617261,
+    "seen": 1797791329.17085,
+    "ast_hash": "e1c72dbbc560d705006662ac80ad8db1",
+    "semantic_hash": "e1c72dbbc560d705006662ac80ad8db1"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_010.mp3": {
+    "mtime": 1797270659.0789356,
+    "seen": 1797791329.1708512,
+    "ast_hash": "b1b88db3c10ecc4ed7613c45f2cfe16f",
+    "semantic_hash": "b1b88db3c10ecc4ed7613c45f2cfe16f"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_011.mp3": {
+    "mtime": 1797270662.0589762,
+    "seen": 1797791329.1708527,
+    "ast_hash": "0222b71bfc2d0ca3d1249747aa209d47",
+    "semantic_hash": "0222b71bfc2d0ca3d1249747aa209d47"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_012.mp3": {
+    "mtime": 1797270689.6603508,
+    "seen": 1797791329.1708539,
+    "ast_hash": "2858109a4f96f10b7fa0b5cbc13053db",
+    "semantic_hash": "2858109a4f96f10b7fa0b5cbc13053db"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_013.mp3": {
+    "mtime": 1797270703.174533,
+    "seen": 1797791329.1708553,
+    "ast_hash": "429fa22981b7b0ab9ccabc2585675bd0",
+    "semantic_hash": "429fa22981b7b0ab9ccabc2585675bd0"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_014.mp3": {
+    "mtime": 1797270710.8436358,
+    "seen": 1797791329.1708565,
+    "ast_hash": "8642edf91634324c0bd9841ca7044920",
+    "semantic_hash": "8642edf91634324c0bd9841ca7044920"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_015.mp3": {
+    "mtime": 1797270721.300776,
+    "seen": 1797791329.1708577,
+    "ast_hash": "e8c5bb9efea4ac92fc6dc1c8c383f9ee",
+    "semantic_hash": "e8c5bb9efea4ac92fc6dc1c8c383f9ee"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_016.mp3": {
+    "mtime": 1797270729.9428914,
+    "seen": 1797791329.170859,
+    "ast_hash": "db7f749de2de3832aafcbb35d6da9a14",
+    "semantic_hash": "db7f749de2de3832aafcbb35d6da9a14"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_017.mp3": {
+    "mtime": 1797270740.5340323,
+    "seen": 1797791329.1708603,
+    "ast_hash": "c53221814b31af7c60fcd1ad3158e65c",
+    "semantic_hash": "c53221814b31af7c60fcd1ad3158e65c"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_018.mp3": {
+    "mtime": 1797270749.771155,
+    "seen": 1797791329.1708612,
+    "ast_hash": "fee28635d84b1dd0314edbf800964b40",
+    "semantic_hash": "fee28635d84b1dd0314edbf800964b40"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_019.mp3": {
+    "mtime": 1797270761.4403095,
+    "seen": 1797791329.1708627,
+    "ast_hash": "29341086e97887a3ac4b9d5ad30f8029",
+    "semantic_hash": "29341086e97887a3ac4b9d5ad30f8029"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_020.mp3": {
+    "mtime": 1797270765.6393652,
+    "seen": 1797791329.1708667,
+    "ast_hash": "dc951f1db3351bdcfc9e3b3feb26aec5",
+    "semantic_hash": "dc951f1db3351bdcfc9e3b3feb26aec5"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_021.mp3": {
+    "mtime": 1797270782.7465904,
+    "seen": 1797791329.170868,
+    "ast_hash": "4b2d5e113fa82f73aef80b6f38ab9eff",
+    "semantic_hash": "4b2d5e113fa82f73aef80b6f38ab9eff"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_022.mp3": {
+    "mtime": 1797270792.61672,
+    "seen": 1797791329.1708694,
+    "ast_hash": "c22fe8435dffa52f6fc1690a6511ce81",
+    "semantic_hash": "c22fe8435dffa52f6fc1690a6511ce81"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_023.mp3": {
+    "mtime": 1797270804.617877,
+    "seen": 1797791329.1708705,
+    "ast_hash": "5e4984af6ceea2fee0116a1debb3eb26",
+    "semantic_hash": "5e4984af6ceea2fee0116a1debb3eb26"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_024.mp3": {
+    "mtime": 1797270808.6049292,
+    "seen": 1797791329.1708717,
+    "ast_hash": "12c906746d6be537b2626a5e1d12fa6d",
+    "semantic_hash": "12c906746d6be537b2626a5e1d12fa6d"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_025.wav": {
+    "mtime": 1797270816.6840346,
+    "seen": 1797791329.1708732,
+    "ast_hash": "ffd0b557766df357a398f654ecfc5cc8",
+    "semantic_hash": "ffd0b557766df357a398f654ecfc5cc8"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_026.mp3": {
+    "mtime": 1797270824.6731384,
+    "seen": 1797791329.1708744,
+    "ast_hash": "d1d5fea81f52c437e7f49dfeeec8afeb",
+    "semantic_hash": "d1d5fea81f52c437e7f49dfeeec8afeb"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_027.mp3": {
+    "mtime": 1797270828.9161935,
+    "seen": 1797791329.1708755,
+    "ast_hash": "f85573ef68194cee9c82bcbff09fe63f",
+    "semantic_hash": "f85573ef68194cee9c82bcbff09fe63f"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_028.mp3": {
+    "mtime": 1797270832.0392342,
+    "seen": 1797791329.170877,
+    "ast_hash": "6a86ee2ee53a3b55574e310e7593f912",
+    "semantic_hash": "6a86ee2ee53a3b55574e310e7593f912"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_029.mp3": {
+    "mtime": 1797270842.4163685,
+    "seen": 1797791329.1708782,
+    "ast_hash": "2336c7086fc8db38de47ad16422732ee",
+    "semantic_hash": "2336c7086fc8db38de47ad16422732ee"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_030.mp3": {
+    "mtime": 1797271240.9043288,
+    "seen": 1797791329.1708796,
+    "ast_hash": "5be552bb7151c53a14d7f31dcb1dd1c8",
+    "semantic_hash": "5be552bb7151c53a14d7f31dcb1dd1c8"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_031.mp3": {
+    "mtime": 1797271264.977619,
+    "seen": 1797791329.1708808,
+    "ast_hash": "99af8ec9b114c5c5bbeab20cde7408be",
+    "semantic_hash": "99af8ec9b114c5c5bbeab20cde7408be"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_032.mp3": {
+    "mtime": 1797271306.0001113,
+    "seen": 1797791329.170885,
+    "ast_hash": "464d534f268a2ab1e29944e3e65797e2",
+    "semantic_hash": "464d534f268a2ab1e29944e3e65797e2"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_033.mp3": {
+    "mtime": 1797271336.085471,
+    "seen": 1797791329.1708865,
+    "ast_hash": "2f384b6a23e34ef254bd8581d4cf0003",
+    "semantic_hash": "2f384b6a23e34ef254bd8581d4cf0003"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_034.mp3": {
+    "mtime": 1797271368.892862,
+    "seen": 1797791329.1708875,
+    "ast_hash": "6c385dbeff9e357317680eb6a4190675",
+    "semantic_hash": "6c385dbeff9e357317680eb6a4190675"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_035.mp3": {
+    "mtime": 1797271401.55625,
+    "seen": 1797791329.1708887,
+    "ast_hash": "a153f43a001bbd9e348d221765da983a",
+    "semantic_hash": "a153f43a001bbd9e348d221765da983a"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_036.mp3": {
+    "mtime": 1797271427.0355523,
+    "seen": 1797791329.1708896,
+    "ast_hash": "f455618f3d3e1f385623c9b807949ec9",
+    "semantic_hash": "f455618f3d3e1f385623c9b807949ec9"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_037.mp3": {
+    "mtime": 1797271448.5388064,
+    "seen": 1797791329.170891,
+    "ast_hash": "f3f6cd6699a408f23796822d3482316e",
+    "semantic_hash": "f3f6cd6699a408f23796822d3482316e"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_038.mp3": {
+    "mtime": 1797271487.1742623,
+    "seen": 1797791329.1708922,
+    "ast_hash": "fd685999fd6b7276acde1230cf1b3c70",
+    "semantic_hash": "fd685999fd6b7276acde1230cf1b3c70"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_039.mp3": {
+    "mtime": 1797271217.0660408,
+    "seen": 1797791329.1708937,
+    "ast_hash": "b235fe2717417594477a9ebebb3bc670",
+    "semantic_hash": "b235fe2717417594477a9ebebb3bc670"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/sfx/sfx_042.mp3": {
+    "mtime": 1797271519.5026429,
+    "seen": 1797791329.1708949,
+    "ast_hash": "41764f79ce93b6b7a4ad1cbc717c9b6d",
+    "semantic_hash": "41764f79ce93b6b7a4ad1cbc717c9b6d"
+  },
+  "videos/03-hombre-caiman/audio/.media/audio/voces/ahi-esta.wav": {
+    "mtime": 1797270866.9696853,
+    "seen": 1797791329.1708963,
+    "ast_hash": "e977d7842ec4300996c52907a0ecf3c0",
+    "semantic_hash": "e977d7842ec4300996c52907a0ecf3c0"
+  },
+  "videos/03-hombre-caiman/audio/.tmp/cama.wav": {
+    "mtime": 1797271555.975071,
+    "seen": 1797791329.1708977,
+    "ast_hash": "94e26d9c8486ea8fc13b6e66f0271621",
+    "semantic_hash": "94e26d9c8486ea8fc13b6e66f0271621"
+  },
+  "videos/03-hombre-caiman/audio/.tmp/pre.wav": {
+    "mtime": 1797271553.5700428,
+    "seen": 1797791329.170899,
+    "ast_hash": "1f049b80f497c0522cf0955b6ce9e345",
+    "semantic_hash": "1f049b80f497c0522cf0955b6ce9e345"
+  },
+  "videos/03-hombre-caiman/audio/.tmp/voz.wav": {
+    "mtime": 1797271555.6740675,
+    "seen": 1797791329.1708999,
+    "ast_hash": "13816e5a3f042fe639a06da2b3ae9284",
+    "semantic_hash": "13816e5a3f042fe639a06da2b3ae9284"
+  },
+  "videos/03-hombre-caiman/audio/escena6-alt.wav": {
+    "mtime": 1797270214.5462608,
+    "seen": 1797791329.1709013,
+    "ast_hash": "3d02b0a7c54605671a18f01da64f1e3b",
+    "semantic_hash": "3d02b0a7c54605671a18f01da64f1e3b"
+  },
+  "videos/03-hombre-caiman/audio/escena6-original.wav": {
+    "mtime": 1797270214.6612628,
+    "seen": 1797791329.1709025,
+    "ast_hash": "a1c50d73df551d09598c97ae34a25f54",
+    "semantic_hash": "a1c50d73df551d09598c97ae34a25f54"
+  },
+  "videos/03-hombre-caiman/audio/mezcla.wav": {
+    "mtime": 1797271555.3490636,
+    "seen": 1797791329.1709044,
+    "ast_hash": "ea41a91f149c44012ba41a4115636d44",
+    "semantic_hash": "ea41a91f149c44012ba41a4115636d44"
+  },
+  "videos/03-hombre-caiman/audio/voz-diego.wav": {
+    "mtime": 1797270076.6918821,
+    "seen": 1797791329.1709056,
+    "ast_hash": "e15490d9104d09a513cd8633916ae075",
+    "semantic_hash": "e15490d9104d09a513cd8633916ae075"
+  },
+  "videos/03-hombre-caiman/proyecto/assets/audio/mezcla.wav": {
+    "mtime": 1797272337.237436,
+    "seen": 1797791329.1709068,
+    "ast_hash": "ea41a91f149c44012ba41a4115636d44",
+    "semantic_hash": "ea41a91f149c44012ba41a4115636d44"
+  },
+  "videos/03-hombre-caiman/proyecto/renders/proyecto_2026-12-14_14-44-55.mp4": {
+    "mtime": 1797277727.5777855,
+    "seen": 1797791329.1709082,
+    "ast_hash": "9a641475220c0c2c1ddc763582b579b9",
+    "semantic_hash": "9a641475220c0c2c1ddc763582b579b9"
+  },
+  "videos/03-hombre-caiman/proyecto/renders/proyecto_2026-12-14_20-19-37.mp4": {
+    "mtime": 1797297835.2856421,
+    "seen": 1797791329.1709094,
+    "ast_hash": "17bf702a1ef38091a1baa4d5fc76254a",
+    "semantic_hash": "17bf702a1ef38091a1baa4d5fc76254a"
+  },
+  "videos/04-cien-anos/audio/.tmp/pre.wav": {
+    "mtime": 1797448044.2826397,
+    "seen": 1797791329.1709108,
+    "ast_hash": "95681b91f74c3388c4fe04bfc638234e",
+    "semantic_hash": "95681b91f74c3388c4fe04bfc638234e"
+  },
+  "videos/04-cien-anos/audio/mezcla.wav": {
+    "mtime": 1797448044.965648,
+    "seen": 1797791329.1709118,
+    "ast_hash": "f8682eb7d0842168ea33c52cf46aa387",
+    "semantic_hash": "f8682eb7d0842168ea33c52cf46aa387"
+  },
+  "videos/04-cien-anos/audio/musica.wav": {
+    "mtime": 1797448010.6512322,
+    "seen": 1797791329.1709132,
+    "ast_hash": "7449f7da41393066d7177950b1775e70",
+    "semantic_hash": "7449f7da41393066d7177950b1775e70"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/acordeon_Am.mp3": {
+    "mtime": 1797445667.8724995,
+    "seen": 1797791329.1709146,
+    "ast_hash": "752cf75e6c270d6515e1b7ce9f8021ec",
+    "semantic_hash": "752cf75e6c270d6515e1b7ce9f8021ec"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/acordeon_B.mp3": {
+    "mtime": 1797445671.4134257,
+    "seen": 1797791329.1709158,
+    "ast_hash": "2068418d1e35a88b800032de8393750d",
+    "semantic_hash": "2068418d1e35a88b800032de8393750d"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/acordeon_C.mp3": {
+    "mtime": 1797445657.881525,
+    "seen": 1797791329.1709168,
+    "ast_hash": "7c8984cb9def40fe4b3260e54982fe07",
+    "semantic_hash": "7c8984cb9def40fe4b3260e54982fe07"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/acordeon_D.mp3": {
+    "mtime": 1797445661.2841637,
+    "seen": 1797791329.1709182,
+    "ast_hash": "fb8d4108d068495476c239392670f8f3",
+    "semantic_hash": "fb8d4108d068495476c239392670f8f3"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/acordeon_Em.mp3": {
+    "mtime": 1797445664.6155338,
+    "seen": 1797791329.1709192,
+    "ast_hash": "75f263024d303d77251da1ff8cbf0310",
+    "semantic_hash": "75f263024d303d77251da1ff8cbf0310"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/acordeon_G.mp3": {
+    "mtime": 1797445654.4895015,
+    "seen": 1797791329.1709204,
+    "ast_hash": "e0ba29d3e2012a6229634a17728b3f25",
+    "semantic_hash": "e0ba29d3e2012a6229634a17728b3f25"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/campana.mp3": {
+    "mtime": 1797445693.2120183,
+    "seen": 1797791329.1709218,
+    "ast_hash": "4c264c073e635ebf0d6f6c004a52667b",
+    "semantic_hash": "4c264c073e635ebf0d6f6c004a52667b"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/conga_grave.mp3": {
+    "mtime": 1797445689.7291062,
+    "seen": 1797791329.170923,
+    "ast_hash": "0bfefa4a1666fa3ecaed8b04f19da4a8",
+    "semantic_hash": "0bfefa4a1666fa3ecaed8b04f19da4a8"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/conga_slap.mp3": {
+    "mtime": 1797445682.3158193,
+    "seen": 1797791329.1709242,
+    "ast_hash": "54e26309d8f82a094a7e281b251d8880",
+    "semantic_hash": "54e26309d8f82a094a7e281b251d8880"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/conga_slap2.mp3": {
+    "mtime": 1797445685.940012,
+    "seen": 1797791329.1709256,
+    "ast_hash": "d1350a17bc6323f44f63f49b828c17e2",
+    "semantic_hash": "d1350a17bc6323f44f63f49b828c17e2"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/conga_tono.mp3": {
+    "mtime": 1797445675.2130017,
+    "seen": 1797791329.1709266,
+    "ast_hash": "aaa8065dd232a33d53b4809673c22476",
+    "semantic_hash": "aaa8065dd232a33d53b4809673c22476"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/conga_tono2.mp3": {
+    "mtime": 1797445678.773066,
+    "seen": 1797791329.1709278,
+    "ast_hash": "6f28374b1a97260cdc0fff2ec0e8cd83",
+    "semantic_hash": "6f28374b1a97260cdc0fff2ec0e8cd83"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/guiro.mp3": {
+    "mtime": 1797445700.2669566,
+    "seen": 1797791329.1709292,
+    "ast_hash": "95d41ee81a3b38ccde3bf98b518c2e30",
+    "semantic_hash": "95d41ee81a3b38ccde3bf98b518c2e30"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/guiro_corto.mp3": {
+    "mtime": 1797445703.5938017,
+    "seen": 1797791329.1709304,
+    "ast_hash": "6152fbec2d0374cc24ce6498c085bbe7",
+    "semantic_hash": "6152fbec2d0374cc24ce6498c085bbe7"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/maraca.mp3": {
+    "mtime": 1797445707.0060658,
+    "seen": 1797791329.1709318,
+    "ast_hash": "1a2e717e0e5c865aecf45aab53761fe3",
+    "semantic_hash": "1a2e717e0e5c865aecf45aab53761fe3"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/maraca2.mp3": {
+    "mtime": 1797445710.2455153,
+    "seen": 1797791329.170933,
+    "ast_hash": "b237b4dad0441a2248d8c3088f2350e0",
+    "semantic_hash": "b237b4dad0441a2248d8c3088f2350e0"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/marimba_a.mp3": {
+    "mtime": 1797445616.8262453,
+    "seen": 1797791329.170934,
+    "ast_hash": "fde6eceb0e71bdda8facebba9ebda1d8",
+    "semantic_hash": "fde6eceb0e71bdda8facebba9ebda1d8"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/marimba_b.mp3": {
+    "mtime": 1797445621.2247975,
+    "seen": 1797791329.1709354,
+    "ast_hash": "870aac38340655fe529fd21b5d9680d0",
+    "semantic_hash": "870aac38340655fe529fd21b5d9680d0"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/marimba_c.mp3": {
+    "mtime": 1797445625.1336606,
+    "seen": 1797791329.1709366,
+    "ast_hash": "692d2d4755778e09c89e45ec0f763ef1",
+    "semantic_hash": "692d2d4755778e09c89e45ec0f763ef1"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/marimba_d.mp3": {
+    "mtime": 1797445628.8151407,
+    "seen": 1797791329.1709375,
+    "ast_hash": "0a299790a8d3195eac3c8770ab224cbb",
+    "semantic_hash": "0a299790a8d3195eac3c8770ab224cbb"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/marimba_e.mp3": {
+    "mtime": 1797445632.2960207,
+    "seen": 1797791329.170939,
+    "ast_hash": "b6a2ce3fb8b820316d5fad3c9de17053",
+    "semantic_hash": "b6a2ce3fb8b820316d5fad3c9de17053"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/timbal.mp3": {
+    "mtime": 1797445696.7831762,
+    "seen": 1797791329.1709402,
+    "ast_hash": "5e8a4bac5ee40dff7d666153887e44c7",
+    "semantic_hash": "5e8a4bac5ee40dff7d666153887e44c7"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/trompeta_a.mp3": {
+    "mtime": 1797445635.8428247,
+    "seen": 1797791329.1709414,
+    "ast_hash": "f66a816fe27541d093faa3703d67d708",
+    "semantic_hash": "f66a816fe27541d093faa3703d67d708"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/trompeta_b.mp3": {
+    "mtime": 1797445639.5542445,
+    "seen": 1797791329.1709428,
+    "ast_hash": "9eb68a51fc7dc549ce9b2e53242d4987",
+    "semantic_hash": "9eb68a51fc7dc549ce9b2e53242d4987"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/trompeta_c.mp3": {
+    "mtime": 1797445643.240522,
+    "seen": 1797791329.1709437,
+    "ast_hash": "698252f06b031874ec2e8bb52b778e50",
+    "semantic_hash": "698252f06b031874ec2e8bb52b778e50"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/trompeta_d.mp3": {
+    "mtime": 1797445646.9461732,
+    "seen": 1797791329.170945,
+    "ast_hash": "5c5327ddd4abebf2c5f034a2ef6129f3",
+    "semantic_hash": "5c5327ddd4abebf2c5f034a2ef6129f3"
+  },
+  "videos/04-cien-anos/audio/sonidos/instrumentos/trompeta_e.mp3": {
+    "mtime": 1797445650.7161121,
+    "seen": 1797791329.1709464,
+    "ast_hash": "6370ec71b667d68b50114c41b69c5d97",
+    "semantic_hash": "6370ec71b667d68b50114c41b69c5d97"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/abrir.mp3": {
+    "mtime": 1797445597.300115,
+    "seen": 1797791329.1709473,
+    "ast_hash": "db7f749de2de3832aafcbb35d6da9a14",
+    "semantic_hash": "db7f749de2de3832aafcbb35d6da9a14"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/barrido.mp3": {
+    "mtime": 1797445612.415649,
+    "seen": 1797791329.1709485,
+    "ast_hash": "38dfa2f7f6774be59b14a5583fa23e49",
+    "semantic_hash": "38dfa2f7f6774be59b14a5583fa23e49"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/cacareo.mp3": {
+    "mtime": 1797445476.7030182,
+    "seen": 1797791329.17095,
+    "ast_hash": "54f62086f93a267a828ef20df71433be",
+    "semantic_hash": "54f62086f93a267a828ef20df71433be"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/cerrar.mp3": {
+    "mtime": 1797445605.1362104,
+    "seen": 1797791329.1709511,
+    "ast_hash": "84f52beebe5ca501b7be23e64ea50e54",
+    "semantic_hash": "84f52beebe5ca501b7be23e64ea50e54"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/fantasma.mp3": {
+    "mtime": 1797445438.3487165,
+    "seen": 1797791329.1709526,
+    "ast_hash": "e168a0302093ab163e15504ef723c465",
+    "semantic_hash": "e168a0302093ab163e15504ef723c465"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/freno.mp3": {
+    "mtime": 1797445403.2835698,
+    "seen": 1797791329.1709538,
+    "ast_hash": "0b355aa37cedfa7a41fc3f5cafbaaf54",
+    "semantic_hash": "0b355aa37cedfa7a41fc3f5cafbaaf54"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/gallo.mp3": {
+    "mtime": 1797445442.124028,
+    "seen": 1797791329.170955,
+    "ast_hash": "0a0ccd87eae940f9d2f37c861febda9b",
+    "semantic_hash": "0a0ccd87eae940f9d2f37c861febda9b"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/grillos.mp3": {
+    "mtime": 1797445434.7896256,
+    "seen": 1797791329.1709564,
+    "ast_hash": "fd685999fd6b7276acde1230cf1b3c70",
+    "semantic_hash": "fd685999fd6b7276acde1230cf1b3c70"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/hojas.mp3": {
+    "mtime": 1797445410.6923165,
+    "seen": 1797791329.1709576,
+    "ast_hash": "aa9941244c8c207dc12f79ae7c67d869",
+    "semantic_hash": "aa9941244c8c207dc12f79ae7c67d869"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/lluvia.mp3": {
+    "mtime": 1797445537.9489815,
+    "seen": 1797791329.1709585,
+    "ast_hash": "bd75b42c729095d163ac8a2a5c5dde93",
+    "semantic_hash": "bd75b42c729095d163ac8a2a5c5dde93"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/maquina.mp3": {
+    "mtime": 1797445568.5150218,
+    "seen": 1797791329.17096,
+    "ast_hash": "f2d61e412abc1f73c4928fd1a53fcf98",
+    "semantic_hash": "f2d61e412abc1f73c4928fd1a53fcf98"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/marcador.mp3": {
+    "mtime": 1797445480.2751932,
+    "seen": 1797791329.170961,
+    "ast_hash": "91c24adeb1130646d973d7b51b8f7a6e",
+    "semantic_hash": "91c24adeb1130646d973d7b51b8f7a6e"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/monedas.mp3": {
+    "mtime": 1797445395.6355557,
+    "seen": 1797791329.170962,
+    "ast_hash": "9e4d8645e499fb19af67207599112ab6",
+    "semantic_hash": "9e4d8645e499fb19af67207599112ab6"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/ollas.mp3": {
+    "mtime": 1797445445.969884,
+    "seen": 1797791329.1709635,
+    "ast_hash": "219a94aed24c20aec17aedf082d60255",
+    "semantic_hash": "219a94aed24c20aec17aedf082d60255"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/pagina.mp3": {
+    "mtime": 1797445414.6705616,
+    "seen": 1797791329.1709647,
+    "ast_hash": "2e085a9ccc95bcc74f2b0adb08f035b3",
+    "semantic_hash": "2e085a9ccc95bcc74f2b0adb08f035b3"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/papelito.mp3": {
+    "mtime": 1797445470.3219695,
+    "seen": 1797791329.170966,
+    "ast_hash": "4d7cda64ca209a073d735e38f0648779",
+    "semantic_hash": "4d7cda64ca209a073d735e38f0648779"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/pito.mp3": {
+    "mtime": 1797445552.9928086,
+    "seen": 1797791329.1709673,
+    "ast_hash": "83063e3de1daaecae856e0f200863948",
+    "semantic_hash": "83063e3de1daaecae856e0f200863948"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/plato.mp3": {
+    "mtime": 1797445905.4855285,
+    "seen": 1797791329.1709685,
+    "ast_hash": "ec53fc411cf891d5fc19c514e3562802",
+    "semantic_hash": "ec53fc411cf891d5fc19c514e3562802"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/pop.mp3": {
+    "mtime": 1797445418.0149887,
+    "seen": 1797791329.17097,
+    "ast_hash": "268792ca41067533292356e219d4bc43",
+    "semantic_hash": "268792ca41067533292356e219d4bc43"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/pop2.mp3": {
+    "mtime": 1797445421.357146,
+    "seen": 1797791329.1709712,
+    "ast_hash": "0248a6ad9b3cb9613fb13bc9297e44f4",
+    "semantic_hash": "0248a6ad9b3cb9613fb13bc9297e44f4"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/rasgar.mp3": {
+    "mtime": 1797445391.4281814,
+    "seen": 1797791329.1709723,
+    "ast_hash": "0a924a26bbd16333eec5557794e9275a",
+    "semantic_hash": "0a924a26bbd16333eec5557794e9275a"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/redoble.mp3": {
+    "mtime": 1797445601.3559628,
+    "seen": 1797791329.1709735,
+    "ast_hash": "84d6a693220352d7e99ce643f27e7598",
+    "semantic_hash": "84d6a693220352d7e99ce643f27e7598"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/sabana.mp3": {
+    "mtime": 1797445493.5655708,
+    "seen": 1797791329.1709747,
+    "ast_hash": "0e117da352da7c53a0f8b9a6fc85c372",
+    "semantic_hash": "0e117da352da7c53a0f8b9a6fc85c372"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/sello.mp3": {
+    "mtime": 1797445399.629109,
+    "seen": 1797791329.170976,
+    "ast_hash": "053178164ae92a18dd8805a7d11453ac",
+    "semantic_hash": "053178164ae92a18dd8805a7d11453ac"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/tictac.mp3": {
+    "mtime": 1797445451.3750868,
+    "seen": 1797791329.1709774,
+    "ast_hash": "424270c321635d857b61d5ac23473743",
+    "semantic_hash": "424270c321635d857b61d5ac23473743"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/timbre.mp3": {
+    "mtime": 1797447723.136574,
+    "seen": 1797791329.1709785,
+    "ast_hash": "c22fe8435dffa52f6fc1690a6511ce81",
+    "semantic_hash": "c22fe8435dffa52f6fc1690a6511ce81"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/tren.mp3": {
+    "mtime": 1797445549.4213269,
+    "seen": 1797791329.1709797,
+    "ast_hash": "cdddec7cdd0523d558566cf350793c28",
+    "semantic_hash": "cdddec7cdd0523d558566cf350793c28"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/trompeta.mp3": {
+    "mtime": 1797445484.589013,
+    "seen": 1797791329.170981,
+    "ast_hash": "5ccc9aa0aaf9e89931eaf8419c890b6b",
+    "semantic_hash": "5ccc9aa0aaf9e89931eaf8419c890b6b"
+  },
+  "videos/04-cien-anos/audio/sonidos/sfx/trueno.mp3": {
+    "mtime": 1797445519.1056988,
+    "seen": 1797791329.1709821,
+    "ast_hash": "ed999eda51a48de1255b30df53d1bced",
+    "semantic_hash": "ed999eda51a48de1255b30df53d1bced"
+  },
+  "videos/04-cien-anos/audio/toma-1/voz-diego.wav": {
+    "mtime": 1797444751.4862113,
+    "seen": 1797791329.1709833,
+    "ast_hash": "06cf742ffa28a0ae846e0feb933309e6",
+    "semantic_hash": "06cf742ffa28a0ae846e0feb933309e6"
+  },
+  "videos/04-cien-anos/audio/voz-diego.wav": {
+    "mtime": 1797444906.5401716,
+    "seen": 1797791329.1709847,
+    "ast_hash": "09af94cebf334ffbddb4af08fda0b05b",
+    "semantic_hash": "09af94cebf334ffbddb4af08fda0b05b"
+  },
+  "videos/04-cien-anos/proyecto/assets/audio/mezcla.wav": {
+    "mtime": 1797448044.965648,
+    "seen": 1797791329.1709857,
+    "ast_hash": "f8682eb7d0842168ea33c52cf46aa387",
+    "semantic_hash": "f8682eb7d0842168ea33c52cf46aa387"
+  },
+  "videos/04-cien-anos/proyecto/renders/proyecto_2026-12-16_15-33-31.mp4": {
+    "mtime": 1797453480.7722704,
+    "seen": 1797791329.170987,
+    "ast_hash": "09dcdc2c1fe98ae73cd4f0183ec41c6f",
+    "semantic_hash": "09dcdc2c1fe98ae73cd4f0183ec41c6f"
+  },
+  "videos/04-cien-anos/proyecto/renders/proyecto_2026-12-16_15-43-18.mp4": {
+    "mtime": 1797454072.101399,
+    "seen": 1797791329.1709883,
+    "ast_hash": "b3d397a936d1ad43c5cfc0010ef6c6c5",
+    "semantic_hash": "b3d397a936d1ad43c5cfc0010ef6c6c5"
+  },
+  "videos/05-origen-guerrillas/audio/.tmp/pre.wav": {
+    "mtime": 1797573181.7535117,
+    "seen": 1797791329.1709895,
+    "ast_hash": "920779a2cf1296680b4d5fe19f756910",
+    "semantic_hash": "920779a2cf1296680b4d5fe19f756910"
+  },
+  "videos/05-origen-guerrillas/audio/mezcla.wav": {
+    "mtime": 1797573182.3515198,
+    "seen": 1797791329.170991,
+    "ast_hash": "b1aba7401501e5432e5fe2ca784f1cab",
+    "semantic_hash": "b1aba7401501e5432e5fe2ca784f1cab"
+  },
+  "videos/05-origen-guerrillas/audio/musica.wav": {
+    "mtime": 1797572889.4296105,
+    "seen": 1797791329.170992,
+    "ast_hash": "9f9fe65e10de1381539b6a4b965f052c",
+    "semantic_hash": "9f9fe65e10de1381539b6a4b965f052c"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_1.mp3": {
+    "mtime": 1797571507.9633985,
+    "seen": 1797791329.170993,
+    "ast_hash": "c7fdc485eadf259398d1b5698c8b2edf",
+    "semantic_hash": "c7fdc485eadf259398d1b5698c8b2edf"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_2.mp3": {
+    "mtime": 1797571514.55752,
+    "seen": 1797791329.1709945,
+    "ast_hash": "2fb4afbb653f3e0b677f1715a650177c",
+    "semantic_hash": "2fb4afbb653f3e0b677f1715a650177c"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_3.mp3": {
+    "mtime": 1797571521.0194566,
+    "seen": 1797791329.1709957,
+    "ast_hash": "7cd9c614395a1089cdf792f35161a462",
+    "semantic_hash": "7cd9c614395a1089cdf792f35161a462"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_4.mp3": {
+    "mtime": 1797571527.2932332,
+    "seen": 1797791329.170997,
+    "ast_hash": "414667f0b6a187ab88a664bcac10ab82",
+    "semantic_hash": "414667f0b6a187ab88a664bcac10ab82"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_5.mp3": {
+    "mtime": 1797571533.6233132,
+    "seen": 1797791329.170998,
+    "ast_hash": "d1182561cc1b4d0c0045a0d1889e88b9",
+    "semantic_hash": "d1182561cc1b4d0c0045a0d1889e88b9"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_6.mp3": {
+    "mtime": 1797571539.8973873,
+    "seen": 1797791329.1709993,
+    "ast_hash": "705e8eb69e81932a449175c71b44e487",
+    "semantic_hash": "705e8eb69e81932a449175c71b44e487"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_7.mp3": {
+    "mtime": 1797571545.2955773,
+    "seen": 1797791329.1710005,
+    "ast_hash": "b13e7fd0e51a5b6fdd4548b51cd4753b",
+    "semantic_hash": "b13e7fd0e51a5b6fdd4548b51cd4753b"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/chelo_8.mp3": {
+    "mtime": 1797571551.7240226,
+    "seen": 1797791329.1710017,
+    "ast_hash": "d9a3b7f4f1a5ae786c74ad46016afe2b",
+    "semantic_hash": "d9a3b7f4f1a5ae786c74ad46016afe2b"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_1.mp3": {
+    "mtime": 1797571420.2571056,
+    "seen": 1797791329.1710029,
+    "ast_hash": "d83252ff4d1dd3b2cf61e5e70454ce6f",
+    "semantic_hash": "d83252ff4d1dd3b2cf61e5e70454ce6f"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_10.mp3": {
+    "mtime": 1797571488.3645365,
+    "seen": 1797791329.171004,
+    "ast_hash": "314fc77283b9a264c6d0260aa67e952b",
+    "semantic_hash": "314fc77283b9a264c6d0260aa67e952b"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_2.mp3": {
+    "mtime": 1797571430.0070024,
+    "seen": 1797791329.1710055,
+    "ast_hash": "206b22f325ac591b410b9d953d258bd5",
+    "semantic_hash": "206b22f325ac591b410b9d953d258bd5"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_3.mp3": {
+    "mtime": 1797571438.3046508,
+    "seen": 1797791329.1710067,
+    "ast_hash": "2b71d4924f5850d49525cb8adf8c66c8",
+    "semantic_hash": "2b71d4924f5850d49525cb8adf8c66c8"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_4.mp3": {
+    "mtime": 1797571446.5345604,
+    "seen": 1797791329.171008,
+    "ast_hash": "972264f86e3da9792820ed8802230918",
+    "semantic_hash": "972264f86e3da9792820ed8802230918"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_5.mp3": {
+    "mtime": 1797571454.8052297,
+    "seen": 1797791329.171009,
+    "ast_hash": "8ebcf3bb77c5c99b52c9772c28a289c6",
+    "semantic_hash": "8ebcf3bb77c5c99b52c9772c28a289c6"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_6.mp3": {
+    "mtime": 1797571462.6030529,
+    "seen": 1797791329.1710103,
+    "ast_hash": "bcfece7ba8a5faffb175dac467422b59",
+    "semantic_hash": "bcfece7ba8a5faffb175dac467422b59"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_7.mp3": {
+    "mtime": 1797571469.9487062,
+    "seen": 1797791329.1710112,
+    "ast_hash": "7d3083977667d43a5e4ac68de59048f7",
+    "semantic_hash": "7d3083977667d43a5e4ac68de59048f7"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_8.mp3": {
+    "mtime": 1797571477.5835752,
+    "seen": 1797791329.1710126,
+    "ast_hash": "5d6b914b8a1a650db09f794714c2a44d",
+    "semantic_hash": "5d6b914b8a1a650db09f794714c2a44d"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/instrumentos/piano_9.mp3": {
+    "mtime": 1797571483.9050767,
+    "seen": 1797791329.1710138,
+    "ast_hash": "1b8d2228fae1f7f30cf359180e4689ea",
+    "semantic_hash": "1b8d2228fae1f7f30cf359180e4689ea"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/acera.mp3": {
+    "mtime": 1797573135.8104434,
+    "seen": 1797791329.171015,
+    "ast_hash": "dcb9883ce86818d0fca232cc66b58ac5",
+    "semantic_hash": "dcb9883ce86818d0fca232cc66b58ac5"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/alambre.mp3": {
+    "mtime": 1797571091.8135662,
+    "seen": 1797791329.1710162,
+    "ast_hash": "d72306566c733d32fed4ad6c1176bd5a",
+    "semantic_hash": "d72306566c733d32fed4ad6c1176bd5a"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/apagar.mp3": {
+    "mtime": 1797571409.9291615,
+    "seen": 1797791329.1710172,
+    "ast_hash": "c3b64232e1dbd972b587c1cb20e68b8c",
+    "semantic_hash": "c3b64232e1dbd972b587c1cb20e68b8c"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/barro.mp3": {
+    "mtime": 1797571306.4172075,
+    "seen": 1797791329.1710188,
+    "ast_hash": "2f822b88d3720475621ea30cdf14bf1d",
+    "semantic_hash": "2f822b88d3720475621ea30cdf14bf1d"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/cascos.mp3": {
+    "mtime": 1797572844.0765405,
+    "seen": 1797791329.17102,
+    "ast_hash": "4c5ff2968b3fbd128e3eb0495338cbd1",
+    "semantic_hash": "4c5ff2968b3fbd128e3eb0495338cbd1"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/corren.mp3": {
+    "mtime": 1797572818.891695,
+    "seen": 1797791329.171021,
+    "ast_hash": "b4c87338b99b1064bda17fb38740037a",
+    "semantic_hash": "b4c87338b99b1064bda17fb38740037a"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/crujido.mp3": {
+    "mtime": 1797571346.8891416,
+    "seen": 1797791329.1710224,
+    "ast_hash": "beaaf408e468e953254d2ebe0594aafe",
+    "semantic_hash": "beaaf408e468e953254d2ebe0594aafe"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/grillos.mp3": {
+    "mtime": 1797571302.5081968,
+    "seen": 1797791329.1710236,
+    "ast_hash": "97df83d3c168949bd1fd3ab487247d3a",
+    "semantic_hash": "97df83d3c168949bd1fd3ab487247d3a"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/lluvia.mp3": {
+    "mtime": 1797571151.228581,
+    "seen": 1797791329.1710246,
+    "ast_hash": "e85d91351267284a3b2cbd4378c56c5a",
+    "semantic_hash": "e85d91351267284a3b2cbd4378c56c5a"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/mirla.mp3": {
+    "mtime": 1797571935.9046175,
+    "seen": 1797791329.171026,
+    "ast_hash": "9f412deee65d50dc025bda7e8bde006f",
+    "semantic_hash": "9f412deee65d50dc025bda7e8bde006f"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/papel.mp3": {
+    "mtime": 1797571343.2051146,
+    "seen": 1797791329.1710272,
+    "ast_hash": "deb844ae379eaa23c42407d4d812145a",
+    "semantic_hash": "deb844ae379eaa23c42407d4d812145a"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/pluma.mp3": {
+    "mtime": 1797571384.9553413,
+    "seen": 1797791329.1710284,
+    "ast_hash": "3ef2ce0b6534517af4375f4d0ff6ee0d",
+    "semantic_hash": "3ef2ce0b6534517af4375f4d0ff6ee0d"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/puerta.mp3": {
+    "mtime": 1797571322.4826088,
+    "seen": 1797791329.1710296,
+    "ast_hash": "eac69063661a17d8a4544c249d678dcf",
+    "semantic_hash": "eac69063661a17d8a4544c249d678dcf"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/radio.mp3": {
+    "mtime": 1797570935.1380746,
+    "seen": 1797791329.1710308,
+    "ast_hash": "458ae39f67e5fcec0d89f78a79c1603a",
+    "semantic_hash": "458ae39f67e5fcec0d89f78a79c1603a"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/reloj.mp3": {
+    "mtime": 1797571334.7721205,
+    "seen": 1797791329.171032,
+    "ast_hash": "38da6edb54e92f406812f9904752e66e",
+    "semantic_hash": "38da6edb54e92f406812f9904752e66e"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/silla.mp3": {
+    "mtime": 1797572854.829109,
+    "seen": 1797791329.1710334,
+    "ast_hash": "21222ed9da08a12bd3e636dbb6822a32",
+    "semantic_hash": "21222ed9da08a12bd3e636dbb6822a32"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/tele.mp3": {
+    "mtime": 1797571360.6977322,
+    "seen": 1797791329.1710346,
+    "ast_hash": "ec27334a752f93aa682db7d8966367c4",
+    "semantic_hash": "ec27334a752f93aa682db7d8966367c4"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/tic.mp3": {
+    "mtime": 1797571356.2767398,
+    "seen": 1797791329.1710362,
+    "ast_hash": "f794b1b52b668077736a659796e122fe",
+    "semantic_hash": "f794b1b52b668077736a659796e122fe"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/tranvia.mp3": {
+    "mtime": 1797573120.6574667,
+    "seen": 1797791329.1710372,
+    "ast_hash": "94bc4c01fdecc80b4be4f5d68622e70a",
+    "semantic_hash": "94bc4c01fdecc80b4be4f5d68622e70a"
+  },
+  "videos/05-origen-guerrillas/audio/sonidos/sfx/viento.mp3": {
+    "mtime": 1797571043.4793541,
+    "seen": 1797791329.1710386,
+    "ast_hash": "f5c61afe916d1bbbed6bcd3ce5ea1179",
+    "semantic_hash": "f5c61afe916d1bbbed6bcd3ce5ea1179"
+  },
+  "videos/05-origen-guerrillas/audio/toma-1/voz-ignacio.wav": {
+    "mtime": 1797569679.8538365,
+    "seen": 1797791329.17104,
+    "ast_hash": "329dac22f5dd8222a974a734b905ca07",
+    "semantic_hash": "329dac22f5dd8222a974a734b905ca07"
+  },
+  "videos/05-origen-guerrillas/audio/toma-2/voz-ignacio.wav": {
+    "mtime": 1797570525.5447087,
+    "seen": 1797791329.171041,
+    "ast_hash": "7287a555865cb74f37b649af2bba376e",
+    "semantic_hash": "7287a555865cb74f37b649af2bba376e"
+  },
+  "videos/05-origen-guerrillas/audio/toma-3/voz-ignacio.wav": {
+    "mtime": 1797570668.3487017,
+    "seen": 1797791329.1710422,
+    "ast_hash": "b4a9a60998ff8d22c89083d4fd1ffcd7",
+    "semantic_hash": "b4a9a60998ff8d22c89083d4fd1ffcd7"
+  },
+  "videos/05-origen-guerrillas/audio/voz-ignacio.wav": {
+    "mtime": 1797570743.8097842,
+    "seen": 1797791329.1710436,
+    "ast_hash": "e9ff44f88edd4a53c24ec4bb9dd80d5e",
+    "semantic_hash": "e9ff44f88edd4a53c24ec4bb9dd80d5e"
+  },
+  "videos/05-origen-guerrillas/proyecto/assets/audio/mezcla.wav": {
+    "mtime": 1797573182.3515198,
+    "seen": 1797791329.1710448,
+    "ast_hash": "b1aba7401501e5432e5fe2ca784f1cab",
+    "semantic_hash": "b1aba7401501e5432e5fe2ca784f1cab"
+  },
+  "videos/05-origen-guerrillas/proyecto/renders/proyecto_2026-12-18_01-21-42.mp4": {
+    "mtime": 1797575099.7058904,
+    "seen": 1797791329.1710463,
+    "ast_hash": "2a61483c6c993386e5c833cfd84704a2",
+    "semantic_hash": "2a61483c6c993386e5c833cfd84704a2"
+  },
+  "videos/06-izquierda-derecha/audio/mezcla.wav": {
+    "mtime": 1797719442.4336553,
+    "seen": 1797791329.1710474,
+    "ast_hash": "14e45688af13ea21f3271f151826d707",
+    "semantic_hash": "14e45688af13ea21f3271f151826d707"
+  },
+  "videos/06-izquierda-derecha/audio/musica.wav": {
+    "mtime": 1797719285.7643003,
+    "seen": 1797791329.1710486,
+    "ast_hash": "cd5c51bd50e1adf661b9a134a846d24e",
+    "semantic_hash": "cd5c51bd50e1adf661b9a134a846d24e"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_1.mp3": {
+    "mtime": 1797719002.9919593,
+    "seen": 1797791329.17105,
+    "ast_hash": "c7fdc485eadf259398d1b5698c8b2edf",
+    "semantic_hash": "c7fdc485eadf259398d1b5698c8b2edf"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_2.mp3": {
+    "mtime": 1797719009.7810788,
+    "seen": 1797791329.1710513,
+    "ast_hash": "2fb4afbb653f3e0b677f1715a650177c",
+    "semantic_hash": "2fb4afbb653f3e0b677f1715a650177c"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_3.mp3": {
+    "mtime": 1797719016.4553268,
+    "seen": 1797791329.1710525,
+    "ast_hash": "7cd9c614395a1089cdf792f35161a462",
+    "semantic_hash": "7cd9c614395a1089cdf792f35161a462"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_4.mp3": {
+    "mtime": 1797719023.2202294,
+    "seen": 1797791329.171054,
+    "ast_hash": "414667f0b6a187ab88a664bcac10ab82",
+    "semantic_hash": "414667f0b6a187ab88a664bcac10ab82"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_5.mp3": {
+    "mtime": 1797719029.6885986,
+    "seen": 1797791329.171055,
+    "ast_hash": "d1182561cc1b4d0c0045a0d1889e88b9",
+    "semantic_hash": "d1182561cc1b4d0c0045a0d1889e88b9"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_6.mp3": {
+    "mtime": 1797719036.26107,
+    "seen": 1797791329.171056,
+    "ast_hash": "705e8eb69e81932a449175c71b44e487",
+    "semantic_hash": "705e8eb69e81932a449175c71b44e487"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_7.mp3": {
+    "mtime": 1797719042.0757992,
+    "seen": 1797791329.1710575,
+    "ast_hash": "b13e7fd0e51a5b6fdd4548b51cd4753b",
+    "semantic_hash": "b13e7fd0e51a5b6fdd4548b51cd4753b"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/chelo_8.mp3": {
+    "mtime": 1797719048.784405,
+    "seen": 1797791329.1710587,
+    "ast_hash": "d9a3b7f4f1a5ae786c74ad46016afe2b",
+    "semantic_hash": "d9a3b7f4f1a5ae786c74ad46016afe2b"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/maraca.mp3": {
+    "mtime": 1797719092.0390086,
+    "seen": 1797791329.1710603,
+    "ast_hash": "1a2e717e0e5c865aecf45aab53761fe3",
+    "semantic_hash": "1a2e717e0e5c865aecf45aab53761fe3"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/marimba_a.mp3": {
+    "mtime": 1797719053.5977025,
+    "seen": 1797791329.1710615,
+    "ast_hash": "fde6eceb0e71bdda8facebba9ebda1d8",
+    "semantic_hash": "fde6eceb0e71bdda8facebba9ebda1d8"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/marimba_b.mp3": {
+    "mtime": 1797719057.674352,
+    "seen": 1797791329.1710627,
+    "ast_hash": "870aac38340655fe529fd21b5d9680d0",
+    "semantic_hash": "870aac38340655fe529fd21b5d9680d0"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/marimba_c.mp3": {
+    "mtime": 1797719061.6647153,
+    "seen": 1797791329.171064,
+    "ast_hash": "692d2d4755778e09c89e45ec0f763ef1",
+    "semantic_hash": "692d2d4755778e09c89e45ec0f763ef1"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/marimba_d.mp3": {
+    "mtime": 1797719065.496797,
+    "seen": 1797791329.171065,
+    "ast_hash": "0a299790a8d3195eac3c8770ab224cbb",
+    "semantic_hash": "0a299790a8d3195eac3c8770ab224cbb"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/marimba_e.mp3": {
+    "mtime": 1797719069.3796666,
+    "seen": 1797791329.1710663,
+    "ast_hash": "b6a2ce3fb8b820316d5fad3c9de17053",
+    "semantic_hash": "b6a2ce3fb8b820316d5fad3c9de17053"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_1.mp3": {
+    "mtime": 1797718920.4959037,
+    "seen": 1797791329.1710677,
+    "ast_hash": "d83252ff4d1dd3b2cf61e5e70454ce6f",
+    "semantic_hash": "d83252ff4d1dd3b2cf61e5e70454ce6f"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_10.mp3": {
+    "mtime": 1797718991.362756,
+    "seen": 1797791329.171069,
+    "ast_hash": "314fc77283b9a264c6d0260aa67e952b",
+    "semantic_hash": "314fc77283b9a264c6d0260aa67e952b"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_2.mp3": {
+    "mtime": 1797718930.2049148,
+    "seen": 1797791329.17107,
+    "ast_hash": "206b22f325ac591b410b9d953d258bd5",
+    "semantic_hash": "206b22f325ac591b410b9d953d258bd5"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_3.mp3": {
+    "mtime": 1797718938.7526877,
+    "seen": 1797791329.1710715,
+    "ast_hash": "2b71d4924f5850d49525cb8adf8c66c8",
+    "semantic_hash": "2b71d4924f5850d49525cb8adf8c66c8"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_4.mp3": {
+    "mtime": 1797718947.3324502,
+    "seen": 1797791329.1710727,
+    "ast_hash": "972264f86e3da9792820ed8802230918",
+    "semantic_hash": "972264f86e3da9792820ed8802230918"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_5.mp3": {
+    "mtime": 1797718955.8504527,
+    "seen": 1797791329.1710737,
+    "ast_hash": "8ebcf3bb77c5c99b52c9772c28a289c6",
+    "semantic_hash": "8ebcf3bb77c5c99b52c9772c28a289c6"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_6.mp3": {
+    "mtime": 1797718964.2887821,
+    "seen": 1797791329.171075,
+    "ast_hash": "bcfece7ba8a5faffb175dac467422b59",
+    "semantic_hash": "bcfece7ba8a5faffb175dac467422b59"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_7.mp3": {
+    "mtime": 1797718971.7129347,
+    "seen": 1797791329.1710763,
+    "ast_hash": "7d3083977667d43a5e4ac68de59048f7",
+    "semantic_hash": "7d3083977667d43a5e4ac68de59048f7"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_8.mp3": {
+    "mtime": 1797718979.3149583,
+    "seen": 1797791329.1710775,
+    "ast_hash": "5d6b914b8a1a650db09f794714c2a44d",
+    "semantic_hash": "5d6b914b8a1a650db09f794714c2a44d"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/piano_9.mp3": {
+    "mtime": 1797718985.9129858,
+    "seen": 1797791329.1710787,
+    "ast_hash": "1b8d2228fae1f7f30cf359180e4689ea",
+    "semantic_hash": "1b8d2228fae1f7f30cf359180e4689ea"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/trompeta_a.mp3": {
+    "mtime": 1797719073.2213886,
+    "seen": 1797791329.1710799,
+    "ast_hash": "f66a816fe27541d093faa3703d67d708",
+    "semantic_hash": "f66a816fe27541d093faa3703d67d708"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/trompeta_b.mp3": {
+    "mtime": 1797719076.9031987,
+    "seen": 1797791329.171081,
+    "ast_hash": "9eb68a51fc7dc549ce9b2e53242d4987",
+    "semantic_hash": "9eb68a51fc7dc549ce9b2e53242d4987"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/trompeta_c.mp3": {
+    "mtime": 1797719081.1593683,
+    "seen": 1797791329.1710823,
+    "ast_hash": "698252f06b031874ec2e8bb52b778e50",
+    "semantic_hash": "698252f06b031874ec2e8bb52b778e50"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/trompeta_d.mp3": {
+    "mtime": 1797719084.8900108,
+    "seen": 1797791329.1710835,
+    "ast_hash": "5c5327ddd4abebf2c5f034a2ef6129f3",
+    "semantic_hash": "5c5327ddd4abebf2c5f034a2ef6129f3"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/instrumentos/trompeta_e.mp3": {
+    "mtime": 1797719088.50284,
+    "seen": 1797791329.171085,
+    "ast_hash": "6370ec71b667d68b50114c41b69c5d97",
+    "semantic_hash": "6370ec71b667d68b50114c41b69c5d97"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/campana.mp3": {
+    "mtime": 1797719161.9723926,
+    "seen": 1797791329.171086,
+    "ast_hash": "b64917406e99a3d546afb7aa137339ad",
+    "semantic_hash": "b64917406e99a3d546afb7aa137339ad"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/campanilla.mp3": {
+    "mtime": 1797718593.5249681,
+    "seen": 1797791329.1710873,
+    "ast_hash": "24078d8f389dde3b199349dcdf72fefd",
+    "semantic_hash": "24078d8f389dde3b199349dcdf72fefd"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/cubiertos.mp3": {
+    "mtime": 1797718616.6405206,
+    "seen": 1797791329.1710885,
+    "ast_hash": "1141dd82d17cc371dbdda8cf3db3b511",
+    "semantic_hash": "1141dd82d17cc371dbdda8cf3db3b511"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/freno.mp3": {
+    "mtime": 1797718574.8859036,
+    "seen": 1797791329.1710896,
+    "ast_hash": "0b355aa37cedfa7a41fc3f5cafbaaf54",
+    "semantic_hash": "0b355aa37cedfa7a41fc3f5cafbaaf54"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/hojas.mp3": {
+    "mtime": 1797718496.4701908,
+    "seen": 1797791329.1710908,
+    "ast_hash": "aa9941244c8c207dc12f79ae7c67d869",
+    "semantic_hash": "aa9941244c8c207dc12f79ae7c67d869"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/loro.mp3": {
+    "mtime": 1797718647.2847888,
+    "seen": 1797791329.171092,
+    "ast_hash": "2d0510b2912f21dd0876c1232a424e4e",
+    "semantic_hash": "2d0510b2912f21dd0876c1232a424e4e"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/madera.mp3": {
+    "mtime": 1797719165.4102888,
+    "seen": 1797791329.1710932,
+    "ast_hash": "b050fb28f634e4f25af4f74e1352f5a3",
+    "semantic_hash": "b050fb28f634e4f25af4f74e1352f5a3"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/murmullo.mp3": {
+    "mtime": 1797718478.6414232,
+    "seen": 1797791329.171095,
+    "ast_hash": "e8a7023e0deb698e958031328673198a",
+    "semantic_hash": "e8a7023e0deb698e958031328673198a"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/pajaros.mp3": {
+    "mtime": 1797718905.9948125,
+    "seen": 1797791329.1710958,
+    "ast_hash": "9f412deee65d50dc025bda7e8bde006f",
+    "semantic_hash": "9f412deee65d50dc025bda7e8bde006f"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/papel.mp3": {
+    "mtime": 1797718583.4298453,
+    "seen": 1797791329.171097,
+    "ast_hash": "deb844ae379eaa23c42407d4d812145a",
+    "semantic_hash": "deb844ae379eaa23c42407d4d812145a"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/pasos.mp3": {
+    "mtime": 1797719270.8381565,
+    "seen": 1797791329.1710994,
+    "ast_hash": "dcb9883ce86818d0fca232cc66b58ac5",
+    "semantic_hash": "dcb9883ce86818d0fca232cc66b58ac5"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/pito.mp3": {
+    "mtime": 1797718608.2977893,
+    "seen": 1797791329.1711004,
+    "ast_hash": "83063e3de1daaecae856e0f200863948",
+    "semantic_hash": "83063e3de1daaecae856e0f200863948"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/pluma.mp3": {
+    "mtime": 1797718550.4623616,
+    "seen": 1797791329.1711018,
+    "ast_hash": "3ef2ce0b6534517af4375f4d0ff6ee0d",
+    "semantic_hash": "3ef2ce0b6534517af4375f4d0ff6ee0d"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/prensa.mp3": {
+    "mtime": 1797718526.1620085,
+    "seen": 1797791329.1711028,
+    "ast_hash": "a162e39a20438991b4b40398cc7e1714",
+    "semantic_hash": "a162e39a20438991b4b40398cc7e1714"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/puerta.mp3": {
+    "mtime": 1797718509.4875605,
+    "seen": 1797791329.171104,
+    "ast_hash": "eac69063661a17d8a4544c249d678dcf",
+    "semantic_hash": "eac69063661a17d8a4544c249d678dcf"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/radio.mp3": {
+    "mtime": 1797718611.9660122,
+    "seen": 1797791329.171105,
+    "ast_hash": "458ae39f67e5fcec0d89f78a79c1603a",
+    "semantic_hash": "458ae39f67e5fcec0d89f78a79c1603a"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/sala.mp3": {
+    "mtime": 1797718489.1529233,
+    "seen": 1797791329.1711063,
+    "ast_hash": "46ba23dcc81d8674dad85f3587f2ce3f",
+    "semantic_hash": "46ba23dcc81d8674dad85f3587f2ce3f"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/sancocho.mp3": {
+    "mtime": 1797718639.6984575,
+    "seen": 1797791329.1711073,
+    "ast_hash": "ca38de8b00fb62bc83b349b04971b447",
+    "semantic_hash": "ca38de8b00fb62bc83b349b04971b447"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/silla.mp3": {
+    "mtime": 1797718560.9463499,
+    "seen": 1797791329.1711082,
+    "ast_hash": "21222ed9da08a12bd3e636dbb6822a32",
+    "semantic_hash": "21222ed9da08a12bd3e636dbb6822a32"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/tren.mp3": {
+    "mtime": 1797718604.7054796,
+    "seen": 1797791329.1711097,
+    "ast_hash": "cdddec7cdd0523d558566cf350793c28",
+    "semantic_hash": "cdddec7cdd0523d558566cf350793c28"
+  },
+  "videos/06-izquierda-derecha/audio/sonidos/sfx/viento.mp3": {
+    "mtime": 1797718465.2098699,
+    "seen": 1797791329.1711106,
+    "ast_hash": "f5c61afe916d1bbbed6bcd3ce5ea1179",
+    "semantic_hash": "f5c61afe916d1bbbed6bcd3ce5ea1179"
+  },
+  "videos/06-izquierda-derecha/audio/toma-1/voz-diego.wav": {
+    "mtime": 1797717965.5839639,
+    "seen": 1797791329.1711118,
+    "ast_hash": "127f6bd798b3f0232c4afa45d9ad1cbd",
+    "semantic_hash": "127f6bd798b3f0232c4afa45d9ad1cbd"
+  },
+  "videos/06-izquierda-derecha/audio/voz-diego.wav": {
+    "mtime": 1797718091.553867,
+    "seen": 1797791329.171113,
+    "ast_hash": "b5360f71529d22d733790353c3c12089",
+    "semantic_hash": "b5360f71529d22d733790353c3c12089"
+  },
+  "videos/06-izquierda-derecha/proyecto/assets/audio/mezcla.wav": {
+    "mtime": 1797719313.4653022,
+    "seen": 1797791329.171114,
+    "ast_hash": "14e45688af13ea21f3271f151826d707",
+    "semantic_hash": "14e45688af13ea21f3271f151826d707"
+  },
+  "videos/06-izquierda-derecha/proyecto/renders/proyecto_2026-12-19_17-47-40.mp4": {
+    "mtime": 1797720814.7279162,
+    "seen": 1797791329.171115,
+    "ast_hash": "a146e899115c3f719b6efa027b4bd6f9",
+    "semantic_hash": "a146e899115c3f719b6efa027b4bd6f9"
+  }
+}

@@ -9,7 +9,7 @@ import json, re, subprocess, sys
 from pathlib import Path
 
 A = Path(__file__).resolve().parent
-SK = "/home/balckyshadown/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills"
+SK = __import__("os").path.expanduser("~/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills")
 VOZ = "72cbcf091d9d48998ce10d7b5c2d569e"  # Curious Diego - Friendly, la del video 04
 WAV, WORDS, TXT = A / "voz-diego.wav", A / "voz-diego.words.json", A / "narracion.txt"
 COLA = 2.0  # s tras la voz para el cierre con el nombre del canal

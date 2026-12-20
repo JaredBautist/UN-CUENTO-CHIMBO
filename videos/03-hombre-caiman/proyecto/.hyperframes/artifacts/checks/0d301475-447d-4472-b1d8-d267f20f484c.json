@@ -1,0 +1,827 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 11
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 16,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.761,
+        "selector": "#s01-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -29.92,
+          "top": -63.58,
+          "right": 1130.86,
+          "bottom": 2000.04,
+          "width": 1160.78,
+          "height": 2063.62
+        },
+        "containerSelector": "#s01 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 29.92,
+          "right": 50.86,
+          "top": 63.58,
+          "bottom": 80.04
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s01.html",
+        "bbox": {
+          "x": -29.92,
+          "y": -63.58,
+          "width": 1160.78,
+          "height": 2063.62
+        },
+        "firstSeen": 2.761,
+        "lastSeen": 2.761,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.761
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.283,
+        "selector": "#s02-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -27.07,
+          "top": -45,
+          "right": 1106.93,
+          "bottom": 1971,
+          "width": 1134,
+          "height": 2016
+        },
+        "containerSelector": "#s02 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 27.07,
+          "right": 26.93,
+          "top": 45,
+          "bottom": 51
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s02.html",
+        "bbox": {
+          "x": -27.07,
+          "y": -45,
+          "width": 1134,
+          "height": 2016
+        },
+        "firstSeen": 8.283,
+        "lastSeen": 8.283,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.283
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.806,
+        "selector": "#s03-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -159.6,
+          "top": -178.04,
+          "right": 1207.68,
+          "bottom": 2252.68,
+          "width": 1367.28,
+          "height": 2430.72
+        },
+        "containerSelector": "#s03 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 159.6,
+          "right": 127.68,
+          "top": 178.04,
+          "bottom": 332.68
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": -159.6,
+          "y": -178.04,
+          "width": 1367.28,
+          "height": 2430.72
+        },
+        "firstSeen": 13.806,
+        "lastSeen": 13.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.806
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 19.328,
+        "selector": "#s04-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -69.35,
+          "top": -76.21,
+          "right": 1104.17,
+          "bottom": 2010.06,
+          "width": 1173.53,
+          "height": 2086.27
+        },
+        "containerSelector": "#s04 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 69.35,
+          "right": 24.17,
+          "top": 76.21,
+          "bottom": 90.06
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": -69.35,
+          "y": -76.21,
+          "width": 1173.53,
+          "height": 2086.27
+        },
+        "firstSeen": 19.328,
+        "lastSeen": 19.328,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.328
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 24.85,
+        "selector": "#s05-a",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -8.22,
+          "top": -15.8,
+          "right": 1088.85,
+          "bottom": 1934.54,
+          "width": 1097.06,
+          "height": 1950.34
+        },
+        "containerSelector": "#s05 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 8.22,
+          "right": 8.85,
+          "top": 15.8,
+          "bottom": 14.54
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": -8.22,
+          "y": -15.8,
+          "width": 1097.06,
+          "height": 1950.34
+        },
+        "firstSeen": 24.85,
+        "lastSeen": 24.85,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.85
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 24.85,
+        "selector": "#s05-halo",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -178.09,
+          "top": 677.75,
+          "right": 832.09,
+          "bottom": 1687.94,
+          "width": 1010.18,
+          "height": 1010.18
+        },
+        "containerSelector": "#s05-luz > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -109.8,
+          "top": -15.8,
+          "right": 1190.43,
+          "bottom": 1934.54,
+          "width": 1300.22,
+          "height": 1950.34
+        },
+        "overflow": {
+          "left": 68.29
+        },
+        "dataAttributes": {
+          "data-hf-svg-reference-aliases": "[{\"name\":\"fill\",\"localName\":\"fill\",\"namespaceURI\":null,\"before\":\"url(#s05-lamp)\",\"after\":\"url(#s05-lamp)\"}]"
+        },
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": -178.09,
+          "y": 677.75,
+          "width": 1010.18,
+          "height": 1010.18
+        },
+        "firstSeen": 24.85,
+        "lastSeen": 24.85,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.85
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 30.372,
+        "selector": "#s06-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -19.66,
+          "top": -25.47,
+          "right": 1099.66,
+          "bottom": 1964.42,
+          "width": 1119.31,
+          "height": 1989.89
+        },
+        "containerSelector": "#s06 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 19.66,
+          "right": 19.66,
+          "top": 25.47,
+          "bottom": 44.42
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": -19.66,
+          "y": -25.47,
+          "width": 1119.31,
+          "height": 1989.89
+        },
+        "firstSeen": 30.372,
+        "lastSeen": 30.372,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.372
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 30.372,
+        "selector": "path.s06-humo",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 933.4,
+          "top": 1392.67,
+          "right": 941.58,
+          "bottom": 1498.04,
+          "width": 8.18,
+          "height": 105.37
+        },
+        "containerSelector": "#s06-mesa > svg:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 871.65,
+          "top": 1404.76,
+          "right": 1037.47,
+          "bottom": 1612.04,
+          "width": 165.82,
+          "height": 207.28
+        },
+        "overflow": {
+          "top": 12.09
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": 933.4,
+          "y": 1392.67,
+          "width": 8.18,
+          "height": 105.37
+        },
+        "firstSeen": 30.372,
+        "lastSeen": 30.372,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.372
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.894,
+        "selector": "#s07-a",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -39.15,
+          "top": -70.47,
+          "right": 1125.41,
+          "bottom": 1999.87,
+          "width": 1164.56,
+          "height": 2070.34
+        },
+        "containerSelector": "#s07 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 39.15,
+          "right": 45.41,
+          "top": 70.47,
+          "bottom": 79.87
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": -39.15,
+          "y": -70.47,
+          "width": 1164.56,
+          "height": 2070.34
+        },
+        "firstSeen": 35.894,
+        "lastSeen": 41.417,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.894,
+          41.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.894,
+        "selector": "#s07-b",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1080,
+          "top": 0,
+          "right": 2160,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#s07 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 1080,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 35.894,
+        "lastSeen": 41.417,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.894,
+          41.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.894,
+        "selector": "#s07-bcielo",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1020,
+          "top": 0,
+          "right": 2220,
+          "bottom": 1920,
+          "width": 1200,
+          "height": 1920
+        },
+        "containerSelector": "#s07-b",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1080,
+          "top": 0,
+          "right": 2160,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 60,
+          "right": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 1020,
+          "y": 0,
+          "width": 1200,
+          "height": 1920
+        },
+        "firstSeen": 35.894,
+        "lastSeen": 41.417,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.894,
+          41.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.894,
+        "selector": "#s07-pueblo",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1020,
+          "top": 0,
+          "right": 2220,
+          "bottom": 1920,
+          "width": 1200,
+          "height": 1920
+        },
+        "containerSelector": "#s07-b",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1080,
+          "top": 0,
+          "right": 2160,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 60,
+          "right": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 1020,
+          "y": 0,
+          "width": 1200,
+          "height": 1920
+        },
+        "firstSeen": 35.894,
+        "lastSeen": 41.417,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.894,
+          41.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.894,
+        "selector": "#s07-pueblo > svg:nth-of-type(1) > g:nth-of-type(4)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 2004,
+          "top": 730,
+          "right": 2226,
+          "bottom": 1140,
+          "width": 222,
+          "height": 410
+        },
+        "containerSelector": "#s07-pueblo > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1020,
+          "top": 0,
+          "right": 2220,
+          "bottom": 1920,
+          "width": 1200,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 2004,
+          "y": 730,
+          "width": 222,
+          "height": 410
+        },
+        "firstSeen": 35.894,
+        "lastSeen": 41.417,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.894,
+          41.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.894,
+        "selector": "#s07-bombillos",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1012,
+          "top": 772,
+          "right": 2228,
+          "bottom": 853,
+          "width": 1216,
+          "height": 81
+        },
+        "containerSelector": "#s07-pueblo > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1020,
+          "top": 0,
+          "right": 2220,
+          "bottom": 1920,
+          "width": 1200,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 8,
+          "right": 8
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 1012,
+          "y": 772,
+          "width": 1216,
+          "height": 81
+        },
+        "firstSeen": 35.894,
+        "lastSeen": 41.417,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.894,
+          41.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.894,
+        "selector": "#s07-gente > svg:nth-of-type(1) > g:nth-of-type(16)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 2078.61,
+          "top": 1115.05,
+          "right": 2162.61,
+          "bottom": 1295.05,
+          "width": 84,
+          "height": 180
+        },
+        "containerSelector": "#s07-gente > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1080,
+          "top": 1060,
+          "right": 2160,
+          "bottom": 1460,
+          "width": 1080,
+          "height": 400
+        },
+        "overflow": {
+          "right": 2.61
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 2078.61,
+          "y": 1115.05,
+          "width": 84,
+          "height": 180
+        },
+        "firstSeen": 35.894,
+        "lastSeen": 41.417,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.894,
+          41.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 46.939,
+        "selector": "#s09-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -48.56,
+          "top": -103.19,
+          "right": 1162.55,
+          "bottom": 2049.9,
+          "width": 1211.11,
+          "height": 2153.09
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 48.56,
+          "right": 82.55,
+          "top": 103.19,
+          "bottom": 129.9
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": -48.56,
+          "y": -103.19,
+          "width": 1211.11,
+          "height": 2153.09
+        },
+        "firstSeen": 46.939,
+        "lastSeen": 46.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.939
+        ]
+      }
+    ],
+    "duration": 49.7,
+    "samples": [
+      2.761,
+      8.283,
+      13.806,
+      19.328,
+      24.85,
+      30.372,
+      35.894,
+      41.417,
+      46.939
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 16,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.761,
+      13.806,
+      24.85,
+      35.894,
+      46.939
+    ],
+    "checked": 20,
+    "passed": 20
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 398
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

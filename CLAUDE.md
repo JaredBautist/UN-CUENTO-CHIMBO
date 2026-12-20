@@ -51,7 +51,7 @@ canal/
 
 ## Herramientas
 
-- HyperFrames v0.10.25. En zsh: `SK=/home/balckyshadown/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills; hf(){ node $SK/hyperframes/scripts/plugin-cli.mjs "$@"; }`
+- HyperFrames v0.10.25. En zsh: `SK=~/.claude/plugins/cache/hyperframes/hyperframes/0.10.25/skills; hf(){ node $SK/hyperframes/scripts/plugin-cli.mjs "$@"; }`
   - Guías: `$SK/hyperframes/SKILL.md`, `$SK/hyperframes-cli/SKILL.md`, `$SK/hyperframes-registry/SKILL.md`, `$SK/media-use/SKILL.md`. Leerlas antes de construir.
   - `hf init`, `hf check --json`, `hf snapshot --at 1,2`, `hf preview --background` (Studio en http://127.0.0.1:3002).
   - **Render final siempre con** `hf render --workers 1 --no-browser-gpu --experimental-fast-capture=false`: con la captura por GPU en paralelo salieron cuadros rotos (franjas desplazadas) en el video 02. Después del render, buscar saltos con `ffmpeg -vf "scale=270:-1,select='gt(scene,0.08)',showinfo"`: solo deben salir cortes de escena y efectos intencionales.

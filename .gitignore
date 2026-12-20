@@ -1,24 +1,12 @@
-# pesados
+# videos
 *.mp4
-*.webm
 *.mov
-*.wav
-*.mp3
-*.m4a
-*.ogg
-*.flac
-renders/
-snapshots/
+*.webm
+*.mkv
+# dependencias, cachés y secretos
 node_modules/
-# privados o generados
-canal/metricas.md
-listos-para-subir/**/*.mp4
-graphify-out/
-.claude/*
-!.claude/agents/
-.env*
 __pycache__/
-.thumbnails/
-.waveform-cache/
-.hyperframes/
-*.history-id
+.env*
+.claude/settings*.json
+graphify-out/cache/
+.tmp/
